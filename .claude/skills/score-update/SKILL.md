@@ -14,6 +14,7 @@ description: 실적이 나온 회사만 다시 매기는 실적 반영 실행(�
    ```
    uv run --frozen python -X utf8 scripts/scorecard_cli.py init <새 slug> --from-run <이전 slug> --rule v3.1 --as-of <YYYY-MM-DD> --title "…" --request "…" --update-companies a,b --update-reason "<어떤 실적인지>"
    ```
+   가격 기준일은 직전 거래일이다. 넣기 전에 요일을 계산해 확인한다(2026-10-24·2026-12-12 두 번 토요일을 넣어 그 전날 종가가 잡혔다).
    `--add-companies`·`--companies` 와 함께 쓰지 않는다. 이전 실행에 유효한 확인이 있으면 `--force` 로 덮어쓰지 않고 새 slug 로 만든다.
 3. 공시 목록과 가격은 **모든 회사**를, 뉴스와 재무 사실은 갱신 회사만 모은다.
    ```
@@ -28,6 +29,7 @@ description: 실적이 나온 회사만 다시 매기는 실적 반영 실행(�
    uv run --frozen python -X utf8 scripts/scorecard_cli.py scope <slug>
    ```
    - 가격 기준일까지 실적 공시를 낸 회사가 갱신 회사가 아니면 막힌다. 6-K 만 내는 회사(TSMC·Alibaba)는 `[리뷰 확인]` 목록으로 나오므로 첨부를 열어 실적 공시인지 가른다.
+   - `scope` 는 상장 공시(424B4·S-1/A)를 실적 공시로 보지 않는다. 이전 실행 뒤 상장하거나 정정 신고서에 새 분기 숫자를 채운 회사는 공시 목록에서 직접 찾아 갱신 회사에 넣는다(2026-12-15 Anthropic 상장을 막지 않았다).
    - 마지막 전체 갱신일(`run.json` 의 `refreshed_at`)에서 120일이 지난 회사는 갱신 회사여야 한다. 분기 실적이 없는 비상장사도 이 규칙으로 넉 달마다 다시 매긴다.
 5. 갱신 회사의 공시 원문을 읽어 관측(9월 분기 TTM)·근거·이전 트리거 확인을 만든다(`score-collect`·`score-research` 스킬). 갱신 회사의 공시에서 다른 회사에 닿는 사실은 그 회사 ID 로 근거를 올린다. 확정하면 그 (회사, 항목)이 범위에 들어온다.
 6. 판단 세션(Opus, 노력 high)은 갱신 회사의 정성 판단 전부와 범위에 든 항목을 ④ → ②③ → ① → ⑤ 순서로 다시 매긴다. 범위 밖 판단은 건드리지 않는다. `scope <slug>` 의 "다시 매기지 않은 범위 판단" 이 0건이 되면 끝이다.
