@@ -19,7 +19,11 @@ COMPANY_TYPES = {"소비자", "업무", "거래", "부품", "소비자·업무",
 COMPANY_REQUIRED_KEYS = ["company_id", "display_name", "aliases", "type", "listed", "ticker",
                          "exchange", "share_basis", "adr_ratio", "reporting_currency", "scope"]
 # 2026-09-30 레인 E: `cik`·`news_queries` 는 수집기만 읽는다. calc·aggregate 가 읽지 않으므로 results_hash 는 불변이다.
-COMPANY_OPTIONAL_KEYS = ["reference", "note", "status", "cik", "news_queries"]
+COMPANY_OPTIONAL_KEYS = ["reference", "note", "status", "cik", "news_queries", "listed_since", "before_listing"]
+# 2026-12-15 Anthropic 상장: 상장한 회사는 `listed_since`(상장일)와 `before_listing`(상장 전 값)을 함께 둔다.
+# 확인된 옛 실행이 지금 레지스트리로 다시 읽혀 재현이 깨지지 않게, 가격 기준일이 상장일보다 앞선 실행은
+# `engine.companies_for_run` 이 상장 전 값을 덮어쓴다.
+BEFORE_LISTING_KEYS = ("listed", "ticker", "exchange", "share_basis", "adr_ratio", "scope")
 # `registry.set_company_field` 가 바꿀 수 있는 키. 나머지 키는 사람이 레지스트리를 직접 고친다.
 COMPANY_SETTABLE_KEYS = ("cik", "news_queries")
 SHARE_BASIS_VALUES = {"common", "adr", "ads", "private"}
@@ -517,8 +521,27 @@ def validate_companies(payload: Any) -> dict[str, dict[str, Any]]:
         _require(isinstance(item["reporting_currency"], str), f"{where}: reporting_currency 필요")
         _require(isinstance(item.get("reference", False), bool), f"{where}: reference 는 bool")
         _validate_company_collect_keys(item, where)
+        _validate_listing_history(item, where)
         out[cid] = item
     return out
+
+
+def _validate_listing_history(item: dict[str, Any], where: str) -> None:
+    """`listed_since`·`before_listing` 은 함께 있어야 하고, 지금 값은 상장, 상장 전 값은 비상장이어야 한다."""
+    has_since, has_before = "listed_since" in item, "before_listing" in item
+    if not (has_since or has_before):
+        return
+    _require(has_since and has_before, f"{where}: listed_since 와 before_listing 은 함께 둔다")
+    _expect_date(item["listed_since"], f"{where}.listed_since")
+    _require(item["listed"] is True, f"{where}: listed_since 가 있으면 지금 값 listed 는 true")
+    before = item["before_listing"]
+    _require(isinstance(before, dict) and set(before) == set(BEFORE_LISTING_KEYS),
+             f"{where}.before_listing: 키는 {list(BEFORE_LISTING_KEYS)} 전부")
+    _require(before["listed"] is False, f"{where}.before_listing.listed 는 false")
+    _require(before["ticker"] is None or isinstance(before["ticker"], str), f"{where}.before_listing.ticker 는 문자열 또는 null")
+    _require(before["share_basis"] in SHARE_BASIS_VALUES, f"{where}.before_listing.share_basis 오류")
+    _require(before["adr_ratio"] is None or _is_number(before["adr_ratio"]), f"{where}.before_listing.adr_ratio 숫자 또는 null")
+    _require(isinstance(before["scope"], str) and before["scope"].strip(), f"{where}.before_listing.scope 필요")
 
 
 def _validate_company_collect_keys(item: dict[str, Any], where: str) -> None:

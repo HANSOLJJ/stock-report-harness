@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from scorecard import render_common as rc  # noqa: E402
-from scorecard.engine import load_context  # noqa: E402
+from scorecard.engine import companies_for_run, load_context  # noqa: E402
 from scorecard.render_md import render_draft  # noqa: E402
 from scorecard.rules import load_rules  # noqa: E402
 from scorecard.schema import SchemaError, validate_observations, validate_rules  # noqa: E402
@@ -39,8 +39,8 @@ class Stage2Test(unittest.TestCase):
         cls.ctx = load_context(SLUG)
         base, _obs, triggers = load_baseline(cls.ctx.run["baseline_id"])
         cls.md = render_draft(cls.ctx, cls.results, base, triggers)
-        cls.registry = {c["company_id"]: c for c in json.loads(
-            (ROOT / "scorecard" / "companies.json").read_text(encoding="utf-8"))["companies"]}
+        # 2026-12-15: 이 실행의 가격 기준일 시점 레지스트리(Anthropic 상장 전)로 읽는다.
+        cls.registry = companies_for_run(cls.run_json)
 
     def test_totals_unchanged(self):
         self.assertEqual({c: r["total"] for c, r in self.res.items()},

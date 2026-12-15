@@ -20,7 +20,7 @@ from .baseline_import import BASELINE_AS_OF, SRC_HANDOVER, SRC_HANDOVER_SHA256, 
 from .collect_filings import DEFAULT_FORMS, collect_company_filings
 from .collect_news import collect_company_news
 from .collect_prices import fetch_quote, price_observations, price_source_entry
-from .engine import BASELINE_DIR, RunContext, compute, input_hashes, load_companies, load_context, load_results, results_path, run_dir, write_results
+from .engine import BASELINE_DIR, RunContext, companies_for_run, compute, input_hashes, load_companies, load_context, load_results, results_path, run_dir, write_results
 from .evidence_lib import source_entry, upsert_sources, utc_now_iso
 from .paths import run_paths
 from .render_md import REVIEW_AREAS, render_draft, render_plan, render_preview, render_research, render_review_template
@@ -369,6 +369,8 @@ def init_run(
     inherit = prior_run is not None and not updated
     price_as_of = price_as_of or (prior_run.get("price_as_of") if inherit else None)
     info_cutoff = info_cutoff or (prior_run.get("info_cutoff") if inherit else None)
+    # 2026-12-15 Anthropic 상장: 레지스트리를 이 실행의 가격 기준일 시점 값(상장 전이면 상장 전 값)으로 읽는다.
+    registry = companies_for_run({"as_of": as_of, "price_as_of": price_as_of or as_of})
 
     rules = load_rules(rule_version)
     scores = base_obs = None
@@ -501,7 +503,7 @@ def move_as_of(slug: str, as_of: str, *, reason: str) -> dict[str, Any]:
             run["refreshed_at"][cid] = as_of
     run["assumptions"].append(f"분석 기준일은 {as_of} 이다({reason.strip()})")
     write_json(d / "run.json", run)
-    plan_text = render_plan(run, rules, load_companies(), request=frontmatter_value(plan_fm, "request"),
+    plan_text = render_plan(run, rules, companies_for_run(run), request=frontmatter_value(plan_fm, "request"),
                             baseline_note=baseline.group("note"))
     plan_path.write_text(plan_text, encoding="utf-8", newline="\n")
     return {"run": d / "run.json", "plan": plan_path, "moved": moved}
@@ -844,7 +846,7 @@ def collect(
 ) -> dict[str, Any]:
     """근거 후보를 모은다. `now` 는 테스트가 수집 시각을 고정할 때만 준다."""
     run = validate_run(load_json_strict(run_dir(slug) / "run.json"), slug)
-    registry = load_companies()
+    registry = companies_for_run(run)
     selected = list(companies or run["companies"])
     outside = [c for c in selected if c not in run["companies"]]
     if outside:
@@ -1763,7 +1765,7 @@ def revise_judgment(slug: str, *, company_id: str, factor: str, changes: Mapping
                                     "session": session}]
     payload["items"][idx] = new
 
-    validate_judgments(payload, load_companies(), rules.payload, slug)   # 쓰기 전에 형식 검증
+    validate_judgments(payload, _run_companies(slug), rules.payload, slug)   # 쓰기 전에 형식 검증
     write_json(path, payload)
     try:
         load_context(slug)
@@ -1793,6 +1795,11 @@ def _judgment_snapshot(j: Mapping[str, Any]) -> dict[str, Any]:
     return snap
 
 
+def _run_companies(slug: str) -> dict[str, dict[str, Any]]:
+    """그 실행의 가격 기준일 시점 레지스트리(상장 전 실행은 상장 전 값). 2026-12-15 Anthropic 상장."""
+    return companies_for_run(validate_run(load_json_strict(run_dir(slug) / "run.json"), slug))
+
+
 def _run_rules(slug: str) -> Any:
     """실행의 규칙(RuleSet). 2026-10-08: 제안·수정의 edit kind 를 규칙 기준으로 가리려고 둔다."""
     return load_rules(validate_run(load_json_strict(run_dir(slug) / "run.json"), slug)["rule_version"])
@@ -1804,7 +1811,7 @@ def _load_proposals(slug: str) -> dict[str, Any]:
         return {"schema": "scorecard.proposals/1", "run_id": slug, "items": []}
     payload = load_json_strict(paths.proposals)
     ev_ids = {e["evidence_id"] for e in load_json_strict(paths.evidence).get("items", [])} if paths.evidence.is_file() else set()
-    validate_proposals(payload, load_companies(), ev_ids, slug, rules=_run_rules(slug))
+    validate_proposals(payload, _run_companies(slug), ev_ids, slug, rules=_run_rules(slug))
     return payload
 
 
@@ -1865,7 +1872,7 @@ def set_company_summary(slug: str, *, company_id: str, text: str | None, reason:
             summaries[idx] = entry
     payload["company_summaries"] = summaries
     run = validate_run(load_json_strict(run_dir(slug) / "run.json"), slug)
-    validate_judgments(payload, load_companies(), load_rules(run["rule_version"]).payload, slug)
+    validate_judgments(payload, companies_for_run(run), load_rules(run["rule_version"]).payload, slug)
     write_json(path, payload)
     try:
         load_context(slug)
@@ -1931,7 +1938,7 @@ def add_proposal(slug: str, *, company_id: str, factor: str, changes: Mapping[st
     item.update({f"{k}_after": v for k, v in directions.items()})
     payload["items"].append(item)
     ev_ids = {e["evidence_id"] for e in load_json_strict(run_paths(slug).evidence).get("items", [])} if run_paths(slug).evidence.is_file() else set()
-    validate_proposals(payload, load_companies(), ev_ids, slug, rules=rules)
+    validate_proposals(payload, _run_companies(slug), ev_ids, slug, rules=rules)
     write_json(run_paths(slug).proposals, payload)
     return item
 
@@ -2054,7 +2061,7 @@ def undo_proposal(slug: str, proposal_id: str, *, by: str | None = None, allow_a
                                         "session": "agent" if agent_session_markers() else "human"}]
             jpayload["items"][idx] = new
         run = validate_run(load_json_strict(run_dir(slug) / "run.json"), slug)
-        validate_judgments(jpayload, load_companies(), load_rules(run["rule_version"]).payload, slug)
+        validate_judgments(jpayload, companies_for_run(run), load_rules(run["rule_version"]).payload, slug)
         write_json(path, jpayload)
         try:
             load_context(slug)

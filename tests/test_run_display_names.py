@@ -28,11 +28,51 @@ class CompaniesForRunTest(unittest.TestCase):
         self.assertEqual(base["spacex-xai"]["display_name"], "SpaceX + xAI", "공유 목록은 바뀌지 않는다")
 
     def test_runs_without_the_key_are_unchanged(self):
-        self.assertEqual(engine.companies_for_run(RUN), engine.load_companies())
+        # 상장 이력이 있는 회사(Anthropic, 2026-11-20 상장)는 상장 뒤 날짜의 실행에서만 지금 값과 같다.
+        after_listing = {**RUN, "as_of": "2026-12-15", "price_as_of": "2026-12-14"}
+        self.assertEqual(engine.companies_for_run(after_listing), engine.load_companies())
 
     def test_unknown_company_is_refused(self):
         with self.assertRaisesRegex(SchemaError, "알 수 없는 기업"):
             engine.companies_for_run({**RUN, "display_names": {"no-such": "X"}})
+
+
+class ListingHistoryTest(unittest.TestCase):
+    """2026-12-15 Anthropic 상장: 가격 기준일이 상장일보다 앞선 실행은 상장 전 값으로 읽는다(확인된 옛 실행의 재현)."""
+
+    def test_run_before_listing_reads_pre_listing_values(self):
+        got = engine.companies_for_run(RUN)   # rejudge, 가격 기준일 2026-10 초
+        now = engine.load_companies()["anthropic"]
+        self.assertFalse(got["anthropic"]["listed"])
+        self.assertIsNone(got["anthropic"]["ticker"])
+        self.assertEqual(got["anthropic"]["share_basis"], "private")
+        self.assertEqual(got["anthropic"]["scope"], now["before_listing"]["scope"])
+        self.assertEqual(got["nvidia"], engine.load_companies()["nvidia"], "상장 이력이 없는 회사는 그대로다")
+
+    def test_boundary_is_the_listing_date(self):
+        on = engine.companies_for_run({**RUN, "as_of": "2026-11-20", "price_as_of": "2026-11-20"})
+        before = engine.companies_for_run({**RUN, "as_of": "2026-11-20", "price_as_of": "2026-11-19"})
+        self.assertTrue(on["anthropic"]["listed"])
+        self.assertEqual(on["anthropic"]["ticker"], "ANT")
+        self.assertFalse(before["anthropic"]["listed"], "가격 기준일이 상장 전날이면 상장 전 값")
+
+    def test_schema_requires_both_keys_and_consistent_values(self):
+        from scorecard.schema import validate_companies
+        payload = json.loads((ROOT / "scorecard" / "companies.json").read_text(encoding="utf-8"))
+        idx = next(i for i, c in enumerate(payload["companies"]) if c["company_id"] == "anthropic")
+        cases = [
+            (lambda c: c.pop("before_listing"), "함께 둔다"),
+            (lambda c: c.__setitem__("listed", False), "지금 값 listed 는 true"),
+            (lambda c: c["before_listing"].__setitem__("listed", True), "before_listing.listed 는 false"),
+            (lambda c: c["before_listing"].pop("scope"), "키는"),
+            (lambda c: c.__setitem__("listed_since", "2026/11/20"), "listed_since"),
+        ]
+        for mutate, message in cases:
+            bad = copy.deepcopy(payload)
+            mutate(bad["companies"][idx])
+            with self.subTest(message=message), self.assertRaisesRegex(SchemaError, message):
+                validate_companies(bad)
+        validate_companies(payload)   # 지금 레지스트리는 통과한다
 
 
 class ValidateRunTest(unittest.TestCase):

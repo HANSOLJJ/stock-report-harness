@@ -18,13 +18,15 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
+from scorecard import engine  # noqa: E402
 from scorecard.rules import load_rules  # noqa: E402
 from scorecard.schema import SchemaError, load_json_strict, validate_judgments  # noqa: E402
 
 RULES = load_rules("v1.7")
 RUN_ID = "ai-scorecard-2026-09-obsreg"
 RUN_DIR = ROOT / "output" / RUN_ID
-REGISTRY = {c["company_id"]: c for c in load_json_strict(ROOT / "scorecard" / "companies.json")["companies"]}
+# 2026-12-15: 레지스트리는 이 실행의 가격 기준일 시점 값으로 읽는다(Anthropic 은 2026-11-20 상장 전이라 비상장).
+REGISTRY = engine.companies_for_run(load_json_strict(RUN_DIR / "run.json"))
 
 
 def judgments() -> dict:

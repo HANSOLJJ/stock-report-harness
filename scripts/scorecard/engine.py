@@ -73,6 +73,12 @@ def companies_for_run(run: dict[str, Any]) -> dict[str, dict[str, Any]]:
     """실행의 회사 목록. 2026-10-12 사용자 지시("SpaceX + xAI 말고 SpaceX 로만"): run.json `display_names` 로 그 실행의 표시 이름만 덮어쓴다.
     공유 목록(companies.json)의 표시 이름은 승인된 실행의 결과 해시에 묶여 있어 바꾸지 않는다. 키가 없는 실행은 그대로다."""
     companies = load_companies()
+    # 2026-12-15 Anthropic 상장: 가격 기준일(없으면 기준일)이 상장일보다 앞선 실행은 상장 전 값으로 읽는다.
+    run_date = run.get("price_as_of") or run.get("as_of")
+    for cid, company in companies.items():
+        since = company.get("listed_since")
+        if since and run_date and run_date < since:
+            companies[cid] = {**company, **company["before_listing"]}
     for cid, name in (run.get("display_names") or {}).items():
         if cid not in companies:
             raise SchemaError(f"run.json display_names 에 알 수 없는 기업 {cid!r}")
