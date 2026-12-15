@@ -112,6 +112,8 @@
 - [x] 국면 지표 전부 새 값: NVIDIA 공급자 지원 셋(10월 분기 10-Q, 고객 출자는 처음), SDLLMTK(브라우저, 조율자), 클라우드 세그먼트 분기 매출·영업이익(AWS·Google Cloud·Intelligent Cloud), NVIDIA 분기 총마진·설비투자 바스켓(facts 수집 끝)
 - [x] 1단계(Sonnet 열, 다섯씩 두 번): 회사별 관측·근거·트리거 조각 → merge → 발췌 전수 대조 → confirm(277건, 범위 162건)
 - [x] 2단계(Opus high): 갱신 회사 판단 전부 + 범위 항목. 넘겨받은 칸: Microsoft ③ 중립 라우터 관점, Alphabet ⑦⑧(TPU 직판)·⑨(분기 FCF), Microsoft ⑧ 고객 축 OpenAI 몫, TSMC ① CoWoS(TODO 21), Anthropic 동시 사모가 닿는 Alphabet·NVIDIA·Microsoft·TSMC ⑤
-- [ ] research → calculate → 14개사 요약 → draft → diff 1·2층 → 리뷰 4영역 → 수정 묶음 → 확인 리뷰 → review.md pass → 계약 검증 → 확인 대기
+- [x] research → calculate → 14개사 요약 → draft → diff 1·2층 → 리뷰 4영역 → 수정 묶음 → 확인 리뷰 → review.md pass → 계약 검증 → 확인 대기
 - [x] 판단 162건 + Cursor 철회 반영 5건 + SI 뜻 2건 + 라우터 관점 5건 → research·calculate(미완료 0) → 요약 14건(숫자 전수 대조) → draft → diff 1·2층 통과 → 계약 검증(review 만 남음)
-- [ ] 리뷰 4영역(규칙 Opus high, 사실·재무·출력 Sonnet) → 수정 묶음 → 확인 리뷰 → review.md pass → 계약 검증 → 확인 대기
+- [x] 리뷰 4영역(규칙 Opus high, 사실·재무·출력 Sonnet) → 수정 묶음 → 확인 리뷰 → review.md pass → 계약 검증 → 확인 대기
+- [ ] 12-q3 다음 실행 과제: 1차 리뷰 네 영역 파일과 `review-parts/confirm.md` 「다음 실행 과제」(③ 판정 칸 문장 충돌, 모방자 목록, alphabet ⑦ 옛 창 줄, Oracle ⑧ 공급 축 AWS 계약, TRG-070·205 문장, SpaceX 카드 ① 표시 범위, Synergy 2군 분류, 미인출 여신 줄의 관측 ID)
+- [ ] 사람이 확인 페이지에서 확인 → build → 사용자 지시 시 맥미니 배포
