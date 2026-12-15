@@ -131,6 +131,25 @@ def obs(metric: str, value: float | None, as_of: str, basis: dict) -> dict:
             "source_id": "SRC-X", "status": "verified", "basis": basis}
 
 
+class SnapshotKeyTest(unittest.TestCase):
+    """2026-12-15: 같은 날 GPU 종류·토큰 구간마다 한 건씩인 시장 스냅숏이 서로 다른 값이어도 충돌이 아니다."""
+
+    def payload(self, *items):
+        return {"schema": "scorecard.observations/1", "run_id": "x", "items": list(items)}
+
+    def rent(self, oid, gpu, value):
+        return {**obs("gpu_rent_hourly", value, "2026-12-15", {"gpu": gpu}), "observation_id": oid}
+
+    def test_different_gpus_on_the_same_day_pass(self):
+        from scorecard.schema import validate_observations
+        validate_observations(self.payload(self.rent("a", "H100 SXM", 2.1), self.rent("b", "H200", 3.4)), {})
+
+    def test_same_gpu_with_two_values_is_refused(self):
+        from scorecard.schema import SchemaError, validate_observations
+        with self.assertRaisesRegex(SchemaError, "서로 다른 값의 관측이 둘 이상"):
+            validate_observations(self.payload(self.rent("a", "H200", 3.4), self.rent("b", "H200", 3.9)), {})
+
+
 class RenderTest(unittest.TestCase):
     def ctx(self, items: list[dict]) -> SimpleNamespace:
         return SimpleNamespace(observations=items)

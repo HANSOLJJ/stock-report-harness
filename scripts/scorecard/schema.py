@@ -1600,6 +1600,10 @@ def validate_observations(payload: Any, companies: dict[str, dict[str, Any]], ru
         if item["metric"] in MARKET_POSITION_METRICS:
             # 2026-10-15: 같은 시장·기간에 구성 회사마다 한 건이라 시장과 구성 회사까지 키에 넣는다.
             key += (item["basis"]["market_id"], item["basis"]["constituent"])
+        if item["metric"] in MARKET_SNAPSHOT_METRICS:
+            # 2026-12-15: GPU 임대료는 같은 날 GPU 종류마다, 토큰 혼합 단가는 구간마다 한 건이다. 그 구분을 키에 넣는다.
+            need = {"gpu_rent_hourly": "gpu", "token_blended_price": "segment"}.get(item["metric"], "series")
+            key += ((item.get("basis") or {}).get(need),)
         if key in seen_values and seen_values[key][1] != item["value"]:
             raise SchemaError(f"observations: {key} 에 서로 다른 값의 관측이 둘 이상 ({seen_values[key][0]}, {item['observation_id']}) — 하나를 source_conflict 로 표시하거나 제거")
         seen_values.setdefault(key, (item["observation_id"], item["value"]))
