@@ -124,6 +124,25 @@ class CollectDiffTest(unittest.TestCase):
         self.assertTrue(res["ok"], res["violations"])
         self.assertEqual(len([x for x in res["by_file"]["observations"]["allowed"] if x.startswith("_market.")]), 8)
 
+    def test_diff_allows_token_index_but_not_other_market_rows(self):
+        """2026-12-15: 토큰 지수 한 점은 허용하고, 같은 `_market` 이라도 다른 지표를 더하면 위반이다."""
+        from scorecard.compare import compare_inputs
+        new = "ai-scorecard-2026-11-mktdiff2"
+        stages.init_run(new, from_run=SLUG, title="토큰 지수 diff")
+        path = self.box.dir / "output" / new / "observations.json"
+        payload = load_json_strict(path)
+        payload["items"].append({**obs("token_blended_price", 0.9, "2026-09-28", {}), "metric": "token_price_index",
+                                 "observation_id": "_market.token_price_index.2026-09-28.t"})
+        path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        res = compare_inputs(new, SLUG, set())
+        self.assertTrue(res["ok"], res["violations"])
+        self.assertIn("_market.token_price_index.2026-09-28.t", res["by_file"]["observations"]["allowed"])
+        payload["items"].append({**obs("token_blended_price", 0.4, "2026-09-28", {}), "metric": "market_share",
+                                 "observation_id": "_market.market_share.2026-09-28.t"})
+        path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        res = compare_inputs(new, SLUG, set())
+        self.assertFalse(res["ok"], "토큰 지수가 아닌 시장 관측은 허용하지 않는다")
+
 
 def obs(metric: str, value: float | None, as_of: str, basis: dict) -> dict:
     return {"observation_id": f"_market.{metric}.{as_of}.{basis.get('gpu', '')}", "company_id": MARKET_COMPANY_ID,
