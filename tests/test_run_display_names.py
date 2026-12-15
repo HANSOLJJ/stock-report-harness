@@ -95,6 +95,23 @@ class StructuralRouteByObservationDateTest(unittest.TestCase):
             self.check("2026-11-20")
 
 
+class DropListedF6Test(unittest.TestCase):
+    """이전 실행을 이어받을 때 상장한 회사의 비상장 ⑥ 수동 판단만 옮기지 않는다."""
+
+    def test_only_listed_f6_score_is_dropped(self):
+        from scorecard import stages
+        registry = {"anthropic": {"listed": True}, "openai": {"listed": False}}
+        items = [{"judgment_id": "anthropic.F6", "company_id": "anthropic", "factor": "F6", "kind": "score"},
+                 {"judgment_id": "openai.F6", "company_id": "openai", "factor": "F6", "kind": "score"},
+                 {"judgment_id": "anthropic.F5", "company_id": "anthropic", "factor": "F5", "kind": "alliance"}]
+        payload = {"items": copy.deepcopy(items)}
+        note = stages._drop_listed_f6_judgments(payload, registry)
+        self.assertEqual([j["judgment_id"] for j in payload["items"]], ["openai.F6", "anthropic.F5"])
+        self.assertIn("anthropic.F6", note)
+        payload = {"items": copy.deepcopy(items[1:])}
+        self.assertIsNone(stages._drop_listed_f6_judgments(payload, registry), "빠진 것이 없으면 문장도 없다")
+
+
 class ValidateRunTest(unittest.TestCase):
     def test_shape_and_scope(self):
         ok = copy.deepcopy(RUN)

@@ -134,6 +134,20 @@ def _drop_v3_shape_conflicts(judgments: dict[str, Any], rules: Any) -> str | Non
     return f"규칙 {rules.version} 의 판정 재료 모양에 맞지 않는 판단 {len(dropped)}건({ids})은 옮기지 않았고, 이 실행에서 필요하면 새로 매긴다"
 
 
+def _drop_listed_f6_judgments(judgments: dict[str, Any], registry: dict[str, dict[str, Any]]) -> str | None:
+    """2026-12-15 Anthropic 상장: 비상장 때 매긴 ⑥ 수동 점수 판단은 상장한 회사에서 옮기지 않는다. 상장사 ⑥ 은 가격 관측으로
+    자동 계산하고 수동 점수를 검증기가 막는다. 옮기지 않은 것이 있으면 run.json assumptions 에 넣을 문장을 돌려준다."""
+    keep, dropped = [], []
+    for j in judgments["items"]:
+        listed = registry.get(j["company_id"], {}).get("listed")
+        (dropped if j["factor"] == "F6" and j.get("kind") == "score" and listed else keep).append(j)
+    if not dropped:
+        return None
+    judgments["items"] = keep
+    ids = ", ".join(j["judgment_id"] for j in dropped)
+    return f"상장한 회사의 비상장 ⑥ 수동 판단 {len(dropped)}건({ids})은 옮기지 않았고, 이 실행에서 ⑥ 은 가격 관측으로 계산한다"
+
+
 def _load_prior_run(prior_slug: str) -> dict[str, Any]:
     path = run_dir(prior_slug) / "run.json"
     if not path.is_file():
@@ -175,6 +189,7 @@ def _inputs_from_run(prior_slug: str, prior_run: dict[str, Any], *, slug: str, s
     }
     unit_note = _drop_company_level_unit_judgments(judgments, rules)
     shape_note = _drop_v3_shape_conflicts(judgments, rules)
+    listed_note = _drop_listed_f6_judgments(judgments, registry)
     # 출처는 **통째로** 옮긴다. 기준선 4건으로 덮으면 실행 도중 늘어난 출처가 사라져
     # 관측의 `source_id` 가 장부에서 사라진다.
     sources = {**load_json_strict(src_path), "run_id": slug}
@@ -222,6 +237,8 @@ def _inputs_from_run(prior_slug: str, prior_run: dict[str, Any], *, slug: str, s
         assumptions.append(unit_note)
     if shape_note:
         assumptions.append(shape_note)
+    if listed_note:
+        assumptions.append(listed_note)
     prior_rule_hash = prior_run.get("rule_hash")
     if prior_rule_hash and prior_rule_hash != rules.hash:
         moved = f"규칙이 이어받은 실행 이후 바뀌었다({prior_rule_hash[:12]}… → {rules.hash[:12]}…)"
