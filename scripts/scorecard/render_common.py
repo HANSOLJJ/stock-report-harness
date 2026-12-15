@@ -1157,9 +1157,19 @@ def regime_view(ctx: Any, results: dict[str, Any]) -> dict[str, Any] | None:
                    for r in mb["rows"]]
     supplier_notes = [spec["supplier_support"]["note"]]
     for cid in spec["supplier_support"]["companies"]:
-        for o in ctx.observations:
-            ev = (o.get("basis") or {}).get("subsequent_event") if o["company_id"] == cid and o["metric"] == "supplier_guarantees" else None
-            if ev:
+        guarantees = sorted((o for o in ctx.observations if o["company_id"] == cid and o["metric"] == "supplier_guarantees"),
+                            key=lambda o: o["as_of"])
+        for o in guarantees:
+            ev = (o.get("basis") or {}).get("subsequent_event")
+            if not ev:
+                continue
+            # 2026-12-16: 뒤 분기 관측이 생기면 "다음 분기 관측에 들어간다" 는 낡은 문장이 된다. 들어간 값을 가리키고 비중 차이에 섞였음을 적는다.
+            later = [g for g in guarantees if g["as_of"] > o["as_of"]]
+            if later:
+                supplier_notes.append(f"{names.get(cid, cid)} 의 {o['as_of']} 보증 {fmt_usd(o['value'])} 는 그 분기 말 유효분이고, 분기 뒤 "
+                                      f"{ev.get('signed')} 서명한 {ev.get('name')} {fmt_usd(ev.get('value'))} 는 {later[0]['as_of']} 보증 "
+                                      f"{fmt_usd(later[0]['value'])} 에 들어 있다. 두 시점 비중의 차이에는 이 보증이 들어온 몫이 섞여 있다.")
+            else:
                 supplier_notes.append(f"{names.get(cid, cid)} 보증 {fmt_usd(o['value'])} 는 {o['as_of']} 분기 말 유효분이다. 분기 뒤 {ev.get('signed')} 서명한 "
                                       f"{ev.get('name')} {fmt_usd(ev.get('value'))} 는 다음 분기 관측에 들어간다.")
     return {"note": spec["note"], "capex_head": REGIME_CAPEX_HEAD, "capex_rows": capex_rows, "capex_notes": off_lines + notes,
@@ -1509,9 +1519,17 @@ def credit_lines(ctx: Any, results: dict[str, Any]) -> list[str]:
 
     as_of = date.fromisoformat(ctx.run["as_of"])
     names = {c["company_id"]: c["display_name"] for c in results["companies"]}
+    # 2026-12-16 출력 리뷰: 이어받은 옛 분기 관측까지 함께 나와 어느 값이 지금 값인지 알 수 없었다. 실적 반영 실행(refreshed_at 있음)은
+    # 회사마다 기준일이 가장 늦은 관측 하나만 적는다. refreshed_at 이 없는 확인된 실행의 초안은 그대로 둔다.
+    newest_only = bool(ctx.run.get("refreshed_at"))
+    verified = [o for o in ctx.observations if o["metric"] == "undrawn_credit" and o["status"] == "verified" and o.get("value") is not None]
+    latest = {}
+    for o in verified:
+        if o["company_id"] not in latest or o["as_of"] > latest[o["company_id"]]["as_of"]:
+            latest[o["company_id"]] = o
     out = []
-    for o in ctx.observations:
-        if o["metric"] != "undrawn_credit" or o["status"] != "verified" or o.get("value") is None:
+    for o in verified:
+        if newest_only and latest[o["company_id"]] is not o:
             continue
         notes = []
         for comp in (o.get("basis") or {}).get("components") or []:
@@ -2905,7 +2923,23 @@ def factor_parts(rules: Any, factors: dict[str, dict[str, Any]], f: str) -> dict
 def refreshed_label(ctx: Any, company_id: str) -> str | None:
     """'반영 기준 YYYY-MM-DD'. 실행에 회사별 갱신일이 없으면 None."""
     day = (ctx.run.get("refreshed_at") or {}).get(company_id)
-    return f"반영 기준 {day}" if day else None
+    if not day:
+        return None
+    # 2026-12-16 출력 리뷰: 범위에 들어 이번 실행에서 다시 매긴 항목이 있으면 카드 제목의 옛 반영 기준일과 부딪혔다. 그 항목을 함께 적는다.
+    again = rejudged_factors(ctx, company_id)
+    if again:
+        return f"반영 기준 {day}({''.join(again)} 은 {ctx.run['as_of']} 에 다시 매김)"
+    return f"반영 기준 {day}"
+
+
+def rejudged_factors(ctx: Any, company_id: str) -> list[str]:
+    """갱신 회사가 아닌 회사에서 이번 실행이 다시 매긴 항목의 번호(①…). 실행 생성일 이후 검토일을 가진 판단으로 가린다."""
+    updated = (ctx.run.get("continued_from") or {}).get("updated_companies") or []
+    created = str(ctx.run.get("created_at") or "")[:10]
+    if not updated or company_id in updated or not created:
+        return []
+    fids = sorted({j["factor"] for j in ctx.judgments if j["company_id"] == company_id and str(j.get("reviewed_at") or "") >= created})
+    return ["①②③④⑤⑥⑦⑧⑨"[int(f[1:]) - 1] for f in fids]
 
 
 def update_run_sentence(ctx: Any) -> str | None:
@@ -2917,7 +2951,8 @@ def update_run_sentence(ctx: Any) -> str | None:
     reason = (ctx.run.get("update_scope") or {}).get("reason") or ""
     price_day = ctx.run.get("price_as_of") or ctx.run["as_of"]
     return (f"이 실행은 일부 회사만 다시 매긴 실행이다({reason}). {names} 의 판단은 전부 이 기준일에 다시 매겼고, 가격은 모든 회사가 "
-            f"가격 기준일 {price_day} 의 종가이며, 나머지 회사의 판단은 각 회사 카드의 반영 기준일에 매긴 것을 이어받았다.")
+            f"가격 기준일 {price_day} 의 종가이며, 나머지 회사의 판단은 각 회사 카드의 반영 기준일에 매긴 것을 이어받았다"
+            + ("(카드에 적은 항목은 이 기준일에 다시 매겼다)." if any(rejudged_factors(ctx, c) for c in ctx.run.get("companies") or []) else "."))
 
 
 # 2026-11-15 사용자 요청: 국면 탭의 시장 지표(점수 밖). 기준일 값은 collect --kind market 이 찍은 관측이고,

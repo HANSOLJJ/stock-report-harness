@@ -87,3 +87,40 @@ class UpdateRenderTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class UpdateRenderUnitTest(unittest.TestCase):
+    """2026-12-16 출력 리뷰: 범위 밖 회사 카드의 다시 매긴 항목 표시와 실적 반영 실행의 미인출 여신 목록."""
+
+    def ctx(self, judgments, observations=(), refreshed=True):
+        from types import SimpleNamespace
+        run = {"as_of": "2026-12-15", "created_at": "2026-12-15", "companies": ["alphabet", "meta", "tesla"],
+               "continued_from": {"updated_companies": ["alphabet"]}}
+        if refreshed:
+            run["refreshed_at"] = {"alphabet": "2026-12-15", "meta": "2026-10-22", "tesla": "2026-10-22"}
+        return SimpleNamespace(run=run, judgments=list(judgments), observations=list(observations))
+
+    def test_rejudged_factors_only_for_out_of_scope_companies(self):
+        js = [{"company_id": "meta", "factor": "F8", "reviewed_at": "2026-12-15"},
+              {"company_id": "meta", "factor": "F2", "reviewed_at": "2026-10-23"},
+              {"company_id": "meta", "factor": "F5", "reviewed_at": "2026-12-16"},
+              {"company_id": "alphabet", "factor": "F1", "reviewed_at": "2026-12-15"},
+              {"company_id": "tesla", "factor": "F1", "reviewed_at": "2026-10-23"}]
+        ctx = self.ctx(js)
+        self.assertEqual(rc.rejudged_factors(ctx, "meta"), ["⑤", "⑧"])
+        self.assertEqual(rc.rejudged_factors(ctx, "alphabet"), [], "갱신 회사는 표시하지 않는다")
+        self.assertEqual(rc.rejudged_factors(ctx, "tesla"), [])
+        self.assertEqual(rc.refreshed_label(ctx, "meta"), "반영 기준 2026-10-22(⑤⑧ 은 2026-12-15 에 다시 매김)")
+        self.assertEqual(rc.refreshed_label(ctx, "tesla"), "반영 기준 2026-10-22")
+
+    def test_credit_lines_keep_newest_per_company_in_update_runs(self):
+        obs = [{"observation_id": "a.old", "company_id": "alphabet", "metric": "undrawn_credit", "status": "verified", "value": 10.4e9, "as_of": "2026-06-30"},
+               {"observation_id": "a.new", "company_id": "alphabet", "metric": "undrawn_credit", "status": "verified", "value": 10.0e9, "as_of": "2026-09-30"},
+               {"observation_id": "t.only", "company_id": "tesla", "metric": "undrawn_credit", "status": "verified", "value": 5.0e9, "as_of": "2026-06-30"},
+               {"observation_id": "m.nd", "company_id": "meta", "metric": "undrawn_credit", "status": "not_disclosed", "value": None, "as_of": "2026-09-30"}]
+        results = {"companies": [{"company_id": c, "display_name": c} for c in ("alphabet", "meta", "tesla")]}
+        lines = rc.credit_lines(self.ctx([], obs), results)
+        self.assertEqual(len(lines), 2)
+        self.assertTrue(any("a.new" in x for x in lines) and not any("a.old" in x for x in lines))
+        old_run = rc.credit_lines(self.ctx([], obs, refreshed=False), results)
+        self.assertEqual(len(old_run), 3, "refreshed_at 이 없는 실행은 전부 적는다")
