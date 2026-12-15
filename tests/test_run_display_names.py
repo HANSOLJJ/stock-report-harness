@@ -75,6 +75,26 @@ class ListingHistoryTest(unittest.TestCase):
         validate_companies(payload)   # 지금 레지스트리는 통과한다
 
 
+class StructuralRouteByObservationDateTest(unittest.TestCase):
+    """상장 전 날짜의 '비상장이라 공시 의무 없음' 관측은 상장 뒤 실행에서도 유효하고, 상장 뒤 날짜면 막힌다."""
+
+    def check(self, as_of):
+        from scorecard.rules import load_rules
+        from scorecard.schema import validate_observations
+        item = {"observation_id": "anthropic.cash.t", "company_id": "anthropic", "metric": "cash", "value": None,
+                "unit": "USD", "as_of": as_of, "kind": "actual", "source_id": "SRC-X", "status": "not_disclosed",
+                "missing_type": "not_disclosed_confirmed", "basis": {}}
+        payload = {"schema": "scorecard.observations/1", "run_id": "x", "items": [item]}
+        validate_observations(payload, engine.load_companies(), missing_policy=load_rules("v3.1").payload["policies"]["missing_types"])
+
+    def test_before_listing_passes(self):
+        self.check("2026-10-27")
+
+    def test_after_listing_is_refused(self):
+        with self.assertRaisesRegex(SchemaError, "listed=True"):
+            self.check("2026-11-20")
+
+
 class ValidateRunTest(unittest.TestCase):
     def test_shape_and_scope(self):
         ok = copy.deepcopy(RUN)

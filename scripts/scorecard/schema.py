@@ -1487,13 +1487,17 @@ def _validate_f9_policy(f9: Any, factor: dict[str, Any]) -> None:
 def _require_ndc_route(item: dict[str, Any], company: dict[str, Any], policy: dict[str, Any], where: str) -> None:
     routes = policy["not_disclosed_confirmed"]["routes"]
     basis = item.get("basis") or {}
-    if not company["listed"] and item["metric"] in routes["structural"]["metrics"]:
+    listed = company["listed"]
+    # 2026-12-15 Anthropic 상장: 상장일 전 날짜의 관측은 그 날짜의 상장 여부(비상장)로 경로를 판정한다.
+    if company.get("listed_since") and item["as_of"] < company["listed_since"]:
+        listed = company["before_listing"]["listed"]
+    if not listed and item["metric"] in routes["structural"]["metrics"]:
         return
     need = routes["issuer_declared"]["required_basis_keys"]
     if all(str(basis.get(k) or "").strip() for k in need):
         return
     _require(False, f"{where}: not_disclosed_confirmed 가 규칙이 선언한 두 경로 어느 쪽도 채우지 못함 — "
-                    f"비상장 구조 기준이 아니고(listed={company['listed']}, metric={item['metric']!r}) "
+                    f"비상장 구조 기준이 아니고(listed={listed}, metric={item['metric']!r}) "
                     f"발행사 선언 경로의 basis 키 {need} 도 비어 있다 (rules.policies.missing_types)")
 
 
