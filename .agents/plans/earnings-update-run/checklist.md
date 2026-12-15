@@ -86,8 +86,8 @@
 ## 기업 요약 복구 (2026-10-24 사용자 결정: 다음 실적 반영 실행에 넣는다)
 - [x] 계약 검증: 규칙 v3.0 이상 실행은 모든 회사에 요약이 있어야 한다(확인된 v3 실행 여섯은 예외 목록)
 - [x] score-draft·score-update 스킬, guide.md 실행 순서에 요약 작성 단계
-- [ ] 다음 실적 반영 실행(Microsoft 등 10-28 이후 실적)에서 calculate 뒤 14개사 요약을 쓴다
-- [ ] 같은 실행에서 Microsoft ③ 을 "모델은 범용재가 되고 중립 통제층·라우터로 거둔다" 관점으로 다시 읽는다(응용·클라우드 층의 상대와 모방 불가능성: 모델 업체가 자기 모델 장사 때문에 중립 라우터를 따라 하기 어려운지)
+- [x] 다음 실적 반영 실행(Microsoft 등 10-28 이후 실적)에서 calculate 뒤 14개사 요약을 쓴다
+- [x] 같은 실행에서 Microsoft ③ 을 "모델은 범용재가 되고 중립 통제층·라우터로 거둔다" 관점으로 다시 읽는다(응용·클라우드 층의 상대와 모방 불가능성: 모델 업체가 자기 모델 장사 때문에 중립 라우터를 따라 하기 어려운지)
 
 ## q3c: Anthropic S-1 공개 제출 반영 (2026-10-27)
 - [x] companies.json anthropic cik 2130357
@@ -103,3 +103,15 @@
 - [ ] Alphabet ⑦⑧: TPU 시스템을 Anthropic 등 고객 데이터센터에 직접 판다는 보도가 있다. 10-Q 가 Anthropic 몫이나 10% 고객을 밝히면 ⑦ 가로축(지금 작음)과 ⑧ 고객 축(지금 비공개 기본값 −1)을 다시 잰다
 - [ ] Alphabet ⑨: 3분기 분기 잉여현금흐름이 적자라는 보도가 있다. 최근 4분기 합이 아직 흑자면 −4 그대로이고, 합이 마이너스면 게이트 3·4 를 계산한다
 - [ ] Microsoft ⑧ 고객 축: 회사가 상업 수주잔고의 OpenAI 몫을 새로 밝혔는지 본다. 연환산 몫이 매출의 30% 아래로 확인되면 −3 에서 한 칸 오른다
+
+## 12-q3: 10월 말~12월 실적 + Anthropic 상장 반영 (2026-12-15)
+- [x] companies.json anthropic 상장(ANT, NASDAQ, 2026-11-20) 반영과 레지스트리 시점 읽기(62709ce) → 테스트
+- [x] 상장 뒤 실행이 막히던 곳 셋을 코드로 고침: 시장 스냅숏 중복 키(e47ab34), 비상장 구조 미공시 경로를 관측 날짜로(5501635), 상장한 회사의 비상장 ⑥ 판단 이월 안 함(20cb032)
+- [x] init ai-scorecard-2026-12-q3(q3c 이어받음, 기준일 12-15, 가격 12-14 월요일 종가) 갱신 회사 10곳: alphabet·amazon·apple·microsoft·nvidia·oracle·palantir·alibaba·tsmc·anthropic(Meta 는 q3a 가 9월 분기를 이미 반영)
+- [x] 수집: 공시 전부(+Anthropic 424B4·S-1/A)·가격 전부(12-14 종가 13개사)·시장 지표 8건·재무 사실과 뉴스(갱신 회사) → scope 막힘 0, 범위 판단 155건
+- [x] 국면 지표 전부 새 값: NVIDIA 공급자 지원 셋(10월 분기 10-Q, 고객 출자는 처음), SDLLMTK(브라우저, 조율자), 클라우드 세그먼트 분기 매출·영업이익(AWS·Google Cloud·Intelligent Cloud), NVIDIA 분기 총마진·설비투자 바스켓(facts 수집 끝)
+- [x] 1단계(Sonnet 열, 다섯씩 두 번): 회사별 관측·근거·트리거 조각 → merge → 발췌 전수 대조 → confirm(277건, 범위 162건)
+- [x] 2단계(Opus high): 갱신 회사 판단 전부 + 범위 항목. 넘겨받은 칸: Microsoft ③ 중립 라우터 관점, Alphabet ⑦⑧(TPU 직판)·⑨(분기 FCF), Microsoft ⑧ 고객 축 OpenAI 몫, TSMC ① CoWoS(TODO 21), Anthropic 동시 사모가 닿는 Alphabet·NVIDIA·Microsoft·TSMC ⑤
+- [ ] research → calculate → 14개사 요약 → draft → diff 1·2층 → 리뷰 4영역 → 수정 묶음 → 확인 리뷰 → review.md pass → 계약 검증 → 확인 대기
+- [x] 판단 162건 + Cursor 철회 반영 5건 + SI 뜻 2건 + 라우터 관점 5건 → research·calculate(미완료 0) → 요약 14건(숫자 전수 대조) → draft → diff 1·2층 통과 → 계약 검증(review 만 남음)
+- [ ] 리뷰 4영역(규칙 Opus high, 사실·재무·출력 Sonnet) → 수정 묶음 → 확인 리뷰 → review.md pass → 계약 검증 → 확인 대기

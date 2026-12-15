@@ -122,3 +122,32 @@
 - **1단계 관측 모양 결함.** `undrawn_credit` 의 `basis.components` 를 사전으로 써 렌더러(`credit_lines`)가 멈췄다. 다른 회사처럼 `[{facility, capacity, …}]` 목록으로 고쳤다. 1단계 지시서에 "같은 지표의 상장사 관측과 같은 모양"이라고 적었지만 스키마가 components 모양을 강제하지 않아 draft 에서야 드러났다.
 - **요약 14건.** Sonnet 이 results.json 숫자로 쓰고 조율자가 정규식으로 항목 점수·과점·함정·조정·순위를 전수 대조한 뒤 `propose SUMMARY` 14건 → `proposal --all-pending --accept`.
 - 결과: Anthropic ① 4 → 8, ③ 0, ⑤ 7 → 11, ⑦ −8 → 0, ⑨ −8 → −16(영업손실률 −33.6%), 조정 −10 → −2(14위 → 12위). 타사 10건 점수 불변. diff 1·2층 통과, ⑥ 은 14개사 모두 q3b 와 같음.
+
+## 2026-10-27 다음 실행 과제 — SpaceX 'SI' 표기
+- 사용자 지적: SpaceX 부문 이름 "SI Solutions & Infrastructure" 의 SI 는 Superintelligence(초지능)이지 시스템 통합이 아니다. 자료 전수 검색에서 잘못 풀어 쓴 곳은 없으나 어디에서도 뜻을 달지 않았다. 다음 실행(SpaceX 가 범위에 들 때)에 SpaceX 요약과 ④ 매출 줄·⑧ 판정 칸의 첫 등장에 "SI(초지능) 솔루션·인프라"로 뜻을 단다. Anthropic S-1 의 'SIs(Accenture 등)' 는 시스템 통합사라 다른 뜻이니 섞지 않는다.
+
+## D14 12-q3 실행 선언 (2026-12-15)
+- 사용자 "간만에 업데이트" + "국면 지표도 싹 다 업그레이드". 실행 종류는 실적 반영 실행(rules.md 2.9)으로 했다. 10월 27일 뒤 실적을 낸 회사가 11곳이라 사실상 전체에 가깝지만, Tesla·SpaceX·OpenAI 는 새 실적이 없어 이어받고 diff 로 증명한다.
+- 11월 15일에 다른 세션이 만든 `ai-scorecard-2026-11-q3`·`-11-q3a` 는 init 직후에서 멈춘 미추적 폴더다(가격 11-13). 손대지 않았다.
+- 가격 기준일을 처음에 12-12(토요일)로 넣어 12-11 종가가 잡혔다. 10월(10-24)에 이어 두 번째라 score-update 스킬에 요일 확인을 적는다. 폴더는 스크래치 `q3-wrong-price-date-2026-12-12` 로 옮기고 12-14 월요일 종가로 다시 만들었다.
+- Anthropic 이 2026-11-18 공모가 확정, 11-20 Nasdaq ANT 상장(8-K 2026-11-25, 공시일 11-19 사건). 동시 사모로 AMD·Broadcom·Google·Micron·Microsoft·NVIDIA·TSMC Partners 에 Class N(의결권 없음) 313,253,007주, 약 $26.0B. `scope` 는 424B4·상장을 실적 공시로 보지 않아 Anthropic 을 막지 않았다(검사 빈틈, TODO 로 넘김). 공모 설명서에 3분기 수치가 채워졌을 것이라 갱신 회사에 넣는다.
+- TSMC 11-13 6-K 는 이미 반영한 9월 분기의 검토 재무제표 본문이다. 새 분기는 아니지만 원자료 규율(감사·검토 재무제표 본문 우선)에 따라 갱신 회사에 넣는다. Alibaba 11-19 6-K 는 9월 분기 실적 발표다.
+- 시장 지표(국채·회사채 스프레드·vast.ai GPU 임대료·OpenRouter 토큰 혼합 단가)는 11월에 `collect --kind market` 으로 이미 구현돼 있다. TODO 20(GPU 렌탈)은 이것으로 상당 부분 채워졌다.
+- Meta 는 갱신 회사에서 뺐다. q3a(10-22)가 Meta 9월 분기 10-Q 를 이미 반영했고(관측 `meta.*.q3a`, 잔존가치 보증 2026-09-30 포함), 그 뒤 새 실적이 없다. 처음 init 에 Meta 를 넣은 폴더는 스크래치 `q3-with-meta-by-mistake` 로 옮겼다.
+- 상장 뒤 실행이 열리지 않던 곳 셋을 코드로 고쳤다. ① 시장 스냅숏 관측의 중복 키에 GPU 종류·토큰 구간·FRED 계열을 넣었다(같은 날 H100·H200·B200 이 충돌). ② 비상장 구조 미공시 경로를 관측 날짜의 상장 여부로 판정한다(상장 전 날짜의 Anthropic 미공시 관측). ③ 상장한 회사의 비상장 ⑥ 수동 점수 판단은 init 이 이어받지 않고 assumptions 에 적는다. 실행 폴더를 손으로 고치지 않으려고 ③ 뒤 실행을 다시 만들었다(스크래치 `q3-before-f6-drop`).
+- Anthropic ⑥ 은 이번 실행부터 상장사 산식(`listed_ttm`)이다. P2 의 순현금은 공모 설명서 Capitalization 표의 "Pro Forma As Adjusted" 칸(2026-09-30 + 공모·동시 사모 순수입)으로 잰다. 가격 기준일 시가총액이 공모 뒤 주식 수(13,366,642,274주)로 잰 값이라 EV 의 순현금도 같은 시점이어야 해서다. Actual 칸 값은 raw 에 함께 남긴다. 리뷰에서 다른 칸을 요구하면 그때 다시 본다.
+- NVIDIA 공급자 지원 비중은 성분 셋 중 고객 출자(`supplier_customer_investments`) 관측이 한 번도 없어 계산된 적이 없다. 이번 1단계에서 10-Q 주석으로 처음 만든다.
+- 토큰 지수(SDLLMTK)가 실행마다 쌓이지 않던 원인(TODO 19)은 diff 1층이 `_market.token_price_index` 관측 추가를 범위 밖 변경으로 센 것이다. 실행 종류와 상관없이 그 관측만 허용하도록 고쳤다(76d6c6b). 다른 시장 지표(market_share 등)는 여전히 위반이다.
+- Anthropic 순현금은 초과배정(인수단 추가 147,000,000주)까지 넣은 Pro Forma As Adjusted 값 $234.5B 로 정했다. 가격 기준일 시가총액의 주식 수 13,366,642,274주가 옵션 포함 총수(13,366,642,276주)와 같기 때문이다. 현금·단기투자는 424B4 가 옵션 전부 행사 시 값으로 적은 $244.6B($0.1B 단위, ±$50M)이고, 옵션 전 값 $222.3B 와 공모 전 Actual 값 $121.2B 는 basis 에 남겼다.
+- 1단계 병합은 회사 순서로 임시 번호(`EV-<회사>-NEWn`)를 매기면 서로 상대 몫을 만든 Microsoft·Oracle 이 충돌한다. 그래서 자기 번호 근거를 모두 넣은 뒤 임시 번호에 번호를 주는 두 회차로 바꿨다. 병합 뒤 조율자가 고친 것: 허용 밖 결측 유형 2건(`not_disclosed` → `unverified`, 공시하지 않는다는 문장이 없어서), TSMC 검토 재무제표의 반올림 차이뿐인 중복 관측 9건 제거(q3a 관측 유지), 근거 kind·channel 26건 정규화, 점수 이동처럼 읽히는 화살표 문장 1건, Microsoft 미인출 여신 미확인 관측 제거(못 찾은 것이지 공시하지 않음을 확인한 것이 아니라서).
+- 후보 근거 277건의 발췌를 전수 원문 대조했다. 공시 197건은 캐시 원문(sha256 일치)에서 기호를 뺀 글자·숫자로 찾았고, 뉴스 79건은 49개 주소를 위장하지 않은 기본 요청으로 받아 찾았다. 403 으로 막힌 두 곳(investing.com Oracle 녹취, Manufacturing Dive)은 앱 안 브라우저로 읽고 출처 note 에 적었다. 원문 문장을 다듬어 옮긴 발췌 3건(Alphabet PYMNTS, Amazon CNBC, Anthropic 순위표)은 원문 그대로로 바꿨다. 277건 전부 확정했고 범위는 162건(갱신 회사 + Meta ⑧, OpenAI ⑤, SpaceX ①⑧)이다.
+- 2단계 판단 세션은 여섯 묶음(Alphabet+Meta, Microsoft, Amazon+Oracle, NVIDIA+TSMC+Apple, Alibaba+Palantir, Anthropic+OpenAI+SpaceX)이다. 사건 교차표에 EU 게이트키퍼(Amazon·Microsoft), Oracle 클러스터 비갱신, Qwen 탑재, TSMC 의 Anthropic·OpenAI 투자 승인, 원격 접속 규칙 등 12가지를 넣었다.
+- 2단계 여섯 묶음 162건을 넣었다. 문장만 바꾸고 값이 그대로인 44건은 검토일이 오르지 않아 이번 실행에서 확정한 근거로 `reconfirm` 을 붙였다. Microsoft 는 회계연도 2027 부문 재편으로 ④ 매출 줄과 ① 사업 줄이 서로를 요구해 한 건씩 넣을 수 없었다. 23건을 넣은 뒤 붙을 줄이 없어진 사업 셋(m365_consumer·linkedin·other)을 지우고 한 번에 검증하는 도우미로 넣었다. 10-Q 의 제품별 매출 표가 여덟 줄(Azure 33,165 … Frontier and support services 2,108, 합계 92,279)이라 옛 세 사업이 공시에서 사라진 것을 원문으로 확인했다.
+- Apple ⑤ 의 올릴 근거 칸에 "동맹으로 세지 않는다"로 끝나는 줄 둘(Qwen 탑재, Meta MLX 협업)이 있었다. 점수를 올리지 않는 사실이라 Qwen 줄은 빼고(판정 칸에 이미 있음) Meta 줄은 판정 칸에 있음을 확인했다. Qwen 탑재는 Alibaba ⑤ 상업 동맹, Apple ⑤ 조달로 읽혔고 두 판정 칸 모두 이유를 관계의 방향(파는 쪽·사는 쪽)으로 적었다.
+- EU 디지털시장법 게이트키퍼 지정(2026-12-08)은 Amazon·Microsoft ⑤ 모두 비용형·진행 중·구제 조치 미진행으로 읽었다. Microsoft 세션에 Amazon 쪽 읽기를 보내 맞췄다.
+- research 가 기한 지난 관찰 트리거 TRG-112(OpenAI 의 Cursor 차단, 기한 11-30)로 막혔다. 원문(Quartz 2026-12-04, 위장하지 않은 기본 요청)에서 OpenAI 가 2026-12-02 SpaceX 와 새 계약을 맺어 Grok Build(옛 Cursor)에 모델 공급을 이어 가기로 한 것을 확인하고 근거 둘(EV-openai-190, EV-spacex-xai-142)을 확정했다. 트리거는 발동으로 닫고, 조건 문장대로 판정 재료는 유지하며 OpenAI ⑤⑦·SpaceX-xAI ⑤⑦⑧ 문장을 현재 상태로 고쳤다. 범위에 OpenAI ⑦, SpaceX-xAI ⑤⑦ 이 새로 들었다.
+- calculate 에서 Microsoft ⑥ 이 `pending_data` 였다. 1단계 관측 `microsoft.net_income_ttm.12q3` 에 소유 범위(`ownership_scope`)가 빠져서다. 10-Q 본문에 비지배지분 항목이 없음을 확인하고 `parent_attributable` 로 채웠다.
+- diff 1층이 토큰 지수 관측의 출처(SRC-WEB-market-1213)를 범위 밖 추가로 셌다. 76d6c6b 가 관측만 허용했기 때문이다. 허용한 시장 관측이 가리키는 `_market` 출처도 허용하도록 고쳤다(f30fdf6). 1·2층 통과.
+- 2026-10-27 사용자 지적(SpaceX 부문 이름 SI = 초지능)을 반영했다. ① SI 사업 판정 칸(범위 안)과 ④ 판정 칸(`scope --add spacex-xai:F4`)의 첫 등장에 뜻을 달았고 요약에도 단다. ⑧ 판정 칸에는 부문 이름이 나오지 않는다.
+- 국면 지표: NVIDIA 공급자 지원 비중의 직전 분기 값이 없어 "오름" 트리거가 판정 불가였다. 2026-07-26 10-Q MD&A 의 "equity investments of $99 billion and equity investment commitments of $25 billion" 으로 고객 출자 관측을 10월 분기와 같은 정의로 더했다. 비중은 54.0%(7월) → 78.5%(10월)로 올라 트리거가 처음 충족된다. 오른 몫의 대부분은 분기 안에 서명했지만 효력이 생기기 전인 SB Energy 보증 한도 $105B 다. 트리거가 다시 보라는 NVIDIA ⑦ 은 이미 '큼·돌아옴' 칸(−12)이라 그대로다.
+- 10-24 체크리스트의 "Microsoft ③ 을 중립 라우터 관점으로 다시 읽기"가 2단계 지시서에 빠졌다(조율자 누락). Microsoft 세션은 그 관점을 ⑤ 판정 칸에만 적었다. Opus 세션 하나로 Microsoft ③ 응용·클라우드 층을 다시 읽고, 같은 잣대가 여러 회사 모델을 함께 파는 Amazon Bedrock·Google Vertex·Oracle OCI 의 ③ 에도 닿는지 대조하게 했다.
