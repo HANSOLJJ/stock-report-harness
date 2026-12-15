@@ -137,6 +137,22 @@ class CollectDiffTest(unittest.TestCase):
         res = compare_inputs(new, SLUG, set())
         self.assertTrue(res["ok"], res["violations"])
         self.assertIn("_market.token_price_index.2026-09-28.t", res["by_file"]["observations"]["allowed"])
+        # 토큰 지수 관측이 가리키는 `_market` 출처는 허용하고, 아무 관측도 가리키지 않는 `_market` 출처는 위반이다.
+        src_path = self.box.dir / "output" / new / "sources.json"
+        sources = load_json_strict(src_path)
+        cited = payload["items"][-1]["source_id"]
+        sources["items"] = [s for s in sources["items"] if s["source_id"] != cited]
+        sources["items"].append({"source_id": cited, "company_id": MARKET_COMPANY_ID, "title": "토큰 지수"})
+        src_path.write_text(json.dumps(sources, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        res = compare_inputs(new, SLUG, set())
+        self.assertTrue(res["ok"], res["violations"])
+        self.assertIn(cited, res["by_file"]["sources"]["allowed"])
+        sources["items"].append({"source_id": "SRC-WEB-market-stray", "company_id": MARKET_COMPANY_ID, "title": "떠돌이"})
+        src_path.write_text(json.dumps(sources, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        res = compare_inputs(new, SLUG, set())
+        self.assertFalse(res["ok"], "관측이 가리키지 않는 _market 출처는 허용하지 않는다")
+        sources["items"].pop()
+        src_path.write_text(json.dumps(sources, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         payload["items"].append({**obs("token_blended_price", 0.4, "2026-09-28", {}), "metric": "market_share",
                                  "observation_id": "_market.market_share.2026-09-28.t"})
         path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

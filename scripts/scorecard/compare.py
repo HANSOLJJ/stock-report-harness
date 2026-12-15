@@ -65,10 +65,16 @@ def compare_inputs(slug: str, prior_slug: str, new_companies: set[str],
     # 2026-11-15: 국면 탭 시장 지표(점수 밖) 관측은 어느 실행 종류에서든 새로 찍는다. 위반으로 세지 않고 allowed 에 적는다.
     # 2026-12-15: SDLLMTK 토큰 지수(국면 지표, 점수 밖)도 실행마다 한 점씩 쌓는다. 허용 목록에 없어 실적 반영 실행이 새 값을
     # 적지 못했고, 2026-10-10 값이 다섯 실행 동안 이어졌다(TODO 19).
+    def market_row(x: dict[str, Any]) -> bool:
+        return x.get("metric") in MARKET_SNAPSHOT_METRICS or (
+            x.get("company_id") == MARKET_COMPANY_ID and x.get("metric") == "token_price_index")
+    # 2026-12-16: 허용한 시장 관측이 가리키는 `_market` 출처도 함께 허용한다. 관측만 허용해 토큰 지수 출처가 위반으로 남았다.
+    market_sources = {o.get("source_id") for o in _items(slug, "observations") if market_row(o)}
+
     def permitted(name: str, x: dict[str, Any]) -> bool:
-        if name == "observations" and x.get("metric") in MARKET_SNAPSHOT_METRICS:
+        if name == "observations" and market_row(x):
             return True
-        if name == "observations" and x.get("company_id") == MARKET_COMPANY_ID and x.get("metric") == "token_price_index":
+        if name == "sources" and x.get("company_id") == MARKET_COMPANY_ID and x.get("source_id") in market_sources:
             return True
         return bool(allow(name, x)) if allow else False
     out: dict[str, Any] = {"violations": [], "by_file": {}}
