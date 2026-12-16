@@ -1,0 +1,20 @@
+{
+  "schema": "scorecard.approval/1",
+  "run_id": "ai-scorecard-2026-12-q3",
+  "approval_id": "129e6a0ea46ba961",
+  "approved_by": "정한솔",
+  "approved_at": "2026-12-16",
+  "hashes": {
+    "rules": "c24db4b239a69937222d10ff440448ffc6336e6c495e0bc84a97f7bedae6cf72",
+    "observations": "f90a6805f80b532d2e49654ae540360bc774b43a3fbea1be9f85bdae980b95fd",
+    "judgments": "499bdd6160a3d586697a62457fe2ec912324561c72ab0b1229065f39f075e74c",
+    "run": "eeb81cb0ab410a30dd90778aaaea7943dc380aa4a72404fc20aee39cbb4342db",
+    "results": "5b813e3724e5bff2cd4a8cb4c2149fc1dc6ba91d70e7b8db7fbb84df65402066",
+    "draft": "a195fc969dad63c017faba23ae42806e9bd62c5c4428ca07aced313f953074ea",
+    "sources": "fc8bfceed07a36e032460b6950ace6f00d4a1e37da850019424a219ee40c74c3",
+    "evidence": "922df4f23fcfde9387cf1513e78158908c244241ef6b0eb3892a5aec7749311a",
+    "triggers": "db7f329b79c191ea95e99347d5e48c8f9fd6bf826902775226ac45041a263e8f"
+  },
+  "note": null,
+  "approved_via": "browser"
+}

@@ -1,0 +1,662 @@
+{
+  "schema": "scorecard.proposals/1",
+  "run_id": "ai-scorecard-2026-12-q3",
+  "items": [
+    {
+      "proposal_id": "PRP-001",
+      "company_id": "alphabet",
+      "factor": "SUMMARY",
+      "changes": {},
+      "evidence_after": [
+        "Alphabet 은 검색·YouTube·Network 광고와 구독·기기로 AI 무관 매출 몫 80.2% 를 벌고, 여기에 Google Cloud 와 자체 TPU 를 얹은 회사다. 과점은 AI 사슬 아홉 칸을 쥔 데다 AI 무관 매출 몫 80.2% 와 부문 영업이익률 39.7% 를 받은 호황 이후 비전 ④ 20, 경쟁사 Anthropic 편입과 SpaceX·Jio Platforms 지분 동맹을 받은 아군 확보 ⑤ 13 이 이끌어 합계 61점이다. 함정은 미개시 리스와 구매 약정이 최근 1년 매출의 약 2.24배인 비대칭 의존 ⑧ −8, 투자처에 넣은 돈이 대금으로 돌아오는 순환금융 ⑦ −4 가 가장 커서 합계 −20점이다(가격 ⑥ 과 적자 깊이 ⑨ 도 각각 −4 다). 조정 41점, 공동 1위다."
+      ],
+      "reason": "실적 반영 실행 결과로 기업 한 줄 요약을 쓴다(숫자는 results.json 과 전수 대조)",
+      "evidence_ids": [],
+      "before": {
+        "kind": "summary",
+        "score": null,
+        "inputs": {},
+        "evidence": []
+      },
+      "proposed_by": "noble",
+      "proposed_at": "2026-12-15",
+      "status": "accepted",
+      "applied": {
+        "previous": {
+          "text": null
+        },
+        "after": {
+          "kind": "summary",
+          "score": null,
+          "inputs": {},
+          "evidence": [
+            "Alphabet 은 검색·YouTube·Network 광고와 구독·기기로 AI 무관 매출 몫 80.2% 를 벌고, 여기에 Google Cloud 와 자체 TPU 를 얹은 회사다. 과점은 AI 사슬 아홉 칸을 쥔 데다 AI 무관 매출 몫 80.2% 와 부문 영업이익률 39.7% 를 받은 호황 이후 비전 ④ 20, 경쟁사 Anthropic 편입과 SpaceX·Jio Platforms 지분 동맹을 받은 아군 확보 ⑤ 13 이 이끌어 합계 61점이다. 함정은 미개시 리스와 구매 약정이 최근 1년 매출의 약 2.24배인 비대칭 의존 ⑧ −8, 투자처에 넣은 돈이 대금으로 돌아오는 순환금융 ⑦ −4 가 가장 커서 합계 −20점이다(가격 ⑥ 과 적자 깊이 ⑨ 도 각각 −4 다). 조정 41점, 공동 1위다."
+          ]
+        }
+      },
+      "decided_by": "claude 조율 세션(요약 숫자 대조)",
+      "decided_at": "2026-12-15",
+      "decision_note": null
+    },
+    {
+      "proposal_id": "PRP-002",
+      "company_id": "meta",
+      "factor": "SUMMARY",
+      "changes": {},
+      "evidence_after": [
+        "Meta 는 Facebook·Instagram·Messenger 광고가 매출 대부분을 차지하고 WhatsApp 유료 메시징과 AI 안경이 그 뒤를 보태는 회사로, AI 무관 매출 몫이 100% 다. 과점은 AI 무관 매출 100% 와 영업이익률 32.86% 를 받은 호황 이후 비전 ④ 17, 광고주가 닿으려 돈을 내는 사용자 네트워크의 락인을 잰 네트워크 효과 ① 14 가 이끌어 합계 57점이다. 함정은 미개시 리스와 해지할 수 없는 약정이 최근 1년 매출의 약 3.35배인 비대칭 의존 ⑧ −12, 최근 1년 잉여현금흐름이 흑자이나 추세가 악화된 적자 깊이 ⑨ −4 가 가장 커서 합계 −16점이다. 조정 41점, 공동 1위다."
+      ],
+      "reason": "실적 반영 실행 결과로 기업 한 줄 요약을 쓴다(숫자는 results.json 과 전수 대조)",
+      "evidence_ids": [],
+      "before": {
+        "kind": "summary",
+        "score": null,
+        "inputs": {},
+        "evidence": []
+      },
+      "proposed_by": "noble",
+      "proposed_at": "2026-12-15",
+      "status": "accepted",
+      "applied": {
+        "previous": {
+          "text": null
+        },
+        "after": {
+          "kind": "summary",
+          "score": null,
+          "inputs": {},
+          "evidence": [
+            "Meta 는 Facebook·Instagram·Messenger 광고가 매출 대부분을 차지하고 WhatsApp 유료 메시징과 AI 안경이 그 뒤를 보태는 회사로, AI 무관 매출 몫이 100% 다. 과점은 AI 무관 매출 100% 와 영업이익률 32.86% 를 받은 호황 이후 비전 ④ 17, 광고주가 닿으려 돈을 내는 사용자 네트워크의 락인을 잰 네트워크 효과 ① 14 가 이끌어 합계 57점이다. 함정은 미개시 리스와 해지할 수 없는 약정이 최근 1년 매출의 약 3.35배인 비대칭 의존 ⑧ −12, 최근 1년 잉여현금흐름이 흑자이나 추세가 악화된 적자 깊이 ⑨ −4 가 가장 커서 합계 −16점이다. 조정 41점, 공동 1위다."
+          ]
+        }
+      },
+      "decided_by": "claude 조율 세션(요약 숫자 대조)",
+      "decided_at": "2026-12-15",
+      "decision_note": null
+    },
+    {
+      "proposal_id": "PRP-003",
+      "company_id": "tsmc",
+      "factor": "SUMMARY",
+      "changes": {},
+      "evidence_after": [
+        "TSMC 는 HPC·스마트폰·IoT·자동차 칩 설계사의 주문을 받아 반도체를 위탁 생산하는 파운드리로, AI 무관 매출 몫이 35.75% 다. 과점은 Synopsys·Cadence·Siemens EDA 와의 상업 동맹과 SSMC·GUC·Xintec·VIS 지분 동맹을 받은 아군 확보 ⑤ 15, 고객이 칩 설계사인 사업의 락인을 잰 네트워크 효과 ① 14 가 이끌어 합계 53점이다. 함정은 주요 생산 시설이 대만에 몰려 지정학 축이 −4 칸에 닿은 비대칭 의존 ⑧ −16 이 거의 전부이고, EV/매출 9.99배를 받은 가격 ⑥ −1 을 더해 합계 −17점이다. 조정 36점, 3위다."
+      ],
+      "reason": "실적 반영 실행 결과로 기업 한 줄 요약을 쓴다(숫자는 results.json 과 전수 대조)",
+      "evidence_ids": [],
+      "before": {
+        "kind": "summary",
+        "score": null,
+        "inputs": {},
+        "evidence": []
+      },
+      "proposed_by": "noble",
+      "proposed_at": "2026-12-15",
+      "status": "accepted",
+      "applied": {
+        "previous": {
+          "text": null
+        },
+        "after": {
+          "kind": "summary",
+          "score": null,
+          "inputs": {},
+          "evidence": [
+            "TSMC 는 HPC·스마트폰·IoT·자동차 칩 설계사의 주문을 받아 반도체를 위탁 생산하는 파운드리로, AI 무관 매출 몫이 35.75% 다. 과점은 Synopsys·Cadence·Siemens EDA 와의 상업 동맹과 SSMC·GUC·Xintec·VIS 지분 동맹을 받은 아군 확보 ⑤ 15, 고객이 칩 설계사인 사업의 락인을 잰 네트워크 효과 ① 14 가 이끌어 합계 53점이다. 함정은 주요 생산 시설이 대만에 몰려 지정학 축이 −4 칸에 닿은 비대칭 의존 ⑧ −16 이 거의 전부이고, EV/매출 9.99배를 받은 가격 ⑥ −1 을 더해 합계 −17점이다. 조정 36점, 3위다."
+          ]
+        }
+      },
+      "decided_by": "claude 조율 세션(요약 숫자 대조)",
+      "decided_at": "2026-12-15",
+      "decision_note": null
+    },
+    {
+      "proposal_id": "PRP-004",
+      "company_id": "microsoft",
+      "factor": "SUMMARY",
+      "changes": {},
+      "evidence_after": [
+        "Microsoft 는 Microsoft 365·Dynamics·LinkedIn·Windows 같은 업무용 소프트웨어와 Azure 클라우드로 돈을 버는 회사이고, AI 무관 매출 몫은 67.46% 다. 과점은 AI 사슬 아홉 칸을 쥐어 수직계열화가 최고 8 인 데다 AI 무관 매출 몫 67.46% 와 영업이익률 47.1% 를 받은 호황 이후 비전 ④ 19, OpenAI 또는 Anthropic 편입과 나머지 한 곳의 지분 동맹을 받은 아군 확보 ⑤ 11 이 이끌어 합계 55점이다. 함정은 OpenAI 계약 잔고를 연환산한 값이 최근 4개 분기 매출의 30% 를 넘는 비대칭 의존 ⑧ −12 와, 조달에 기대는 고객 몫이 크고 넣은 돈이 대금으로 돌아오는 순환금융 ⑦ −12 가 대부분이라 합계 −30점이다. 조정 25점, 공동 4위다."
+      ],
+      "reason": "실적 반영 실행 결과로 기업 한 줄 요약을 쓴다(숫자는 results.json 과 전수 대조)",
+      "evidence_ids": [],
+      "before": {
+        "kind": "summary",
+        "score": null,
+        "inputs": {},
+        "evidence": []
+      },
+      "proposed_by": "noble",
+      "proposed_at": "2026-12-15",
+      "status": "accepted",
+      "applied": {
+        "previous": {
+          "text": null
+        },
+        "after": {
+          "kind": "summary",
+          "score": null,
+          "inputs": {},
+          "evidence": [
+            "Microsoft 는 Microsoft 365·Dynamics·LinkedIn·Windows 같은 업무용 소프트웨어와 Azure 클라우드로 돈을 버는 회사이고, AI 무관 매출 몫은 67.46% 다. 과점은 AI 사슬 아홉 칸을 쥐어 수직계열화가 최고 8 인 데다 AI 무관 매출 몫 67.46% 와 영업이익률 47.1% 를 받은 호황 이후 비전 ④ 19, OpenAI 또는 Anthropic 편입과 나머지 한 곳의 지분 동맹을 받은 아군 확보 ⑤ 11 이 이끌어 합계 55점이다. 함정은 OpenAI 계약 잔고를 연환산한 값이 최근 4개 분기 매출의 30% 를 넘는 비대칭 의존 ⑧ −12 와, 조달에 기대는 고객 몫이 크고 넣은 돈이 대금으로 돌아오는 순환금융 ⑦ −12 가 대부분이라 합계 −30점이다. 조정 25점, 공동 4위다."
+          ]
+        }
+      },
+      "decided_by": "claude 조율 세션(요약 숫자 대조)",
+      "decided_at": "2026-12-15",
+      "decision_note": null
+    },
+    {
+      "proposal_id": "PRP-005",
+      "company_id": "amazon",
+      "factor": "SUMMARY",
+      "changes": {},
+      "evidence_after": [
+        "Amazon 은 온라인 스토어·제3자 판매자 서비스·광고·구독으로 AI 무관 매출 몫 79.76% 를 벌고, AWS 와 자체 칩으로 AI 수요를 받는 회사다. 과점은 AI 칩 설계·시스템을 자체 사용하고 나머지 일곱 칸을 파는 수직계열화에 AI 무관 매출 몫 79.76% 를 더한 호황 이후 비전 ④ 17, Anthropic·OpenAI 두 곳과 묶은 아군 확보 ⑤ 11 이 이끌어 합계 54점이다. 함정은 최근 1년 잉여현금흐름이 −$46.9B 이고 버티는 기간이 1.62년인 적자 깊이 ⑨ −11, 미개시 리스와 구매 의무가 최근 1년 매출의 약 0.53배로 약정 축이 −2 칸인 비대칭 의존 ⑧ −8 이 가장 커서 합계 −29점이다. 조정 25점, 공동 4위다."
+      ],
+      "reason": "실적 반영 실행 결과로 기업 한 줄 요약을 쓴다(숫자는 results.json 과 전수 대조)",
+      "evidence_ids": [],
+      "before": {
+        "kind": "summary",
+        "score": null,
+        "inputs": {},
+        "evidence": []
+      },
+      "proposed_by": "noble",
+      "proposed_at": "2026-12-15",
+      "status": "accepted",
+      "applied": {
+        "previous": {
+          "text": null
+        },
+        "after": {
+          "kind": "summary",
+          "score": null,
+          "inputs": {},
+          "evidence": [
+            "Amazon 은 온라인 스토어·제3자 판매자 서비스·광고·구독으로 AI 무관 매출 몫 79.76% 를 벌고, AWS 와 자체 칩으로 AI 수요를 받는 회사다. 과점은 AI 칩 설계·시스템을 자체 사용하고 나머지 일곱 칸을 파는 수직계열화에 AI 무관 매출 몫 79.76% 를 더한 호황 이후 비전 ④ 17, Anthropic·OpenAI 두 곳과 묶은 아군 확보 ⑤ 11 이 이끌어 합계 54점이다. 함정은 최근 1년 잉여현금흐름이 −$46.9B 이고 버티는 기간이 1.62년인 적자 깊이 ⑨ −11, 미개시 리스와 구매 의무가 최근 1년 매출의 약 0.53배로 약정 축이 −2 칸인 비대칭 의존 ⑧ −8 이 가장 커서 합계 −29점이다. 조정 25점, 공동 4위다."
+          ]
+        }
+      },
+      "decided_by": "claude 조율 세션(요약 숫자 대조)",
+      "decided_at": "2026-12-15",
+      "decision_note": null
+    },
+    {
+      "proposal_id": "PRP-006",
+      "company_id": "apple",
+      "factor": "SUMMARY",
+      "changes": {},
+      "evidence_after": [
+        "Apple 은 iPhone·Mac·iPad·웨어러블과 Services 로 매출 전부를 AI 와 무관하게 버는 기기·생태계 회사다. 과점은 AI 무관 매출 100% 와 영업이익률 33.01% 를 받고 자체 설계 칩을 쓰는 호황 이후 비전 ④ 15, 기기와 서비스의 락인을 잰 네트워크 효과 ① 14 가 이끌어 합계 46점이다. 함정은 자체 설계 칩 생산이 한 파운드리와 대만에 몰려 공급 축과 지정학 축이 −4 칸인 비대칭 의존 ⑧ −16 이 거의 전부이고, 성장 조정 PER 2.43 을 받은 가격 ⑥ −6 을 더해 합계 −22점이다. 조정 24점, 6위다."
+      ],
+      "reason": "실적 반영 실행 결과로 기업 한 줄 요약을 쓴다(숫자는 results.json 과 전수 대조)",
+      "evidence_ids": [],
+      "before": {
+        "kind": "summary",
+        "score": null,
+        "inputs": {},
+        "evidence": []
+      },
+      "proposed_by": "noble",
+      "proposed_at": "2026-12-15",
+      "status": "accepted",
+      "applied": {
+        "previous": {
+          "text": null
+        },
+        "after": {
+          "kind": "summary",
+          "score": null,
+          "inputs": {},
+          "evidence": [
+            "Apple 은 iPhone·Mac·iPad·웨어러블과 Services 로 매출 전부를 AI 와 무관하게 버는 기기·생태계 회사다. 과점은 AI 무관 매출 100% 와 영업이익률 33.01% 를 받고 자체 설계 칩을 쓰는 호황 이후 비전 ④ 15, 기기와 서비스의 락인을 잰 네트워크 효과 ① 14 가 이끌어 합계 46점이다. 함정은 자체 설계 칩 생산이 한 파운드리와 대만에 몰려 공급 축과 지정학 축이 −4 칸인 비대칭 의존 ⑧ −16 이 거의 전부이고, 성장 조정 PER 2.43 을 받은 가격 ⑥ −6 을 더해 합계 −22점이다. 조정 24점, 6위다."
+          ]
+        }
+      },
+      "decided_by": "claude 조율 세션(요약 숫자 대조)",
+      "decided_at": "2026-12-15",
+      "decision_note": null
+    },
+    {
+      "proposal_id": "PRP-007",
+      "company_id": "nvidia",
+      "factor": "SUMMARY",
+      "changes": {},
+      "evidence_after": [
+        "NVIDIA 는 AI 가속기와 시스템을 파는 회사로, AI 무관 매출 몫이 7.63% 이고 나머지는 Data Center 가 차지한다. 과점은 Data Center 사업의 락인을 잰 네트워크 효과 ① 12, 성능 도약 6 과 패러다임 적응 5 를 받은 게임체인저 ② 11 이 이끌어 합계 46점이다. 함정은 데이터센터 GPU 웨이퍼를 TSMC 에 맡기고 생산이 대만에 몰려 공급 축과 지정학 축이 −4 칸인 비대칭 의존 ⑧ −16 과, 조달에 기대는 고객 몫이 크고 넣은 돈이 대금으로 돌아오는 순환금융 ⑦ −12 가 대부분이라 합계 −28점이다. 조정 18점, 7위다."
+      ],
+      "reason": "실적 반영 실행 결과로 기업 한 줄 요약을 쓴다(숫자는 results.json 과 전수 대조)",
+      "evidence_ids": [],
+      "before": {
+        "kind": "summary",
+        "score": null,
+        "inputs": {},
+        "evidence": []
+      },
+      "proposed_by": "noble",
+      "proposed_at": "2026-12-15",
+      "status": "accepted",
+      "applied": {
+        "previous": {
+          "text": null
+        },
+        "after": {
+          "kind": "summary",
+          "score": null,
+          "inputs": {},
+          "evidence": [
+            "NVIDIA 는 AI 가속기와 시스템을 파는 회사로, AI 무관 매출 몫이 7.63% 이고 나머지는 Data Center 가 차지한다. 과점은 Data Center 사업의 락인을 잰 네트워크 효과 ① 12, 성능 도약 6 과 패러다임 적응 5 를 받은 게임체인저 ② 11 이 이끌어 합계 46점이다. 함정은 데이터센터 GPU 웨이퍼를 TSMC 에 맡기고 생산이 대만에 몰려 공급 축과 지정학 축이 −4 칸인 비대칭 의존 ⑧ −16 과, 조달에 기대는 고객 몫이 크고 넣은 돈이 대금으로 돌아오는 순환금융 ⑦ −12 가 대부분이라 합계 −28점이다. 조정 18점, 7위다."
+          ]
+        }
+      },
+      "decided_by": "claude 조율 세션(요약 숫자 대조)",
+      "decided_at": "2026-12-15",
+      "decision_note": null
+    },
+    {
+      "proposal_id": "PRP-008",
+      "company_id": "alibaba",
+      "factor": "SUMMARY",
+      "changes": {},
+      "evidence_after": [
+        "Alibaba 는 커머스 사업이 AI 무관 매출 몫 85.8% 를 차지하고 Cloud Intelligence Group 이 AI 수요를 받는 회사다. 과점은 AI 칩 설계·시스템을 자체 사용하고 일곱 칸을 파는 수직계열화에 AI 무관 매출 몫 85.8% 를 더한 호황 이후 비전 ④ 16, Ant Group·Moonshot AI 지분 동맹과 Apple 상업 관계를 받은 아군 확보 ⑤ 10 이 이끌어 합계 50점이다. 함정은 최근 1년 잉여현금흐름이 −US$13.0B 이고 버티는 기간이 2.39년인 적자 깊이 ⑨ −13, 성장 조정 PER 8.67 을 받은 가격 ⑥ −12 가 가장 커서 합계 −37점이다. 조정 13점, 8위다."
+      ],
+      "reason": "실적 반영 실행 결과로 기업 한 줄 요약을 쓴다(숫자는 results.json 과 전수 대조)",
+      "evidence_ids": [],
+      "before": {
+        "kind": "summary",
+        "score": null,
+        "inputs": {},
+        "evidence": []
+      },
+      "proposed_by": "noble",
+      "proposed_at": "2026-12-15",
+      "status": "accepted",
+      "applied": {
+        "previous": {
+          "text": null
+        },
+        "after": {
+          "kind": "summary",
+          "score": null,
+          "inputs": {},
+          "evidence": [
+            "Alibaba 는 커머스 사업이 AI 무관 매출 몫 85.8% 를 차지하고 Cloud Intelligence Group 이 AI 수요를 받는 회사다. 과점은 AI 칩 설계·시스템을 자체 사용하고 일곱 칸을 파는 수직계열화에 AI 무관 매출 몫 85.8% 를 더한 호황 이후 비전 ④ 16, Ant Group·Moonshot AI 지분 동맹과 Apple 상업 관계를 받은 아군 확보 ⑤ 10 이 이끌어 합계 50점이다. 함정은 최근 1년 잉여현금흐름이 −US$13.0B 이고 버티는 기간이 2.39년인 적자 깊이 ⑨ −13, 성장 조정 PER 8.67 을 받은 가격 ⑥ −12 가 가장 커서 합계 −37점이다. 조정 13점, 8위다."
+          ]
+        }
+      },
+      "decided_by": "claude 조율 세션(요약 숫자 대조)",
+      "decided_at": "2026-12-15",
+      "decision_note": null
+    },
+    {
+      "proposal_id": "PRP-009",
+      "company_id": "palantir",
+      "factor": "SUMMARY",
+      "changes": {},
+      "evidence_after": [
+        "Palantir 는 정부와 기업에 Foundry·Gotham·AIP 소프트웨어 플랫폼을 파는 회사로, 매출 전부가 AI 무관 매출이다. 과점은 개발·데이터 플랫폼·응용 세 칸을 팔고 AI 무관 매출 100% 와 영업이익률 45.6% 를 받은 호황 이후 비전 ④ 15, 정부와 기업 플랫폼의 락인을 재는 네트워크 효과 ① 12 가 이끌어 합계 38점이다. 함정은 매출의 약 41% 가 미국 연방정부 기관에서 나와 지정학 축이 −3 칸인 비대칭 의존 ⑧ −12, EV/매출 56.89배를 받은 가격 ⑥ −10 이 가장 커서 합계 −26점이다. 조정 12점, 9위다."
+      ],
+      "reason": "실적 반영 실행 결과로 기업 한 줄 요약을 쓴다(숫자는 results.json 과 전수 대조)",
+      "evidence_ids": [],
+      "before": {
+        "kind": "summary",
+        "score": null,
+        "inputs": {},
+        "evidence": []
+      },
+      "proposed_by": "noble",
+      "proposed_at": "2026-12-15",
+      "status": "accepted",
+      "applied": {
+        "previous": {
+          "text": null
+        },
+        "after": {
+          "kind": "summary",
+          "score": null,
+          "inputs": {},
+          "evidence": [
+            "Palantir 는 정부와 기업에 Foundry·Gotham·AIP 소프트웨어 플랫폼을 파는 회사로, 매출 전부가 AI 무관 매출이다. 과점은 개발·데이터 플랫폼·응용 세 칸을 팔고 AI 무관 매출 100% 와 영업이익률 45.6% 를 받은 호황 이후 비전 ④ 15, 정부와 기업 플랫폼의 락인을 재는 네트워크 효과 ① 12 가 이끌어 합계 38점이다. 함정은 매출의 약 41% 가 미국 연방정부 기관에서 나와 지정학 축이 −3 칸인 비대칭 의존 ⑧ −12, EV/매출 56.89배를 받은 가격 ⑥ −10 이 가장 커서 합계 −26점이다. 조정 12점, 9위다."
+          ]
+        }
+      },
+      "decided_by": "claude 조율 세션(요약 숫자 대조)",
+      "decided_at": "2026-12-15",
+      "decision_note": null
+    },
+    {
+      "proposal_id": "PRP-010",
+      "company_id": "oracle",
+      "factor": "SUMMARY",
+      "changes": {},
+      "evidence_after": [
+        "Oracle 은 소프트웨어 라이선스·지원, 클라우드 애플리케이션과 OCI 로 돈을 버는 회사이고, AI 무관 매출 몫은 63.89% 다. 과점은 시스템·네트워크·클라우드·개발 플랫폼·데이터 플랫폼·응용을 쥔 수직계열화에 AI 무관 매출 몫 63.89% 와 영업이익률 33.1% 를 받은 호황 이후 비전 ④ 14, OpenAI·미국 정부와의 상업 관계와 TikTok 미국 합작법인 지분을 받은 아군 확보 ⑤ 7 이 이끌어 합계 38점이다(네트워크 효과 ① 과 게임체인저 ② 도 각각 7 이다). 함정은 조달에 기대는 고객 몫이 크고 넣은 돈이 대금으로 돌아오는 순환금융 ⑦ −12, 미개시 데이터센터 리스와 무조건 구매 의무가 최근 1년 매출의 약 4.49배인 비대칭 의존 ⑧ −12, 최근 1년 잉여현금흐름 −$43.2B 에 버티는 기간 1.02년인 적자 깊이 ⑨ −12 라 합계 −36점이다. 조정 2점, 10위다."
+      ],
+      "reason": "실적 반영 실행 결과로 기업 한 줄 요약을 쓴다(숫자는 results.json 과 전수 대조)",
+      "evidence_ids": [],
+      "before": {
+        "kind": "summary",
+        "score": null,
+        "inputs": {},
+        "evidence": []
+      },
+      "proposed_by": "noble",
+      "proposed_at": "2026-12-15",
+      "status": "accepted",
+      "applied": {
+        "previous": {
+          "text": null
+        },
+        "after": {
+          "kind": "summary",
+          "score": null,
+          "inputs": {},
+          "evidence": [
+            "Oracle 은 소프트웨어 라이선스·지원, 클라우드 애플리케이션과 OCI 로 돈을 버는 회사이고, AI 무관 매출 몫은 63.89% 다. 과점은 시스템·네트워크·클라우드·개발 플랫폼·데이터 플랫폼·응용을 쥔 수직계열화에 AI 무관 매출 몫 63.89% 와 영업이익률 33.1% 를 받은 호황 이후 비전 ④ 14, OpenAI·미국 정부와의 상업 관계와 TikTok 미국 합작법인 지분을 받은 아군 확보 ⑤ 7 이 이끌어 합계 38점이다(네트워크 효과 ① 과 게임체인저 ② 도 각각 7 이다). 함정은 조달에 기대는 고객 몫이 크고 넣은 돈이 대금으로 돌아오는 순환금융 ⑦ −12, 미개시 데이터센터 리스와 무조건 구매 의무가 최근 1년 매출의 약 4.49배인 비대칭 의존 ⑧ −12, 최근 1년 잉여현금흐름 −$43.2B 에 버티는 기간 1.02년인 적자 깊이 ⑨ −12 라 합계 −36점이다. 조정 2점, 10위다."
+          ]
+        }
+      },
+      "decided_by": "claude 조율 세션(요약 숫자 대조)",
+      "decided_at": "2026-12-15",
+      "decision_note": null
+    },
+    {
+      "proposal_id": "PRP-011",
+      "company_id": "tesla",
+      "factor": "SUMMARY",
+      "changes": {},
+      "evidence_after": [
+        "Tesla 는 차량 판매·리스와 에너지 저장·서비스로 돈을 버는 회사로, 매출 전부가 AI 무관 매출이다. 과점은 AI 무관 매출 100% 를 받았으나 영업이익률 3.35% 라 힘이 작고 수직계열화 칸 값 합이 4 인 호황 이후 비전 ④ 12 가 가장 높고, 네트워크 효과 ① 7 과 게임체인저 ② 7 이 뒤따라 합계 37점이다. 함정은 지금 쓰는 자체 설계 추론 칩의 생산을 Samsung 에 기댄다는 2차 보도로 공급 축이 −4 칸인 비대칭 의존 ⑧ −16 과, 성장 조정 PER 67.81 을 받은 가격 ⑥ −14 가 가장 커서 합계 −38점이다. 조정 −1점, 11위다."
+      ],
+      "reason": "실적 반영 실행 결과로 기업 한 줄 요약을 쓴다(숫자는 results.json 과 전수 대조)",
+      "evidence_ids": [],
+      "before": {
+        "kind": "summary",
+        "score": null,
+        "inputs": {},
+        "evidence": []
+      },
+      "proposed_by": "noble",
+      "proposed_at": "2026-12-15",
+      "status": "accepted",
+      "applied": {
+        "previous": {
+          "text": null
+        },
+        "after": {
+          "kind": "summary",
+          "score": null,
+          "inputs": {},
+          "evidence": [
+            "Tesla 는 차량 판매·리스와 에너지 저장·서비스로 돈을 버는 회사로, 매출 전부가 AI 무관 매출이다. 과점은 AI 무관 매출 100% 를 받았으나 영업이익률 3.35% 라 힘이 작고 수직계열화 칸 값 합이 4 인 호황 이후 비전 ④ 12 가 가장 높고, 네트워크 효과 ① 7 과 게임체인저 ② 7 이 뒤따라 합계 37점이다. 함정은 지금 쓰는 자체 설계 추론 칩의 생산을 Samsung 에 기댄다는 2차 보도로 공급 축이 −4 칸인 비대칭 의존 ⑧ −16 과, 성장 조정 PER 67.81 을 받은 가격 ⑥ −14 가 가장 커서 합계 −38점이다. 조정 −1점, 11위다."
+          ]
+        }
+      },
+      "decided_by": "claude 조율 세션(요약 숫자 대조)",
+      "decided_at": "2026-12-15",
+      "decision_note": null
+    },
+    {
+      "proposal_id": "PRP-012",
+      "company_id": "spacex-xai",
+      "factor": "SUMMARY",
+      "changes": {},
+      "evidence_after": [
+        "SpaceX + xAI 는 로켓 발사와 Starlink 통신·X 광고로 최근 4개 분기 매출 $32.0B 의 68.5% 를 AI 와 무관하게 벌고, 클라우드 컴퓨트·Grok·Cursor 를 파는 SI(초지능) 솔루션·인프라가 나머지를 채우는 회사다. 과점은 AI 무관 매출 68.5% 와 부문 영업이익률 23.8% 를 받은 호황 이후 비전 ④ 13, 독립 측정이 없는 층에서 패러다임 적응으로 매긴 게임체인저 ② 9 가 이끌어 합계 37점이다. 함정은 2026년 3분기 매출의 34.5% 를 한 고객이 내고 Anthropic 계약이 연환산 매출의 약 116% 에 이르는 비대칭 의존 ⑧ −12, 최근 1년 영업이익률이 음수이고 버티는 기간이 1.40년인 적자 깊이 ⑨ −12 가 가장 커서 합계 −40점이다. 조정 −3점, 12위다."
+      ],
+      "reason": "실적 반영 실행 결과로 기업 한 줄 요약을 쓴다(숫자는 results.json 과 전수 대조)",
+      "evidence_ids": [],
+      "before": {
+        "kind": "summary",
+        "score": null,
+        "inputs": {},
+        "evidence": []
+      },
+      "proposed_by": "noble",
+      "proposed_at": "2026-12-15",
+      "status": "accepted",
+      "applied": {
+        "previous": {
+          "text": null
+        },
+        "after": {
+          "kind": "summary",
+          "score": null,
+          "inputs": {},
+          "evidence": [
+            "SpaceX + xAI 는 로켓 발사와 Starlink 통신·X 광고로 최근 4개 분기 매출 $32.0B 의 68.5% 를 AI 와 무관하게 벌고, 클라우드 컴퓨트·Grok·Cursor 를 파는 SI(초지능) 솔루션·인프라가 나머지를 채우는 회사다. 과점은 AI 무관 매출 68.5% 와 부문 영업이익률 23.8% 를 받은 호황 이후 비전 ④ 13, 독립 측정이 없는 층에서 패러다임 적응으로 매긴 게임체인저 ② 9 가 이끌어 합계 37점이다. 함정은 2026년 3분기 매출의 34.5% 를 한 고객이 내고 Anthropic 계약이 연환산 매출의 약 116% 에 이르는 비대칭 의존 ⑧ −12, 최근 1년 영업이익률이 음수이고 버티는 기간이 1.40년인 적자 깊이 ⑨ −12 가 가장 커서 합계 −40점이다. 조정 −3점, 12위다."
+          ]
+        }
+      },
+      "decided_by": "claude 조율 세션(요약 숫자 대조)",
+      "decided_at": "2026-12-15",
+      "decision_note": null
+    },
+    {
+      "proposal_id": "PRP-013",
+      "company_id": "openai",
+      "factor": "SUMMARY",
+      "changes": {},
+      "evidence_after": [
+        "OpenAI 는 ChatGPT 구독과 종량 API 로 돈을 버는 비상장 모델 회사다. 과점은 API 규격의 표준 3 과 패러다임 적응 5, 성능 도약 4 를 받은 게임체인저 ② 12 와, 경쟁사와 다른 수익모델을 받은 Last Mover ③ 8 이 이끌어 합계 35점이다. 함정은 post-money $852B 와 매출 배수 34.92 를 받은 가격 ⑥ −14, 확인되는 약정이 연환산 매출의 약 12.5배이고 컴퓨트를 모두 남에게서 빌리는 비대칭 의존 ⑧ −12 가 가장 커서 합계 −42점이다. 조정 −7점, 13위다."
+      ],
+      "reason": "실적 반영 실행 결과로 기업 한 줄 요약을 쓴다(숫자는 results.json 과 전수 대조)",
+      "evidence_ids": [],
+      "before": {
+        "kind": "summary",
+        "score": null,
+        "inputs": {},
+        "evidence": []
+      },
+      "proposed_by": "noble",
+      "proposed_at": "2026-12-15",
+      "status": "accepted",
+      "applied": {
+        "previous": {
+          "text": null
+        },
+        "after": {
+          "kind": "summary",
+          "score": null,
+          "inputs": {},
+          "evidence": [
+            "OpenAI 는 ChatGPT 구독과 종량 API 로 돈을 버는 비상장 모델 회사다. 과점은 API 규격의 표준 3 과 패러다임 적응 5, 성능 도약 4 를 받은 게임체인저 ② 12 와, 경쟁사와 다른 수익모델을 받은 Last Mover ③ 8 이 이끌어 합계 35점이다. 함정은 post-money $852B 와 매출 배수 34.92 를 받은 가격 ⑥ −14, 확인되는 약정이 연환산 매출의 약 12.5배이고 컴퓨트를 모두 남에게서 빌리는 비대칭 의존 ⑧ −12 가 가장 커서 합계 −42점이다. 조정 −7점, 13위다."
+          ]
+        }
+      },
+      "decided_by": "claude 조율 세션(요약 숫자 대조)",
+      "decided_at": "2026-12-15",
+      "decision_note": null
+    },
+    {
+      "proposal_id": "PRP-014",
+      "company_id": "anthropic",
+      "factor": "SUMMARY",
+      "changes": {},
+      "evidence_after": [
+        "Anthropic 은 Claude 를 API 사용량 과금과 구독으로 팔아 최근 1년 매출 $35.3B 를 낸 상장 모델 회사다. 과점은 MCP 표준 선점 4 와 패러다임 적응 5, 성능 도약 6 을 받은 게임체인저 ② 15, Amazon·Google·AMD 세 곳의 지분 동맹을 받은 아군 확보 ⑤ 11 이 이끌어 합계 37점이다. 함정은 이익이 0 이하라 PER 이 서지 않고 EV/매출 40.03배를 받은 가격 ⑥ −20, 해지할 수 없는 구매 약정과 개시 전 리스가 최근 1년 매출의 약 21.94배로 약정 축이 −4 칸인 비대칭 의존 ⑧ −16, 최근 1년 영업이익률 −11.6% 에 계약 매출이 약정에 한참 못 미치는 적자 깊이 ⑨ −15 라 합계 −51점이다. 조정 −14점, 14위다."
+      ],
+      "reason": "실적 반영 실행 결과로 기업 한 줄 요약을 쓴다(숫자는 results.json 과 전수 대조)",
+      "evidence_ids": [],
+      "before": {
+        "kind": "summary",
+        "score": null,
+        "inputs": {},
+        "evidence": []
+      },
+      "proposed_by": "noble",
+      "proposed_at": "2026-12-15",
+      "status": "accepted",
+      "applied": {
+        "previous": {
+          "text": null
+        },
+        "after": {
+          "kind": "summary",
+          "score": null,
+          "inputs": {},
+          "evidence": [
+            "Anthropic 은 Claude 를 API 사용량 과금과 구독으로 팔아 최근 1년 매출 $35.3B 를 낸 상장 모델 회사다. 과점은 MCP 표준 선점 4 와 패러다임 적응 5, 성능 도약 6 을 받은 게임체인저 ② 15, Amazon·Google·AMD 세 곳의 지분 동맹을 받은 아군 확보 ⑤ 11 이 이끌어 합계 37점이다. 함정은 이익이 0 이하라 PER 이 서지 않고 EV/매출 40.03배를 받은 가격 ⑥ −20, 해지할 수 없는 구매 약정과 개시 전 리스가 최근 1년 매출의 약 21.94배로 약정 축이 −4 칸인 비대칭 의존 ⑧ −16, 최근 1년 영업이익률 −11.6% 에 계약 매출이 약정에 한참 못 미치는 적자 깊이 ⑨ −15 라 합계 −51점이다. 조정 −14점, 14위다."
+          ]
+        }
+      },
+      "decided_by": "claude 조율 세션(요약 숫자 대조)",
+      "decided_at": "2026-12-15",
+      "decision_note": null
+    },
+    {
+      "proposal_id": "PRP-015",
+      "company_id": "alphabet",
+      "factor": "SUMMARY",
+      "changes": {},
+      "evidence_after": [
+        "Alphabet 은 검색·YouTube·Network 광고와 구독·기기로 AI 무관 매출 몫 80.2% 를 벌고, 여기에 Google Cloud 와 자체 TPU 를 얹은 회사다. 과점은 AI 사슬 아홉 칸을 쥔 데다 AI 무관 매출 몫 80.2% 와 부문 영업이익률 39.7% 를 받은 호황 이후 비전 ④ 20, 경쟁사 Anthropic 편입과 SpaceX·Jio Platforms 지분 동맹을 받은 아군 확보 ⑤ 13 이 이끌어 합계 61점이다. 함정은 미개시 리스와 구매 약정이 최근 1년 매출의 약 2.24배인 비대칭 의존 ⑧ −8, 투자처에 넣은 돈이 대금으로 돌아오는 순환금융 ⑦ −4 가 가장 커서 합계 −17점이다(적자 깊이 ⑨ −4 와 가격 ⑥ −1 이 뒤를 잇는다). 조정 44점, 1위다."
+      ],
+      "reason": "리뷰 수정 묶음 뒤 바뀐 점수·순위에 맞춰 기업 한 줄 요약을 다시 쓴다(숫자는 results.json 과 대조)",
+      "evidence_ids": [],
+      "before": {
+        "kind": "summary",
+        "score": null,
+        "inputs": {},
+        "evidence": [
+          "Alphabet 은 검색·YouTube·Network 광고와 구독·기기로 AI 무관 매출 몫 80.2% 를 벌고, 여기에 Google Cloud 와 자체 TPU 를 얹은 회사다. 과점은 AI 사슬 아홉 칸을 쥔 데다 AI 무관 매출 몫 80.2% 와 부문 영업이익률 39.7% 를 받은 호황 이후 비전 ④ 20, 경쟁사 Anthropic 편입과 SpaceX·Jio Platforms 지분 동맹을 받은 아군 확보 ⑤ 13 이 이끌어 합계 61점이다. 함정은 미개시 리스와 구매 약정이 최근 1년 매출의 약 2.24배인 비대칭 의존 ⑧ −8, 투자처에 넣은 돈이 대금으로 돌아오는 순환금융 ⑦ −4 가 가장 커서 합계 −20점이다(가격 ⑥ 과 적자 깊이 ⑨ 도 각각 −4 다). 조정 41점, 공동 1위다."
+        ]
+      },
+      "proposed_by": "noble",
+      "proposed_at": "2026-12-15",
+      "status": "accepted",
+      "applied": {
+        "previous": {
+          "text": "Alphabet 은 검색·YouTube·Network 광고와 구독·기기로 AI 무관 매출 몫 80.2% 를 벌고, 여기에 Google Cloud 와 자체 TPU 를 얹은 회사다. 과점은 AI 사슬 아홉 칸을 쥔 데다 AI 무관 매출 몫 80.2% 와 부문 영업이익률 39.7% 를 받은 호황 이후 비전 ④ 20, 경쟁사 Anthropic 편입과 SpaceX·Jio Platforms 지분 동맹을 받은 아군 확보 ⑤ 13 이 이끌어 합계 61점이다. 함정은 미개시 리스와 구매 약정이 최근 1년 매출의 약 2.24배인 비대칭 의존 ⑧ −8, 투자처에 넣은 돈이 대금으로 돌아오는 순환금융 ⑦ −4 가 가장 커서 합계 −20점이다(가격 ⑥ 과 적자 깊이 ⑨ 도 각각 −4 다). 조정 41점, 공동 1위다."
+        },
+        "after": {
+          "kind": "summary",
+          "score": null,
+          "inputs": {},
+          "evidence": [
+            "Alphabet 은 검색·YouTube·Network 광고와 구독·기기로 AI 무관 매출 몫 80.2% 를 벌고, 여기에 Google Cloud 와 자체 TPU 를 얹은 회사다. 과점은 AI 사슬 아홉 칸을 쥔 데다 AI 무관 매출 몫 80.2% 와 부문 영업이익률 39.7% 를 받은 호황 이후 비전 ④ 20, 경쟁사 Anthropic 편입과 SpaceX·Jio Platforms 지분 동맹을 받은 아군 확보 ⑤ 13 이 이끌어 합계 61점이다. 함정은 미개시 리스와 구매 약정이 최근 1년 매출의 약 2.24배인 비대칭 의존 ⑧ −8, 투자처에 넣은 돈이 대금으로 돌아오는 순환금융 ⑦ −4 가 가장 커서 합계 −17점이다(적자 깊이 ⑨ −4 와 가격 ⑥ −1 이 뒤를 잇는다). 조정 44점, 1위다."
+          ]
+        }
+      },
+      "decided_by": "claude 리뷰 수정 묶음",
+      "decided_at": "2026-12-15",
+      "decision_note": null
+    },
+    {
+      "proposal_id": "PRP-016",
+      "company_id": "amazon",
+      "factor": "SUMMARY",
+      "changes": {},
+      "evidence_after": [
+        "Amazon 은 온라인 스토어·제3자 판매자 서비스·광고·구독으로 AI 무관 매출 몫 79.76% 를 벌고, AWS 와 자체 칩으로 AI 수요를 받는 회사다. 과점은 AI 칩 설계·시스템을 자체 사용하고 나머지 일곱 칸을 파는 수직계열화에 AI 무관 매출 몫 79.76% 를 더한 호황 이후 비전 ④ 17, Anthropic·OpenAI 두 곳과 묶었으나 새 AWS 고객 Oracle 이 구조형인지 미확인인 전선으로 남은 아군 확보 ⑤ 10 이 이끌어 합계 53점이다. 함정은 최근 1년 잉여현금흐름이 −$46.9B 이고 버티는 기간이 1.62년인 적자 깊이 ⑨ −11, 미개시 리스와 구매 의무가 최근 1년 매출의 약 0.53배로 약정 축이 −2 칸인 비대칭 의존 ⑧ −8 이 가장 커서 합계 −27점이다. 조정 26점, 4위다."
+      ],
+      "reason": "리뷰 수정 묶음 뒤 바뀐 점수·순위에 맞춰 기업 한 줄 요약을 다시 쓴다(숫자는 results.json 과 대조)",
+      "evidence_ids": [],
+      "before": {
+        "kind": "summary",
+        "score": null,
+        "inputs": {},
+        "evidence": [
+          "Amazon 은 온라인 스토어·제3자 판매자 서비스·광고·구독으로 AI 무관 매출 몫 79.76% 를 벌고, AWS 와 자체 칩으로 AI 수요를 받는 회사다. 과점은 AI 칩 설계·시스템을 자체 사용하고 나머지 일곱 칸을 파는 수직계열화에 AI 무관 매출 몫 79.76% 를 더한 호황 이후 비전 ④ 17, Anthropic·OpenAI 두 곳과 묶은 아군 확보 ⑤ 11 이 이끌어 합계 54점이다. 함정은 최근 1년 잉여현금흐름이 −$46.9B 이고 버티는 기간이 1.62년인 적자 깊이 ⑨ −11, 미개시 리스와 구매 의무가 최근 1년 매출의 약 0.53배로 약정 축이 −2 칸인 비대칭 의존 ⑧ −8 이 가장 커서 합계 −29점이다. 조정 25점, 공동 4위다."
+        ]
+      },
+      "proposed_by": "noble",
+      "proposed_at": "2026-12-15",
+      "status": "accepted",
+      "applied": {
+        "previous": {
+          "text": "Amazon 은 온라인 스토어·제3자 판매자 서비스·광고·구독으로 AI 무관 매출 몫 79.76% 를 벌고, AWS 와 자체 칩으로 AI 수요를 받는 회사다. 과점은 AI 칩 설계·시스템을 자체 사용하고 나머지 일곱 칸을 파는 수직계열화에 AI 무관 매출 몫 79.76% 를 더한 호황 이후 비전 ④ 17, Anthropic·OpenAI 두 곳과 묶은 아군 확보 ⑤ 11 이 이끌어 합계 54점이다. 함정은 최근 1년 잉여현금흐름이 −$46.9B 이고 버티는 기간이 1.62년인 적자 깊이 ⑨ −11, 미개시 리스와 구매 의무가 최근 1년 매출의 약 0.53배로 약정 축이 −2 칸인 비대칭 의존 ⑧ −8 이 가장 커서 합계 −29점이다. 조정 25점, 공동 4위다."
+        },
+        "after": {
+          "kind": "summary",
+          "score": null,
+          "inputs": {},
+          "evidence": [
+            "Amazon 은 온라인 스토어·제3자 판매자 서비스·광고·구독으로 AI 무관 매출 몫 79.76% 를 벌고, AWS 와 자체 칩으로 AI 수요를 받는 회사다. 과점은 AI 칩 설계·시스템을 자체 사용하고 나머지 일곱 칸을 파는 수직계열화에 AI 무관 매출 몫 79.76% 를 더한 호황 이후 비전 ④ 17, Anthropic·OpenAI 두 곳과 묶었으나 새 AWS 고객 Oracle 이 구조형인지 미확인인 전선으로 남은 아군 확보 ⑤ 10 이 이끌어 합계 53점이다. 함정은 최근 1년 잉여현금흐름이 −$46.9B 이고 버티는 기간이 1.62년인 적자 깊이 ⑨ −11, 미개시 리스와 구매 의무가 최근 1년 매출의 약 0.53배로 약정 축이 −2 칸인 비대칭 의존 ⑧ −8 이 가장 커서 합계 −27점이다. 조정 26점, 4위다."
+          ]
+        }
+      },
+      "decided_by": "claude 리뷰 수정 묶음",
+      "decided_at": "2026-12-15",
+      "decision_note": null
+    },
+    {
+      "proposal_id": "PRP-017",
+      "company_id": "meta",
+      "factor": "SUMMARY",
+      "changes": {},
+      "evidence_after": [
+        "Meta 는 Facebook·Instagram·Messenger 광고가 매출 대부분을 차지하고 WhatsApp 유료 메시징과 AI 안경이 그 뒤를 보태는 회사로, AI 무관 매출 몫이 100% 다. 과점은 AI 무관 매출 100% 와 영업이익률 32.86% 를 받은 호황 이후 비전 ④ 17, 광고주가 닿으려 돈을 내는 사용자 네트워크의 락인을 잰 네트워크 효과 ① 14 가 이끌어 합계 57점이다. 함정은 미개시 리스와 해지할 수 없는 약정이 최근 1년 매출의 약 3.35배인 비대칭 의존 ⑧ −12, 최근 1년 잉여현금흐름이 흑자이나 추세가 악화된 적자 깊이 ⑨ −4 가 가장 커서 합계 −16점이다. 조정 41점, 2위다."
+      ],
+      "reason": "리뷰 수정 묶음 뒤 바뀐 점수·순위에 맞춰 기업 한 줄 요약을 다시 쓴다(숫자는 results.json 과 대조)",
+      "evidence_ids": [],
+      "before": {
+        "kind": "summary",
+        "score": null,
+        "inputs": {},
+        "evidence": [
+          "Meta 는 Facebook·Instagram·Messenger 광고가 매출 대부분을 차지하고 WhatsApp 유료 메시징과 AI 안경이 그 뒤를 보태는 회사로, AI 무관 매출 몫이 100% 다. 과점은 AI 무관 매출 100% 와 영업이익률 32.86% 를 받은 호황 이후 비전 ④ 17, 광고주가 닿으려 돈을 내는 사용자 네트워크의 락인을 잰 네트워크 효과 ① 14 가 이끌어 합계 57점이다. 함정은 미개시 리스와 해지할 수 없는 약정이 최근 1년 매출의 약 3.35배인 비대칭 의존 ⑧ −12, 최근 1년 잉여현금흐름이 흑자이나 추세가 악화된 적자 깊이 ⑨ −4 가 가장 커서 합계 −16점이다. 조정 41점, 공동 1위다."
+        ]
+      },
+      "proposed_by": "noble",
+      "proposed_at": "2026-12-15",
+      "status": "accepted",
+      "applied": {
+        "previous": {
+          "text": "Meta 는 Facebook·Instagram·Messenger 광고가 매출 대부분을 차지하고 WhatsApp 유료 메시징과 AI 안경이 그 뒤를 보태는 회사로, AI 무관 매출 몫이 100% 다. 과점은 AI 무관 매출 100% 와 영업이익률 32.86% 를 받은 호황 이후 비전 ④ 17, 광고주가 닿으려 돈을 내는 사용자 네트워크의 락인을 잰 네트워크 효과 ① 14 가 이끌어 합계 57점이다. 함정은 미개시 리스와 해지할 수 없는 약정이 최근 1년 매출의 약 3.35배인 비대칭 의존 ⑧ −12, 최근 1년 잉여현금흐름이 흑자이나 추세가 악화된 적자 깊이 ⑨ −4 가 가장 커서 합계 −16점이다. 조정 41점, 공동 1위다."
+        },
+        "after": {
+          "kind": "summary",
+          "score": null,
+          "inputs": {},
+          "evidence": [
+            "Meta 는 Facebook·Instagram·Messenger 광고가 매출 대부분을 차지하고 WhatsApp 유료 메시징과 AI 안경이 그 뒤를 보태는 회사로, AI 무관 매출 몫이 100% 다. 과점은 AI 무관 매출 100% 와 영업이익률 32.86% 를 받은 호황 이후 비전 ④ 17, 광고주가 닿으려 돈을 내는 사용자 네트워크의 락인을 잰 네트워크 효과 ① 14 가 이끌어 합계 57점이다. 함정은 미개시 리스와 해지할 수 없는 약정이 최근 1년 매출의 약 3.35배인 비대칭 의존 ⑧ −12, 최근 1년 잉여현금흐름이 흑자이나 추세가 악화된 적자 깊이 ⑨ −4 가 가장 커서 합계 −16점이다. 조정 41점, 2위다."
+          ]
+        }
+      },
+      "decided_by": "claude 리뷰 수정 묶음",
+      "decided_at": "2026-12-15",
+      "decision_note": null
+    },
+    {
+      "proposal_id": "PRP-018",
+      "company_id": "microsoft",
+      "factor": "SUMMARY",
+      "changes": {},
+      "evidence_after": [
+        "Microsoft 는 Microsoft 365·Dynamics·LinkedIn·Windows 같은 업무용 소프트웨어와 Azure 클라우드로 돈을 버는 회사이고, AI 무관 매출 몫은 67.46% 다. 과점은 AI 사슬 아홉 칸을 쥐어 수직계열화가 최고 8 인 데다 AI 무관 매출 몫 67.46% 와 영업이익률 47.1% 를 받은 호황 이후 비전 ④ 19, OpenAI 또는 Anthropic 편입과 나머지 한 곳의 지분 동맹을 받은 아군 확보 ⑤ 11 이 이끌어 합계 55점이다. 함정은 OpenAI 계약 잔고를 연환산한 값이 최근 4개 분기 매출의 30% 를 넘는 비대칭 의존 ⑧ −12 와, 조달에 기대는 고객 몫이 크고 넣은 돈이 대금으로 돌아오는 순환금융 ⑦ −12 가 대부분이라 합계 −30점이다. 조정 25점, 5위다."
+      ],
+      "reason": "리뷰 수정 묶음 뒤 바뀐 점수·순위에 맞춰 기업 한 줄 요약을 다시 쓴다(숫자는 results.json 과 대조)",
+      "evidence_ids": [],
+      "before": {
+        "kind": "summary",
+        "score": null,
+        "inputs": {},
+        "evidence": [
+          "Microsoft 는 Microsoft 365·Dynamics·LinkedIn·Windows 같은 업무용 소프트웨어와 Azure 클라우드로 돈을 버는 회사이고, AI 무관 매출 몫은 67.46% 다. 과점은 AI 사슬 아홉 칸을 쥐어 수직계열화가 최고 8 인 데다 AI 무관 매출 몫 67.46% 와 영업이익률 47.1% 를 받은 호황 이후 비전 ④ 19, OpenAI 또는 Anthropic 편입과 나머지 한 곳의 지분 동맹을 받은 아군 확보 ⑤ 11 이 이끌어 합계 55점이다. 함정은 OpenAI 계약 잔고를 연환산한 값이 최근 4개 분기 매출의 30% 를 넘는 비대칭 의존 ⑧ −12 와, 조달에 기대는 고객 몫이 크고 넣은 돈이 대금으로 돌아오는 순환금융 ⑦ −12 가 대부분이라 합계 −30점이다. 조정 25점, 공동 4위다."
+        ]
+      },
+      "proposed_by": "noble",
+      "proposed_at": "2026-12-15",
+      "status": "accepted",
+      "applied": {
+        "previous": {
+          "text": "Microsoft 는 Microsoft 365·Dynamics·LinkedIn·Windows 같은 업무용 소프트웨어와 Azure 클라우드로 돈을 버는 회사이고, AI 무관 매출 몫은 67.46% 다. 과점은 AI 사슬 아홉 칸을 쥐어 수직계열화가 최고 8 인 데다 AI 무관 매출 몫 67.46% 와 영업이익률 47.1% 를 받은 호황 이후 비전 ④ 19, OpenAI 또는 Anthropic 편입과 나머지 한 곳의 지분 동맹을 받은 아군 확보 ⑤ 11 이 이끌어 합계 55점이다. 함정은 OpenAI 계약 잔고를 연환산한 값이 최근 4개 분기 매출의 30% 를 넘는 비대칭 의존 ⑧ −12 와, 조달에 기대는 고객 몫이 크고 넣은 돈이 대금으로 돌아오는 순환금융 ⑦ −12 가 대부분이라 합계 −30점이다. 조정 25점, 공동 4위다."
+        },
+        "after": {
+          "kind": "summary",
+          "score": null,
+          "inputs": {},
+          "evidence": [
+            "Microsoft 는 Microsoft 365·Dynamics·LinkedIn·Windows 같은 업무용 소프트웨어와 Azure 클라우드로 돈을 버는 회사이고, AI 무관 매출 몫은 67.46% 다. 과점은 AI 사슬 아홉 칸을 쥐어 수직계열화가 최고 8 인 데다 AI 무관 매출 몫 67.46% 와 영업이익률 47.1% 를 받은 호황 이후 비전 ④ 19, OpenAI 또는 Anthropic 편입과 나머지 한 곳의 지분 동맹을 받은 아군 확보 ⑤ 11 이 이끌어 합계 55점이다. 함정은 OpenAI 계약 잔고를 연환산한 값이 최근 4개 분기 매출의 30% 를 넘는 비대칭 의존 ⑧ −12 와, 조달에 기대는 고객 몫이 크고 넣은 돈이 대금으로 돌아오는 순환금융 ⑦ −12 가 대부분이라 합계 −30점이다. 조정 25점, 5위다."
+          ]
+        }
+      },
+      "decided_by": "claude 리뷰 수정 묶음",
+      "decided_at": "2026-12-15",
+      "decision_note": null
+    }
+  ]
+}
