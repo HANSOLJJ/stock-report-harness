@@ -188,7 +188,7 @@ JUDGMENT_CLI_ONLY_TYPES: dict[str, str] = {
     "non_ai_margin_source": "string", "non_ai_margin_basis": "string", "non_ai_margin_evidence": "string_list",
     "components": "object_list", "bundle_reason": "string_or_null", "participant": "string", "switching": "string", "pricing": "string",
     "pricing_growth_quarters": "number", "pricing_explained": "string", "substitutes": "string",
-    "leap": "string", "gap_months": "number", "adaptation": "string", "adoption_multiple": "number", "standards": "object_list",
+    "leap": "string", "gap_months": "number", "adaptation": "string", "adoption_multiple": "number_or_null", "standards": "object_list",
     "note": "string",
     "strategy": "string", "counterparty": "string_or_null", "counterparty_present": "string", "revenue_model": "string",
     "imitation": "string", "imitators": "number", "door_closed_at": "string_or_null", "acceleration": "object", "entry_order": "string",

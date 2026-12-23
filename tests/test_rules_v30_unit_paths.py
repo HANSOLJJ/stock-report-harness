@@ -68,6 +68,16 @@ class CreateAndReviseTest(V30Base):
         self.assertEqual(sorted(j["layer"] for j in self.items() if j["factor"] == "F2" and j["company_id"] == "nvidia"),
                          ["chip_design", "cloud"])
 
+    def test_null_adoption_multiple_clears_the_field(self):
+        # 1년 배수를 모르면 칸을 비운다. null 은 저장되지 않고 칸이 사라지며, 비우기 전 값은 이력에 남는다.
+        self.judge("nvidia", "F2", {**PATHS, "adaptation": "doubled", "adoption_multiple": 6, **TEXT}, layer="chip_design")
+        with self.assertRaisesRegex(SchemaError, "adoption_multiple 는 숫자나 null"):
+            self.judge("nvidia", "F2", {"adoption_multiple": "모름"}, layer="chip_design")
+        self.judge("nvidia", "F2", {"adaptation": "adopted", "adoption_multiple": None}, layer="chip_design")
+        j = self.unit("F2", "chip_design")
+        self.assertEqual(j["inputs"], PATHS)
+        self.assertEqual(j["revision_history"][-1]["previous"]["inputs"]["adoption_multiple"], 6)
+
     def test_refusals_leave_the_file_untouched(self):
         before = self.jpath.read_bytes()
         cases = [
