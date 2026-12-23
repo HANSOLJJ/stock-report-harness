@@ -1,0 +1,16 @@
+{
+ "sources": [],
+ "evidence": [
+  {
+   "evidence_id": "EV-amazon-155", "company_id": "amazon", "factors": ["F2", "F3"], "kind": "news", "source_id": "SRC-WEB2-amazon-004", "published_at_utc": "2026-04-29T00:00:00Z",
+   "title": "AWS 의 AI 매출은 2026년 1분기에 연 환산 $150억을 넘었고 1년 전보다 세 자릿수 % 늘었다",
+   "excerpt": "In the first three years of this AI wave, AWS’s AI revenue run rate is over $15 billion—nearly 260 times larger. … Our AI revenue is growing triple digits year over year.",
+   "locator": "2026년 1분기 실적 통화 전사, 앞 문장은 Andy Jassy 발표의 AWS 문단, 뒤 문장은 Brian Olsavsky 발표의 AWS 문단",
+   "relevance": "사실: AWS 의 AI 매출이 연 환산 $150억을 넘고 1년 전보다 세 자릿수 % 늘었다고 회사가 밝혔다. 추론: 2026년 2분기 발표(연 환산 $250억 초과, 세 자릿수 % 증가)와 이어지는 두 분기지만 증가율이 둘 다 같은 하한이라 배수의 비가 정해지지 않는다.",
+   "channel": "company_statement", "conditional_impact": "재검토: 회사가 두 분기의 정확한 증가율을 밝히면 Amazon ③ 클라우드 가속도를 AI 귀속 매출(단계 b)로 잰다.",
+   "horizon": "medium — 회사가 같은 지표를 다시 밝힐 때까지", "counter_evidence": [],
+   "unverified": ["정확한 증가율과 1년 전 금액은 공시되지 않았다"], "change_vs_previous": "new", "status": "candidate"
+  }
+ ],
+ "triggers": []
+}

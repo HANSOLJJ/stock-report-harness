@@ -15650,7 +15650,7 @@
       "excerpt": "AWS segment sales increased 28% year-over-year to $37.6 billion. … “AWS is growing 28% (our fastest growth in 15 quarters) on a very large base, our chips business topped a $20 billion revenue run rate (growing triple digits year-over-year),",
       "relevance": "추론: AWS 매출 성장률(전년 동기 대비)이 2025년 4분기 24%, 2026년 1분기 28%(15분기 만의 최고), 2분기 37%(18분기 만의 최고)로 올랐다. 같은 정의라 ③ 후발 가속도의 성장률 비교 재료이고, AWS 전체 매출은 클라우드 대리 지표(단계 c)다. 칩 사업 연 환산 매출은 이 분기 200억 달러(Graviton·Trainium·Nitro)로 2025년 4분기의 100억 달러(Trainium·Graviton)와 정의가 달라 성장률 비교에 쓰지 못한다. (선별 확신: 높음)",
       "channel": "disclosure",
-      "conditional_impact": "재검토: 아마존 ③ 후발 가속도 입력을 AWS 성장률(단계 c, 최대 부분 통과)로 적을 수 있다. AWS AI 사업 연 환산 매출(2026년 2분기 250억 달러 초과)은 한 시점뿐이라 단계 b 성장률 두 개를 만들지 못한다.",
+      "conditional_impact": "재검토: 아마존 ③ 후발 가속도 입력을 AWS 성장률(단계 c, 최대 부분 통과)로 적을 수 있다. AWS AI 매출은 2026년 1분기(연 환산 150억 달러 초과)와 2분기(250억 달러 초과)에 모두 '세 자릿수 % 증가'라는 같은 하한으로만 밝혀져 단계 b 의 두 배수가 정해지지 않는다.",
       "horizon": "short — 2026년 3분기 실적까지",
       "counter_evidence": [
         "AWS 매출 대부분은 AI 와 무관한 컴퓨트·스토리지·데이터베이스 매출이다."
@@ -55928,6 +55928,240 @@
       "unverified": [
         "매출 금액은 공시되지 않았다",
         "'가까이'라는 표현이라 실제 배수는 9.0 보다 조금 낮다"
+      ],
+      "change_vs_previous": "new",
+      "status": "confirmed",
+      "reviewer": "claude 조율 세션(2026년 12월 정기)",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "evidence_id": "EV-oracle-117",
+      "company_id": "oracle",
+      "factors": [
+        "F2",
+        "F3"
+      ],
+      "kind": "news",
+      "source_id": "SRC-WEB2-oracle-002",
+      "published_at_utc": "2025-12-10T00:00:00Z",
+      "title": "Oracle 의 GPU 관련 매출은 2026 회계연도 2분기에 1년 전보다 177% 늘었다",
+      "excerpt": "Cloud infrastructure revenue was $4.1 billion, up 66% with GPU-related revenue growing 177%.",
+      "locator": "2026 회계연도 2분기 실적 통화 전사, 분기 실적 발표에서 클라우드 매출 33% 증가 다음의 클라우드 인프라 매출 문장",
+      "relevance": "사실: GPU 관련 매출이 2026 회계연도 2분기(2025-09~11)에 1년 전보다 177% 늘었다고 회사가 밝혔다. 배수로는 2.77배다. 이 통화의 증가율은 고정 환율 기준이다. 추론: AI 에 귀속되는 매출의 1년 배수지만, 다음 분기에 밝힌 AI 인프라 매출과 이름이 달라 같은 정의인지 확인되지 않는다.",
+      "channel": "company_statement",
+      "conditional_impact": "재검토: 회사가 GPU 관련 매출과 AI 인프라 매출이 같은 지표라고 밝히면 Oracle ③ 클라우드 가속도를 AI 귀속 매출(단계 b)로 잰다.",
+      "horizon": "medium — 회사가 같은 지표를 다시 밝힐 때까지",
+      "counter_evidence": [],
+      "unverified": [
+        "GPU 관련 매출의 금액은 공시되지 않았다",
+        "AI 인프라 매출과 같은 정의인지는 확인되지 않았다"
+      ],
+      "change_vs_previous": "new",
+      "status": "confirmed",
+      "reviewer": "claude 조율 세션(2026년 12월 정기)",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "evidence_id": "EV-oracle-118",
+      "company_id": "oracle",
+      "factors": [
+        "F2",
+        "F3"
+      ],
+      "kind": "news",
+      "source_id": "SRC-WEB2-oracle-003",
+      "published_at_utc": "2026-03-10T00:00:00Z",
+      "title": "Oracle 의 AI 인프라 매출은 2026 회계연도 3분기에 1년 전보다 243% 늘었고 회사는 AI 인프라를 GPU 와 CPU 둘 다로 설명한다",
+      "excerpt": "AI infrastructure revenue grew 243% year over year. … Demand for AI infrastructure, both GPU and CPU, continues to exceed supply.",
+      "locator": "2026 회계연도 3분기 실적 통화 전사, Clay Magouyrk 발표의 멀티클라우드 데이터베이스와 AI 인프라 문단",
+      "relevance": "사실: AI 인프라 매출이 2026 회계연도 3분기(2025-12~2026-02)에 1년 전보다 243% 늘었다고 회사가 밝혔다. 배수로는 3.43배다. 같은 발표에서 AI 인프라를 GPU 와 CPU 둘 다로 설명한다. 추론: ② 클라우드 채택 배수로 쓸 수 있는 마지막 공개 값이다. 2026 회계연도 4분기와 2027 회계연도 1·2분기 실적 통화 전사에는 같은 지표가 없다.",
+      "channel": "company_statement",
+      "conditional_impact": "재검토: Oracle ② 클라우드 채택 배수를 이 값으로 잰다.",
+      "horizon": "medium — 회사가 같은 지표를 다시 밝힐 때까지",
+      "counter_evidence": [],
+      "unverified": [
+        "AI 인프라 매출의 금액은 공시되지 않았다",
+        "앞 분기에 밝힌 GPU 관련 매출과 같은 정의인지는 확인되지 않았다"
+      ],
+      "change_vs_previous": "new",
+      "status": "confirmed",
+      "reviewer": "claude 조율 세션(2026년 12월 정기)",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "evidence_id": "EV-meta-156",
+      "company_id": "meta",
+      "factors": [
+        "F2",
+        "F3"
+      ],
+      "kind": "news",
+      "source_id": "SRC-WEB2-meta-001",
+      "published_at_utc": "2024-10-30T00:00:00Z",
+      "title": "Meta AI 월간 사용자는 2024년 10월에 5억 명을 넘었다",
+      "excerpt": "it continues to be on track to be the most used AI assistant in the world by end of year and it has over 500 million monthly actives.",
+      "locator": "2024년 3분기 실적 콜 녹취록 8쪽, 첫 질문에 대한 Susan Li 답변",
+      "relevance": "사실: 2024년 10월 실적 콜에서 회사는 Meta AI 월간 사용자가 5억 명을 넘는다고 밝혔다. 추론: 2025년 10월의 10억 명 초과와 견주는 1년 전 값이다. 두 값이 모두 하한이라 나눈 2.0배는 정확한 배수가 아니다.",
+      "channel": "company_statement",
+      "conditional_impact": "재검토: Meta ② 사용자 플랫폼의 채택 배수를 마지막으로 공개된 1년 배수로 잰다.",
+      "horizon": "medium — 회사가 월간 사용자를 다시 밝힐 때까지",
+      "counter_evidence": [],
+      "unverified": [
+        "월간 활성 사용자의 정의(어느 지면의 사용을 세는지)는 녹취록에 없다"
+      ],
+      "change_vs_previous": "new",
+      "status": "confirmed",
+      "reviewer": "claude 조율 세션(2026년 12월 정기)",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "evidence_id": "EV-meta-157",
+      "company_id": "meta",
+      "factors": [
+        "F3"
+      ],
+      "kind": "news",
+      "source_id": "SRC-WEB2-meta-002",
+      "published_at_utc": "2025-01-29T00:00:00Z",
+      "title": "Meta AI 월간 사용자는 2025년 1월에 7억 명을 넘었다",
+      "excerpt": "Finally, Meta AI usage continues to scale, with more than 700 million monthly actives.",
+      "locator": "2024년 4분기 실적 콜 녹취록 5쪽, Susan Li 발표의 Meta AI 문장",
+      "relevance": "사실: 2025년 1월 실적 콜에서 회사는 Meta AI 월간 사용자가 7억 명을 넘는다고 밝혔다. 추론: 2024년 10월에서 2025년 4월까지 이어진 두 기간의 가운데 값이다.",
+      "channel": "company_statement",
+      "conditional_impact": "재검토: Meta ③ 사용자 플랫폼의 가속도를 어느 기간으로 잴지 정할 때 쓴다.",
+      "horizon": "medium — 회사가 월간 사용자를 다시 밝힐 때까지",
+      "counter_evidence": [],
+      "unverified": [
+        "월간 활성 사용자의 정의는 녹취록에 없다"
+      ],
+      "change_vs_previous": "new",
+      "status": "confirmed",
+      "reviewer": "claude 조율 세션(2026년 12월 정기)",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "evidence_id": "EV-meta-158",
+      "company_id": "meta",
+      "factors": [
+        "F3"
+      ],
+      "kind": "news",
+      "source_id": "SRC-WEB2-meta-003",
+      "published_at_utc": "2025-04-30T00:00:00Z",
+      "title": "Meta AI 월간 사용자는 2025년 4월에 10억 명 가까이 됐다",
+      "excerpt": "Across our apps, there are now almost a billion monthly actives using Meta AI.",
+      "locator": "2025년 1분기 실적 콜 녹취록 2쪽, Mark Zuckerberg 발표의 네 번째 기회(Meta AI) 문단",
+      "relevance": "사실: 2025년 4월 실적 콜에서 회사는 여러 앱에서 Meta AI 를 쓰는 월간 사용자가 10억 명 가까이라고 밝혔다. 추론: 2025년 7월과 10월의 10억 명 초과와 이어지는 값이라, 가장 최근에 공개된 이어진 두 기간(2025년 4월→7월→10월)의 시작점이다.",
+      "channel": "company_statement",
+      "conditional_impact": "재검토: Meta ③ 사용자 플랫폼의 가속도를 어느 기간으로 잴지 정할 때 쓴다.",
+      "horizon": "medium — 회사가 월간 사용자를 다시 밝힐 때까지",
+      "counter_evidence": [],
+      "unverified": [
+        "'가까이'라 정확한 수는 공시되지 않았다"
+      ],
+      "change_vs_previous": "new",
+      "status": "confirmed",
+      "reviewer": "claude 조율 세션(2026년 12월 정기)",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "evidence_id": "EV-amazon-152",
+      "company_id": "amazon",
+      "factors": [
+        "F3"
+      ],
+      "kind": "news",
+      "source_id": "SRC-WEB2-amazon-003",
+      "published_at_utc": "2026-02-05T00:00:00Z",
+      "title": "Bedrock 의 고객 지출은 2025년 4분기에 직전 분기보다 60% 늘었다",
+      "excerpt": "Bedrock is now a multibillion-dollar annualized run rate business, and customer spend grew 60% quarter over quarter.",
+      "locator": "2025년 4분기 실적 통화 전사, Andy Jassy 발표의 Bedrock 문단",
+      "relevance": "사실: AI 모델 추론 서비스 Bedrock 의 고객 지출이 2025년 4분기에 직전 분기보다 60% 늘었다고 회사가 밝혔다. 추론: AI 에 귀속되는 지출의 석 달 배수 1.6배다.",
+      "channel": "company_statement",
+      "conditional_impact": "재검토: Amazon ③ 클라우드 가속도를 Bedrock 고객 지출로 잴 수 있는지 볼 때 쓴다.",
+      "horizon": "medium — 회사가 같은 지표를 다시 밝힐 때까지",
+      "counter_evidence": [],
+      "unverified": [
+        "Bedrock 고객 지출의 금액과 1년 배수는 공시되지 않았다"
+      ],
+      "change_vs_previous": "new",
+      "status": "confirmed",
+      "reviewer": "claude 조율 세션(2026년 12월 정기)",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "evidence_id": "EV-amazon-153",
+      "company_id": "amazon",
+      "factors": [
+        "F3"
+      ],
+      "kind": "filing",
+      "source_id": "SRC-SEC-anthropic-000101872426000012",
+      "published_at_utc": "2026-04-29T00:00:00Z",
+      "title": "Bedrock 의 고객 지출은 2026년 1분기에 직전 분기보다 170% 늘었다",
+      "excerpt": "Processed more tokens on Bedrock in the first quarter than all prior years combined, and Bedrock saw 170% growth in customer spend quarter-over-quarter.",
+      "locator": "8-K (2026-04-29) Exhibit 99.1 보도자료, AWS 절의 Bedrock 글머리표",
+      "relevance": "사실: Bedrock 고객 지출이 2026년 1분기에 직전 분기보다 170% 늘었다고 회사가 공시했다. 추론: 석 달 배수 2.7배다. 2026년 2분기에는 앞선 모든 분기의 합보다 많았다고만 밝혀 다음 석 달 배수는 정해지지 않는다.",
+      "channel": "disclosure",
+      "conditional_impact": "재검토: Amazon ③ 클라우드 가속도를 Bedrock 고객 지출로 잴 수 있는지 볼 때 쓴다.",
+      "horizon": "medium — 회사가 같은 지표를 다시 밝힐 때까지",
+      "counter_evidence": [],
+      "unverified": [
+        "Bedrock 고객 지출의 금액과 1년 배수는 공시되지 않았다"
+      ],
+      "change_vs_previous": "new",
+      "status": "confirmed",
+      "reviewer": "claude 조율 세션(2026년 12월 정기)",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "evidence_id": "EV-amazon-154",
+      "company_id": "amazon",
+      "factors": [
+        "F2",
+        "F3"
+      ],
+      "kind": "news",
+      "source_id": "SRC-WEB2-amazon-004",
+      "published_at_utc": "2026-04-29T00:00:00Z",
+      "title": "Rufus 의 월간 활성 사용자는 2026년 1분기에 1년 전보다 115% 넘게 늘었다",
+      "excerpt": "Rufus, our agentic AI shopping assistant, continues to resonate with customers. Rufus can research products, track prices, and auto-buy products in our store when they reach a set price. Monthly active users are up over 115% and engagement is up nearly 400% year over year.",
+      "locator": "2026년 1분기 실적 통화 전사, Andy Jassy 발표의 Rufus 문단",
+      "relevance": "사실: AI 쇼핑 비서 Rufus 의 월간 활성 사용자가 2026년 1분기에 1년 전보다 115% 넘게 늘었다고 회사가 밝혔다. 배수로는 2.15배를 넘는다. 추론: 2026년 2분기 값은 Rufus 와 Alexa+ 를 합친 Alexa for Shopping 의 활성 사용자라 같은 정의의 값이 아니다.",
+      "channel": "company_statement",
+      "conditional_impact": "재검토: Amazon ③ 사용자 플랫폼에서 이어진 두 분기의 1년 배수가 서는지 볼 때 쓴다.",
+      "horizon": "medium — 회사가 같은 지표를 다시 밝힐 때까지",
+      "counter_evidence": [
+        "2026년 2분기 Alexa for Shopping 활성 사용자는 '두 배 가까이' 늘었다(EV-amazon-088)"
+      ],
+      "unverified": [
+        "월간 활성 사용자 수는 공시되지 않았다"
+      ],
+      "change_vs_previous": "new",
+      "status": "confirmed",
+      "reviewer": "claude 조율 세션(2026년 12월 정기)",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "evidence_id": "EV-amazon-155",
+      "company_id": "amazon",
+      "factors": [
+        "F2",
+        "F3"
+      ],
+      "kind": "news",
+      "source_id": "SRC-WEB2-amazon-004",
+      "published_at_utc": "2026-04-29T00:00:00Z",
+      "title": "AWS 의 AI 매출은 2026년 1분기에 연 환산 $150억을 넘었고 1년 전보다 세 자릿수 % 늘었다",
+      "excerpt": "In the first three years of this AI wave, AWS’s AI revenue run rate is over $15 billion—nearly 260 times larger. … Our AI revenue is growing triple digits year over year.",
+      "locator": "2026년 1분기 실적 통화 전사, 앞 문장은 Andy Jassy 발표의 AWS 문단, 뒤 문장은 Brian Olsavsky 발표의 AWS 문단",
+      "relevance": "사실: AWS 의 AI 매출이 연 환산 $150억을 넘고 1년 전보다 세 자릿수 % 늘었다고 회사가 밝혔다. 추론: 2026년 2분기 발표(연 환산 $250억 초과, 세 자릿수 % 증가)와 이어지는 두 분기지만 증가율이 둘 다 같은 하한이라 배수의 비가 정해지지 않는다.",
+      "channel": "company_statement",
+      "conditional_impact": "재검토: 회사가 두 분기의 정확한 증가율을 밝히면 Amazon ③ 클라우드 가속도를 AI 귀속 매출(단계 b)로 잰다.",
+      "horizon": "medium — 회사가 같은 지표를 다시 밝힐 때까지",
+      "counter_evidence": [],
+      "unverified": [
+        "정확한 증가율과 1년 전 금액은 공시되지 않았다"
       ],
       "change_vs_previous": "new",
       "status": "confirmed",

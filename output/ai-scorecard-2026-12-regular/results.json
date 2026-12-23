@@ -8,9 +8,9 @@
   "input_hashes": {
     "run": "3ad25ef1de055ecfbe7428d5286dfe5d42ff9e461e6dadf858efe7da1556b3b4",
     "observations": "82d564dabc091bfbb36d5db6bc12eb80166fddfdaee204ad72dfdfac0df4242e",
-    "judgments": "16142ab3bfbf2bbb5804d67eb7202a893981e97451930de8ffe4b3ca0da94243",
-    "sources": "eed8934c5d36b41023b64f8a1cc1692a9842b5e060aafc5f9e093351b4035a7b",
-    "evidence": "c1fa990bc0a791155a62c01b2f27a4d07da8e6f7b1d1e7ebe54348e25db5b0a9",
+    "judgments": "2d80457df876ea91ef93c81bbf00826bfe365a07a6a27a4ae5341f99e1c0b023",
+    "sources": "885d8b8036f24bd1858aca315fe505d0969b4678e8c0c6f1f99c5c1f2035f8e2",
+    "evidence": "53b7f364978e361755255a7045fbac8cc79ecc648c6d8932e596a42030f9e461",
     "triggers": "81ba6aa442f486c799cc4f0cb5f162131fc06e63377968642fe4a76cc8098114",
     "rules": "721fc54f9a528b78a52303f0e1542ab0290c65e3609edd744726d9043f942fc5"
   },
@@ -6141,15 +6141,13 @@
                 "judgment_id": "meta.F2.user_platform",
                 "weight": 0.990766,
                 "no_benchmark": true,
-                "unknown_parts": [
-                  "adoption_multiple"
-                ],
-                "adoption_multiple": null,
-                "adaptation": 3.8,
+                "unknown_parts": [],
+                "adoption_multiple": 2.0,
+                "adaptation": 4,
                 "standard": 0,
                 "standards": [],
                 "multiplier": 2,
-                "score": 7.6
+                "score": 8
               },
               "device": {
                 "judgment_id": "meta.F2.device",
@@ -6166,9 +6164,7 @@
             },
             "score": 8
           },
-          "warnings": [
-            "사용자 플랫폼: 채택 지표의 1년 배수 미확인 — 3~5 가운데 3.8"
-          ],
+          "warnings": [],
           "pending": null
         },
         "F3": {
@@ -6591,8 +6587,8 @@
       "carried_factors": [],
       "rank": 2,
       "unknown_range": {
-        "low": 37,
-        "high": 51
+        "low": 39,
+        "high": 49
       },
       "rank_group": 2
     },
@@ -7460,7 +7456,7 @@
         },
         "F2": {
           "factor": "F2",
-          "score": 6,
+          "score": 7,
           "status": "ok",
           "basis": "layer_paths",
           "judgment_id": null,
@@ -7479,12 +7475,12 @@
                 "weight": 0.361145,
                 "no_benchmark": true,
                 "unknown_parts": [],
-                "adoption_multiple": 2.461,
-                "adaptation": 4.299245,
+                "adoption_multiple": 3.43,
+                "adaptation": 4.778209,
                 "standard": 0,
                 "standards": [],
                 "multiplier": 2,
-                "score": 8.598489
+                "score": 9.556417
               },
               "data_platform": {
                 "judgment_id": "oracle.F2.data_platform",
@@ -7527,7 +7523,7 @@
                 "score": 4
               }
             },
-            "score": 6
+            "score": 7
           },
           "warnings": [
             "데이터 플랫폼: 패러다임 적응 미확인 — 그 경로 만점의 40%",
@@ -8005,16 +8001,16 @@
           "pending": null
         }
       },
-      "moat": 39,
+      "moat": 40,
       "trap": -36,
-      "total": 3,
+      "total": 4,
       "complete": true,
       "pending": [],
       "carried_factors": [],
       "rank": 10,
       "unknown_range": {
-        "low": -6,
-        "high": 16
+        "low": -5,
+        "high": 17
       },
       "rank_group": 8
     },
@@ -10748,9 +10744,9 @@
       "rank": 10,
       "company_id": "oracle",
       "display_name": "Oracle",
-      "moat": 39,
+      "moat": 40,
       "trap": -36,
-      "total": 3,
+      "total": 4,
       "rank_group": 8
     },
     {
@@ -10797,6 +10793,6 @@
     "note": "미완료 기업은 0점으로 채우지 않고 공식 순위에서 제외한다. 동점은 공동 순위이며 다음 순위를 건너뛴다."
   },
   "pending_rule_decisions": [],
-  "warnings_count": 148,
-  "results_hash": "379174d650eebdc6099a972e1ee75623925c0fa26e2b55571c720e5471339b3e"
+  "warnings_count": 147,
+  "results_hash": "4c45270ead63ae2df7e7d454d544c52b9adfeb9b7fc02a05faeccb8d2f0dd11e"
 }

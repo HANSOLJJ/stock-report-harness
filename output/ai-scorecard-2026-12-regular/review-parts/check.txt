@@ -1,3 +1,8 @@
-대조 범위: 2026-12-23 이후 (근거 203건, 다시 센 숫자 20건)
-발췌: 일치 203
+대조 범위: 2026-12-23 이후 (근거 212건, 다시 센 숫자 20건)
+발췌: 일치 209 · 글자를 뽑지 못하는 형식 3
 숫자: 맞음 20 · 확인 필요 0 · 코드가 다시 셀 재료가 없음 88
+
+## 원문이 없어 대조하지 못한 것 (앞의 명령으로 저장한 뒤 다시 돌린다)
+- 글자를 뽑지 못하는 형식 https://s21.q4cdn.com/399680738/files/doc_financials/2024/q3/META-Q3-2024-Earnings-Call-Transcript.pdf | EV-meta-156
+- 글자를 뽑지 못하는 형식 https://s21.q4cdn.com/399680738/files/doc_financials/2024/q4/META-Q4-2024-Earnings-Call-Transcript.pdf | EV-meta-157
+- 글자를 뽑지 못하는 형식 https://s21.q4cdn.com/399680738/files/doc_financials/2025/q1/META-Q1-2025-Earnings-Call-Transcript1.pdf | EV-meta-158

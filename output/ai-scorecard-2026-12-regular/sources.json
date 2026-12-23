@@ -18214,6 +18214,97 @@
       "kind": "news",
       "company_id": "meta",
       "published_at_utc": "2026-07-31T00:00:00Z"
+    },
+    {
+      "source_id": "SRC-WEB2-oracle-002",
+      "title": "Oracle (ORCL) Q2 2026 Earnings Call Transcript",
+      "publisher": "The Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2025/12/10/oracle-orcl-q2-2026-earnings-call-transcript/",
+      "accessed_at": "2026-12-23",
+      "sha256": "399d0b3b851aba13d10fcc79af8756d53c8c5d5dd9d16157f9f4de028b60c414",
+      "conflict_of_interest": null,
+      "note": "page-get 으로 저장해 본문을 읽었다.",
+      "kind": "news",
+      "company_id": "oracle",
+      "published_at_utc": "2025-12-10T00:00:00Z"
+    },
+    {
+      "source_id": "SRC-WEB2-oracle-003",
+      "title": "Oracle (ORCL) Q3 2026 Earnings Call Transcript",
+      "publisher": "The Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/03/10/oracle-orcl-q3-2026-earnings-call-transcript/",
+      "accessed_at": "2026-12-23",
+      "sha256": "b30eaaa63f3d12ca59c8f4538a75286bdc31533922865a01813e5d8f1b6ea2db",
+      "conflict_of_interest": null,
+      "note": "page-get 으로 저장해 본문을 읽었다.",
+      "kind": "news",
+      "company_id": "oracle",
+      "published_at_utc": "2026-03-10T00:00:00Z"
+    },
+    {
+      "source_id": "SRC-WEB2-meta-001",
+      "title": "Meta Platforms, Inc. (META) Third Quarter 2024 Results Conference Call",
+      "publisher": "Meta Investor Relations",
+      "url": "https://s21.q4cdn.com/399680738/files/doc_financials/2024/q3/META-Q3-2024-Earnings-Call-Transcript.pdf",
+      "accessed_at": "2026-12-23",
+      "sha256": "8c5f0e5d35111ff0d905d1ae7434866bfcafd367fd32cf6bff8265aa569353f2",
+      "conflict_of_interest": null,
+      "note": "회사 IR 이 올린 실적 콜 녹취록 PDF. 게시 시각은 콜 날짜만 적었다",
+      "kind": "news",
+      "company_id": "meta",
+      "published_at_utc": "2024-10-30T00:00:00Z"
+    },
+    {
+      "source_id": "SRC-WEB2-meta-002",
+      "title": "Meta Platforms, Inc. (META) Fourth Quarter 2024 Results Conference Call",
+      "publisher": "Meta Investor Relations",
+      "url": "https://s21.q4cdn.com/399680738/files/doc_financials/2024/q4/META-Q4-2024-Earnings-Call-Transcript.pdf",
+      "accessed_at": "2026-12-23",
+      "sha256": "7e494ca04b92336e4635616976928ad553420caeb45f69e90e18b2f6e5b11178",
+      "conflict_of_interest": null,
+      "note": "회사 IR 이 올린 실적 콜 녹취록 PDF. 게시 시각은 콜 날짜만 적었다",
+      "kind": "news",
+      "company_id": "meta",
+      "published_at_utc": "2025-01-29T00:00:00Z"
+    },
+    {
+      "source_id": "SRC-WEB2-meta-003",
+      "title": "Meta Platforms, Inc. (META) First Quarter 2025 Results Conference Call",
+      "publisher": "Meta Investor Relations",
+      "url": "https://s21.q4cdn.com/399680738/files/doc_financials/2025/q1/META-Q1-2025-Earnings-Call-Transcript1.pdf",
+      "accessed_at": "2026-12-23",
+      "sha256": "0de771b460b4e2b6811987fa443f23e68ea23563d956393bff012efca579f2db",
+      "conflict_of_interest": null,
+      "note": "회사 IR 이 올린 실적 콜 녹취록 PDF. 게시 시각은 콜 날짜만 적었다",
+      "kind": "news",
+      "company_id": "meta",
+      "published_at_utc": "2025-04-30T00:00:00Z"
+    },
+    {
+      "source_id": "SRC-WEB2-amazon-003",
+      "title": "Amazon (AMZN) Q4 2025 Earnings Call Transcript",
+      "publisher": "The Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/02/05/amazon-amzn-q4-2025-earnings-call-transcript/",
+      "accessed_at": "2026-12-23",
+      "sha256": "ad77fac89562ef77ef919c8ffa71fd41b05ee659bd6c8309108427425c0b830a",
+      "conflict_of_interest": null,
+      "note": "page-get 으로 저장해 본문을 읽었다.",
+      "kind": "news",
+      "company_id": "amazon",
+      "published_at_utc": "2026-02-05T00:00:00Z"
+    },
+    {
+      "source_id": "SRC-WEB2-amazon-004",
+      "title": "Amazon (AMZN) Q1 2026 Earnings Call Transcript",
+      "publisher": "The Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/04/29/amazon-amzn-q1-2026-earnings-call-transcript/",
+      "accessed_at": "2026-12-23",
+      "sha256": "79ce7f7dab4eeb93e8e7c9dc50e7931f0d0ce92255952c2fb09a35933c7c2570",
+      "conflict_of_interest": null,
+      "note": "page-get 으로 저장해 본문을 읽었다.",
+      "kind": "news",
+      "company_id": "amazon",
+      "published_at_utc": "2026-04-29T00:00:00Z"
     }
   ]
 }

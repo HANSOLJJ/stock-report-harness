@@ -1,0 +1,46 @@
+{
+ "company": "amazon",
+ "factor": "F3",
+ "layer": "user_platform",
+ "changes": {
+  "acceleration": {
+   "metric": null,
+   "tier": "e",
+   "basis": "none",
+   "prior_multiple": null,
+   "current_multiple": null,
+   "delayed": "no",
+   "evidence_ids": [
+    "EV-amazon-154",
+    "EV-amazon-088",
+    "EV-amazon-082",
+    "EV-amazon-139"
+   ],
+   "note": "2026년 1분기 Rufus 월간 활성 사용자(1년 전의 2.15배 초과)와 2분기 Alexa for Shopping 활성 사용자(두 배 가까이)는 정의가 다르다. 2025년 4분기 발표에는 월간 사용자의 1년 배수가 없고, 3분기 발표는 최근 12개월 이용 고객 4억 명과 상호작용 배수만 적어 같은 정의의 이어진 두 배수가 서지 않는다"
+  }
+ },
+ "judgment": {
+  "replace": [
+   [
+    "가속도는 자료 없음이다",
+    "가속도는 자료 없음이다. AI 쇼핑 비서 이용자의 1년 배수는 2026년 1분기 Rufus 월간 활성 사용자의 2.15배 초과와 2분기 Alexa for Shopping 활성 사용자의 '두 배 가까이'가 있지만, 뒤의 것은 Rufus 와 Alexa+ 를 합친 제품의 값이라 정의가 달라 잇지 않는다. 2025년 4분기 실적 발표와 통화는 Rufus 의 연간 이용 고객 3억 명 넘게만 적어 2026년 1분기와 이어지는 1년 배수가 없다. 2026년 3분기 발표는 최근 12개월 이용 고객 4억 명 넘게와 상호작용 570% 증가만 적는다."
+   ]
+  ]
+ },
+ "up": {
+  "add": [
+   "Rufus 의 월간 활성 사용자는 2026년 1분기에 1년 전보다 115% 넘게 늘었다(회사 발표). [EV-amazon-154]"
+  ]
+ },
+ "down": null,
+ "cite": [
+  "EV-amazon-154"
+ ],
+ "reconfirm": [
+  "EV-amazon-154",
+  "EV-amazon-088",
+  "EV-amazon-082",
+  "EV-amazon-139"
+ ],
+ "reason": "최근 분기 값이 없으면 마지막으로 공개된 값을 쓰는 잣대(2026-12-23 사용자 결정)를 모든 회사에 같게 댄다"
+}

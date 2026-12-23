@@ -1,0 +1,23 @@
+{
+ "company": "spacex-xai",
+ "factor": "F3",
+ "layer": "cloud",
+ "changes": {},
+ "judgment": {
+  "replace": [
+   [
+    "c 단계로 둔 이유는",
+    "c 단계로 둔 이유는 이렇다. 회사는 SI 세그먼트 매출을 X 광고와 'SI Solutions & Infrastructure' 로 나누고 뒤의 것에 구독·데이터 라이선스·Grok 모델 API 접근과 클라우드 서비스, 인수한 Cursor 를 담는다. 이 줄에 섞인 X Premium 구독 같은 비AI 몫과 줄 안의 AI 비중은 공시되지 않아, 줄 안에서 AI 가 과반이라는 공시가 없다(미확인). 견준 2025년 2·3분기에는 클라우드 서비스가 없어서 배수 비 2.77 은 같은 구성의 지표가 빨라진 것보다 새 사업이 시작되고 인수가 더해진 효과를 크게 담는다. AI 과반 공시가 없어 TSMC 의 HPC 매출과 Amazon 의 AWS 매출을 c 단계로 쓴 잣대와 같다."
+   ]
+  ]
+ },
+ "up": null,
+ "down": null,
+ "cite": [],
+ "reconfirm": [
+  "EV-spacex-xai-067",
+  "EV-spacex-xai-102",
+  "EV-spacex-xai-109"
+ ],
+ "reason": "같은 층 다른 회사의 지금 지표에 맞게 견줌 문장을 고친다"
+}

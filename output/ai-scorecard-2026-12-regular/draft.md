@@ -12,7 +12,7 @@ rule_hash: 721fc54f9a528b78a52303f0e1542ab0290c65e3609edd744726d9043f942fc5
 baseline_id: v1.5
 plan_source: output/ai-scorecard-2026-12-regular/plan.md
 research_source: output/ai-scorecard-2026-12-regular/research.md
-results_hash: 379174d650eebdc6099a972e1ee75623925c0fa26e2b55571c720e5471339b3e
+results_hash: 4c45270ead63ae2df7e7d454d544c52b9adfeb9b7fc02a05faeccb8d2f0dd11e
 level: intermediate
 duration_minutes: 15
 created_at: 2026-12-23
@@ -115,7 +115,7 @@ created_at: 2026-12-23
 | 7 | Alibaba | 8 | 10 | 7 | 16 | 10 | 51 | -12 | -4 | -8 | -11 | -35 | **16** |
 | 8 | NVIDIA | 12 | 10 | 7 | 7 | 7 | 43 | 0 | -12 | -16 | 0 | -28 | **15** |
 | 9 | Palantir | 11 | 4 | 2 | 15 | 5 | 37 | -11 | -4 | -12 | 0 | -27 | **10** |
-| 10 | Oracle | 7 | 6 | 3 | 14 | 9 | 39 | 0 | -12 | -12 | -12 | -36 | **3** |
+| 10 | Oracle | 7 | 7 | 3 | 14 | 9 | 40 | 0 | -12 | -12 | -12 | -36 | **4** |
 | 11 | Tesla | 6 | 7 | 5 | 12 | 6 | 36 | -14 | -4 | -16 | -3 | -37 | **-1** |
 | 12 | OpenAI | 6 | 12 | 12 | 4 | 5 | 39 | -14 | -8 | -12 | -8 | -42 | **-3** |
 | 13 | Anthropic | 8 | 15 | 3 | 3 | 11 | 40 | -20 | 0 | -16 | -15 | -51 | **-11** |
@@ -128,7 +128,7 @@ created_at: 2026-12-23
 | 기업 | 묶음 | 조정총점 | 미확인 폭 |
 | --- | ---: | ---: | ---: |
 | Alphabet / Google | 1 | 47 | 44 ~ 50 |
-| Meta | 2 | 43 | 37 ~ 51 |
+| Meta | 2 | 43 | 39 ~ 49 |
 | TSMC | 3 | 33 | 32 ~ 34 |
 | Amazon / AWS | 4 | 29 | 23 ~ 37 |
 | Microsoft | 4 | 27 | 24 ~ 34 |
@@ -136,7 +136,7 @@ created_at: 2026-12-23
 | Alibaba | 6 | 16 | 11 ~ 23 |
 | NVIDIA | 6 | 15 | 9 ~ 22 |
 | Palantir | 7 | 10 | -1 ~ 25 |
-| Oracle | 8 | 3 | -6 ~ 16 |
+| Oracle | 8 | 4 | -5 ~ 17 |
 | Tesla | 9 | -1 | -2 ~ 2 |
 | OpenAI | 9 | -3 | -9 ~ 5 |
 | Anthropic | 10 | -11 | -13 ~ -7 |
@@ -714,7 +714,7 @@ D·E 계산 자료: 시장 순위와 점유율 방향
 | Factor | 점수 | 상태 | 근거 종류 | 산식·경로 |
 | --- | --- | --- | --- | --- |
 | ① 네트워크 | 14 (만점 20) | 이번 실행 산출 | 사업 단위 합산 | 사업 3개 → 사용자 플랫폼 13.92 × 99% + 기기 7.6 × 0.9% |
-| ② 게임체인저 | 8 (만점 20) | 이번 실행 산출 | 층별 세 경로 | 사용자 플랫폼 7.6 × 99% + 기기 9.17 × 0.9% |
+| ② 게임체인저 | 8 (만점 20) | 이번 실행 산출 | 층별 세 경로 | 사용자 플랫폼 8 × 99% + 기기 9.17 × 0.9% |
 | ③ 카운터포지셔닝 | 6 (만점 20) | 이번 실행 산출 | 층별 카운터 포지셔닝 | 사용자 플랫폼 6.4 × 99% + 기기 2.4 × 0.9% |
 | ④ 호황 이후 | 17 (만점 20) | 이번 실행 산출 | 보유표 세 부분 | 수직계열화 5.5(칸 합 5.5) + 다각화 8(AI 무관 100%) + 그 분야의 힘 3.29(이익률 점수 3.29 × 몫 배수 1, 회사 전체 이익률로 대신) |
 | ⑤ 아군 | 10 (만점 20) | 이번 실행 산출 | 동맹 세 부분·적대 띠 | 12 + 동맹 4 + 적대 -6(비용형) |
@@ -727,7 +727,7 @@ D·E 계산 자료: 시장 순위와 점유율 방향
 
 | 층 | 층 매출 몫 | ① 네트워크 | ② 게임체인저 | ③ 카운터포지셔닝 |
 | --- | ---: | ---: | ---: | ---: |
-| 사용자 플랫폼 | 99% | 13.92 | 7.6 | 6.4 |
+| 사용자 플랫폼 | 99% | 13.92 | 8 | 6.4 |
 | 기기 | 0.9% | 7.6 | 9.17 | 2.4 |
 | 회사 점수 | 100% | 14 | 8 | 6 |
 
@@ -843,24 +843,22 @@ D·E 계산 자료: 시장 순위와 점유율 방향
 
 | 층 | 층 매출 몫 | 성능 도약(만점 10) | 패러다임 적응(만점 5) | 표준 선점(만점 5) | 층 점수(만점 20) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 사용자 플랫폼 | 99% | 측정 없음 | 3.8\* | 0 | 7.6(합 × 2) |
+| 사용자 플랫폼 | 99% | 측정 없음 | 4 | 0 | 8(합 × 2) |
 | 기기 | 0.9% | 측정 없음 | 4.58 | 0 | 9.17(합 × 2) |
-
-별표(*)는 확인되지 않아 그 부분 만점의 40% 로 계산한 값이다. 패러다임 적응의 3.8* 은 예외다. 채택 지표는 있으나 1년 배수를 확인하지 못해 3~5 사이에서 낮은 쪽부터 40% 간 값이다.
 
 - **② 게임체인저 — 사용자 플랫폼** 근거 · 판단 · claude 판단 세션 · 2026-12-23 · 판단 기록 `meta.F2.user_platform`:
   - 판정
-    - 사용자 플랫폼 ② 는 성능 도약을 잴 독립 측정이 없는 층이라 (패러다임 적응 3.8 + 표준 선점 0) × 2 = 7.6 이다.
-    - 패러다임 적응은 '새 판용 제품을 냈고 채택 지표가 있음'이고 1년 배수는 미확인이다. Meta 는 생성형 AI 비서 Meta AI 를 WhatsApp·Instagram·Facebook·Messenger·Threads 에 넣었다. 이 층의 채택은 AI 제품 전체의 이용자 수로 재는데, Meta AI 월간 사용자는 2025-07-30 과 2025-10-29 모두 '10억 명 넘게'라는 같은 하한이고 2026년 값이 없어 1년 배수가 서지 않는다. 2025년 4분기에 1년 전의 세 배가 됐다는 값은 Meta AI 안에서 이미지·영상을 만드는 일간 사용자만 센 것이라 제품 전체의 1년 배수가 아니다. 비서와 매일 대화하는 사람이 60% 늘었다는 값은 2026-04 Meta AI 를 다시 만든 뒤 넉 달이 안 되는 동안의 증가이고, Muse 에이전트를 설정한 1천만 명(미국·캐나다, 약 6주)은 1년 전 값이 없는 새 제품의 수다. 그래서 배수를 비워 둔다.
+    - 사용자 플랫폼 ② 는 성능 도약을 잴 독립 측정이 없는 층이라 (패러다임 적응 4 + 표준 선점 0) × 2 = 8 이다.
+    - 패러다임 적응은 '새 판용 제품을 냈고 채택 지표가 1년 사이 두 배 이상'이고 1년 배수는 2.0 이라 4 다. Meta 는 생성형 AI 비서 Meta AI 를 WhatsApp·Instagram·Facebook·Messenger·Threads 에 넣었다. 이 층의 채택은 AI 제품 전체의 이용자 수로 잰다. 회사가 Meta AI 월간 사용자를 마지막으로 밝힌 값은 2025-10-29 의 '10억 명 넘게'이고, 1년 전인 2024-10-30 에는 '5억 명 넘게'라고 밝혔다. 2.0 은 두 하한을 나눈 값이라 정확한 배수가 아니다(미확인). 2025년 4분기에 1년 전의 세 배가 됐다는 값은 Meta AI 안에서 이미지·영상을 만드는 일간 사용자만 센 것이라 제품 전체의 1년 배수가 아니다. 비서와 매일 대화하는 사람이 60% 늘었다는 값은 2026-04 Meta AI 를 다시 만든 뒤 넉 달이 안 되는 동안의 증가이고, Muse 에이전트를 설정한 1천만 명(미국·캐나다, 약 6주)은 1년 전 값이 없는 새 제품의 수다.
     - 표준 선점은 0 이다. 이 층에서 최근 2년 안에 새로 퍼진 Meta 규격은 확정 근거에 없다. Walmart·Stripe·Sierra 와 함께 낸 AI 에이전트 상거래 규격은 공동 발표 회사 밖의 채택이 확정 근거에 없다. PyTorch 는 개발 플랫폼 층의 규격이고 중립 재단에 넘겼으며, Meta 의 개발 플랫폼 층은 붙은 매출 줄이 없어 매기지 않는다.
     - Muse 모델의 독립 측정 순위와 2026-10-15 가중치를 공개한 Muse Spark Open 은 모델 층의 일이라 이 층의 성능 도약으로 옮기지 않는다.
-    - 채택 배수는 어느 층, 어느 회사든 같은 순서로 정한다. 그 층에 얹은 AI 제품 하나의 이용자나 매출을 같은 정의로 잰 1년 배수를 회사 발표에서 먼저 찾고, 회사가 밝히지 않으면 널리 인용되는 조사기관이 그 제품 이용의 절반 넘게 덮어 잰 1년 배수를 쓴다. Meta AI 는 회사도 조사기관도 이 조건의 1년 배수를 내지 않는다. Similarweb 은 미국 스마트폰의 Meta AI 단독 앱 월간 사용자가 2025년 6월에서 2026년 5월 사이 435% 늘었다고 추정하지만(2차 보도), 2026년 5월 약 1천만 명으로 WhatsApp·Instagram 안에서 쓰는 이용을 뺀 값이라 10억 명이 넘는 전체 이용의 작은 일부만 덮는다. 같은 보고서가 Meta 공개 발표를 출처로 적은 2026년 3월 12억 명은 Meta 의 원문을 찾지 못했다(미확인).
+    - 채택 배수는 어느 층, 어느 회사든 같은 순서로 정한다. 그 층에 얹은 AI 제품 하나의 이용자나 매출을 같은 정의로 잰 1년 배수를 회사 발표에서 먼저 찾고, 회사가 밝히지 않으면 널리 인용되는 조사기관이 그 제품 이용의 절반 넘게 덮어 잰 1년 배수를 쓴다. Meta AI 는 회사가 밝힌 월간 사용자로 배수를 내므로 조사기관 값을 쓰지 않는다. Similarweb 은 미국 스마트폰의 Meta AI 단독 앱 월간 사용자가 2025년 6월에서 2026년 5월 사이 435% 늘었다고 추정하지만(2차 보도), 2026년 5월 약 1천만 명으로 WhatsApp·Instagram 안에서 쓰는 이용을 뺀 값이라 10억 명이 넘는 전체 이용의 작은 일부만 덮는다. 같은 보고서가 Meta 공개 발표를 출처로 적은 2026년 3월 12억 명은 Meta 의 원문을 찾지 못했다(미확인).
   - 올릴 근거
     - 2025년 4분기 Meta AI 안에서 이미지·영상을 만드는 일간 사용자가 1년 전의 세 배가 됐다(회사 발표, 이 기능의 이용자만 센 값). [EV-meta-086]
     - Meta AI 를 다시 만들고 Muse Spark 를 넣은 뒤 비서와 매일 대화하는 사람 수가 60% 늘었다(회사 발표). [EV-meta-048]
     - Muse 에이전트는 미국·캐나다에서 약 6주 동안 1천만 명 넘게 설정했고 설정한 사람의 약 25% 가 하루에 쓴다(실적 콜 보도). [EV-meta-129]
     - Muse Spark 는 WhatsApp·Instagram·Facebook·Messenger·Threads 의 Meta AI 에 들어간다. [EV-meta-012]
-    - Meta AI 월간 사용자는 2025-07-30 과 2025-10-29 실적 콜에서 10억 명을 넘었다고 밝혀졌다(회사 발표). [EV-meta-049, EV-meta-050]
+    - Meta AI 월간 사용자는 2024-10-30 실적 콜의 5억 명 초과에서 2025-10-29 실적 콜의 10억 명 초과로 늘었다(회사 발표). [EV-meta-156, EV-meta-049]
   - 내릴 근거
     - Meta AI 월간 사용자는 2025-07-30 과 2025-10-29 모두 '10억 명 넘게'라는 같은 하한으로 밝혀져 전체 사용자의 증가 폭이 드러나지 않는다. [EV-meta-050, EV-meta-049]
     - Muse 는 컴퓨트 부담과 지역별 최적화 때문에 아직 전 세계에 출시되지 않았다. [EV-meta-129]
@@ -877,8 +875,6 @@ D·E 계산 자료: 시장 순위와 점유율 방향
     - EssilorLuxottica 와 만든 Meta Glasses 는 Muse Spark 를 싣고 출하된다. [EV-meta-090]
   - 내릴 근거
     - 2026년 3분기 Reality Labs 매출은 Quest 판매가 줄어 1년 전보다 6% 줄었다. [EV-meta-126]
-- **② 게임체인저**:
-  - 참고 — 사용자 플랫폼: 채택 지표는 있으나 1년 사이 몇 배가 됐는지 확인하지 못했다. 패러다임 적응을 3~5 사이에서 낮은 쪽에 가까운 3.8 로 계산했다.
 
 **③ 은 층마다 아래 세 부분을 더한다(만점 20).**
 
@@ -904,7 +900,7 @@ D·E 계산 자료: 시장 순위와 점유율 방향
     - 별도 수익모델은 '다른 수익 구조와 회수 장치는 있으나 회수 매출이 확인되지 않음'이다. Meta AI 는 매출 거의 전부를 광고로 버는 앱들 안에 있지만, Meta AI 가 광고 노출이나 광고 매출을 늘렸다는 공시나 회사 1차 발표는 확정 근거에 없다. 2026년 3분기 실적 발표에서 CFO 는 AI 투자가 참여 증가·추천 개선·수익화 효율로 상당한 추가 광고 매출을 이미 낸다고 밝혔지만, 그 매출을 무료 비서에 귀속하지 않고 금액도 밝히지 않아 회수 매출로 쓰지 않는다. 회사는 Muse 를 대부분의 사용자에게 무료로 두고 기업이 내는 상거래 수수료·고급 모델 구독·추가 토큰·기업용 구독으로 거두겠다고 밝혀 회수 장치는 있으나, 그 매출은 공시되지 않았다.
     - 모방 불가능성은 0(이미 따라 했음)이다. 나 말고 무료 AI 답변·비서를 주고 광고·쇼핑·구독으로 거두는 방식을 이미 쓰는 회사는 Alphabet(검색의 AI 답변과 Gemini 앱, 검색 광고)·OpenAI(ChatGPT 무료·Go 요금제 광고)·SpaceX(Grok 무료 등급, X 광고·구독)·Amazon(AI 쇼핑 비서, 상점 매출)·Microsoft(소비자용 Copilot 앱, 검색 광고)·Alibaba(Qwen 앱, 장터 매출) 여섯 곳이라 두 곳 이상이다. Anthropic 은 광고 없이 기업 계약과 유료 구독으로 번다고 밝혀 따라 하지 않는다. ChatGPT 광고의 연환산 약 $30억은 특정 할인 행사일의 지출로 낸 값이라 이어질지는 미확인이다.
     - Meta 는 Llama 를 비롯한 모델을 공개해 왔고 2026-10-15 코딩·에이전트용 오픈웨이트 모델 Muse Spark Open 을 내면서 최상위 모델 Muse Wonder 는 닫아 두었다. 공개 가중치는 그것을 쓰는 사람에게서 돈을 거두는 장치가 없어(규칙 ③) 이 층의 전략으로 세지 않는다.
-    - 가속도는 자료 없음이다. AI 귀속 지표인 Meta AI 사용자는 Meta AI 를 다시 만든 2026-04 이후 일간 대화 인원이 60% 늘었다는 한 구간 값뿐이고, 2026-10 실적 콜이 밝힌 Muse 에이전트 설정자 1천만 명(미국·캐나다, 약 6주)도 한 구간 값이다. 월간 사용자는 2025-07-30 과 2025-10-29 모두 '10억 명 넘게'라는 같은 하한이라 같은 정의로 이어진 두 기간이나 1년 전 대비 두 배수가 서지 않는다. Muse 앱의 일간 사용자 집계(TickerTrends)는 제3자 추정이라 쓰지 않았다.
+    - 가속도는 자료 없음이다. AI 귀속 지표인 Meta AI 월간 사용자를 회사는 실적 콜에서 2024-10-30 5억 명 초과, 2025-01-29 7억 명 초과, 2025-04-30 10억 명 가까이, 2025-07-30 과 2025-10-29 10억 명 초과로 밝혔고, 2025년 4분기부터 2026년 3분기까지의 실적 콜 녹취록에는 값이 없다. 가장 최근에 공개된 이어진 두 기간은 2025-04-30 에서 07-30, 07-30 에서 10-29 까지인데 뒤의 두 값이 같은 하한이라 배수가 정해지지 않는다. 2024-10-30 에서 2025-04-30 까지의 두 기간은 배수가 1.4 안팎씩 나오지만, 그 뒤 회사가 같은 지표를 두 번 더 밝혔으므로 마지막으로 공개된 기간이 아니어서 쓰지 않는다. 어느 회사든 같은 지표의 가장 최근 두 기간을 보고, 배수가 정해지지 않는다고 더 옛 기간으로 거슬러 올라가지 않는다. 1년 전 대비 배수는 2025년 10월의 약 2.0(두 하한을 나눈 값) 하나뿐이고 바로 앞 분기의 배수를 낼 2024년 7월 값은 확정 근거에 없다. Meta AI 를 다시 만든 2026-04 이후 일간 대화 인원 60% 증가와 Muse 에이전트 설정자 1천만 명(미국·캐나다, 약 6주)은 한 구간 값씩이다. Muse 앱의 일간 사용자 집계(TickerTrends)는 제3자 추정이라 쓰지 않았다.
     - 문 닫힘 증거는 없다. 사용자 36억 명의 관계망은 ① 이 센 락인이라 모방 불가능성의 근거로 쓰지 않는다.
   - 올릴 근거
     - Muse Spark 는 WhatsApp·Instagram·Facebook·Messenger·Threads 의 Meta AI 에 들어간다. [EV-meta-012]
@@ -1817,7 +1813,7 @@ D·E 계산 자료: 시장 순위와 점유율 방향
     - 별도 수익모델은 '다른 수익 구조와 회수 장치는 있으나 회수 매출이 확인되지 않음'(4)이다. Ergo 의 가중치는 무료 라이선스로 풀려 누구나 내려받아 쓰고, 같은 모델을 AWS 가 Bedrock 에서 입력 100만 토큰당 $1·출력 $3 에 팔아 거둘 장치가 있다. Ergo 에서 나온 AWS 매출은 공시되지 않았다. 가중치를 공개한 자체 모델을 자기 클라우드에서 요금을 받고 돌리는 Alphabet(Gemma 4)·Microsoft(Phi)·Alibaba(Qwen)도 같은 칸으로 읽는다. Ergo 성능은 회사 자체 벤치마크뿐이다.
     - 모방 불가능성은 0(이미 따라 했음)이다. 나 말고 개방형 모델을 무료로 내놓고 자기 클라우드·칩으로 거두는 같은 방식을 이미 쓰는 회사는 Gemma 4 를 공개하고 Google Cloud 로 거두는 Alphabet, Qwen 가중치를 공개하고 Model Studio 로 거두는 Alibaba, Nemotron 을 공개하고 GPU 로 거두는 NVIDIA, Phi-4 를 공개하고 Azure AI Foundry 로 거두는 Microsoft 네 곳이다. 거둘 장치가 확인되지 않은 Meta 의 공개 모델은 세지 않는다.
     - Bedrock 을 모델 업체를 서로 경쟁시키는 중립 라우터로도 읽었다. Bedrock 은 자체 Nova·Ergo 와 OpenAI·Anthropic·Moonshot·SpaceXAI·Z.ai 등 여러 회사 모델을 함께 팔고 고객이 코드를 다시 쓰지 않고 모델을 바꾸게 한다. 이 읽기에서 상대는 자기 모델을 파는 OpenAI·Anthropic 이다. 그러나 여러 회사 모델을 사용량으로 과금하는 것은 상대가 돈을 받는 모델 사용과 같은 곳에서 같은 방식으로 버는 것이라 이 전략만으로는 별도 수익모델이 0 이고, 같은 방식을 Microsoft(Foundry)·Alphabet(Vertex AI)·Oracle(OCI Enterprise AI)이 이미 써 모방 불가능성도 0 이다. Amazon 도 자기 모델을 함께 팔고 Anthropic 지분 14.6% 를 가져 Microsoft·Alphabet 과 같은 성격이며, 출자 관계는 ⑤ 에서 센다. 그래서 라우터 관점은 이 층의 값을 바꾸지 않는다. Microsoft·Alphabet·Oracle 의 다중 모델 판매에도 같은 잣대를 댔다.
-    - 가속도는 지표 단계 c(클라우드 전체 매출 대리 지표)로 쟀다. 전년 같은 분기 대비 성장 배수가 2026년 2분기 1.3679, 3분기 1.3932 로 비가 1.019 라 곡선 값은 3.56 이지만 단계 c 라 3 이다. AI 사업 연 환산 매출은 2분기 한 시점의 값과 '세 자릿수 % 성장'만 있어 같은 정의의 두 배수가 서지 않고, AWS 안의 AI 비중은 공시되지 않는다.
+    - 가속도는 지표 단계 c(클라우드 전체 매출 대리 지표)로 쟀다. 전년 같은 분기 대비 성장 배수가 2026년 2분기 1.3679, 3분기 1.3932 로 비가 1.019 라 곡선 값은 3.56 이지만 단계 c 라 3 이다. AI 사업 매출은 2026년 1분기(연 환산 $150억 초과)와 2분기($250억 초과)에 모두 1년 전보다 세 자릿수 % 늘었다고만 밝혀, 두 배수가 같은 하한이라 비가 정해지지 않는다. 3분기 실적 보도자료에는 이 값이 없고, AWS 안의 AI 비중은 공시되지 않는다. Bedrock 의 고객 지출은 직전 분기보다 2025년 4분기 60%, 2026년 1분기 170% 늘었지만, 회사는 더 최근인 2026년 2분기 지출을 앞선 모든 분기의 합보다 많았다고만 밝혀 가장 최근 두 기간의 배수가 정해지지 않는다. 어느 회사든 같은 지표의 가장 최근 두 기간을 보고, 배수가 정해지지 않는다고 더 옛 기간으로 거슬러 올라가지 않으므로 이 지표를 쓰지 않는다.
     - 문 닫힘 증거는 없다. 2026년 3분기 Synergy 점유율은 Amazon 26%·Microsoft 19%·Google 16% 로, 1년 전 29%·20%·13% 와 견주면 Amazon 의 몫이 가장 많이 줄었다.
   - 올릴 근거
     - Amazon 은 2026-12-01 자체 모델 Ergo 의 가중치를 무료 라이선스로 공개하고, 같은 모델을 Bedrock 에서 입력 100만 토큰당 $1·출력 $3 에 판다. [EV-amazon-133, EV-amazon-141]
@@ -1825,6 +1821,8 @@ D·E 계산 자료: 시장 순위와 점유율 방향
     - Bedrock 전체 토큰 사용량은 1년 사이 17배 가까이 늘었다(회사 발표). [EV-amazon-123]
     - AWS 매출은 2026년 2분기 $42,232M·3분기 $45,984M 으로 1년 전 $30,873M·$33,006M 보다 많고 3분기 배수가 2분기보다 크다. [EV-amazon-081, EV-amazon-127]
     - Bedrock 은 Nova 와 Anthropic·Google·OpenAI·Qwen 등 여러 회사 모델을 더해 고객이 코드를 다시 쓰지 않고 모델을 바꿔 쓰게 한다. [EV-amazon-061]
+    - Bedrock 의 고객 지출은 직전 분기보다 2025년 4분기에 60%, 2026년 1분기에 170% 늘었고 2026년 2분기에는 앞선 모든 분기의 합보다 많았다(회사 발표). [EV-amazon-152, EV-amazon-153, EV-amazon-068]
+    - AWS 의 AI 사업 매출은 연 환산으로 2026년 1분기 $150억, 2분기 $250억을 넘었고 두 분기 모두 1년 전보다 세 자릿수 % 늘었다(회사 발표). [EV-amazon-155, EV-amazon-075]
   - 내릴 근거
     - Google 은 자사 개방형 모델 가운데 가장 성능이 좋은 Gemma 4 를 Apache 2.0 라이선스로 냈고, Google Cloud 에서 토큰당 요금을 받고 판다. [EV-alibaba-022, EV-alphabet-169]
     - Alibaba 는 2026-08-12 Qwen 최대 등급 모델의 가중치를 처음으로 내려받게 했다. [EV-alibaba-023]
@@ -1841,7 +1839,7 @@ D·E 계산 자료: 시장 순위와 점유율 방향
     - 전략은 범용 AI 비서 Alexa+ 를 Prime 회원에게 추가 요금 없이 주고(비회원은 월 $19.99) AI 쇼핑 비서를 무료로 주어 Prime 회비와 상점 매출로 거두는 것이다. 상대는 AI 비서 구독료를 받는 OpenAI·Anthropic 이고 둘 다 지금 그 시장에서 구독으로 돈을 번다. 상대가 모델 층에 있어도 같은 것을 공짜로 주므로 상대로 본다.
     - 별도 수익모델은 '공짜로 주고 다른 곳에서 실제로 거둬들이는 장치가 매출로 확인됨'이다. Alexa+ 를 써 본 고객의 Prime 가입률이 25% 가까이 높고 Alexa for Shopping 사용 고객의 주문당 지출이 40% 넘게 많으며(회사 발표), Rufus 는 2025년 연 환산 약 $120억의 추가 판매를 만들었다(회사 발표). 회수 장치인 구독 서비스 매출은 2026년 2·3분기에 1년 전보다 늘었다.
     - 모방 불가능성은 0(이미 따라 했음)이다. 나 말고 무료 AI 비서를 주고 다른 곳에서 거두는 방식을 이미 쓰는 회사는 Alphabet(검색의 AI 답변과 Gemini 앱, 검색 광고)·OpenAI(ChatGPT 무료·Go 요금제 광고)·Meta(Meta AI, 광고)·SpaceX(X 의 Grok 무료 등급, X 광고·구독)·Microsoft(소비자용 Copilot 앱, 검색·광고)·Alibaba(Qwen 앱과 쇼핑 비서, 장터 매출) 여섯 곳이라 두 곳 이상이다. Anthropic 은 광고 없이 구독·기업 계약으로 번다고 밝혀 따라 하지 않는다.
-    - 가속도는 자료 없음이다. Alexa for Shopping 활성 사용자의 1년 배수는 2026년 2분기 '두 배 가까이' 하나뿐이다. 3분기 발표는 최근 12개월 이용 고객 4억 명 넘게와 상호작용 570% 증가만 적어 같은 정의의 배수가 이어지지 않는다. 2025년 Rufus 단독 지표(연간 이용 고객 3억 명 넘게)는 Rufus·Alexa+ 를 합친 지표와 정의가 달라 잇지 않는다.
+    - 가속도는 자료 없음이다. AI 쇼핑 비서 이용자의 1년 배수는 2026년 1분기 Rufus 월간 활성 사용자의 2.15배 초과와 2분기 Alexa for Shopping 활성 사용자의 '두 배 가까이'가 있지만, 뒤의 것은 Rufus 와 Alexa+ 를 합친 제품의 값이라 정의가 달라 잇지 않는다. 2025년 4분기 실적 발표와 통화는 Rufus 의 연간 이용 고객 3억 명 넘게만 적어 2026년 1분기와 이어지는 1년 배수가 없다. 2026년 3분기 발표는 최근 12개월 이용 고객 4억 명 넘게와 상호작용 570% 증가만 적는다.
     - 문 닫힘 증거는 없다. 상대의 가격 결정력이 무너졌거나 점유율이 넘어온 실측이 확정 근거에 없다.
     - 상점의 설치기반과 Prime 회원 묶음은 ① 이 센 락인이라 모방 불가능성의 근거로 쓰지 않는다.
   - 올릴 근거
@@ -1852,6 +1850,7 @@ D·E 계산 자료: 시장 순위와 점유율 방향
     - 구독 서비스 매출은 2026년 3분기 $14,006M 으로 1년 전 $12,574M 보다 많다. [EV-amazon-127]
     - ChatGPT 는 구독자 5천만 명 넘게를 두고 구독으로 돈을 번다. [EV-openai-011]
     - Anthropic 은 Claude 를 광고 없이 두고 구독·기업 계약으로 번다고 밝혔다. [EV-anthropic-136]
+    - Rufus 의 월간 활성 사용자는 2026년 1분기에 1년 전보다 115% 넘게 늘었다(회사 발표). [EV-amazon-154]
   - 내릴 근거
     - OpenAI 는 ChatGPT 무료·Go 요금제에 광고를 붙였고 출시 200일이 안 돼 광고 연환산 매출 $10억에 이르렀다. [EV-openai-105, EV-openai-151]
     - Alphabet 은 검색 위쪽에 AI 답변을 둔다. [EV-alphabet-037]
@@ -2371,7 +2370,7 @@ D·E 계산 자료: 시장 순위와 점유율 방향
     - 모방 불가능성은 0(이미 따라 했음)이다. 나 말고 모델 가중치를 공짜로 공개하고 자기 클라우드·칩으로 거두는 방식을 이미 쓰는 회사는 Alphabet(Gemma 4)·Amazon(Ergo)·Alibaba(Qwen)·NVIDIA(Nemotron) 네 곳이다.
     - 여러 모델 업체를 작업마다 경쟁시키는 중립 라우터(작업마다 모델을 골라 보내는 기능) 전략으로 읽어도 이 층의 값은 바뀌지 않는다. CEO 는 2026-10-29 실적 통화에서 이 라우터의 가치를 강조했지만, 여러 회사 모델을 한곳에서 사용량으로 과금하는 것은 상대인 OpenAI·Anthropic 과 같은 곳에서 같은 방식으로 버는 것이라 별도 수익모델이 0 이다. Alphabet·Amazon·Oracle 도 자기 클라우드에서 여러 회사 모델을 함께 팔아 모방 불가능성도 0 이다. 라우터만의 매출은 공시되지 않았다.
     - Microsoft 는 자체 MAI 모델을 Foundry 에 함께 올리고 OpenAI·Anthropic 에 출자해 순수한 중립 계층도 아니다. 출자 관계는 ⑤ 에서, 라우터 위에 쌓이는 운영 의존은 고객 락인이라 ① 에서 센다.
-    - 가속도는 AI 귀속 지표인 Foundry(AI 모델·에이전트 개발 플랫폼) 매출로 쟀다(단계 b). 1년 전 같은 분기 대비 배수가 2026년 4~6월 '두 배 넘게'에서 7~9월 '세 배 넘게'로 커져, 2.0 과 3.0 으로 적은 비는 1.5 이고 1.10 이상이라 6 이다. 두 배수는 모두 하한이고 1.5 는 하한끼리 나눈 값이라 정확한 가속 폭이 아니다. 7~9월이 3.0 일 때 4~6월이 2.73 을 넘으면 비가 1.10 아래로 내려가 6 에 못 미친다(계산). 매출 금액과 Foundry 안의 AI 밖 매출은 공시되지 않는다(미확인). AI 밖 매출이 섞인 재편 기준 Azure 매출의 배수는 4~6월 1.420, 7~9월 1.48 로 같은 방향이다. 같은 층의 Alphabet 은 생성형 AI 제품 매출의 1년 배수를 마지막으로 밝힌 2025년 4분기와 2026년 1분기 값으로 재고, Amazon 은 AI 제품 매출의 1년 배수를 이어진 두 분기에 밝히지 않아 클라우드 매출(단계 c)로 잰다.
+    - 가속도는 AI 귀속 지표인 Foundry(AI 모델·에이전트 개발 플랫폼) 매출로 쟀다(단계 b). 1년 전 같은 분기 대비 배수가 2026년 4~6월 '두 배 넘게'에서 7~9월 '세 배 넘게'로 커져, 2.0 과 3.0 으로 적은 비는 1.5 이고 1.10 이상이라 6 이다. 두 배수는 모두 하한이고 1.5 는 하한끼리 나눈 값이라 정확한 가속 폭이 아니다. 7~9월이 3.0 일 때 4~6월이 2.73 을 넘으면 비가 1.10 아래로 내려가 6 에 못 미친다(계산). 매출 금액과 Foundry 안의 AI 밖 매출은 공시되지 않는다(미확인). AI 밖 매출이 섞인 재편 기준 Azure 매출의 배수는 4~6월 1.420, 7~9월 1.48 로 같은 방향이다. 같은 층의 Alphabet 은 생성형 AI 제품 매출의 1년 배수를 마지막으로 밝힌 2025년 4분기와 2026년 1분기 값으로 재고, Amazon 은 AI 사업 매출의 1년 배수를 이어진 두 분기에 '세 자릿수 % 증가'라는 같은 하한으로만 밝혀 클라우드 매출(단계 c)로 잰다.
     - 문 닫힘 증거는 없다. 여러 회사 모델을 중개하는 OpenRouter 에서 Anthropic 모델은 토큰의 12% 로 플랫폼 매출의 46% 를 가져가(2026년 6월 보도) 모델 업체의 가격 결정력이 남아 있다.
   - 올릴 근거
     - Phi-4 는 Microsoft Research 가 MIT 라이선스로 공개한 오픈 모델이다. [EV-microsoft-102]
@@ -3276,7 +3275,7 @@ D·E 계산 자료: 시장 순위와 점유율 방향
     - 클라우드 ② 는 성능 도약을 잴 독립 측정이 확정되지 않은 층이라 (패러다임 적응 4 + 표준 선점 0) × 2 = 8 이다.
     - 패러다임 적응은 '새 판용 제품을 냈고 채택 지표가 1년 사이 두 배 이상'이고 배수는 2.0 이라 4 다. 채택 지표는 AI 관련 제품 매출이다. 2026-07-01~09-30 에 RMB17,918M 으로 13분기 연속 1년 전보다 세 자릿수 % 늘었다고 회사가 공시했다. 1년 전 금액과 정확한 증가율은 공시되지 않아 '세 자릿수 증가'의 하한인 2.0 배로 적는다. 실제 배수는 이보다 클 수 있다(미확인).
     - 표준 선점은 0 이다. 클라우드 층에서 최근 2년 안에 새로 퍼진 알리바바 규격은 확정 근거에 없다.
-    - 모델과 에이전트를 파는 서비스 Model Studio 의 고객 수는 2026년 3월에 1년 전의 여덟 배였지만 배수로 쓰지 않는다. 같은 층의 다른 클라우드 회사를 모두 매출로 재기 때문이다. Amazon 은 AI 사업 매출, Microsoft 는 Foundry(모델·에이전트 개발 서비스) 매출, Alphabet·Oracle·SpaceX 는 AI 제품이 든 클라우드 매출 줄로 쟀다. 고객 수는 고객마다 쓰는 금액이 달라 매출 배수와 견줄 수 없다.
+    - 모델과 에이전트를 파는 서비스 Model Studio 의 고객 수는 2026년 3월에 1년 전의 여덟 배였지만 배수로 쓰지 않는다. 같은 층의 다른 클라우드 회사를 모두 매출로 재기 때문이다. Amazon 은 AI 사업 매출, Microsoft 는 Foundry(모델·에이전트 개발 서비스) 매출, Alphabet 은 생성형 AI 제품 매출, Oracle 은 AI 인프라 매출, SpaceX 는 AI 제품이 든 매출 줄로 쟀다. 고객 수는 고객마다 쓰는 금액이 달라 매출 배수와 견줄 수 없다.
   - 올릴 근거
     - 2026-07-01~09-30 AI 관련 제품 매출은 RMB17,918M 으로 13분기 연속 1년 전보다 세 자릿수 % 늘었다. [EV-alibaba-116]
     - 2026-04-01~06-30 AI 관련 제품 매출은 RMB12,376M 으로 12분기 연속 1년 전보다 세 자릿수 % 늘었다. [EV-alibaba-016]
@@ -4209,14 +4208,14 @@ AI 수익화가 '예'가 아닌 사업은 최고 16 이다. 층 점수는 그 �
     - 회전 신용한도의 만기는 2027-03-31 이다. [EV-palantir-081]
     - 제3자 클라우드 계약의 최소 지출 약정이 2036-02-29 까지 $56억이다. [EV-palantir-083]
 
-### Oracle — 10위(완료 14개사 기준) · 조정 3 · 과점 39 (만점 100) · 함정 -36 (최저점 -68) · 반영 기준 2026-12-23
+### Oracle — 10위(완료 14개사 기준) · 조정 4 · 과점 40 (만점 100) · 함정 -36 (최저점 -68) · 반영 기준 2026-12-23
 
-> Oracle 은 기업에 데이터베이스와 업무용 소프트웨어를 팔고 지원료를 받으며, 연산을 빌려주는 클라우드 인프라가 최근 1년 매출의 36.11% 로 가장 큰 사업이다. 과점 쪽에서는 AI 와 무관한 매출이 63.89% 이고 영업이익률이 33.1% 라 ④ 호황 이후 비전이 14점이고, TikTok 미국 합작법인 지분 15% 를 갖고 OpenAI 와 데이터센터 용량을 함께 개발해 ⑤ 아군 확보가 9점이다. 함정 쪽에서는 투자금으로 대금을 내는 OpenAI 의 약정이 보도된 금액을 한 해 몫으로 펴면 매출의 77.1% 에 이르고, 지분을 가진 TikTok 합작법인도 Oracle 클라우드의 고객이라 ⑦ 순환금융이 −12점이다. 아직 시작되지 않은 데이터센터 리스와 구매 의무를 더한 금액이 매출의 약 4.18배라 ⑧ 비대칭 의존도 −12점이고, 최근 1년 잉여현금흐름(영업으로 번 현금에서 설비투자를 뺀 값)이 매출의 −55.5% 라 ⑨ 적자 깊이도 −12점이다. 과점 소계 39점과 함정 소계 −36점을 더한 조정 점수는 3점이고 순위는 10위다.
+> Oracle 은 기업에 데이터베이스와 업무용 소프트웨어를 팔고 지원료를 받으며, 연산을 빌려주는 클라우드 인프라가 최근 1년 매출의 36.11% 로 가장 큰 사업이다. 과점 쪽에서는 AI 와 무관한 매출이 63.89% 이고 영업이익률이 33.1% 라 ④ 호황 이후 비전이 14점이고, TikTok 미국 합작법인 지분 15% 를 갖고 OpenAI 와 데이터센터 용량을 함께 개발해 ⑤ 아군 확보가 9점이다. 함정 쪽에서는 투자금으로 대금을 내는 OpenAI 의 약정이 보도된 금액을 한 해 몫으로 펴면 매출의 77.1% 에 이르고, 지분을 가진 TikTok 합작법인도 Oracle 클라우드의 고객이라 ⑦ 순환금융이 −12점이다. 아직 시작되지 않은 데이터센터 리스와 구매 의무를 더한 금액이 매출의 약 4.18배라 ⑧ 비대칭 의존도 −12점이고, 최근 1년 잉여현금흐름(영업으로 번 현금에서 설비투자를 뺀 값)이 매출의 −55.5% 라 ⑨ 적자 깊이도 −12점이다. 과점 소계 40점과 함정 소계 −36점을 더한 조정 점수는 4점이고 순위는 10위다.
 
 | Factor | 점수 | 상태 | 근거 종류 | 산식·경로 |
 | --- | --- | --- | --- | --- |
 | ① 네트워크 | 7 (만점 20) | 이번 실행 산출 | 사업 단위 합산 | 사업 5개 → 응용 7.2 × 21% + 층 밖 사업 7.2 × 11% + 클라우드 5.2 × 36% + 데이터 플랫폼 8.2 × 31% |
-| ② 게임체인저 | 6 (만점 20) | 이번 실행 산출 | 층별 세 경로 | 클라우드 8.6 × 36% + 데이터 플랫폼 4 × 31% + 응용 7.6 × 21% + 층 밖 사업 4 × 11% |
+| ② 게임체인저 | 7 (만점 20) | 이번 실행 산출 | 층별 세 경로 | 클라우드 9.56 × 36% + 데이터 플랫폼 4 × 31% + 응용 7.6 × 21% + 층 밖 사업 4 × 11% |
 | ③ 카운터포지셔닝 | 3 (만점 20) | 이번 실행 산출 | 층별 카운터 포지셔닝 | 클라우드 3 × 36% + 데이터 플랫폼 2.4 × 31% + 응용 6.4 × 21% + 층 밖 사업 2.4 × 11% |
 | ④ 호황 이후 | 14 (만점 20) | 이번 실행 산출 | 보유표 세 부분 | 수직계열화 4.5(칸 합 4.5) + 다각화 6.39(AI 무관 64%) + 그 분야의 힘 2.64(이익률 점수 3.31 × 몫 배수 0.8, 회사 전체 이익률로 대신) |
 | ⑤ 아군 | 9 (만점 20) | 이번 실행 산출 | 동맹 세 부분·적대 띠 | 12 + 동맹 3 + 적대 -6.4(구조형 여부 미확인) |
@@ -4229,11 +4228,11 @@ AI 수익화가 '예'가 아닌 사업은 최고 16 이다. 층 점수는 그 �
 
 | 층 | 층 매출 몫 | ① 네트워크 | ② 게임체인저 | ③ 카운터포지셔닝 |
 | --- | ---: | ---: | ---: | ---: |
-| 클라우드 | 36% | 5.2 | 8.6 | 3 |
+| 클라우드 | 36% | 5.2 | 9.56 | 3 |
 | 데이터 플랫폼 | 31% | 8.2 | 4 | 2.4 |
 | 응용 | 21% | 7.2 | 7.6 | 6.4 |
 | 층 밖 사업 | 11% | 7.2 | 4 | 2.4 |
-| 회사 점수 | 100% | 7 | 6 | 3 |
+| 회사 점수 | 100% | 7 | 7 | 3 |
 
 이 회사가 판매하는 층마다 ①②③ 을 따로 매긴 점수다. 맨 아래 회사 점수는 층 점수를 층 매출 몫으로 가중 평균해 정수로 반올림한 값이다. 층 점수가 어떻게 나왔는지는 아래 ①②③ 항목에 있다.
 
@@ -4374,7 +4373,7 @@ D·E 계산 자료: 시장 순위와 점유율 방향
 
 | 층 | 층 매출 몫 | 성능 도약(만점 10) | 패러다임 적응(만점 5) | 표준 선점(만점 5) | 층 점수(만점 20) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 클라우드 | 36% | 측정 없음 | 4.3 | 0 | 8.6(합 × 2) |
+| 클라우드 | 36% | 측정 없음 | 4.78 | 0 | 9.56(합 × 2) |
 | 데이터 플랫폼 | 31% | 측정 없음 | 2\* | 0 | 4(합 × 2) |
 | 응용 | 21% | 측정 없음 | 3.8\* | 0 | 7.6(합 × 2) |
 | 층 밖 사업 | 11% | 측정 없음 | 2\* | 0 | 4(합 × 2) |
@@ -4383,10 +4382,11 @@ D·E 계산 자료: 시장 순위와 점유율 방향
 
 - **② 게임체인저 — 클라우드** 근거 · 판단 · claude 판단 세션 · 2026-12-23 · 판단 기록 `oracle.F2.cloud`:
   - 판정
-    - 클라우드 ② 는 성능 도약을 잴 독립 측정이 확정되지 않은 층이라 (패러다임 적응 4.30 + 표준 선점 0) × 2 = 8.60 이다.
-    - 패러다임 적응은 '새 판용 제품을 냈고 채택 지표가 1년 사이 두 배 이상'이고, 배수 2.461 이 2배(4점)와 4배(5점) 사이라 4.30 이다. AI 학습·추론용 GPU 클러스터와 OCI Enterprise AI(외부 모델과 에이전트 개발 도구를 파는 서비스)를 팔지만 이 제품들만의 매출은 공시되지 않아, 그 제품이 든 클라우드 인프라 매출 줄로 잰다. 2027 회계연도 2분기(2026-09~11) 클라우드 인프라 매출은 $10,037M 으로 1년 전 같은 분기 $4,079M 의 2.461배이고(계산), 2026-11-30 분기 10-Q 도 두 금액을 같게 적는다. AI 제품만의 매출 배수를 밝힌 회사는 그 값을, 밝히지 않은 Oracle·Alphabet·SpaceX 는 그 제품이 든 매출 줄을 쓰는 것이 클라우드 층의 공통 잣대다. RPO(계약했지만 아직 매출로 잡지 않은 금액)와 수주 계약 금액은 채택 지표로 쓰지 않는다.
+    - 클라우드 ② 는 성능 도약을 잴 독립 측정이 확정되지 않은 층이라 (패러다임 적응 4.78 + 표준 선점 0) × 2 = 9.56 이다.
+    - 패러다임 적응은 '새 판용 제품을 냈고 채택 지표가 1년 사이 두 배 이상'이고, 배수 3.43 이 2배(4점)와 4배(5점) 사이라 4.78 이다. AI 학습·추론용 GPU 클러스터와 OCI Enterprise AI(외부 모델과 에이전트 개발 도구를 파는 서비스)를 판다. 채택 지표는 회사가 실적 통화에서 밝힌 AI 인프라 매출이고, 2026 회계연도 3분기(2025-12~2026-02)에 1년 전보다 243% 늘어 3.43배다. 그 뒤 세 분기의 실적 통화에는 같은 지표가 없어 마지막으로 공개된 값을 쓴다. 매출 금액은 공시되지 않는다(미확인). AI 밖 매출이 섞인 클라우드 인프라 전체 매출은 2027 회계연도 2분기(2026-09~11)에 $10,037M 으로 1년 전 $4,079M 의 2.461배다(계산). AI 제품 매출의 1년 배수를 밝힌 회사는 그 값을, 밝히지 않은 SpaceX 는 그 제품이 든 매출 줄을 쓰는 것이 클라우드 층의 공통 잣대다. RPO(계약했지만 아직 매출로 잡지 않은 금액)와 수주 계약 금액은 채택 지표로 쓰지 않는다.
     - 표준 선점은 0 이다. 클라우드 층에서 최근 2년 안에 새로 퍼진 Oracle 규격은 확정 근거에 없다. 데이터센터 하드웨어 보안 표준을 만들 OCP 작업반(2026-10-13 발표)은 Marvell·Microsoft 와 함께 만든 중립 기구 작업이고 채택한 주요 회사가 확정 근거에 없다.
   - 올릴 근거
+    - AI 인프라 매출은 2026 회계연도 3분기에 1년 전보다 243% 늘었다(회사 발표). [EV-oracle-118]
     - 2027 회계연도 2분기 클라우드 인프라 매출은 $10,037M 으로 1년 전 $4,079M 보다 크다. [EV-oracle-080]
     - Oracle 은 Abilene 기가와트급 AI 데이터센터 캠퍼스를 완공했고 이른 용량 인도가 분기 클라우드 매출 성장에 보탬이 됐다. [EV-oracle-088]
     - Oracle 은 2026 회계연도 4분기가 끝난 뒤 2026-09-10 발표까지 AI 클라우드 고객에게 GPU 를 30만 개 넘게 인도했고, 2027 회계연도 1분기에 데이터센터 용량 850MW 를 더 공급했다. [EV-oracle-049]
@@ -4455,12 +4455,13 @@ D·E 계산 자료: 시장 순위와 점유율 방향
     - OCI 는 AWS·Azure·Google Cloud 와 같은 곳에서 같은 방식(연산을 기간 계약과 사용량 과금으로 빌려줌)으로 돈을 번다. 그래서 별도 수익모델은 0 이다. 데이터베이스를 경쟁사 클라우드 안에서 파는 멀티클라우드는 데이터베이스 매출을 넓히는 유통이지 상대가 돈을 받는 연산을 공짜로 주는 구조가 아니다. Oracle 은 개방 가중치 모델을 내지 않는다.
     - 모방 불가능성은 0(이미 따라 했음)이다. 나 말고 연산을 기간 계약·사용량 과금으로 빌려주는 같은 방식을 이미 쓰는 회사는 채점 대상 가운데 Amazon(AWS)·Microsoft(Azure)·Alphabet(Google Cloud)·SpaceX 네 곳이다. Amazon·Google·Microsoft 는 자체 AI 칩도 운용하고, SpaceX 는 2026년 2분기부터 GPU 컴퓨트를 클라우드 서비스로 판다.
     - OCI 를 모델 업체를 서로 경쟁시키는 중립 라우터로도 읽었다. OCI Enterprise AI 는 Grok·Cohere·gpt-oss 같은 외부 선도 모델에 관리형 접근을 주고 Gemini 도 쓸 수 있게 하며, Oracle 이 자기 모델을 판다는 근거는 확정 근거에 없어 다중 모델을 파는 클라우드 가운데 자기 모델 판매가 없는 쪽이다. 이 읽기에서 상대는 자기 모델을 파는 OpenAI·Anthropic 이다. 그러나 외부 모델을 사용량으로 과금하는 것은 상대와 같은 곳에서 같은 방식으로 버는 것이라 별도 수익모델이 0 이고, Microsoft(Foundry)·Amazon(Bedrock)·Alphabet(Vertex AI)이 같은 방식을 이미 써 모방 불가능성도 0 이다. 자기 모델이 없다는 차이는 모방 불가능성을 같은 방식을 쓰는 회사 수로 가르는 기준에서 값을 바꾸지 않는다. 그래서 라우터 관점은 이 층의 값을 바꾸지 않는다. Microsoft·Amazon·Alphabet 의 다중 모델 판매에도 같은 잣대를 댔다.
-    - 가속도는 지표 단계 c(클라우드 인프라 전체 매출 대리 지표)로 쟀다. 1년 전 같은 분기 대비 배수가 2027 회계연도 1분기(2026-06~08) 2.207, 2분기(2026-09~11) 2.461 로 비가 1.115 라 곡선 값은 6 이지만 단계 c 라 3 이다. 2분기 금액은 2026-11-30 분기 10-Q 와 같다. AI 연산만의 매출(단계 b)은 공시되지 않는다(미확인). 회사는 Abilene 을 포함한 이른 용량 인도가 분기 성장에 보탬이 됐다고 밝혔지만 일회성 매출의 금액은 밝히지 않아 빼지 않았다. 문 닫힘 증거는 없다.
+    - 가속도는 지표 단계 c(클라우드 인프라 전체 매출 대리 지표)로 쟀다. 1년 전 같은 분기 대비 배수가 2027 회계연도 1분기(2026-06~08) 2.207, 2분기(2026-09~11) 2.461 로 비가 1.115 라 곡선 값은 6 이지만 단계 c 라 3 이다. 2분기 금액은 2026-11-30 분기 10-Q 와 같다. 회사는 AI 에 귀속되는 매출의 1년 배수를 두 분기에 밝혔지만 지표의 이름이 다르다. 2026 회계연도 2분기(2025-09~11)에는 GPU 관련 매출이 177% 늘었다고 했고, 3분기(2025-12~2026-02)에는 AI 인프라 매출이 243% 늘었다고 하면서 AI 인프라를 GPU 와 CPU 둘 다로 설명했다. 같은 정의인지 확인되지 않아(미확인) 두 배수를 나누지 않는다. 그 뒤 세 분기의 실적 통화에는 두 지표가 모두 없다. 회사는 Abilene 을 포함한 이른 용량 인도가 분기 성장에 보탬이 됐다고 밝혔지만 일회성 매출의 금액은 밝히지 않아 빼지 않았다. 문 닫힘 증거는 없다.
     - Synergy 는 클라우드 인프라 서비스 시장을 IaaS(연산·저장 임대)·PaaS(개발 플랫폼)·호스티드 프라이빗 클라우드 매출로 잰다. 2분기 보도자료(2026-07-30)는 성장률이 높은 2차 사업자로 Oracle 과 함께 CoreWeave·OpenAI·Crusoe·Nebius·Anthropic·Nscale 을 들지만 OpenAI·Anthropic 을 넣은 이유는 적지 않는다. 3분기 보도자료(2026-10-29)는 두 회사가 사업 가운데 플랫폼 부분으로 순위에 든다고 적고, 그 부분에 어떤 매출이 들어가는지는 밝히지 않는다(미확인). 두 회사가 연산을 빌려준다는 서술이 아니므로 연산을 빌려주는 같은 방식의 회사로 세지 않는다. 3분기 점유율은 Amazon 26%·Microsoft 19%·Google 16% 다.
   - 올릴 근거
     - 클라우드 인프라 분기 매출은 2027 회계연도 1분기 $7,388M·2분기 $10,037M 으로 1년 전 $3,347M·$4,079M 보다 크고 2분기 배수가 1분기보다 크다. [EV-oracle-080]
     - OCI Enterprise AI 는 Grok·Cohere·gpt-oss 같은 외부 선도 모델에 관리형 접근을 준다. [EV-oracle-052]
     - 고객은 OCI Enterprise AI 로 Gemini 모델을 쓸 수 있다. [EV-oracle-069]
+    - GPU 관련 매출은 2026 회계연도 2분기에 1년 전보다 177%, AI 인프라 매출은 3분기에 243% 늘었다(회사 발표). [EV-oracle-117, EV-oracle-118]
   - 내릴 근거
     - Oracle 은 Abilene 을 포함한 이른 용량 인도가 분기 클라우드 매출 성장에 보탬이 됐다고 밝혔다. [EV-oracle-088]
     - Google, Amazon, Microsoft 는 각각 자체 AI 칩을 운용한다. [EV-nvidia-038]
@@ -6003,7 +6004,7 @@ D·E 계산 자료: 시장 순위와 점유율 방향
     - SpaceX 의 클라우드 서비스는 AWS·Azure·Google Cloud·Oracle 과 같은 곳에서 같은 방식(GPU 컴퓨트를 기간 계약의 고정 요금으로 빌려줌)으로 돈을 번다. 그래서 별도 수익모델은 0 이다. Starlink 이익이 SI(초지능, Super Intelligence) 세그먼트를 받치는 것은 다른 흑자 사업이 있다는 사실이라 ③ 의 점수가 아니다.
     - 모방 불가능성은 0(이미 따라 했음)이다. 나 말고 GPU 컴퓨트를 기간 계약·사용량 과금으로 빌려주는 같은 방식을 이미 쓰는 회사는 Amazon(AWS)·Microsoft(Azure)·Alphabet(Google Cloud)·Oracle(OCI) 네 곳이고, Google·Amazon·Microsoft 는 자체 AI 칩도 운용한다. SpaceX(xAI) 도 Oracle OCI 의 용량을 사는 고객이다. Meta 가 Anthropic 에 컴퓨트를 빌려주려 협의한다는 2026-10 보도는 계약 체결이 확인되지 않아 세지 않는다.
     - 가속도는 SI Solutions & Infrastructure 매출의 전년 같은 분기 대비 성장 배수로 쟀다. 2026년 2분기 2,194 ÷ 311 = 7.05배, 3분기 7,022 ÷ 359 = 19.56배로 비가 2.77 이라 곡선 값은 6 이지만, 지표 단계 c(대리 지표)라 최고 3 이다. 3분기 값에는 2026-08-14 인수한 Cursor 매출 608 이 들어 있고, 빼도 17.87배로 비가 1.10 을 넘는다. 회사가 일회성으로 밝힌 금액은 없다.
-    - c 단계로 둔 이유는 이렇다. 회사는 SI 세그먼트 매출을 X 광고와 'SI Solutions & Infrastructure' 로 나누고 뒤의 것에 구독·데이터 라이선스·Grok 모델 API 접근과 클라우드 서비스, 인수한 Cursor 를 담는다. 이 줄에 섞인 X Premium 구독 같은 비AI 몫과 줄 안의 AI 비중은 공시되지 않아, 줄 안에서 AI 가 과반이라는 공시가 없다(미확인). 견준 2025년 2·3분기에는 클라우드 서비스가 없어서 배수 비 2.77 은 같은 구성의 지표가 빨라진 것보다 새 사업이 시작되고 인수가 더해진 효과를 크게 담는다. AI 과반 공시가 없어 TSMC 의 HPC 매출과 Alphabet 의 Google Cloud 매출을 c 단계로 쓴 잣대와 같다.
+    - c 단계로 둔 이유는 이렇다. 회사는 SI 세그먼트 매출을 X 광고와 'SI Solutions & Infrastructure' 로 나누고 뒤의 것에 구독·데이터 라이선스·Grok 모델 API 접근과 클라우드 서비스, 인수한 Cursor 를 담는다. 이 줄에 섞인 X Premium 구독 같은 비AI 몫과 줄 안의 AI 비중은 공시되지 않아, 줄 안에서 AI 가 과반이라는 공시가 없다(미확인). 견준 2025년 2·3분기에는 클라우드 서비스가 없어서 배수 비 2.77 은 같은 구성의 지표가 빨라진 것보다 새 사업이 시작되고 인수가 더해진 효과를 크게 담는다. AI 과반 공시가 없어 TSMC 의 HPC 매출과 Amazon 의 AWS 매출을 c 단계로 쓴 잣대와 같다.
     - 문 닫힘 증거는 없다. 상대의 가격 결정력이 무너졌거나 점유율이 넘어온 실측이 확정 근거에 없다.
   - 올릴 근거
     - SI Solutions & Infrastructure 매출은 2026년 2분기 $2,194M 으로 2025년 2분기 $311M 보다 많다. [EV-spacex-xai-067]
@@ -6353,7 +6354,7 @@ D·E 계산 자료: 시장 순위와 점유율 방향
 ## 방법과 규칙
 
 - 규칙 파일 `scorecard/rules/v3.2.json` 해시 `721fc54f9a528b78a52303f0e1542ab0290c65e3609edd744726d9043f942fc5` · 원문 규칙 `docs/scorecard/rules.md` 은 sha256 `695754886e02…`
-- 입력 해시: observations `82d564dabc091bfb…`, judgments `16142ab3bfbf2bbb…`, results `379174d650eebdc6…`
+- 입력 해시: observations `82d564dabc091bfb…`, judgments `2d80457df876ea91…`, results `4c45270ead63ae2d…`
 - 실행 단위 결정: C-05:apply, C-06:proposed_v15_boundaries, C-16:downgrade, C-20:defer_to_private_g2, C-03:paths_with_generation_gap_5, C-11:block_carryover, C-13:reject_proxy, C-24:compute_p2_when_inputs_exist, C-28:optional_parameters_for_all_listed_tracks, C-29:c20_private_route_first, C-12:growth_adjusted_ps
 - 미결 결정: 없음
 - **런웨이를 잴 때 완충으로 세는 것은 현금과 조건이 확인된 확정 미인출 여신뿐이다.** 신용등급이 좋아 더 빌릴 수 있을 것이라는 추정은 넣지 않는다 — 금액과 조건이 공시로 확인된 것만 센다. 다만 여신이 확인된 기업이라도 **현금흐름이 흑자로 판정되면 런웨이를 계산하지 않아** 그 여신이 점수에 닿지 않는다.
@@ -6541,7 +6542,7 @@ D·E 계산 자료: 시장 순위와 점유율 방향
 
 ## 인용 근거
 
-본문이 인용한 근거 1475건. 전체 목록과 선별 이유는 `research.md` 의 근거 자료 절에 있다.
+본문이 인용한 근거 1482건. 전체 목록과 선별 이유는 `research.md` 의 근거 자료 절에 있다.
 
 | 근거 ID | 기업 | 제목(원문) | 본문 발췌 · 위치 | 발행일 | 상태 |
 | --- | --- | --- | --- | --- | --- |
@@ -6893,6 +6894,10 @@ D·E 계산 자료: 시장 순위와 점유율 방향
 | EV-amazon-149 | Amazon / AWS | [Amazon 의 2026-09-30 까지 최근 1년 매출과 영업이익은 North America 4,602.55억·375.85억 달러, International 1,758.18억·57.61억 달러, AWS 1,613.82억·610.20억 달러다](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm) | “Net sales -- TTM $ 404,078 $ 414,808 $ 426,305 $ 437,561 $ 453,670 $ 460,255 … Operating income -- TTM $ 28,277 $ 27,403 $ 29,619 $ 32,045 $ 33,651 $ 37,585 … Net sales -- TTM $ 149,582 $ 154,590 $ 161,894 $ 168,170 $ 173,606 $ 175,818 … Operating income -- TTM $ 5,127 $ 5,025 $ 4,750 $ 5,157 $ 5,380 $ 5,761 … Net sales -- TTM $ 116,378 $ 121,932 $ 128,725 $ 137,045 $ 148,404 $ 161,382 … Operating income -- TTM $ 42,786 $ 43,773 $ 45,606 $ 48,220 $ 54,681 $ 61,020” (위치: Exhibit 99.1 Supplemental Financial Information and Business Metrics, Segments 표(열 Q2 2025~Q3 2026, 단위 백만 달러, 마지막 값이 Q3 2026 까지 최근 1년)) | 2026-10-29 | 확정 |
 | EV-amazon-150 | Amazon / AWS | [NLRB 13지역의 Amazon 공동 사용자 고발은 지역 행정법 판사 심리를 시작하는 단계이고 FreightWaves 는 보도 시점에 고발장을 확보하지 못했다](https://www.freightwaves.com/news/nlrb-complaint-again-says-amazon-is-joint-employer-with-its-dsps) | “The complaint issued by the NLRB’s Region 13 office, based in Chicago, is the start of a process that could go on for years. The complaint will be heard by a Region 13 Administrative Law Judge (ALJ). … The actual complaint had not been obtained by FreightWaves at publication time.” (위치: 본문 'Process isn’t short' 절과 'Model is a sham' 절 앞 문단) | 2026-12-21 | 확정 |
 | EV-amazon-151 | Amazon / AWS | [Amazon 은 2026-09-30 Rivian Class A 보통주 158,363,834주를 보유했다](https://www.sec.gov/Archives/edgar/data/1018724/000110465926122014/xslForm13F_X02/infotable.xml) | “RIVIAN AUTOMOTIVE INC \| COM CL A \| 76954A103 \| 2,365,955,680 \| 158,363,834” (위치: 13F-HR(2026-09-30 기준) Information Table 의 RIVIAN AUTOMOTIVE INC 행 — 평가액(달러)과 주식 수 칸) | 2026-11-03 | 확정 |
+| EV-amazon-152 | Amazon / AWS | [Bedrock 의 고객 지출은 2025년 4분기에 직전 분기보다 60% 늘었다](https://www.fool.com/earnings/call-transcripts/2026/02/05/amazon-amzn-q4-2025-earnings-call-transcript/) | “Bedrock is now a multibillion-dollar annualized run rate business, and customer spend grew 60% quarter over quarter.” (위치: 2025년 4분기 실적 통화 전사, Andy Jassy 발표의 Bedrock 문단) | 2026-02-05 | 확정 |
+| EV-amazon-153 | Amazon / AWS | [Bedrock 의 고객 지출은 2026년 1분기에 직전 분기보다 170% 늘었다](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000012/amzn-20260331xex991.htm) | “Processed more tokens on Bedrock in the first quarter than all prior years combined, and Bedrock saw 170% growth in customer spend quarter-over-quarter.” (위치: 8-K (2026-04-29) Exhibit 99.1 보도자료, AWS 절의 Bedrock 글머리표) | 2026-04-29 | 확정 |
+| EV-amazon-154 | Amazon / AWS | [Rufus 의 월간 활성 사용자는 2026년 1분기에 1년 전보다 115% 넘게 늘었다](https://www.fool.com/earnings/call-transcripts/2026/04/29/amazon-amzn-q1-2026-earnings-call-transcript/) | “Rufus, our agentic AI shopping assistant, continues to resonate with customers. Rufus can research products, track prices, and auto-buy products in our store when they reach a set price. Monthly active users are up over 115% and engagement is up nearly 400% year over year.” (위치: 2026년 1분기 실적 통화 전사, Andy Jassy 발표의 Rufus 문단) | 2026-04-29 | 확정 |
+| EV-amazon-155 | Amazon / AWS | [AWS 의 AI 매출은 2026년 1분기에 연 환산 $150억을 넘었고 1년 전보다 세 자릿수 % 늘었다](https://www.fool.com/earnings/call-transcripts/2026/04/29/amazon-amzn-q1-2026-earnings-call-transcript/) | “In the first three years of this AI wave, AWS’s AI revenue run rate is over $15 billion—nearly 260 times larger. … Our AI revenue is growing triple digits year over year.” (위치: 2026년 1분기 실적 통화 전사, 앞 문장은 Andy Jassy 발표의 AWS 문단, 뒤 문장은 Brian Olsavsky 발표의 AWS 문단) | 2026-04-29 | 확정 |
 | EV-anthropic-002 | Anthropic | [US appeals court upholds Pentagon's blacklisting of Anthropic (Reuters 전재, The Star)](https://www.thestar.com.my/tech/tech-news/2026/09/26/us-appeals-court-upholds-pentagon039s-blacklisting-of-anthropic) | “NEW YORK, Sept 25 (Reuters) - A federal appeals court upheld on Friday the Pentagon's blacklisting of Anthropic from military contracts, handing a victory to President Donald Trump and Defense Secretary Pete Hegseth in their battle with the AI startup over safety guardrails on its technology. … US District Judge Rita Lin in San Francisco also blocked Trump's government-wide ban on Anthropic and Hegseth's order barring military contractors from doing any business with the startup.” (위치: 기사 첫 문단과 일곱째 문단 둘째 문장) | 2026-09-25 | 확정 |
 | EV-anthropic-006 | Anthropic | [FTC Probing OpenAI, Anthropic Over Product Safety Concerns (Bloomberg Law)](https://news.bloomberglaw.com/tech-and-telecom-law/ftc-probing-openai-and-anthropic-over-product-safety-concerns) | “The Federal Trade Commission is scrutinizing OpenAI, Anthropic PBC and other artificial intelligence companies about the safety of their products amid high-profile cybersecurity incidents, according to a person familiar with the matter. The agency is preparing to send formal demands for information to the companies as part of a probe into whether firms are abiding by consumer protection laws, said the person, who wasn’t authorized to speak on the record about a confidential investigation. The demands are likely to be sent in the coming weeks, the person said.” (위치: 기사 첫째·둘째 문단) | 2026-09-30 | 확정 |
 | EV-anthropic-010 | Anthropic | [Pentagon stops using Anthropic AI tools after blacklisting company, BBC told - bbc.com](https://www.bbc.com/news/articles/c5j9x9pr0240o) | “The Pentagon "has ceased the use of Anthropic products", the department official said in a statement on Monday.” (위치: 기사 2번째 문단 (https://www.bbc.com/news/articles/c5j9x9pr0240o, 구글 뉴스 링크가 가리키는 원문)) | 2026-10-05 | 확정 |
@@ -7240,6 +7245,7 @@ D·E 계산 자료: 시장 순위와 점유율 방향
 | EV-meta-152 | Meta | [Samsung·Google 의 Android XR AI 안경이 2026-12-10 한국에서 판매를 시작했고 같은 날 미국 판매가 예고됐다](https://sammobile.com/news/samsung-intelligent-eyewear-smart-glasses-available-launch-price) | “Samsung’s first smart glasses, called Intelligent Eyewear , are now available for purchase in South Korea. They will go on sale in the US later today. They were first showcased more than a year ago, and their availability details were revealed last month. Made in collaboration with Google and eyewear brands Gentle Monster and Warby Parker, these are the first smart glasses to run Android XR.” (위치: 기사 본문) | 2026-12-10 | 확정 |
 | EV-meta-153 | Meta | [Samsung 의 Android XR 헤드셋 Galaxy XR 은 미국·한국에서 $1,800 에 팔린다](https://m.gsmarena.com/samsung_galaxy_xr_launches_the_1800_headset_has_27mp_displays_runs_all_android_apps-amp-69992.php) | “The Samsung Galaxy XR is available in the US and Korea starting today at a price of $1,800.” (위치: 기사 끝부분) | 2025-10-21 | 확정 |
 | EV-meta-154 | Meta | [Google RCS for Business 는 Klaviyo 에서 11개국에 보내는 브랜드에 일반 출시됐다](https://www.klaviyo.com/blog/rcs-for-business-generally-available) | “RCS for Business is now generally available in Klaviyo for brands sending in the United States, the United Kingdom, Germany, France, Italy, Spain, Poland, Austria, Sweden, Norway, and Denmark.” (위치: 글 끝 'Next steps' 문단) | 2026-02-24 | 확정 |
+| EV-meta-156 | Meta | [Meta AI 월간 사용자는 2024년 10월에 5억 명을 넘었다](https://s21.q4cdn.com/399680738/files/doc_financials/2024/q3/META-Q3-2024-Earnings-Call-Transcript.pdf) | “it continues to be on track to be the most used AI assistant in the world by end of year and it has over 500 million monthly actives.” (위치: 2024년 3분기 실적 콜 녹취록 8쪽, 첫 질문에 대한 Susan Li 답변) | 2024-10-30 | 확정 |
 | EV-microsoft-002 | Microsoft | [Introducing the new Copilot with Home, Code and Autopilot - The Official Microsoft Blog](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/) | “Code lets everyone build their own solutions with the tools to run them safely, and it’s powered by the same underlying technology as GitHub Copilot. And Autopilot is a persistent, proactive and personal agent that keeps working even when you’re not. Home and Code will start rolling out in our Frontier program in the coming weeks and Autopilot is expanding to private preview at the end of the month.” (위치: 블로그 본문 2번째 문단(작성자 줄 다음) 후반) | 2026-09-25 | 확정 |
 | EV-microsoft-003 | Microsoft | [OpenAI takes on Microsoft with the launch of what feels a whole lot like ChatGPT's own office suite - TechCrunch](https://techcrunch.com/2026/09/29/openai-takes-on-microsoft-with-the-launch-of-what-feels-a-whole-lot-like-chatgpts-own-office-suite/) | “OpenAI has been a close partner of Microsoft from the jump, but the AI lab is increasingly going after the company’s bread and butter, workplace software, with new features that closely resemble an office software suite like Microsoft’s. … OpenAI also launched Pages, a companion word processor that the company describes as “a new type of document, built for human and agent collaboration.” It appears to be OpenAI’s answer to Google Docs and Microsoft Word.” (위치: 기사 1번째 문단과 5번째 문단) | 2026-09-29 | 확정 |
 | EV-microsoft-005 | Microsoft | [Microsoft Fiscal Year 2026 Fourth Quarter Earnings Conference Call](https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4) | “When it comes to knowledge work, we now have over 30 million paid Microsoft 365 Copilot seats, with net seat adds more than doubling quarter-over-quarter.” (위치: 통화록 Satya Nadella 발언, 'knowledge work' 문단) | 2026-07-29 | 확정 |
@@ -7657,6 +7663,8 @@ D·E 계산 자료: 시장 순위와 점유율 방향
 | EV-oracle-113 | Oracle | [Oracle 은 구독에 든 기본 AI 외에 추가 토큰 묶음과 에이전트 앱 같은 고급 AI 기능을 유료로 판다고 밝혔다](https://www.fool.com/earnings/call-transcripts/2026/12/15/oracle-orcl-q2-2027-earnings-call-transcript/) | “Growing demand for AI also gives us additional monetization opportunities. Beyond the base AI included in our application subscriptions, customers can purchase additional token bundles to meet expanding needs as well as add-on advanced AI capabilities such as agentic applications. As an example, Texas Health Resources, a health care system with over 420 locations, chose to add Fusion agentic applications in Q2.” (위치: 2026-12-14 실적 통화 녹취록, Mike Sicilia 발언) | 2026-12-15 | 확정 |
 | EV-oracle-115 | Oracle | [Oracle 의 2026-11-30 비상장 지분·채무 투자 잔액은 $25억이고 대부분이 지분 15%인 TikTok USDS 합작법인 투자다](https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm) | “Our non-marketable equity securities and debt investments totaled $ 2.5 billion and $ 2.3 billion as of November 30, 2026 and May 31, 2026, respectively … The substantial majority of the non-marketable investments we held as of November 30, 2026 were with TikTok USDS Joint Venture LLC, an equity method investee in which we have an ownership interest of 15 %.” (위치: 10-Q 주석 1, Non-Marketable Investments) | 2026-12-15 | 확정 |
 | EV-oracle-116 | Oracle | [Oracle 은 2026-05-31 연차보고서에 적은 차입 약정에 그 밖의 중요한 변동이 없다고 밝혔다](https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm) | “There have been no other significant changes in our notes payable or other borrowing arrangements that were disclosed in our Annual Report on Form 10-K for the fiscal year ended May 31, 2026.” (위치: 10-Q 주석 4 NOTES PAYABLE AND OTHER BORROWINGS 마지막 문단) | 2026-12-15 | 확정 |
+| EV-oracle-117 | Oracle | [Oracle 의 GPU 관련 매출은 2026 회계연도 2분기에 1년 전보다 177% 늘었다](https://www.fool.com/earnings/call-transcripts/2025/12/10/oracle-orcl-q2-2026-earnings-call-transcript/) | “Cloud infrastructure revenue was $4.1 billion, up 66% with GPU-related revenue growing 177%.” (위치: 2026 회계연도 2분기 실적 통화 전사, 분기 실적 발표에서 클라우드 매출 33% 증가 다음의 클라우드 인프라 매출 문장) | 2025-12-10 | 확정 |
+| EV-oracle-118 | Oracle | [Oracle 의 AI 인프라 매출은 2026 회계연도 3분기에 1년 전보다 243% 늘었고 회사는 AI 인프라를 GPU 와 CPU 둘 다로 설명한다](https://www.fool.com/earnings/call-transcripts/2026/03/10/oracle-orcl-q3-2026-earnings-call-transcript/) | “AI infrastructure revenue grew 243% year over year. … Demand for AI infrastructure, both GPU and CPU, continues to exceed supply.” (위치: 2026 회계연도 3분기 실적 통화 전사, Clay Magouyrk 발표의 멀티클라우드 데이터베이스와 AI 인프라 문단) | 2026-03-10 | 확정 |
 | EV-palantir-005 | Palantir | ['Not Just Another Tech Company': Unions, Rights Groups Across EU Demand Governments Ditch Palantir - Common Dreams](https://www.commondreams.org/news/palantir-european-union-contracts) | “A large coalition of labor unions and rights groups across Europe on Sunday demanded governments end their relationships with US tech company Palantir, which they described as a threat to democracy and civil liberties.” (위치: 기사 1번째 본문 문단(사진 설명 다음)) | 2026-09-28 | 확정 |
 | EV-palantir-006 | Palantir | [Thursday Morning What's Up: Hundreds Protest Palantir In SF](https://sfist.com/2026/10/01/hundreds-protest-palantir-in-sf/) | “Hundreds of people reportedly attended a protest Wednesday in San Francisco against Palantir, accusing the tech firm of aiding ICE in targeting and tracking individuals. It was billed as a "march against tech fascism" and was organized by a group of nurses.” (위치: SFist 아침 소식 묶음 첫 항목의 첫째·둘째 문장) | 2026-10-01 | 확정 |
 | EV-palantir-007 | Palantir | [More than 44,000 file legal objections to Palantir NHS platform handling their data - The Guardian](https://www.theguardian.com/technology/2026/sep/30/legal-objections-palantir-nhs-platform-handling-data) | “More than 44,000 people have filed legal objections to their health data being shared with, stored in or used by the nationwide Federated Data Platform (FDP) operated using the US company’s AI technology.” (위치: 기사 2번째 본문 문단(부제 다음)) | 2026-10-01 | 확정 |
@@ -9354,5 +9362,12 @@ D·E 계산 자료: 시장 순위와 점유율 방향
 - SRC-EDGAR-000104581026000088-EX992 — NVIDIA 8-K 2026-11-17 Ex 99.2 CFO Commentary · SEC EDGAR · 2026-12-23T05:00:00Z · https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm · sha256 b12a042b9e5b…
 - SRC-SEC-amazon-000110465926122014-13F — Amazon 13F-HR (2026-09-30) Information Table · SEC EDGAR · 2026-12-23T05:47:00Z · https://www.sec.gov/Archives/edgar/data/1018724/000110465926122014/xslForm13F_X02/infotable.xml · sha256 2e36fc223486…
 - SRC-WEB-meta-20260731-similarweb-apps — AI search is fragmenting, ageing and filling with ads · The Next Web · 2026-12-23T05:30:00Z · https://thenextweb.com/news/similarweb-2026-generative-ai-landscape-ai-search-fragmentation · sha256 0a17f934f33e…
+- SRC-WEB2-oracle-002 — Oracle (ORCL) Q2 2026 Earnings Call Transcript · The Motley Fool · 2026-12-23 · https://www.fool.com/earnings/call-transcripts/2025/12/10/oracle-orcl-q2-2026-earnings-call-transcript/ · sha256 399d0b3b851a…
+- SRC-WEB2-oracle-003 — Oracle (ORCL) Q3 2026 Earnings Call Transcript · The Motley Fool · 2026-12-23 · https://www.fool.com/earnings/call-transcripts/2026/03/10/oracle-orcl-q3-2026-earnings-call-transcript/ · sha256 b30eaaa63f3d…
+- SRC-WEB2-meta-001 — Meta Platforms, Inc. (META) Third Quarter 2024 Results Conference Call · Meta Investor Relations · 2026-12-23 · https://s21.q4cdn.com/399680738/files/doc_financials/2024/q3/META-Q3-2024-Earnings-Call-Transcript.pdf · sha256 8c5f0e5d3511…
+- SRC-WEB2-meta-002 — Meta Platforms, Inc. (META) Fourth Quarter 2024 Results Conference Call · Meta Investor Relations · 2026-12-23 · https://s21.q4cdn.com/399680738/files/doc_financials/2024/q4/META-Q4-2024-Earnings-Call-Transcript.pdf · sha256 7e494ca04b92…
+- SRC-WEB2-meta-003 — Meta Platforms, Inc. (META) First Quarter 2025 Results Conference Call · Meta Investor Relations · 2026-12-23 · https://s21.q4cdn.com/399680738/files/doc_financials/2025/q1/META-Q1-2025-Earnings-Call-Transcript1.pdf · sha256 0de771b460b4…
+- SRC-WEB2-amazon-003 — Amazon (AMZN) Q4 2025 Earnings Call Transcript · The Motley Fool · 2026-12-23 · https://www.fool.com/earnings/call-transcripts/2026/02/05/amazon-amzn-q4-2025-earnings-call-transcript/ · sha256 ad77fac89562…
+- SRC-WEB2-amazon-004 — Amazon (AMZN) Q1 2026 Earnings Call Transcript · The Motley Fool · 2026-12-23 · https://www.fool.com/earnings/call-transcripts/2026/04/29/amazon-amzn-q1-2026-earnings-call-transcript/ · sha256 79ce7f7dab4e…
 
 _이 채점표는 교육 및 정보 제공 목적의 정성 분석입니다. 특정 종목의 매수·매도를 권유하지 않으며 투자 자문이 아닙니다. 점수는 규칙과 입력에서 계산된 결과이며 수익률 예측이나 검증된 승리 확률이 아닙니다._
