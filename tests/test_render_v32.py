@@ -75,6 +75,9 @@ class V32RenderTest(unittest.TestCase):
                 self.assertIn(f"| {r['display_name']} | " + " | ".join(cells) + " |", self.draft)
                 self.assertIn("".join(f'<td class="mono">{x}</td>' for x in cells), table)
         self.assertIn("총점 차이가 4점 미만이면 한 묶음이다.", self.draft)
+        # 좁은 화면용 여백은 표가 있는 실행의 HTML 에만 붙는다
+        self.assertIn(".rgroup .figures td{padding-left:6px", self.html)
+        self.assertNotIn("rgroup", self.old_html)
         # 순위(#) 열은 리포트에 다시 넣지 않는다(2026-10-13 사용자 지시)
         self.assertEqual(re.findall(r"<th [^>]*>([^<]*)", table), ["기업", "묶음", "조정총점", "미확인 폭"])
 

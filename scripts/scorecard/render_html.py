@@ -1141,12 +1141,16 @@ def _html_table(head: list[str], rows: list[list[str]], *, text_cols: set[int] =
     return f'<div class="tablewrap"><table class="figures"><thead><tr>{th}</tr></thead><tbody>{body}</tbody></table></div>'
 
 
+# 묶음·미확인 폭 표는 네 칸이라 320px 폭에서도 옆으로 밀지 않고 다 보이게 여백만 줄인다. 표가 있는 실행에만 붙인다.
+RANK_GROUP_CSS = "@media(max-width:640px){.rgroup .figures th,.rgroup .figures td{padding-left:6px;padding-right:6px}}"
+
+
 def render_rank_groups(ctx: Any, results: dict[str, Any]) -> str:
     """종합 순위표 아래의 묶음·미확인 폭 표(2026-12-23, 규칙 v3.2). 묶음 번호가 없는 결과(v3.1 이하)는 빈 글자다."""
     view = rc.rank_group_view(ctx.rules, results)
     if view is None:
         return ""
-    return (f'\n<h3>{esc(view["title"])}</h3>\n{_html_table(view["head"], view["rows"])}\n'
+    return (f'\n<h3>{esc(view["title"])}</h3>\n<div class="rgroup">{_html_table(view["head"], view["rows"])}</div>\n'
             f'<ul class="fpts">{"".join(f"<li>{inline_html(x)}</li>" for x in view["notes"])}</ul>')
 
 
@@ -2698,6 +2702,7 @@ def render_document(ctx: Any, results: dict[str, Any], baseline: dict[str, Any] 
     regime_panel = (f'<section class="tabpanel" id="tab-regime" role="tabpanel" aria-labelledby="tabbtn-regime">\n'
                     f'<h2>국면 지표 — 점수 없음</h2>\n{regime}\n</section>\n') if regime else ""
     conditions = render_ai_conditions(ctx)
+    rank_groups = render_rank_groups(ctx, results)
     document = f"""<!doctype html>
 <html lang="ko">
 <head>
@@ -2713,7 +2718,7 @@ def render_document(ctx: Any, results: dict[str, Any], baseline: dict[str, Any] 
 <meta property="og:description" content="{esc(subtitle)}">
 <link rel="preconnect" href="https://cdn.jsdelivr.net">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.min.css">
-<style>{css(rc.is_layered(ctx.rules)) + (chr(10) + MARKET_CSS.strip() if market else "")}</style>
+<style>{css(rc.is_layered(ctx.rules)) + (chr(10) + MARKET_CSS.strip() if market else "") + (chr(10) + RANK_GROUP_CSS if rank_groups else "")}</style>
 </head>
 <body>
 <header><div class="wrap">
@@ -2730,7 +2735,7 @@ def render_document(ctx: Any, results: dict[str, Any], baseline: dict[str, Any] 
 {render_judgment_status(ctx, results)}
 <h2><span class="num">01</span>종합 순위표</h2>
 <p class="sub">열 제목을 누르면 정렬되고, 행을 누르면 해당 기업 카드가 열린다.<span class="m-only"> 폰에서는 합계 열만 보이고 factor 별 점수는 카드에서 본다.</span></p>
-{render_ranking(results, ctx)}{render_rank_groups(ctx, results)}
+{render_ranking(results, ctx)}{rank_groups}
 {conditions}
 {render_incomplete(results, ctx.rules)}
 {render_layers(results, ctx)}{render_holdings_v3(results, ctx)}
