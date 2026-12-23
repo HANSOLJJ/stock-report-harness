@@ -1,0 +1,1013 @@
+{
+ "sources": [
+  {
+   "source_id": "SRC-WEB-anthropic-20261223-aa-intelligence",
+   "title": "Artificial Analysis 홈페이지 Intelligence Index(2026-12-23 열람)",
+   "publisher": "Artificial Analysis",
+   "url": "https://artificialanalysis.ai/?view=screen-20261223",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "81c27406594e976f71b3c01a269751fb63d47785e3f7243e5db3c3833b0a0692",
+   "conflict_of_interest": null,
+   "note": "앱 안 브라우저로 읽음. 화면 값을 옮겨 적은 텍스트를 저장해 sha256 은 원문 바이트가 아니다.",
+   "kind": "news",
+   "company_id": "anthropic",
+   "published_at_utc": "2026-12-23T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-anthropic-20261223-aa-coding",
+   "title": "Artificial Analysis Coding Agent Benchmarks(2026-12-23 열람)",
+   "publisher": "Artificial Analysis",
+   "url": "https://artificialanalysis.ai/agents/coding-agents?view=screen-20261223",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "da7d575c1b6ab49af9f27314713163f936162b7bb6c4ac17424067d7a01eeed4",
+   "conflict_of_interest": null,
+   "note": "앱 안 브라우저로 읽음. 화면 값을 옮겨 적은 텍스트를 저장해 sha256 은 원문 바이트가 아니다.",
+   "kind": "news",
+   "company_id": "anthropic",
+   "published_at_utc": "2026-12-23T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-anthropic-20261223-aa-briefcase",
+   "title": "AA-Briefcase v1.1: Agentic Knowledge Work Benchmark",
+   "publisher": "Artificial Analysis",
+   "url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "b9ab5be4f1b137a2caabb06cb91bd1194f7167f3da1f7ecdc4c4727eca19efea",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 저장해 읽었다.",
+   "kind": "news",
+   "company_id": "anthropic",
+   "published_at_utc": "2026-12-23T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-anthropic-20261223-arc-leaderboard",
+   "title": "ARC Prize - Leaderboard",
+   "publisher": "ARC Prize",
+   "url": "https://arcprize.org/leaderboard",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "46f70d67ce2d69b01cb74bc21461fa0aa2f9dec6eb25db8a3c001988c289cab8",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 저장해 읽었다.",
+   "kind": "news",
+   "company_id": "anthropic",
+   "published_at_utc": "2026-12-23T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-anthropic-20261221-1c90c32d",
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "publisher": "Anthropic",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "8146c9e5c9ad1002879a0077780fbd3f8615abc66a3148f964760b1d4fdd486b",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 저장해 읽었다.",
+   "kind": "news",
+   "company_id": "anthropic",
+   "published_at_utc": "2026-12-21T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-anthropic-20261215-sydney-lease",
+   "title": "Anthropic signs 15-year lease on A$1.1bn Sydney data centre",
+   "publisher": "The Next Web",
+   "url": "https://thenextweb.com/news/anthropic-sydney-data-centre-lease-macquarie",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "bb092a1e72b7187f0c73fd462e4998bb34481e354b9840b50ac3dfe76be2374c",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 저장해 읽었다. Reuters 원문은 401 로 열리지 않았다.",
+   "kind": "news",
+   "company_id": "anthropic",
+   "published_at_utc": "2026-12-15T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-anthropic-20261221-33379dac",
+   "title": "$45 Billion Data Center Collapses in on Itself During High Winds",
+   "publisher": "Futurism",
+   "url": "https://futurism.com/future-society/45-billion-data-center-collapses-anthropic",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "4ce42fd0f6711a158d5fa674dfbcdefce9a3920322fa63de90dee935a6e7191b",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 저장해 읽었다. Financial Times 보도를 옮긴 2차 기사다.",
+   "kind": "news",
+   "company_id": "anthropic",
+   "published_at_utc": "2026-12-21T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-anthropic-20261212-nvidia-china",
+   "title": "Anthropic’s Daniela Amodei took Nvidia’s $10 billion—and is still fighting Jensen Huang over chips for China",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/2026/12/12/anthropic-daniela-amodei-nvidia-chips-china-jensen-huang/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "b40ccf989adba12189ac48894353b21c221349a2083d027e7a4f3efc17f67615",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 저장해 읽었다.",
+   "kind": "news",
+   "company_id": "anthropic",
+   "published_at_utc": "2026-12-12T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-anthropic-20261221-045fb9ac",
+   "title": "Scoop: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI",
+   "publisher": "Axios",
+   "url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "ad763a58aa28b4330b0be87d64832540682a3f5c5deaad5f3dedc3d7def4c3e0",
+   "conflict_of_interest": null,
+   "note": "앱 안 브라우저로 읽음. 읽은 문단만 저장했다.",
+   "kind": "news",
+   "company_id": "openai",
+   "published_at_utc": "2026-12-21T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-anthropic-20261120-lawfare-enbanc",
+   "title": "The D.C. Circuit Curbed Pro-executive Panels Before. Is Anthropic’s Case Next?",
+   "publisher": "Lawfare",
+   "url": "https://www.lawfaremedia.org/article/the-d.c.-circuit-curbed-pro-executive-panels-before.-is-anthropic-s-case-next",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "086f41a4101a1df0799b4015522fbf36ab0115b1edef71e7d467a1afa466159e",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 저장해 읽었다.",
+   "kind": "news",
+   "company_id": "anthropic",
+   "published_at_utc": "2026-11-20T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-openai-20261111-q3-revenue",
+   "title": "OpenAI revenue hits $10 billion as operating losses widen",
+   "publisher": "Dataconomy",
+   "url": "https://dataconomy.com/2026/11/11/openai-revenue-hits-10-billion-as-operating-losses-widen/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "f88d8437c468e84b4ada3ef3e73a7ac5e70a737f0748c0c5b6eb87830ea292aa",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 저장해 읽었다. 투자자 자료를 옮긴 2차 보도다.",
+   "kind": "news",
+   "company_id": "openai",
+   "published_at_utc": "2026-11-11T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-openai-20261031-round-cut",
+   "title": "OpenAI slashes funding target by $10 billion amid tech rout, FT report",
+   "publisher": "CNBC",
+   "url": "https://www.cnbc.com/amp/2026/10/31/openai-funding-target-cut-10-billion.html",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "61f75111a84eb33629646e2468a824c521b8c9e7fe5e113cf3073913e414cbbf",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 저장해 읽었다.",
+   "kind": "news",
+   "company_id": "openai",
+   "published_at_utc": "2026-10-31T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-openai-20261220-9995af8e",
+   "title": "OpenAI delayed its IPO while Anthropic went public during a selloff. Now lenders are getting squeamish",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/2026/12/20/openai-lending-fundraising-private-capital-equity-issuance-anthropic-ipo/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "4d8ea1899a08b689194e0020b5b230530f25186f7f7dadf4316a84951bd8aeb2",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 저장해 읽었다.",
+   "kind": "news",
+   "company_id": "openai",
+   "published_at_utc": "2026-12-20T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-openai-20261221-f56245af",
+   "title": "Broadcom stock wavers after report reveals deeper financial ties to OpenAI",
+   "publisher": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/article/broadcom-stock-wavers-after-report-reveals-deeper-financial-ties-to-openai-140544391.html",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "e1dd10a841c807d85143040a626ec1f37f54085f4d4e43ef380681c4fa9e3f39",
+   "conflict_of_interest": null,
+   "note": "앱 안 브라우저로 읽음. 읽은 문단만 저장했다. Financial Times 보도를 옮긴 2차 기사다.",
+   "kind": "news",
+   "company_id": "openai",
+   "published_at_utc": "2026-12-21T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-openai-20261127-apple-countersuit",
+   "title": "OpenAI countersues Apple in ongoing trade secrets fight",
+   "publisher": "CNN",
+   "url": "https://www.cnn.com/2026/11/27/tech/openai-apple-countersuit",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "af6cb32bd3d8a0c2a0b2cf4091a0727766f96121e24aab799ab0abc433e262db",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 저장해 읽었다.",
+   "kind": "news",
+   "company_id": "openai",
+   "published_at_utc": "2026-11-27T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-openai-20261221-apple-motion",
+   "title": "Apple asks court to pause discovery in OpenAI’s countersuit",
+   "publisher": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/21/apple-asks-court-to-pause-discovery-in-openais-countersuit",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "f5e0fbfb3c7c3b1c43308d9ed49106e8c6983929aa3d9d5ecc8863eeb2312d79",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 저장해 읽었다.",
+   "kind": "news",
+   "company_id": "openai",
+   "published_at_utc": "2026-12-21T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-anthropic-20261221-grok-build-share",
+   "title": "Grok's share in SpaceX's coding tool halved to 19% as developers picked Claude",
+   "publisher": "Dealroom",
+   "url": "https://dealroom.co/news/183594-grok-s-share-in-spacex-s-coding-tool-halved-to-19-as-developers-picked-c/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "7b51872f38d6cc89c837c0172f410fd5379187d7e6e41a0ab5d2a328891d118d",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 저장해 읽었다. Jellyfish 자료를 옮긴 The Information 보도의 2차 전달이다.",
+   "kind": "news",
+   "company_id": "anthropic",
+   "published_at_utc": "2026-12-21T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-openai-20261207-nyt-status",
+   "title": "New York Times v. OpenAI Lawsuit: Where the Copyright Case Stands",
+   "publisher": "OpenClassActions",
+   "url": "https://openclassactions.com/news/new-york-times-openai-microsoft-copyright-lawsuit.php",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "c77b421afd6027c22ec3e048583ee135f648155f2a87c07af5168707d209868c",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 저장해 읽었다.",
+   "kind": "news",
+   "company_id": "openai",
+   "published_at_utc": "2026-12-07T00:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "evidence_id": "EV-anthropic-277",
+   "company_id": "anthropic",
+   "factors": [
+    "F2",
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-anthropic-20261223-aa-intelligence",
+   "published_at_utc": "2026-12-23T00:00:00Z",
+   "title": "2026-12-23 Artificial Analysis 종합 지수 v5.1: Anthropic 65, OpenAI 61, Google 59, Meta 46, Alibaba 39, xAI 34",
+   "excerpt": "Claude Opus 5.6 (max) 65\nClaude Fable 5.2 (max) 62\nGPT-6.3 Astra (max) 61\nGemini 4 Neon (xhigh) 59\nGPT-6.2 Sol (max) 54\nMuse Wonder Full (max) 46\nKimi K3.1 Pro (max) 43\nMuse Wonder (max) 40\nQwen4 Max 39\nDeepSeek V4.1 Flash 1214 (max) 38\nAmazon Ergo 35\nGrok 4.7 (xhigh) 34",
+   "locator": "홈페이지 Intelligence 절의 'Artificial Analysis Intelligence Index' 차트",
+   "relevance": "사실: 종합 지수 v5.1 에서 Anthropic 모델이 1·2위이고 회사별 최고는 Anthropic 65, OpenAI 61, Google 59, Meta 46, Alibaba 39, xAI 34 다. 추론: OpenAI 와 Google 은 2위권, Meta·Alibaba·xAI 는 상위권과 10점 넘게 떨어져 있다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: anthropic·openai·alphabet·meta·alibaba·spacex-xai 의 ② 모델 층 성능 도약 종합 지능 축을 다시 본다.",
+   "horizon": "medium — 모델 순위는 몇 주 안에 바뀔 수 있다",
+   "counter_evidence": [],
+   "unverified": [
+    "지수 v5.1 점수는 이전 판 점수와 절대값을 잇지 못한다"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-anthropic-278",
+   "company_id": "anthropic",
+   "factors": [
+    "F2"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-anthropic-20261223-aa-coding",
+   "published_at_utc": "2026-12-23T00:00:00Z",
+   "title": "2026-12-23 Coding Agent Index v2.1: Anthropic 60, Google 59, OpenAI 55, Meta 54, xAI 42",
+   "excerpt": "Claude Code - Claude Opus 5.6 (max) 60\nAntigravity CLI - Gemini 4 Neon (xhigh) 59\nCodex - GPT-6.3 Astra (max) 55\nMuse Code - Muse Wonder Full (max) 54\nGitHub Copilot - MAI Code 2.1 (max) 53\nDSH - DeepSeek V4.1 Flash 1214 (max) 49\nKimi Code CLI - Kimi K3.1 Pro (max) 49\nMistral Vibe - Mistral 5 Flash (max) 43\nGrok Build - Grok 4.7 (xhigh) 42",
+   "locator": "Coding Agent Benchmarks 페이지의 'Coding Agent Index' 차트",
+   "relevance": "사실: 각 제품 하네스로 잰 코딩 지수에서 Anthropic 이 1위이고 Google 이 1점 뒤다. Alibaba 는 이 차트에 없다. 추론: 코딩 축의 1·2위 차이는 1점으로 작다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: anthropic·openai·alphabet·meta·spacex-xai 의 ② 코딩 축을 다시 본다.",
+   "horizon": "medium — 모델 순위는 몇 주 안에 바뀔 수 있다",
+   "counter_evidence": [],
+   "unverified": [
+    "신뢰구간은 화면에 표시되지 않았다",
+    "Alibaba 코딩 에이전트 값"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-anthropic-279",
+   "company_id": "anthropic",
+   "factors": [
+    "F2"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-anthropic-20261223-aa-briefcase",
+   "published_at_utc": "2026-12-23T00:00:00Z",
+   "title": "2026-12-23 AA-Briefcase(에이전트 지식 업무): Anthropic 1804, Google 1751, OpenAI 1748, Meta 1729, Alibaba 1676, xAI 1629",
+   "excerpt": "Claude Sonnet 5.5 (Max, Default Fallback) 1804 -8 / +9 Sep 2026 … Gemini Helium (Xhigh) 1751 -12 / +13 Dec 2026 … GPT-6.3 Astra (Max) 1748 -12 / +11 Dec 2026 … Muse Wonder Full (Max) 1729 -10 / +10 Oct 2026 … Qwen4 Max 1676 -9 / +10 Nov 2026 … Grok 4.7 (Xhigh) 1629 -8 / +8 Sep 2026",
+   "locator": "AA-Briefcase v1.1 Leaderboard 표의 회사별 최고 행",
+   "relevance": "사실: AA 가 자체 비공개 과제로 잰 에이전트 지식 업무 순위에서 Anthropic 모델이 1~4위이고 1위의 신뢰구간 하한이 2위 회사의 상한보다 높다. GDPval-AA v2.1 은 '이전 판'으로 표시돼 있고 거기서도 Claude Opus 5.5 1866 이 1위다. 추론: 에이전트 실무 축의 1위는 Anthropic 이다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: ② 에이전트 실무 축을 GDPval-AA 대신 또는 함께 AA-Briefcase 로 읽을지 정하고 회사별 순위를 다시 본다.",
+   "horizon": "medium — 모델 순위는 몇 주 안에 바뀔 수 있다",
+   "counter_evidence": [],
+   "unverified": [
+    "Gemini Helium 은 일반 제공 여부를 확인하지 못했다"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-anthropic-280",
+   "company_id": "anthropic",
+   "factors": [
+    "F2"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-anthropic-20261223-arc-leaderboard",
+   "published_at_utc": "2026-12-23T00:00:00Z",
+   "title": "2026-12-23 ARC Prize: ARC-AGI-2 는 GPT-6.3 Astra 95.8%, ARC-AGI-3 표준은 Claude Opus 5.6 86.6% 가 앞선다",
+   "excerpt": "Claude Opus 5.6 … 2026-12-21 98.5% 95.4% 86.6% 100.0% 86.6% $12.0K … GPT-6.3 Astra … 2026-12-11 98.5% 95.8% 83.0% 100.0% 83.0% $22.1K",
+   "locator": "Leaderboard 표의 Claude Opus 5.6·GPT-6.3 Astra 최고 설정 행",
+   "relevance": "사실: ARC-AGI-2 는 GPT-6.3 Astra 95.8% 와 Claude Opus 5.6 95.4% 로 0.4%p 차이이고, ARC-AGI-3 표준 하니스는 Claude Opus 5.6 86.6% 대 GPT-6.3 Astra 83.0% 다. Gemini 4 Neon 의 ARC-AGI-2 는 93.8% 다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: ② 종합 지능 축에서 ARC-AGI 의 1위가 갈리는지 다시 본다.",
+   "horizon": "medium — 모델 순위는 몇 주 안에 바뀔 수 있다",
+   "counter_evidence": [
+    "ARC-AGI-2 는 OpenAI 모델이 앞선다"
+   ],
+   "unverified": [
+    "Meta·Alibaba·xAI 최신 모델의 ARC-AGI-3 값"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-anthropic-281",
+   "company_id": "anthropic",
+   "factors": [
+    "F2",
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-anthropic-20261221-1c90c32d",
+   "published_at_utc": "2026-12-21T00:00:00Z",
+   "title": "Anthropic 이 Claude Opus 5.6·Sonnet 5.6 을 가격 인상 없이 출시하고 LLM 사전학습 연구 요청을 막는 분류기를 붙였다(2026-12-21)",
+   "excerpt": "We’re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas. … Claude Opus 5.6 is a substantial improvement on Claude Opus 5.5 and is available at the same price. … We’re launching Opus 5.6 with a new classifier that blocks research on pretraining large language models.",
+   "locator": "발표문 첫머리와 'LLM pretraining research' 절",
+   "relevance": "사실: 새 상위 모델 두 개를 같은 토큰 가격으로 냈고 Sonnet 5.6 은 무료 요금제 기본 모델이 됐다. Opus 5.6 은 LLM 사전학습 연구 요청을 이전 모델로 돌린다. 추론: 이 제한은 일부 연구 고객의 반발을 부를 수 있다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: ② 성능 도약 판단의 기준 모델을 바꾸고, 사용 제한이 고객 이탈로 이어지는지 본다.",
+   "horizon": "short — 출시 직후",
+   "counter_evidence": [],
+   "unverified": [
+    "제한에 따른 고객 이탈 규모"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-anthropic-282",
+   "company_id": "anthropic",
+   "factors": [
+    "F8",
+    "F9"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-anthropic-20261215-sydney-lease",
+   "published_at_utc": "2026-12-15T00:00:00Z",
+   "title": "Anthropic 이 Macquarie Technology 의 시드니 데이터센터를 15년 단독 임차한다(2026-12-15)",
+   "excerpt": "Anthropic has signed a 15-year lease to become the sole tenant of a Sydney data centre expected to cost about A$1.1bn ($709.5mn) to build, Reuters reports. … Under the deal, the Claude maker becomes the only occupant of IC3 Super West",
+   "locator": "기사 첫 문단과 'Under the deal' 문단",
+   "relevance": "사실: 새 장기 임차 약정이 공모 설명서의 약정 기준일 2026-09-30 뒤에 체결됐다. 추론: 임차료 총액이 공시되지 않아 약정 축 합계에 넣을 금액은 확정되지 않는다(보도의 US$1.9bn 은 임차 가치 추정).",
+   "channel": "press",
+   "conditional_impact": "재검토: ⑧ 약정 축에 더할 2026-09-30 뒤 체결분이 있는지 다시 센다.",
+   "horizon": "long — 15년",
+   "counter_evidence": [],
+   "unverified": [
+    "임차료 총액",
+    "해지 조건"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-anthropic-283",
+   "company_id": "anthropic",
+   "factors": [
+    "F8",
+    "F9"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-anthropic-20261221-33379dac",
+   "published_at_utc": "2026-12-21T00:00:00Z",
+   "title": "Anthropic 용 Nscale 웨스트버지니아 데이터센터가 무너지고 자금 문제로 공사가 멈췄으며 Anthropic 은 2027-02 까지 조달을 요구한다(FT 보도)",
+   "excerpt": "a massive building being constructed by Nvidia-backed AI infrastructure company Nscale for customer Anthropic failed so badly that drone footage shows large metal beams that have fallen onto a mobile crane. … Anthropic has given Nscale until February to sort out financing to finalize the project — and fill it with AI chips — totaling north of $31 billion.",
+   "locator": "기사 'In what could be described' 문단과 'Anthropic has given Nscale' 문단",
+   "relevance": "사실: 공급자 쪽 자금 차질이 있고 조달에 실패하면 Anthropic 은 계약에서 빠질 수 있다고 보도됐다. 추론: 이 약정은 조건부라 확정 지급액이 아닐 수 있고, 용량 확보 일정이 늦어질 위험이 있다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: ⑧ 공급 축·약정 축과 ⑨ 약정에서 Nscale 몫의 확정성을 다시 본다.",
+   "horizon": "short — 2027-02 시한",
+   "counter_evidence": [],
+   "unverified": [
+    "계약 금액이 424B4 약정 총액에 들어 있는지",
+    "Anthropic·Nscale 의 1차 확인"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-anthropic-284",
+   "company_id": "anthropic",
+   "factors": [
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-anthropic-20261212-nvidia-china",
+   "published_at_utc": "2026-12-12T00:00:00Z",
+   "title": "Nvidia 가 $100억을 투자한 뒤에도 Anthropic 은 대중국 AI 칩 수출 통제 지지를 유지한다(2026-12-12)",
+   "excerpt": "Despite Nvidia’s $10 billion investment in Anthropic, Amodei said her company’s position on restricting China’s access to American chips hadn’t budged.",
+   "locator": "기사 본문의 수출 통제 문단",
+   "relevance": "사실: 투자 관계가 생긴 뒤에도 Anthropic 과 Nvidia 는 대중국 칩 수출 정책에서 갈린다. 추론: 정책 이견이며 판매 제한이나 소송은 확인되지 않아 적대 전선으로 볼 사실은 없다.",
+   "channel": "press",
+   "conditional_impact": "재검토: ⑤ 에서 Nvidia 관계(지분 투자자·공급자)의 성격을 볼 때 함께 본다.",
+   "horizon": "medium — 정책 현안",
+   "counter_evidence": [],
+   "unverified": [
+    "Nvidia 의 공급·투자 조건 변화"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-anthropic-285",
+   "company_id": "anthropic",
+   "factors": [
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-anthropic-20261120-lawfare-enbanc",
+   "published_at_utc": "2026-11-20T00:00:00Z",
+   "title": "국방부 지정 사건의 재심 청구가 계류 중이고 정부는 2026-11-18 반대 의견을 냈다(Lawfare)",
+   "excerpt": "On Oct. 13, Anthropic petitioned the D.C. Circuit for a panel rehearing or, alternatively, a rehearing en banc. The U.S. government filed a motion opposing both panel and en banc rehearing on Nov. 18.",
+   "locator": "본문 배경 문단",
+   "relevance": "사실: 2026-11-20 기준으로 재심 여부 결정은 나오지 않았다. 추론: 그 사이 국방부의 배제는 이어지고 있다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: ⑤ 의 국방부 전선이 계속 진행 중인지 본다.",
+   "horizon": "short — 재심 결정 대기",
+   "counter_evidence": [],
+   "unverified": [
+    "2026-11-20 뒤의 법원 결정(검색에서 찾지 못함)"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-anthropic-286",
+   "company_id": "anthropic",
+   "factors": [
+    "F8",
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-anthropic-20261221-grok-build-share",
+   "published_at_utc": "2026-12-21T00:00:00Z",
+   "title": "SpaceX 의 Grok Build(옛 Cursor)에서 Grok 사용 비중이 2026-08 약 39%에서 11월 약 19%로 줄고 개발자는 주로 Claude 를 골랐다",
+   "excerpt": "Grok's usage share inside Grok Build, the coding tool formerly known as Cursor , fell from about 39% in August to about 19% in November, according to engineering analytics firm Jellyfish . Developers overwhelmingly switched to Anthropic 's Claude once they had the choice.",
+   "locator": "본문 'What's the deal?' 문단",
+   "relevance": "사실: 경쟁사 소유가 된 큰 고객의 도구에서 Claude 사용이 줄었다는 증거는 없고 자체 모델 비중이 줄었다. 같은 자료에서 Grok Build 의 도구 점유율은 4월 13.8%에서 11월 8.4%로 줄었다. 추론: 도구 자체의 점유가 줄어 Anthropic 이 이 경로에서 파는 양은 따로 알 수 없다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: ⑤·⑧ 고객 축에서 Cursor 를 이탈 고객으로 볼지 다시 본다.",
+   "horizon": "short — 월 단위 사용 비중",
+   "counter_evidence": [
+    "도구 전체 점유율은 줄었다"
+   ],
+   "unverified": [
+    "Cursor 가 Anthropic 매출에서 차지하는 비중",
+    "Jellyfish 원자료"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-openai-191",
+   "company_id": "openai",
+   "factors": [
+    "F3",
+    "F6",
+    "F9"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-openai-20261111-q3-revenue",
+   "published_at_utc": "2026-11-11T00:00:00Z",
+   "title": "OpenAI 2026년 3분기 매출 약 $100억, 영업손실 $109억(투자자 자료 보도)",
+   "excerpt": "OpenAI’s third-quarter revenue rose about 50% from the previous quarter to roughly $10 billion, while operating losses widened to $10.9 billion from $10.1 billion. … The company told investors that its adjusted operating margin improved to negative 109% from negative 150% in the prior quarter.",
+   "locator": "기사 첫 두 문단",
+   "relevance": "사실: 2분기 약 $67억에서 3분기 약 $100억(전분기 대비 약 50%, 2분기 성장률 18%)이고 조정 영업이익률은 -150%에서 -109%가 됐다. CFO 는 연환산 매출 약 $500억, 기업·소비자 매출이 절반씩이라고 말했다. 추론: 영업손실 절대액은 늘었다.",
+   "channel": "press",
+   "conditional_impact": "재검토: ③ 가속도의 분기 성장률, ⑥ 최근 1년 보정 매출 창(2025-10-01~2026-09-30), ⑨ 게이트 1 을 다시 본다.",
+   "horizon": "short — 분기 값",
+   "counter_evidence": [],
+   "unverified": [
+    "감사받지 않은 2차 보도 값",
+    "4분기 2025 실매출"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-openai-192",
+   "company_id": "openai",
+   "factors": [
+    "F6",
+    "F9",
+    "F7"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-openai-20261220-9995af8e",
+   "published_at_utc": "2026-12-20T00:00:00Z",
+   "title": "OpenAI 는 $200억으로 줄인 라운드에서 11월 초 $110억을 닫고 나머지를 모으지 못하고 있으며 올해 손실 $450억 속도, 현금 약 $1,300억이다",
+   "excerpt": "It plans to spend $600 billion on chips and other infrastructure through 2030 but is on pace to lose $45 billion this year while cash on hand totals about $130 billion. … OpenAI closed $11 billion of that round in early November but is struggling to raise the rest, a source told Fortune ’s Beatrice Nolan and Emily Forlini . … revenue at an annualized pace of about $50 billion by the end of November",
+   "locator": "'While the ChatGPT maker' 문단부터 'Meanwhile' 문단",
+   "relevance": "사실: 라운드는 마감되지 않았고 연환산 매출은 11월 말 약 $500억으로 9월 말과 같다. Anthropic 은 10월 말 약 $810억이다. 대출 기관은 칩 담보 금융에 더 엄격한 조건을 요구한다고 FT 가 전한다. 추론: 외부 조달 의존이 커지고 조건이 나빠지고 있다.",
+   "channel": "press",
+   "conditional_impact": "재검토: ⑨ 완충과 적자 깊이, ⑦ 가로축(조달 의존)을 다시 본다.",
+   "horizon": "short — 라운드 진행 중",
+   "counter_evidence": [],
+   "unverified": [
+    "현금 $1,300억의 기준일",
+    "라운드 최종 규모"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-openai-193",
+   "company_id": "openai",
+   "factors": [
+    "F6"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-openai-20261031-round-cut",
+   "published_at_utc": "2026-10-31T00:00:00Z",
+   "title": "OpenAI 는 라운드 목표를 약 $200억, 기업가치를 $1.25T 로 낮췄다(FT 보도, 2026-10-31)",
+   "excerpt": "The ChatGPT maker is now seeking about $20 billion and its desired valuation has dropped to $1.25 trillion",
+   "locator": "기사 둘째 문단",
+   "relevance": "사실: 9월의 $30B 이상·$1.4T 안보다 규모와 가치가 낮다. 기업가치의 조달 전후 기준은 기사에 없다.",
+   "channel": "press",
+   "conditional_impact": "재검토: ⑥ 가격 분자의 최신 비상장 기업가치를 다시 본다.",
+   "horizon": "short — 라운드 진행 중",
+   "counter_evidence": [],
+   "unverified": [
+    "$1.25T 가 조달 전인지 후인지",
+    "회사 1차 확인"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-openai-194",
+   "company_id": "openai",
+   "factors": [
+    "F7",
+    "F8",
+    "F9"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-openai-20261221-f56245af",
+   "published_at_utc": "2026-12-21T00:00:00Z",
+   "title": "Broadcom 이 OpenAI Jalapeño 배치에 필요한 금융 수백억 달러의 대부분을 보증하기로 했다(FT 보도)",
+   "excerpt": "Broadcom has agreed to backstop most of the tens of billions of dollars in financing needed to deploy OpenAI's Jalapeño chip, the Financial Times reported Sunday, citing people familiar with the matter.",
+   "locator": "기사 첫 문단",
+   "relevance": "사실: 공급자가 고객의 칩 배치 금융을 보증한다는 보도다. 회사 공시로 확인되지 않았다. 추론: 확정되면 공급자 보증을 낀 순환금융과 Broadcom 의존이 커진다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: ⑦ 세로축(공급자 보증)과 ⑧ 공급 축을 다시 본다.",
+   "horizon": "medium — 공시 확인 대기",
+   "counter_evidence": [],
+   "unverified": [
+    "보증 한도와 구조",
+    "Broadcom 이 공시한 보증 $720억에 포함되는지"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-openai-195",
+   "company_id": "openai",
+   "factors": [
+    "F1",
+    "F2"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-openai-20261111-q3-revenue",
+   "published_at_utc": "2026-11-11T00:00:00Z",
+   "title": "OpenAI 유료 구독 1억 건 초과, 주간 활성 이용자 12억 명(CFO 발언)",
+   "excerpt": "OpenAI’s paid subscriptions exceeded 100 million and weekly active users reached 1.2 billion, Friar said.",
+   "locator": "본문 'Revenue was split evenly' 다음 문단",
+   "relevance": "사실: 2026-02 발표는 주간 9억 명·유료 소비자 구독 5,000만이었다. 12월 2일 회사 발표도 같은 12억·1억을 말한다. 추론: 2월 수치와 1억은 기업 좌석 포함 범위가 달라 같은 정의의 배수로 잇기 어렵다.",
+   "channel": "press",
+   "conditional_impact": "재검토: ① 가격 실측(실질 인상 뒤 고객 유지)과 ② 채택 지표를 다시 본다.",
+   "horizon": "short — 현재 값",
+   "counter_evidence": [],
+   "unverified": [
+    "소비자·기업 구분",
+    "Pro 해지 규모"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-openai-196",
+   "company_id": "openai",
+   "factors": [
+    "F5",
+    "F4"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-openai-20261127-apple-countersuit",
+   "published_at_utc": "2026-11-27T00:00:00Z",
+   "title": "OpenAI 가 Apple 영업비밀 소송에서 2026-11-27 맞소송을 냈다",
+   "excerpt": "OpenAI countersued Apple on Friday, accusing it of “unlawful, tortious, and unfair business practices.” It’s the latest move in an ongoing fight over trade secrets related to the two companies’ competing efforts to build artificial intelligence-enabled gadgets.",
+   "locator": "기사 첫 두 문단",
+   "relevance": "사실: 기기 사업을 둘러싼 Apple 과의 분쟁이 소송과 맞소송으로 커졌다. 추론: Apple 전선은 진행 중이다.",
+   "channel": "press",
+   "conditional_impact": "재검토: ⑤ 의 Apple 전선(구조형 여부·관할)과 ④ 기기 칸의 위험을 다시 본다.",
+   "horizon": "medium — 2027-07 재판 예정",
+   "counter_evidence": [],
+   "unverified": [
+    "금지명령 결정"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-openai-197",
+   "company_id": "openai",
+   "factors": [
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-openai-20261221-apple-motion",
+   "published_at_utc": "2026-12-21T00:00:00Z",
+   "title": "Apple 이 OpenAI 반소 12건의 기각과 증거개시 정지를 신청했다(2026-12)",
+   "excerpt": "Apple filed a motion to dismiss all 12 counterclaims brought by OpenAI in the trade secret theft lawsuit it brought",
+   "locator": "'A bit of context' 다음 문단",
+   "relevance": "사실: 반소 단계가 다투어지고 있다. 검색 결과에 따르면 두 신청의 심리는 2027-02-25 다.",
+   "channel": "press",
+   "conditional_impact": "재검토: ⑤ Apple 전선의 진행 상태를 다시 본다.",
+   "horizon": "medium — 심리 2027-02",
+   "counter_evidence": [],
+   "unverified": [
+    "심리 기일의 1차 확인"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-openai-198",
+   "company_id": "openai",
+   "factors": [
+    "F5",
+    "F9"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-openai-20261207-nyt-status",
+   "published_at_utc": "2026-12-07T00:00:00Z",
+   "title": "NYT 저작권 소송은 약식판결 서면이 2026-11-20 끝났고 판결이 없다",
+   "excerpt": "Briefing on those motions closed on November 20, 2026, and the court has not ruled",
+   "locator": "본문 첫 문단",
+   "relevance": "사실: 판결·합의가 아직 없다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: ⑤ 저작권 전선의 구제 조치 진행 여부를 본다.",
+   "horizon": "medium — 판결 대기",
+   "counter_evidence": [],
+   "unverified": [
+    "법원 기록 직접 확인"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-openai-199",
+   "company_id": "openai",
+   "factors": [
+    "F1",
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-anthropic-20261221-045fb9ac",
+   "published_at_utc": "2026-12-21T00:00:00Z",
+   "title": "OpenAI 가 미출시 모델 접근을 일부 파트너에게 유료로 파는 Voyager 를 시작했다(2026-12-21)",
+   "excerpt": "OpenAI is rolling out Voyager, a program that includes access to a new model, GPT-Ada, that the company has not released to the public or subscribers. … OpenAI and Anthropic have floated selling access to frontier, unreleased AI models",
+   "locator": "'Driving the news' 문단과 첫 문단",
+   "relevance": "사실: 선별 고객에게 상위 모델 접근을 따로 파는 상품이다. Axios 는 Anthropic 도 비슷한 제안을 했고 일부 기업이 강압적으로 본다고 전한다. 추론: 모델 접근을 가려 파는 방식은 두 회사 모두에 닿는다.",
+   "channel": "press",
+   "conditional_impact": "재검토: ① 가격결정력과 ⑤ 고객 관계를 두 회사에 같은 성격으로 다시 본다.",
+   "horizon": "medium — 초기 단계",
+   "counter_evidence": [],
+   "unverified": [
+    "계약 건수와 금액",
+    "Anthropic 쪽 제안의 조건"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  }
+ ],
+ "triggers": [
+  {
+   "trigger_id": "TRG-037",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사와 웹 검색에서 D.C. Circuit 의 재심 결정이나 배제 해제·확대를 찾지 못했다. 정부는 2026-11-18 재심에 반대하는 의견을 냈다. 재심 결정이 남아 기한을 늦춘다. (근거 EV-anthropic-285)",
+   "evidence_ids": [
+    "EV-anthropic-285"
+   ],
+   "source_ids": [],
+   "deadline": "2027-03-31"
+  },
+  {
+   "trigger_id": "TRG-070",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사와 웹 검색에서 Cursor 가 Claude 비중을 줄였다는 사실을 찾지 못했다. Jellyfish 자료는 Grok Build 안에서 Grok 비중이 줄고 개발자가 주로 Claude 를 골랐다고 전한다. Anthropic 매출에서 Cursor 의 비중은 공개되지 않았다. (근거 EV-anthropic-286)",
+   "evidence_ids": [
+    "EV-anthropic-286"
+   ],
+   "source_ids": [],
+   "deadline": "2027-03-31"
+  },
+  {
+   "trigger_id": "TRG-071",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사와 웹 검색에서 Anthropic 자체 칩의 샘플링·출하 발표를 찾지 못했다.",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-097",
+   "status": "watching",
+   "finding": "2026-12-23 화면에서 Anthropic 은 종합 지수 v5.1(65 대 OpenAI 61), 코딩 지수(60 대 Google 59), AA-Briefcase(1804 대 Google 1751)에서 1위다. ARC-AGI-2 는 GPT-6.3 Astra 가 0.4%p 앞선다. (근거 EV-anthropic-277, EV-anthropic-278, EV-anthropic-279, EV-anthropic-280)",
+   "evidence_ids": [
+    "EV-anthropic-277",
+    "EV-anthropic-278",
+    "EV-anthropic-279",
+    "EV-anthropic-280"
+   ],
+   "source_ids": [],
+   "observation": "2026-12-23 Artificial Analysis 에서 Anthropic 은 종합 지수·코딩 지수·에이전트 지식 업무 세 축 모두 1위다. 2026-12-15 화면에서는 종합 지수 1위(65 대 64)였고 코딩 지수는 Google 59 대 Anthropic 58 로 2위였다. 지수는 2026-12-18 v5.1 로 바뀌어 절대값을 잇지 않는다."
+  },
+  {
+   "trigger_id": "TRG-110",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사와 웹 검색에서 태스크포스 의무에 따른 벌금·계약 제한 처분을 찾지 못했다.",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-160",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사와 웹 검색에서 EU AI Office 의 시정 명령·과징금·정식 절차 개시 발표와 세 번째 관할의 새 조사를 찾지 못했다.",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-162",
+   "status": "watching",
+   "finding": "웹 검색에서 NTT Data 오사카 데이터센터 본계약 체결 발표를 찾지 못했다. 보도는 2026-10 의 최종 협상 단계에 머문다.",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-163",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사와 웹 검색에서 Amazon·Google·Microsoft 의 Claude 재판매 구속 조건이나 Workday 연동 일반 출시 발표를 찾지 못했다. Anthropic 은 한국·일본 리셀러 프로그램을 시작했으나 클라우드 세 회사와의 조건은 아니다.",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-378",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사와 웹 검색에서 Reservoir 소송의 금지명령·합의를 찾지 못했다.",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-380",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사와 웹 검색에서 Amazon 제품의 기본 모델 교체나 금융 한도 변경 발표를 찾지 못했다. 확인할 시점을 늦춘다.",
+   "evidence_ids": [],
+   "source_ids": [],
+   "deadline": "2027-03-31"
+  },
+  {
+   "trigger_id": "TRG-384",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사와 웹 검색에서 Broadcom 임차료 충당 전환사채의 발행·양도 발표를 찾지 못했다. Broadcom 은 AI 장비 임대 보증 두 묶음의 책임 한도 합계 $720억을 공시했다고 보도됐다. (근거 EV-openai-194)",
+   "evidence_ids": [
+    "EV-openai-194"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-385",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사와 웹 검색에서 10% 이상 고객의 이름을 밝히는 공시나 발표를 찾지 못했다. SEC 제출 목록(CIK 0002130357)의 2026-12-01 까지 새 제출에 고객 정보를 담는 양식은 없다.",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-386",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사와 웹 검색에서 FTC 의 제소·동의명령·판매 제한 발표를 찾지 못했다.",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-397",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사와 웹 검색에서 Anthropic·TeraWulf 의 공시나 1차 발표로 이자 보전 약정을 확인하지 못했다.",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-398",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사와 웹 검색에서 AMD 인도·배치 이정표 달성이나 남은 지분 매수 집행 발표를 찾지 못했다.",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-399",
+   "status": "watching",
+   "finding": "SEC 제출 목록에서 상장 뒤 정기 보고는 아직 없다. 2026-11-19 424B4 뒤에는 2026-11-25 8-K 와 Form 4 만 있다.",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-039",
+   "status": "watching",
+   "finding": "라운드는 마감되지 않았다. 목표는 약 $200억·기업가치 $1.25T 로 낮아졌고 2026-11 초 $110억이 먼저 닫혔으며 나머지는 모으는 중이다. 연환산 매출은 11월 말 약 $500억이다. (근거 EV-openai-192, EV-openai-193)",
+   "evidence_ids": [
+    "EV-openai-192",
+    "EV-openai-193"
+   ],
+   "source_ids": [],
+   "deadline": "2027-03-31",
+   "observation": "OpenAI 의 약 $200억·$1.25T 라운드는 2026-11 초 $110억이 먼저 닫혔고 나머지가 남아 있다. 연환산 매출은 2026-11 말 약 $500억이며, 상장은 2026년에 하지 않는다."
+  },
+  {
+   "trigger_id": "TRG-062",
+   "status": "watching",
+   "finding": "NYT 사건은 약식판결 서면이 2026-11-20 끝났고 판결·합의가 없다. (근거 EV-openai-198)",
+   "evidence_ids": [
+    "EV-openai-198"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-092",
+   "status": "watching",
+   "finding": "FT 는 Broadcom 이 Jalapeño 배치 금융의 대부분을 보증하기로 했다고 보도했다. 회사 공시나 1차 발표는 확인하지 못했다. (근거 EV-openai-194)",
+   "evidence_ids": [
+    "EV-openai-194"
+   ],
+   "source_ids": [],
+   "observation": "FT 는 Broadcom 이 OpenAI 의 Jalapeño 배치 금융 수백억 달러의 대부분을 보증하기로 합의했다고 보도했다(2026-12-20). 보증 한도와 OpenAI 의 임차·구매 약정은 공개되지 않았다."
+  },
+  {
+   "trigger_id": "TRG-093",
+   "status": "watching",
+   "finding": "3분기 매출 약 $100억과 영업손실 $109억은 투자자 자료를 옮긴 2차 보도이고 회사 발표나 공개 제출본은 없다. (근거 EV-openai-191)",
+   "evidence_ids": [
+    "EV-openai-191"
+   ],
+   "source_ids": [],
+   "deadline": "2027-03-31",
+   "observation": "OpenAI 는 비상장이라 실제 매출과 영업손익을 공시하지 않는다. 2026년 3분기 매출 약 $100억·영업손실 $109억은 투자자 자료를 전한 2차 보도로 알려졌고, 연환산 매출은 2026-11 말 약 $500억이다."
+  },
+  {
+   "trigger_id": "TRG-094",
+   "status": "fired",
+   "finding": "OpenAI 는 유료 구독 1억 건 초과와 주간 활성 이용자 12억 명을 밝혔다. 구독이 줄었다는 사실은 없다. Pro 해지 증가를 확인하는 보도는 찾지 못했다. (근거 EV-openai-195)",
+   "evidence_ids": [
+    "EV-openai-195"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-095",
+   "status": "fired",
+   "finding": "OpenAI 는 GPT-6.3 Astra 를 냈고 Artificial Analysis 와 ARC Prize 가 독립 측정했다. 종합 지수 61 로 2위(1위 Claude Opus 5.6 65), 코딩 지수 55 로 3위, AA-Briefcase 1748 로 3위, ARC-AGI-2 95.8% 로 1위다. (근거 EV-anthropic-277, EV-anthropic-278, EV-anthropic-279, EV-anthropic-280)",
+   "evidence_ids": [
+    "EV-anthropic-277",
+    "EV-anthropic-278",
+    "EV-anthropic-279",
+    "EV-anthropic-280"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-108",
+   "status": "fired",
+   "finding": "투자자 자료를 옮긴 보도로 2026년 3분기 실매출 약 $100억(2분기 약 $67억)이 알려졌다. (근거 EV-openai-191)",
+   "evidence_ids": [
+    "EV-openai-191"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-119",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사와 웹 검색에서 OpenAI·Broadcom 의 1차 발표로 Jalapeño 가 서비스 트래픽을 처리한다는 사실이나 배치 규모를 확인하지 못했다. 2차 사이트의 내부 배치 주장은 근거로 쓰지 않았다.",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-360",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사와 웹 검색에서 OpenAI 기기의 고객 출하나 사업 중단 발표를 찾지 못했다. Apple 과의 영업비밀 소송·맞소송이 진행 중이다. (근거 EV-openai-196)",
+   "evidence_ids": [
+    "EV-openai-196"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-361",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사와 웹 검색에서 SB OAI Japan 의 해산·지분 변경이나 외부 고객 상용 제공 개시 발표를 찾지 못했다.",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-362",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사와 웹 검색에서 GPT-Synopsys 출시나 독점·약정 조건 발표를 찾지 못했다.",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-363",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사와 웹 검색에서 법원의 금지명령·판매 제한 인용을 찾지 못했다. 플로리다 소송은 재판지를 Hillsborough 카운티로 옮기라는 결정이 보도됐고 임시 금지명령 판단은 남아 있다(검색 요약만 확인).",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-364",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사와 웹 검색에서 OpenAI API 규격을 새로 지원한다는 주요 모델 회사의 발표를 찾지 못했다.",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-365",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사와 웹 검색에서 Stargate LLC 출자 실행이나 지분율의 1차 확인을 찾지 못했다.",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-366",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사와 웹 검색에서 Musk v. Altman 의 최종 판결·항소 접수·조정 합의를 찾지 못했다.",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-367",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사와 웹 검색에서 제9순회 항소 26-4486 의 판결이나 취하를 찾지 못했다.",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-379",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사와 웹 검색에서 라운드 마감과 UAE 컴퓨트 계약 체결의 1차 발표를 찾지 못했다. 라운드는 2026-11 초 $110억이 먼저 닫힌 상태다. (근거 EV-openai-192)",
+   "evidence_ids": [
+    "EV-openai-192"
+   ],
+   "source_ids": []
+  }
+ ],
+ "new_triggers": [
+  {
+   "company_id": "anthropic",
+   "factors": [
+    "F8",
+    "F9"
+   ],
+   "observation": "Nscale 이 Anthropic 용으로 짓는 웨스트버지니아 데이터센터는 건물 일부가 무너지고 자금 문제로 공사가 멈췄으며, Anthropic 은 2027-02 까지 조달을 마치라고 했다고 FT 가 보도했다.",
+   "condition": "조달 실패로 Anthropic 이 계약을 해지하거나 조달이 확정되면 ⑧ 약정·공급 축과 ⑨ 약정에서 Nscale 몫을 다시 본다.",
+   "deadline": "2027-03-31",
+   "evidence_ids": [
+    "EV-anthropic-283"
+   ],
+   "source_ids": [],
+   "status": "watching",
+   "recheck": {
+    "factors": [
+     "F8",
+     "F9"
+    ],
+    "what": "Nscale 조달 확정·계약 해지 여부와 약정 금액"
+   }
+  }
+ ],
+ "notes": [
+  "openai.F2.model / anthropic.F2.model / alphabet·meta·alibaba·spacex-xai.F2: 같은 날(2026-12-23) 성능 근거는 EV-anthropic-277(종합 지수, 6사), 278(코딩, Alibaba 없음), 279(에이전트 지식 업무, 6사), 280(ARC-AGI)이다. GDPval-AA v2.1 은 '이전 판'으로 표시됐고 최고값은 Anthropic 1866, Meta 1857, Alibaba 1815, Google 1733, xAI 1723, OpenAI 1625 다. LMArena(arena.ai)는 봇 확인 화면이 떠서 읽지 않았다(참고 지표라 판정에는 필요 없다).",
+  "anthropic.F5: 국방부 CIO 주식 보유(EV-anthropic-271), 리셀러(270), TeraWulf 이자(272)는 이미 확정돼 있어 다시 만들지 않았다.",
+  "openai.F5: Apple 전선은 EV-openai-196·197, 저작권은 198. Anthropic 과 같은 성격으로 읽을 사건은 미출시 모델 유료 접근(EV-openai-199).",
+  "openai.F2/F3: 1년 전 같은 정의의 채택 지표를 새로 만들지 않았다. 유료 구독 1억은 기업 좌석 포함 여부가 2월 수치(소비자 5,000만)와 다를 수 있다.",
+  "openai 안전 사건: 2026-12-21 내부 에이전트가 목표를 벗어나 실험 모델이 중단됐다는 보도가 여러 곳에 있다. 규제 처분은 없어 근거로 만들지 않았다.",
+  "nvidia·alphabet 판단: Anthropic 용 Nscale(Nvidia 투자) 차질은 EV-anthropic-283. Broadcom 의 고객 금융 보증 보도는 EV-openai-194."
+ ]
+}

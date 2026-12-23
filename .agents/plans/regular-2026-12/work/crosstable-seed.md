@@ -15,6 +15,14 @@
 - 중국용 허용 칩 네 종의 출하 중단 보도(EV-nvidia-161)와 해외 클라우드 공급분 소유권 보유(EV-nvidia-165). NVIDIA 와 Alibaba 에 닿는다.
 - AMD Helios 가동과 AI 로 작성한 커널 시험(EV-nvidia-167·168). NVIDIA ① 전환비용·대체 공급, OpenAI ①·② 에 닿는다.
 - OCI·Azure·AWS·Google Cloud·SpaceX SI 의 대형 고객이 같은 회사들(OpenAI, Anthropic, Meta, xAI)이다. ⑦·⑧ 의 고객 집중은 공개 제출본의 숫자로만 잰다.
+- Tesla 와 SpaceX 의 합병 협의 종료(EV-tesla-142). 두 회사 ⑤·⑦·⑧ 을 같은 성격으로 읽는다.
+- WhatsApp 의 외부 AI 비서 차단과 각국 조치(EV-meta-145·146). Meta 는 막는 쪽, OpenAI 등은 막히는 쪽이다.
+- Amazon 의 Muse 차단과 Instinct 제휴(EV-meta-147, EV-amazon-140). Meta 와 Amazon ②·⑤ 에 닿는다.
+- 미국 규칙에 따른 Oracle 의 남은 수행의무 감액과 환불 대상 선수금 $133억(EV-oracle-098·099). 같은 규칙이 다른 클라우드 회사의 계약에도 닿는지 본다.
+- Oracle 10-Q 의 고객 계약 변화(EV-oracle-104~106). Microsoft ①, Google ⑤·⑧, Meta ⑤·⑧ 에 닿는다. 파는 쪽과 사는 쪽의 읽기를 맞춘다.
+- Broadcom 이 OpenAI 의 자체 칩 구매에 금융 보증을 준다는 보도(EV-openai-194)와 Nscale 공사 중단(EV-anthropic-283). ⑦·⑧·⑨ 에서 언론 보도 단계로 같게 읽는다.
+- 미출시 모델의 유료 우선 접근(EV-openai-199). Anthropic 과 OpenAI 에 같은 성격으로 읽는다.
+- OpenAI 와 Apple 의 맞소송(EV-openai-196·197). 두 회사 ⑤ 를 함께 본다.
 
 ## 층마다 맞출 잣대
 
@@ -25,3 +33,6 @@
 - ③ 클라우드의 "거두는 장치": 무료 공개 모델이 그 회사 클라우드에서 유료로 팔리는지로 본다. Alphabet 은 Gemma 4 유료 제공(EV-alphabet-169·170), Amazon 은 Ergo 유료 제공(EV-amazon-141)이 확인됐다. 지금 둘은 미확인, Microsoft·Alibaba 는 장치 있음이다. 네 회사를 같은 기준으로 맞춘다.
 - ① 대체 공급: 출하는 확인됐고 격차 측정이 없으면 모든 회사가 `ships_unmeasured` 다.
 - ⑧·⑨: Oracle 의 장비 전용 공급자 여신은 완충에 넣지 않는다(Amazon 과 같은 처리).
+- ② 모델의 성능 도약은 2026-12-23 에 같은 날 읽은 Artificial Analysis 화면(EV-anthropic-277 종합 지수, 278 코딩, 279 에이전트 실무)으로 모든 회사에 댄다. 에이전트 실무 축은 지금 판인 AA-Briefcase 를 쓴다. GDPval-AA 는 '이전 판'으로 표시됐다. 두 측정 모두 Anthropic 이 1위라 어느 쪽을 써도 순위 판정은 같다.
+- ② Anthropic 의 1위 유지 기간은 3개월 경계에 가깝다. 종합 지수 단독 1위는 2026-09-22 부터, 에이전트 실무 1위는 2026-10-08 부터 확인된다. 두 축이 함께 확인되는 날부터 세면 2026-12-23 까지 76일이고 2026-09-22 부터 세면 92일이다. 두 축 이상 1위가 조건이므로 늦은 날부터 센다. 다른 회사(NVIDIA, TSMC)의 기간도 같은 방식으로 센다.
+- ② 응용·데이터 플랫폼의 채택 배수: NetSuite, Oracle 데이터베이스 AI, Palantir AIP 모두 1년 전 같은 정의 값을 찾지 못했다.

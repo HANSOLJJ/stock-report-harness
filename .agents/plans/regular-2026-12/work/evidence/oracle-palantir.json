@@ -1,0 +1,1019 @@
+{
+ "sources": [
+  {
+   "source_id": "SRC-EDGAR-0001193125-26-497485",
+   "title": "Oracle 10-Q (분기 종료 2026-11-30)",
+   "publisher": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "9b7bec7d2c0f6d0476cfdb41a3d01dd8d0dfcc5298105eba8f46f34842b95dca",
+   "conflict_of_interest": null,
+   "note": "sec-get 으로 저장해 주석과 MD&A 를 읽었다.",
+   "kind": "filing",
+   "company_id": "oracle",
+   "published_at_utc": "2026-12-15T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-oracle-20261215-de813c63",
+   "title": "Oracle (ORCL) Q2 2027 Earnings Call Transcript",
+   "publisher": "The Motley Fool",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/12/15/oracle-orcl-q2-2027-earnings-call-transcript/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "9bcb08b8d8569b28a17386a8640402676655cadf5e549692d58948dad35966bc",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "oracle",
+   "published_at_utc": "2026-12-15T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-oracle-20261110-networkworld-tencent",
+   "title": "Oracle cancels $7 billion Tencent AI chip deal",
+   "publisher": "Network World",
+   "url": "https://www.networkworld.com/article/4246940/oracle-cancels-7-billion-tencent-ai-chip-deal.html",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "7c0e1b398c826e37b181c012ce9f828ee73f3278fa5a9d5761e02c9f947fa5ed",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "oracle",
+   "published_at_utc": "2026-11-10T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-oracle-20261220-d21f19a6",
+   "title": "Oracle and OpenAI’s Project Jupiter Gas Pipeline Is Delayed Again, to May 2027",
+   "publisher": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/20/oracle-and-openais-project-jupiter-gas-pipeline-is-delayed-again-to-may-2027/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "c53810ab418448886fba34925da96e41cf5904738d9a2c3f10233294349db8e3",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "oracle",
+   "published_at_utc": "2026-12-20T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-oracle-20261124-workday-q3",
+   "title": "Workday Announces Fiscal 2027 Third Quarter Financial Results",
+   "publisher": "Workday",
+   "url": "https://investor.workday.com/news-and-events/press-releases/news-details/2026/Workday-Announces-Fiscal-2027-Third-Quarter-Financial-Results/default.aspx",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "1386e6b964a5528d6c65707b7e0d51a28069e977aa0e04d7da18a4887955cd94",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "oracle",
+   "published_at_utc": "2026-11-24T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-oracle-20261124-blocksandfiles-hpe",
+   "title": "HPE customers ravenous for AI servers in its latest quarter",
+   "publisher": "Blocks & Files",
+   "url": "https://www.blocksandfiles.com/ai-ml/2026/11/24/hpe-customers-ravenous-for-ai-servers-in-its-latest-quarter/5311861",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "ef40ec6e8acd9588cc258e8f6a7aad61749da4e3d5113d102b187d74c90915fc",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "oracle",
+   "published_at_utc": "2026-11-24T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-oracle-20261222-81eaea1d",
+   "title": "Cognizant introduces agentic AI offering for Oracle enterprise finance",
+   "publisher": "Verdict (Yahoo Finance)",
+   "url": "https://finance.yahoo.com/news/cognizant-introduces-agentic-ai-offering-071501099.html",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "936fe1d2124ac8700da56fa23e29ae4ab64e1c1b22a58df65012abc3f2bf4bbd",
+   "conflict_of_interest": null,
+   "note": "앱 안 브라우저로 읽음.",
+   "kind": "news",
+   "company_id": "oracle",
+   "published_at_utc": "2026-12-22T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-palantir-20261218-databricks-q3",
+   "title": "Databricks: Fiscal 3Q26 Financial Results",
+   "publisher": "StorageNewsletter (Databricks 발표 전재)",
+   "url": "https://www.storagenewsletter.com/2026/12/18/databricks-fiscal-3q26-financial-results/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "23d8318611fdd48a1fde114e1e77b0491240e6d285158d98f1139be350a5b7a6",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "palantir",
+   "published_at_utc": "2026-12-18T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-palantir-20261116-germany-shortlist",
+   "title": "Germany Leaves Palantir Off Military AI Shortlist. Europe Looks For Alternatives.",
+   "publisher": "Yahoo News",
+   "url": "https://www.yahoo.com/news/world/articles/germany-leaves-palantir-off-military-132307896.html",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "23800a49060f4c88539cb783c77fba56e6d90481abde38ab961884d7131367bc",
+   "conflict_of_interest": null,
+   "note": "앱 안 브라우저로 읽음.",
+   "kind": "news",
+   "company_id": "palantir",
+   "published_at_utc": "2026-11-16T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-palantir-20261221-8129ae78",
+   "title": "PLTR Stock Rises Premarket: Palantir CEO Alex Karp Signals Shorter Contracts",
+   "publisher": "Yahoo Finance (Stocktwits)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/pltr-stock-rises-premarket-palantir-095013103.html",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "95cb3f7721d600047a385f465f0c165b910da9c364a9fa52d0c7d31b40ac4ac4",
+   "conflict_of_interest": null,
+   "note": "앱 안 브라우저로 읽음.",
+   "kind": "news",
+   "company_id": "palantir",
+   "published_at_utc": "2026-12-21T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-palantir-20261221-tradingview-faa",
+   "title": "FAA Singles Out Palantir as Stock Nears 52-Week High",
+   "publisher": "TradingView (GuruFocus)",
+   "url": "https://www.tradingview.com/news/gurufocus:346717cd7094b:0-faa-singles-out-palantir-as-stock-nears-52-week-high/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "0f6c41ab6afb6ad9c10d1cca4618ec636739a84fa7be45c8a0b95dba85325095",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "palantir",
+   "published_at_utc": "2026-12-21T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-palantir-20261215-728a1144",
+   "title": "Anduril, Palantir, and SpaceX Win U.S. Contract to Orchestrate Mixed Unmanned Fleets",
+   "publisher": "Naval News",
+   "url": "https://www.navalnews.com/naval-news/2026/12/us-diu-autonomous-vehicle-orchestrator-winners/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "302d2c758d0effac47106d43e1e676f40c452acd33a6520a267d2805a5c47c29",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "palantir",
+   "published_at_utc": "2026-12-15T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-palantir-20261214-medscape-nao",
+   "title": "Cost of Palantir’s NHS Data Platform Set to Triple",
+   "publisher": "Medscape News UK",
+   "url": "https://www.medscape.com/viewarticle/cost-palantirs-nhs-data-platform-set-triple-2026a1001chf",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "56b6e02465b48c82462bb8bad1835b7a40f0c087cd60b6782a37d3c615eed36a",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "palantir",
+   "published_at_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-palantir-20261215-publictechnology-nhs",
+   "title": "NHS to ‘share vision’ for Palantir replacement and seek supplier input",
+   "publisher": "PublicTechnology",
+   "url": "https://www.publictechnology.net/2026/12/15/health-and-social-care/nhs-to-share-vision-for-palantir-replacement-and-seek-supplier-input/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "bf617f3c3f6edb8a9640379079984fc161e3eaeac0544fa84d6632054fac347f",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "palantir",
+   "published_at_utc": "2026-12-15T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-palantir-20261220-e10a6b88",
+   "title": "The trail of Palantir in Colombia runs through healthcare and oil",
+   "publisher": "EL PAÍS English",
+   "url": "https://english.elpais.com/economy-and-business/2026-12-20/the-trail-of-palantir-in-colombia-runs-through-healthcare-and-oil.html",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "a3b2c094ec947be33c51e19ebe7ec6befca66ab4cbf8236ed866a7137d653d44",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "palantir",
+   "published_at_utc": "2026-12-20T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-palantir-20261221-mee-lonsdale",
+   "title": "Palantir created to gain 'unfair leverage' over 'significant part of Islam', co-founder says",
+   "publisher": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/news/palantir-was-created-gain-unfair-leverage-over-islam-co-founder-says",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "6e17506933fabd9818a4ae5cdebdab445a9d04966f6cc53f91dd37b72d343744",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "palantir",
+   "published_at_utc": "2026-12-21T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-palantir-20261222-18fc6699",
+   "title": "Hassan urges HCA to pause Palantir nurse scheduling software at NH hospitals",
+   "publisher": "New Hampshire Union Leader",
+   "url": "https://www.unionleader.com/news/politics/hassan-urges-hca-to-pause-nurse-scheduling-rollout-4df910d4",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "667c3cc30b04023e170b9402809bab63719bc1f5b0bf3649f08b1929d863f6cc",
+   "conflict_of_interest": null,
+   "note": "앱 안 브라우저로 읽음.",
+   "kind": "news",
+   "company_id": "palantir",
+   "published_at_utc": "2026-12-22T00:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "evidence_id": "EV-oracle-097",
+   "company_id": "oracle",
+   "factors": [
+    "F8",
+    "F9"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-0001193125-26-497485",
+   "published_at_utc": "2026-12-15T00:00:00Z",
+   "title": "Oracle 의 2026-11-30 RPO 는 $6,380억이고 15%를 12개월 안에, 39%를 13~36개월에 인식할 것으로 본다",
+   "excerpt": "Remaining performance obligations were $ 638 billion as of November 30, 2026 , of which we expect to recognize approximately 15 % as revenues over the next twelve months , 39 % over the subsequent month 13 to month 36 , 33 % over the subsequent month 37 to month 60 and the remainder thereafter.",
+   "locator": "10-Q 주석 1 Remaining Performance Obligations",
+   "relevance": "사실: RPO 와 인식 시점 분포가 공시됐다. 추론: 12개월 안 인식분은 약 $957억이다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: ⑨ 게이트 4 의 계약 수입 입력과 ⑧ 고객 축.",
+   "horizon": "medium — 다음 분기 실적까지 유효하다",
+   "counter_evidence": [],
+   "unverified": [
+    "고객별 RPO 몫"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-oracle-098",
+   "company_id": "oracle",
+   "factors": [
+    "F7",
+    "F8",
+    "F9"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-0001193125-26-497485",
+   "published_at_utc": "2026-12-15T00:00:00Z",
+   "title": "미국의 첨단 연산 서비스 제한 규칙 때문에 Oracle 이 일부 계약을 RPO 에서 뺐다",
+   "excerpt": "In November 2026, the U.S. government issued a rule restricting the provision of certain advanced computing services to customers headquartered or with an ultimate parent company headquartered in designated locations. Based on our review of substantially all of the remaining performance obligations, we reduced remaining performance obligations associated with certain contracts that we have canceled or under which we do not expect to provide further services as a result of this new rule.",
+   "locator": "10-Q Item 2 MD&A, Remaining Performance Obligations 문단",
+   "relevance": "사실: 감액 사유는 규칙에 따른 계약 취소·서비스 중단 예상이다. 90일 유예 동안 검토가 이어진다. 추론: 지정 지역에 본사를 둔 고객(중국계)의 약정이 빠진 것이다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: ⑧ 의 지정학 축과 고객 축, ⑦ 의 약정 상대 구성.",
+   "horizon": "medium — 다음 분기 실적까지 유효하다",
+   "counter_evidence": [],
+   "unverified": [
+    "빠진 계약의 고객 이름과 금액"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-oracle-099",
+   "company_id": "oracle",
+   "factors": [
+    "F7",
+    "F9"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-0001193125-26-497485",
+   "published_at_utc": "2026-12-15T00:00:00Z",
+   "title": "규칙 때문에 돌려줘야 하는 고객 선수금이 $133억이다",
+   "excerpt": "During the first half of fiscal 2027 , we received $ 11.9 billion of net prepayments with a significant financing component from customers for cloud infrastructure contracts. No prepayments from customers that included a significant financing component were received during the first half of fiscal 2026 . Certain prepayments received from customers will be refunded in connection with actions that we have taken as a result of U.S. regulatory requirements published in November 2026. Related refundable prepayments of $ 6.5 billion and $ 6.8 billion",
+   "locator": "10-Q 주석 1 Customer Prepayments",
+   "relevance": "사실: 환불 대상 선수금은 유동 $65억과 비유동 $68억이다. 추론: 현금 가운데 돌려줄 몫이 있다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: ⑨ 게이트 3 의 완충 현금에서 환불 예정액을 어떻게 볼지.",
+   "horizon": "medium — 다음 분기 실적까지 유효하다",
+   "counter_evidence": [],
+   "unverified": [],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-oracle-100",
+   "company_id": "oracle",
+   "factors": [
+    "F8",
+    "F9"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-0001193125-26-497485",
+   "published_at_utc": "2026-12-15T00:00:00Z",
+   "title": "아직 시작하지 않은 리스 약정이 $2,630억이고 거의 전부 데이터센터다",
+   "excerpt": "As of November 30, 2026 , we had $ 263 billion of additional lease commitments, substantially all related to data center arrangements, that are generally expected to commence between the third quarter of fiscal 2027 a nd fiscal 2029 and for terms of 15 to 19 years that were not reflected on our condensed consolidated balance sheets",
+   "locator": "10-Q 주석 7 Leases",
+   "relevance": "사실: 미개시 리스 약정 $2,630억, 개시 FY27 3분기~FY29, 기간 15~19년.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: ⑨ 게이트 4 분모와 ⑧ 약정 축.",
+   "horizon": "medium — 다음 분기 실적까지 유효하다",
+   "counter_evidence": [],
+   "unverified": [],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-oracle-101",
+   "company_id": "oracle",
+   "factors": [
+    "F8",
+    "F9"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-0001193125-26-497485",
+   "published_at_utc": "2026-12-15T00:00:00Z",
+   "title": "1년 이상 무조건 구매 의무가 $621.96억이다",
+   "excerpt": "As of November 30, 2026, our unconditional purchase and certain other obligations with terms of one year or greater, which were primarily related to long-term supply arrangements for purchasing components for cloud infrastructure assets and power supply arrangements for data centers, were as follows (in millions):",
+   "locator": "10-Q 주석 7 Unconditional Obligations 표(합계 $62,196M, FY27 잔여 $9,412M, FY28 $17,356M)",
+   "relevance": "사실: 표의 합계는 $62,196M 이고 주로 클라우드 인프라 부품 장기 공급과 데이터센터 전력 계약이다. 추론: 직전 분기 $341.5억보다 크게 늘었다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: ⑧ 약정 축과 ⑨ 약정 값.",
+   "horizon": "medium — 다음 분기 실적까지 유효하다",
+   "counter_evidence": [],
+   "unverified": [],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-oracle-102",
+   "company_id": "oracle",
+   "factors": [
+    "F9"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-0001193125-26-497485",
+   "published_at_utc": "2026-12-15T00:00:00Z",
+   "title": "공급사가 $157억 담보부 지연인출 여신을 약정했고 2026-11-30 인출은 없다",
+   "excerpt": "During the second quarter of fiscal 2027, we entered into a secured delayed draw term loan credit agreement with a supplier that provides for aggregate commitments of up to $ 15.7 billion (the Supplier Credit Agreement). Borrowings may be drawn in separate tranches through March 29, 2029, subject to customary conditions. Each tranche matures five years after its funding date",
+   "locator": "10-Q 주석 4 Supplier Credit Agreement",
+   "relevance": "사실: 연 5.50%, 지정 데이터센터 장비 구매에만 쓰고 장비를 담보로 잡는다. 11-30 인출 잔액은 0 이다. 추론: 용도가 장비 구매로 묶인 확정 여신이다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: ⑨ 게이트 3 의 확정 미인출 여신에 셀지(용도 제한)와 차입 관측.",
+   "horizon": "medium — 다음 분기 실적까지 유효하다",
+   "counter_evidence": [],
+   "unverified": [
+    "공급사 이름",
+    "본사 소구 범위"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-oracle-103",
+   "company_id": "oracle",
+   "factors": [
+    "F9",
+    "F7"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-oracle-20261215-de813c63",
+   "published_at_utc": "2026-12-15T00:00:00Z",
+   "title": "Oracle 은 고객 선수금 $400억·고객 제공 하드웨어 $450억·공급사 금융 $250억으로 약 $1,100억의 선투입 현금을 미룬다고 밝혔다",
+   "excerpt": "we'll defer approximately $110 billion in upfront cash outlays through around $40 billion in contracted customer prepayments, around $45 billion in contracted customer-provided hardware and around $25 billion in contracted vendor financing.",
+   "locator": "통화 녹취 CFO Hilary Maxson 모두 발언",
+   "relevance": "사실: 고객이 직접 칩을 대는 계약이 약 $450억이다. CFO 는 이 효과를 위해 리스나 다른 구조화 금융 계약을 맺지 않았다고 덧붙였다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: ⑨ 의 자금 조달 위험과 ⑦ 의 고객 자금 의존.",
+   "horizon": "medium — 다음 분기 실적까지 유효하다",
+   "counter_evidence": [],
+   "unverified": [],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-oracle-104",
+   "company_id": "oracle",
+   "factors": [
+    "F1",
+    "F8"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-oracle-20261215-de813c63",
+   "published_at_utc": "2026-12-15T00:00:00Z",
+   "title": "Microsoft 가 갱신하지 않은 GPU 클러스터를 Oracle 은 12% 높은 값에 다시 팔았다",
+   "excerpt": "Microsoft told us months ago they would not be renewing their cluster. Before the GPUs were even returned, we resold the cluster at a 12% premium to what Microsoft was paying us.",
+   "locator": "통화 녹취 co-CEO Clay Magouyrk 모두 발언",
+   "relevance": "사실: 한 고객의 비갱신과 재판매다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: OCI ① 전환비용·가격 실측.",
+   "horizon": "medium — 다음 분기 실적까지 유효하다",
+   "counter_evidence": [],
+   "unverified": [
+    "클러스터의 매출 비중",
+    "새 고객 이름"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-oracle-105",
+   "company_id": "oracle",
+   "factors": [
+    "F5",
+    "F8"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-oracle-20261215-de813c63",
+   "published_at_utc": "2026-12-15T00:00:00Z",
+   "title": "Google 은 OCI 에 대규모 TPU 클러스터를 두고 Gemini 수요에 쓸 GPU 클러스터를 OCI 에서 빌린다",
+   "excerpt": "Today, Oracle resells Google's Gemini models through OCI, and Google resells Oracle Database through Google Cloud. We'll expand that partnership to deploy large-scale TPU clusters on OCI. Google will also rent GPU clusters from OCI to help meet the extraordinary demand for Gemini.",
+   "locator": "통화 녹취 Clay Magouyrk 모두 발언",
+   "relevance": "사실: Google 은 OCI 의 고객이면서 상호 재판매 상대다. 추론: 협력이 넓어지는 방향이라 Google 전선의 긴장 근거와 반대다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: ⑤ Google 전선의 구조형 여부와 상업 동맹 상대 수.",
+   "horizon": "medium — 다음 분기 실적까지 유효하다",
+   "counter_evidence": [],
+   "unverified": [
+    "계약 금액"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-oracle-106",
+   "company_id": "oracle",
+   "factors": [
+    "F5",
+    "F8"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-oracle-20261215-de813c63",
+   "published_at_utc": "2026-12-15T00:00:00Z",
+   "title": "Oracle 은 Meta 에 GPU 10만 개 이상을 제공했고 Meta 의 모델을 고객과 직원에게 공급한다",
+   "excerpt": "We're extending our partnership by offering their latest models and Muse Code to our customers and our employees. We've also provided Meta with more than 100,000 GPUs to support the continued growth of Muse.",
+   "locator": "통화 녹취 Clay Magouyrk 모두 발언",
+   "relevance": "사실: Meta 는 대형 OCI 고객이자 모델 공급 협력사다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: ⑤ 상업 동맹과 ⑧ 고객 분산.",
+   "horizon": "medium — 다음 분기 실적까지 유효하다",
+   "counter_evidence": [],
+   "unverified": [
+    "매출·RPO 비중"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-oracle-107",
+   "company_id": "oracle",
+   "factors": [
+    "F5",
+    "F8"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-oracle-20261215-de813c63",
+   "published_at_utc": "2026-12-15T00:00:00Z",
+   "title": "Oracle 경영진은 OpenAI 에 대한 연산 공급과 RPO 반영에 자신이 있다고 밝혔다",
+   "excerpt": "when it comes to OpenAI specifically, we follow closely how they're doing in terms of financial results, and we're also partnered with them on their own technology, so to see how they're doing in terms of business and business model. And we feel confident in providing the compute that we are to them, plus reflecting what we have for them in our audited RPO.",
+   "locator": "통화 녹취 질의응답 CFO 답변",
+   "relevance": "사실: OpenAI 몫의 금액은 밝히지 않았다. 관계 긴장을 시사하는 발언은 없다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: ⑤ 최대 파트너와의 긴장, ⑧ 고객 축.",
+   "horizon": "medium — 다음 분기 실적까지 유효하다",
+   "counter_evidence": [],
+   "unverified": [
+    "OpenAI 의 RPO 몫"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-oracle-108",
+   "company_id": "oracle",
+   "factors": [
+    "F8",
+    "F7"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-oracle-20261110-networkworld-tencent",
+   "published_at_utc": "2026-11-10T00:00:00Z",
+   "title": "Oracle 이 Tencent 와의 약 $70억 AI 연산 임대 계약을 취소했다는 보도가 있다",
+   "excerpt": "Oracle has reportedly cancelled a five-year agreement to lease advanced artificial intelligence computing capacity to Chinese technology giant Tencent",
+   "locator": "기사 첫 문단",
+   "relevance": "사실: FT 를 인용한 보도이며 Oracle·Tencent 는 답하지 않았다.",
+   "channel": "press",
+   "conditional_impact": "재검토: ⑧ 지정학 축과 ⑦ 의 Tencent 계약.",
+   "horizon": "medium — 다음 분기 실적까지 유효하다",
+   "counter_evidence": [],
+   "unverified": [
+    "회사의 공식 확인",
+    "계약이 RPO 감액에 포함됐는지"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-oracle-109",
+   "company_id": "oracle",
+   "factors": [
+    "F8",
+    "F9"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-oracle-20261220-d21f19a6",
+   "published_at_utc": "2026-12-20T00:00:00Z",
+   "title": "OpenAI 용 Project Jupiter 의 가스관 가동 목표가 2027-05-17 로 두 번째 밀렸다",
+   "excerpt": "Green Chile gas pipeline now has a new in-service target of Monday, May 17, 2027. The pipeline is meant to feed Project Jupiter, the data center campus Oracle",
+   "locator": "기사 본문 첫 문단",
+   "relevance": "사실: 당초 2026-08-15 에서 2027-02-01, 다시 2027-05-17 로 밀렸고 캠퍼스 목표 2028 은 바뀌지 않았다.",
+   "channel": "press",
+   "conditional_impact": "재검토: ⑨ 일정 위험.",
+   "horizon": "medium — 다음 분기 실적까지 유효하다",
+   "counter_evidence": [],
+   "unverified": [
+    "지연 원인",
+    "Oracle 확인"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-oracle-110",
+   "company_id": "oracle",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-oracle-20261124-workday-q3",
+   "published_at_utc": "2026-11-24T00:00:00Z",
+   "title": "Workday 의 2026-08~10 구독 매출은 1년 전보다 12.8% 늘어 Fusion 의 대체재가 팔리고 있다",
+   "excerpt": "Subscription revenues were $2.532 billion, an increase of 12.8% from the same period last year.",
+   "locator": "Workday 발표 Fiscal 2027 Third Quarter Results",
+   "relevance": "사실: Oracle 10-K 가 경쟁자로 꼽은 Workday 의 업무 응용이 출하된다. 추론: cloud_applications 의 대체 공급은 실제로 있다. 격차는 재지 않았다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: ① cloud_applications 대체 공급.",
+   "horizon": "medium — 다음 분기 실적까지 유효하다",
+   "counter_evidence": [],
+   "unverified": [
+    "Fusion 과의 성능 격차를 잰 독립 측정"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-oracle-111",
+   "company_id": "oracle",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-oracle-20261124-blocksandfiles-hpe",
+   "published_at_utc": "2026-11-24T00:00:00Z",
+   "title": "HPE 의 2026-08~10 서버 매출은 $88억으로 1년 전보다 94.7% 늘어 서버 대체재가 팔리고 있다",
+   "excerpt": "server revenues rocketed up 94.7 percent to $8.8 billion",
+   "locator": "기사 첫 문단",
+   "relevance": "사실: Oracle 10-K 가 경쟁자로 꼽은 HPE 의 서버가 출하된다. 추론: 하드웨어 사업의 대체 공급은 실제로 있다. Exadata 같은 특화 장비와의 격차는 재지 않았다.",
+   "channel": "press",
+   "conditional_impact": "재검토: ① hardware 대체 공급.",
+   "horizon": "medium — 다음 분기 실적까지 유효하다",
+   "counter_evidence": [],
+   "unverified": [
+    "Engineered Systems 와의 직접 비교"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-oracle-112",
+   "company_id": "oracle",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-oracle-20261222-81eaea1d",
+   "published_at_utc": "2026-12-22T00:00:00Z",
+   "title": "Cognizant 가 Oracle 재무 업무를 에이전트 AI 로 바꾸는 서비스를 내놓았다",
+   "excerpt": "Cognizant has announced the launch of Cognizant Agentic Finance Transformation for Oracle, a service intended to help businesses enhance their Oracle-based finance operations using agentic AI.",
+   "locator": "기사 첫 문단. 같은 기사에 Oracle 인증 인력 17,000명·구축 800건 이상이 적혀 있다",
+   "relevance": "사실: Oracle 제품 컨설팅을 제3자가 판다. 추론: services 사업(Oracle 컨설팅)의 대체 공급이 있다. 동시에 Oracle 제품 생태계를 넓힌다.",
+   "channel": "press",
+   "conditional_impact": "재검토: ① services 대체 공급.",
+   "horizon": "medium — 다음 분기 실적까지 유효하다",
+   "counter_evidence": [],
+   "unverified": [
+    "Oracle 컨설팅과의 점유 비교"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-palantir-096",
+   "company_id": "palantir",
+   "factors": [
+    "F1",
+    "F2"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-palantir-20261218-databricks-q3",
+   "published_at_utc": "2026-12-18T00:00:00Z",
+   "title": "Databricks 는 연환산 매출 $80억을 1년 전보다 70% 넘게 늘리며 기업 온톨로지 제품 Unity Ontology 를 내놓아 Palantir 상업 플랫폼의 대체재가 팔리고 있다",
+   "excerpt": "Databricks , a data and AI company, announced that it crossed an $8B revenue run-rate, delivering more than 70% Y/Y growth during its Q3 . The announcement includes raising $4B in strategic funding at a $236B valuation",
+   "locator": "발표 첫 문단(요약에 Unity Ontology 를 업무 맥락 계층으로 내세움)",
+   "relevance": "사실: Databricks 의 데이터·AI 플랫폼이 출하되고 빠르게 큰다. 추론: 온톨로지 계층은 Foundry 가 파는 것과 겹친다. 기능 격차를 잰 측정은 아니다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: ① commercial 대체 공급.",
+   "horizon": "medium — 다음 분기 실적까지 유효하다",
+   "counter_evidence": [],
+   "unverified": [
+    "Foundry 와의 직접 성능 비교",
+    "Unity Ontology 의 사용 고객 수"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-palantir-097",
+   "company_id": "palantir",
+   "factors": [
+    "F1",
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-palantir-20261116-germany-shortlist",
+   "published_at_utc": "2026-11-16T00:00:00Z",
+   "title": "독일은 군사 AI 데이터 통합 플랫폼 후보에서 Palantir 를 뺐다는 Reuters 인용 보도가 있다",
+   "excerpt": "Germany plans to introduce an AI-based military data integration platform beginning next year and has narrowed its options to a handful of potential solutions that do not include Palantir, a person familiar with the matter told Reuters.",
+   "locator": "기사 셋째 문단",
+   "relevance": "사실: 익명 소식통 보도이며 조달 결정은 발표되지 않았다. 후보 제품은 필요한 기능의 약 80%를 1년 안에 낼 수 있다는 평가가 같은 기사에 있다. 추론: 정부 사업의 대체재가 조달 후보로 존재한다.",
+   "channel": "press",
+   "conditional_impact": "재검토: ① government 대체 공급의 격차, ⑤ 유럽 전선.",
+   "horizon": "medium — 다음 분기 실적까지 유효하다",
+   "counter_evidence": [],
+   "unverified": [
+    "후보 업체 이름",
+    "80% 평가의 독립성"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-palantir-098",
+   "company_id": "palantir",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-palantir-20261221-8129ae78",
+   "published_at_utc": "2026-12-21T00:00:00Z",
+   "title": "Karp CEO 는 Palantir 계약 기간이 짧아지고 있다고 말했다",
+   "excerpt": "What's happening at Palantir is the length of the contract is shortening because we're basically telling customers, we're the only thing that works. You know it, pay us a lot of money and re-up when you see it.",
+   "locator": "기사 'Shorter Contracts Could Signal Greater Customer Confidence' 절의 직접 인용",
+   "relevance": "사실: 연말 직원 발언이다. 추론: 계약이 짧아지면 잔류는 갱신 실적으로 확인해야 한다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: ① 두 사업의 전환비용(계약 묶임).",
+   "horizon": "medium — 다음 분기 실적까지 유효하다",
+   "counter_evidence": [],
+   "unverified": [
+    "계약 기간의 수치"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-palantir-099",
+   "company_id": "palantir",
+   "factors": [
+    "F1",
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-palantir-20261221-tradingview-faa",
+   "published_at_utc": "2026-12-21T00:00:00Z",
+   "title": "FAA 는 다른 공급자는 코딩·통합 작업 없이 요구를 채우기 어렵다고 보고 Foundry 소프트웨어 구매 계약을 맺겠다고 공고했다",
+   "excerpt": "The FAA, which has been using Foundry since 2019, determined that Palantir was the only supplier that could satisfy its needs without requiring a lot of coding or software integration.",
+   "locator": "기사 본문. 연방 조달 공고를 인용",
+   "relevance": "사실: 2019년부터 쓴 고객의 수의 구매 공고이며 금액은 비공개다. 추론: 기존 고객이 바꾸는 비용이 크다.",
+   "channel": "press",
+   "conditional_impact": "재검토: ① government 전환비용, ⑤ 미 정부와의 관계.",
+   "horizon": "medium — 다음 분기 실적까지 유효하다",
+   "counter_evidence": [],
+   "unverified": [
+    "계약 금액",
+    "조달 공고 원문"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-palantir-100",
+   "company_id": "palantir",
+   "factors": [
+    "F5",
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-palantir-20261215-728a1144",
+   "published_at_utc": "2026-12-15T00:00:00Z",
+   "title": "미 국방부 DIU 가 무인 함대 지휘 소프트웨어 시제품 계약 수상자로 Palantir 를 Anduril·SpaceX 와 함께 뽑았다",
+   "excerpt": "The U.S. Department of War and the Defense Innovation Unit (DIU) have selected Anduril Industries, Palantir Technologies, and SpaceX as winners of the Autonomous Vehicle Orchestrator (AVO) prize challenge, awarding prototype contracts",
+   "locator": "기사 첫 문단",
+   "relevance": "사실: 시제품 계약이다. 추론: 미 정부와의 사용 확대이며 Anduril 도 같은 일을 맡는 대체 공급자다.",
+   "channel": "press",
+   "conditional_impact": "재검토: ⑤ 최대 파트너 긴장, ① government 대체 공급.",
+   "horizon": "medium — 다음 분기 실적까지 유효하다",
+   "counter_evidence": [],
+   "unverified": [
+    "계약 금액"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-palantir-101",
+   "company_id": "palantir",
+   "factors": [
+    "F1",
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-palantir-20261214-medscape-nao",
+   "published_at_utc": "2026-12-14T00:00:00Z",
+   "title": "영국 감사원은 NHS 플랫폼 비용이 2029-03 까지 £5.7억으로 당초 £1.63억의 세 배를 넘을 것으로 본다",
+   "excerpt": "A new report by the National Audit Office (NAO) has found that NHS England’s (NHSE’s) controversial contract with US company Palantir for providing the NHS federated data platform (FDP) is expected to cost £570 million by March 2029, more than three times the £163 million forecast in the approved business case for the same period.",
+   "locator": "기사 첫 문단",
+   "relevance": "사실: 감사원 보고서 인용 보도이며 정부는 2029-03 까지 연장하고 대체 플랫폼을 조달한다.",
+   "channel": "press",
+   "conditional_impact": "재검토: ⑤ 영국 전선의 비용 논점, ① 가격·전환비용.",
+   "horizon": "medium — 다음 분기 실적까지 유효하다",
+   "counter_evidence": [],
+   "unverified": [
+    "감사원 보고서 원문"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-palantir-102",
+   "company_id": "palantir",
+   "factors": [
+    "F1",
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-palantir-20261215-publictechnology-nhs",
+   "published_at_utc": "2026-12-15T00:00:00Z",
+   "title": "NHS England 는 2027-01-19 에 Palantir 대체 플랫폼 잠재 입찰자 설명회를 연다",
+   "excerpt": "On 19 January, NHS England will host an online event where potential bidders will be gathered",
+   "locator": "기사 본문. 상업 계획 공고를 인용",
+   "relevance": "사실: 대체 조달의 시장 참여 절차가 시작된다. 추론: 정부 사업의 대체 공급자 경쟁이 일정에 올랐다.",
+   "channel": "press",
+   "conditional_impact": "재검토: ① government 대체 공급과 전환비용.",
+   "horizon": "medium — 다음 분기 실적까지 유효하다",
+   "counter_evidence": [],
+   "unverified": [],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-palantir-103",
+   "company_id": "palantir",
+   "factors": [
+    "F5",
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-palantir-20261220-e10a6b88",
+   "published_at_utc": "2026-12-20T00:00:00Z",
+   "title": "EL PAÍS 는 프랑스·노르웨이가 Palantir 라이선스를 갱신하지 않고 독일·덴마크가 협상을 취소했다고 적었다",
+   "excerpt": "France and Norway will not renew licenses, and Germany and Denmark have already canceled negotiations.",
+   "locator": "기사 첫 문단",
+   "relevance": "사실: 매체의 요약 문장이며 기관·계약을 특정하지 않는다. 추론: 노르웨이 세관은 계약을 연장했다는 보도가 있어 이 문장만으로 해지를 확정할 수 없다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: ⑤ 유럽 전선의 다발형 요건(1차 발표 확인 뒤).",
+   "horizon": "medium — 다음 분기 실적까지 유효하다",
+   "counter_evidence": [
+    "Barents Observer 는 노르웨이 세관이 Palantir 계약을 연장했다고 전했다(검색 결과 제목, 본문 미확인)"
+   ],
+   "unverified": [
+    "대상 기관과 계약",
+    "노르웨이·덴마크 1차 발표"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-palantir-104",
+   "company_id": "palantir",
+   "factors": [
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-palantir-20261221-mee-lonsdale",
+   "published_at_utc": "2026-12-21T00:00:00Z",
+   "title": "Palantir 공동창업자 Joe Lonsdale 이 회사의 창업 논지가 이슬람 상당 부분에 대한 우위 확보였다고 말했다",
+   "excerpt": "The co-founder of US tech giant Palantir has said a \"lot of the thesis\" behind the company was that a \"significant part of Islam\" was a problem and the west needed to become technologically advanced so it could have an \"unfair leverage\" against it.",
+   "locator": "기사 첫 문단",
+   "relevance": "사실: 현 경영진이 아닌 공동창업자의 인터뷰 발언이다. 추론: 정부·기관 고객의 반대 운동에 쓰일 수 있는 평판 사건이다.",
+   "channel": "press",
+   "conditional_impact": "재검토: ⑤ 가치 논란이 고객 이탈로 이어지는지.",
+   "horizon": "medium — 다음 분기 실적까지 유효하다",
+   "counter_evidence": [],
+   "unverified": [
+    "회사의 반응"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-palantir-105",
+   "company_id": "palantir",
+   "factors": [
+    "F5",
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-palantir-20261222-18fc6699",
+   "published_at_utc": "2026-12-22T00:00:00Z",
+   "title": "미 상원의원 Hassan 이 HCA 에 Palantir 가 만든 간호 일정 소프트웨어의 확대를 멈추라고 요청했다",
+   "excerpt": "U.S. Sen. Maggie Hassan, D-N.H., has asked HCA Healthcare to pause its planned rollout of Palantir-built software for nursing scheduling at its four New Hampshire hospitals",
+   "locator": "기사 둘째 문단",
+   "relevance": "사실: 요청이며 HCA 는 해당 병원에서 아직 쓰지 않고 AI 로 일정을 짜지 않는다고 답했다. 계약 중단은 발표되지 않았다.",
+   "channel": "press",
+   "conditional_impact": "재검토: ① commercial 전환비용, ⑤ 미국 전선.",
+   "horizon": "medium — 다음 분기 실적까지 유효하다",
+   "counter_evidence": [],
+   "unverified": [
+    "HCA 의 공식 결정"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  }
+ ],
+ "triggers": [
+  {
+   "trigger_id": "TRG-023",
+   "status": "withdrawn",
+   "finding": "FT 를 인용한 2026-11 보도에 따르면 Oracle 은 미국 정부의 우려 뒤 Tencent 와의 약 $70억 연산 임대 계약을 취소했다(EV-oracle-108). 2026-11-30 10-Q 는 지정 지역 고객 제한 규칙 때문에 일부 계약을 RPO 에서 뺐다고 적지만 고객 이름은 밝히지 않는다(EV-oracle-098). 계약이 성립해 있지 않으므로 규모·기간 확인을 기다릴 대상이 없다.",
+   "deadline": "2027-03-31",
+   "evidence_ids": [
+    "EV-oracle-108",
+    "EV-oracle-098"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-058",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 에 Oracle 신용위험 지표가 실적 뒤 낮아졌다는 Bloomberg 제목이 있으나 본문은 봇 확인 화면으로 열지 못해 수치를 확인하지 못했다. 새 신용등급 변경 발표는 찾지 못했다.",
+   "deadline": "2027-03-31",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-089",
+   "status": "fired",
+   "finding": "2026-11-30 10-Q 는 공급사와 $157억 담보부 지연인출 여신(연 5.50%, 인출분마다 5년 만기, 장비 담보, 인출 없음)을 맺었다고 공시했고(EV-oracle-102), CFO 는 리스나 다른 구조화 금융 계약을 맺지 않았다고 밝혔다(EV-oracle-103). Apollo·Goldman Sachs 별도 회사 구조의 공시는 없다.",
+   "deadline": "2027-03-31",
+   "evidence_ids": [
+    "EV-oracle-102",
+    "EV-oracle-103"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-118",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 기사·10-Q·실적 통화에서 신흥 데이터 플랫폼 기업이 Oracle 데이터베이스에서 옮겨 온 고객 수나 매출을 밝힌 발표를 찾지 못했다. Oracle 소프트웨어 매출은 2027 회계연도 2분기에 1년 전보다 4% 줄었고 데이터베이스 사업 전체는 24% 늘었다.",
+   "deadline": "2027-06-30",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-280",
+   "status": "watching",
+   "finding": "2027 회계연도 2분기 10-Q 와 실적 통화는 xAI(SpaceX)의 매출·RPO 비중을 밝히지 않았고, OCI 에서 물량을 옮긴다는 SpaceX 발표도 찾지 못했다. Google 은 OCI 에서 GPU 클러스터를 빌리고 TPU 클러스터를 두기로 협력을 넓혔다(EV-oracle-105).",
+   "deadline": "2027-03-31",
+   "evidence_ids": [
+    "EV-oracle-105"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-281",
+   "status": "watching",
+   "finding": "2027 회계연도 2분기 통화는 NetSuite AI 사용 고객 3만 1천 곳 초과와 Fusion 토큰 소비를 밝혔으나 AI 데이터베이스 기능이나 Fusion 에이전트의 사용 고객 수를 1년 전 값과 함께 밝히지 않았다.",
+   "deadline": "2027-03-31",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-400",
+   "status": "fired",
+   "finding": "10-Q 는 RPO 감액 사유를 지정 지역 고객 제한 규칙에 따른 계약 취소·중단 예상으로 적고(EV-oracle-098), 12개월 인식 비중 15%(EV-oracle-097)와 미개시 리스 약정 $2,630억(EV-oracle-100)을 밝혔다. 빠진 계약의 고객과 금액은 밝히지 않았다.",
+   "deadline": "2027-03-31",
+   "evidence_ids": [
+    "EV-oracle-097",
+    "EV-oracle-098",
+    "EV-oracle-100"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-401",
+   "status": "watching",
+   "finding": "2027 회계연도 2분기 통화는 하반기 FCF 약 −$50억 안내와 선수금·고객 제공 하드웨어·공급사 금융 계약 확정을 밝혔다(EV-oracle-103). 3분기 실적은 2027-03 에 나온다.",
+   "deadline": "2027-04-15",
+   "evidence_ids": [
+    "EV-oracle-103"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-029",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 기사에서 두 개 이상 지역의 정부·상업 고객 계약 해지가 1차 발표로 동시에 확인된 사례는 찾지 못했고 미국 정부는 FAA 구매 공고와 DIU 선정으로 사용을 넓혔다(EV-palantir-099, EV-palantir-100). EL PAÍS 의 프랑스·노르웨이 비갱신 서술은 대상 계약이 특정되지 않는다(EV-palantir-103).",
+   "deadline": "2027-03-31",
+   "evidence_ids": [
+    "EV-palantir-099",
+    "EV-palantir-100",
+    "EV-palantir-103"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-320",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 기사에서 AIP 매출·고객 수·사용량을 따로 밝힌 발표를 찾지 못했다.",
+   "deadline": "2027-03-31",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-321",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 기사에서 런던 경찰청 새 조달 결과 발표를 찾지 못했다.",
+   "deadline": "2027-06-30",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-402",
+   "status": "watching",
+   "finding": "NHS England 는 2027-01-19 에 대체 플랫폼 잠재 입찰자 설명회를 연다(EV-palantir-102). 선정 발표는 없다.",
+   "deadline": "2027-12-31",
+   "evidence_ids": [
+    "EV-palantir-102"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-403",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 에 리투아니아의 계약 체결·포기 발표와 프랑스·독일 정부의 해지·대체 공급자 선정 1차 발표를 찾지 못했다. 독일이 후보에서 Palantir 를 뺐다는 것은 2026-11-16 익명 소식통 보도다(EV-palantir-097).",
+   "deadline": "2027-06-30",
+   "evidence_ids": [
+    "EV-palantir-097"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-404",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 기사와 공시에서 $500M 회전 신용한도의 연장·교체·축소 발표를 찾지 못했다.",
+   "deadline": "2027-06-30",
+   "evidence_ids": [],
+   "source_ids": []
+  }
+ ],
+ "new_triggers": [
+  {
+   "company_id": "oracle",
+   "factors": [
+    "F8",
+    "F9"
+   ],
+   "observation": "미국의 첨단 연산 서비스 제한 규칙에는 90일 유예가 있고 Oracle 은 남은 계약 검토를 이어 간다고 밝혔다. 환불 대상 선수금은 $133억이다.",
+   "condition": "Oracle 10-Q(2027-02-28 분기)가 추가 RPO 감액이나 추가 환불 대상을 밝히거나, 규칙이 확대·완화될 때.",
+   "deadline": "2027-04-15",
+   "evidence_ids": [
+    "EV-oracle-098",
+    "EV-oracle-099"
+   ],
+   "source_ids": [],
+   "status": "watching",
+   "recheck": {
+    "factors": [
+     "F8",
+     "F9"
+    ],
+    "what": "⑧ 지정학 축과 ⑨ 게이트 3·4 의 계약 수입·환불 반영"
+   }
+  }
+ ],
+ "notes": [
+  "oracle.F9: 10-Q 의 확정 여신 $157억(공급사, 장비 용도 제한)과 환불 예정 선수금 $133억, 무조건 구매 의무 $621.96억, 미개시 리스 $2,630억, 단기 설비 금융 순유입 $40억(6개월)을 함께 본다. 10-Q 는 회전 신용 한도에 대해 10-K 이후 다른 중요한 변동이 없다고 적는다.",
+  "oracle.F8: 10-Q 에는 10% 이상 고객 문장이 따로 없고 OpenAI 몫은 여전히 미공개다. 10-Q Item 1A 는 10-K 위험 요인을 참조만 해 공급 의존 문장이 새로 늘지 않았다(10-K 위험 요인과 EV-oracle-043 을 쓴다).",
+  "oracle.F1.cloud_applications/hardware/services: 경쟁자 이름은 EV-oracle-024(10-K 경쟁 절)에 있다. 출하 확인은 EV-oracle-110·111·112 다. 세 사업 모두 격차를 잰 독립 측정은 찾지 못했다.",
+  "oracle.F2.application: NetSuite AI 사용 고객 3만 1천 곳 초과의 1년 전 같은 정의 값을 찾지 못했다. Oracle 데이터베이스 AI 기능의 채택 지표도 통화와 10-Q 에 없다(멀티클라우드 데이터베이스 208% 증가는 채택 지표가 아니다).",
+  "google.F5/F8: EV-oracle-105(Google 이 OCI 에 TPU 를 두고 GPU 를 빌림). meta.F5/F8: EV-oracle-106(Meta 가 GPU 10만 개 이상 사용). microsoft.F1: EV-oracle-104(Microsoft 가 OCI GPU 클러스터 비갱신). openai.F9 참고: 2026-12-21 Stocktwits 는 대출 기관이 OpenAI 에 조건을 붙였다는 보도를 전했으나 원문을 열지 않았다.",
+  "oracle: WSJ 2026-12-22 'Fully Funded, needs OpenAI' 는 401 로 열지 못했다. Bloomberg 신용 기사는 봇 확인 화면이라 열지 않았다.",
+  "palantir.F1.government: 대체 공급의 근거는 EV-palantir-097(독일 후보 제외, 필요 기능 약 80% 평가)·102(NHS 대체 조달)다. Helsing 은 2026-11-11 Maven 대안 표적 소프트웨어를 발표했다(trendingtopics, 본문 확인, 근거로는 만들지 않았다). 프랑스 Arcadia 는 2026-06 NATO 훈련 시험이다. 격차를 잰 독립 측정은 찾지 못했다.",
+  "palantir.F1.commercial: EV-palantir-096 이 대체 공급 근거다. 10-K 경쟁 절은 EV-palantir-054. EV-palantir-098(계약 단축 발언)은 전환비용에 반대 방향으로도 읽힐 수 있다.",
+  "palantir.F2.data_platform: AIP 채택 지표를 1년 전 값과 함께 밝힌 자료를 찾지 못했다.",
+  "palantir: NATO 내부 경쟁을 다룬 Bloomberg 영상(2026-12-22)은 읽지 못했다. Colombia 코로나 데이터 처리 조사 보도(IntelliNews)는 403 이었다."
+ ]
+}

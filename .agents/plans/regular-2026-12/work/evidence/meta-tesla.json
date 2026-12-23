@@ -1,0 +1,1113 @@
+{
+ "sources": [
+  {
+   "source_id": "SRC-EDGAR-0001193125-26-431036",
+   "title": "Meta Announces Launch of Offering of Depositary Shares and Class A Common Stock (FWP)",
+   "publisher": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001326801/000119312526431036/d116268dfwp.htm",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "74268b5561dd905fab5ddda31c2500ab088851667623d8fea906403f289c2cea",
+   "conflict_of_interest": null,
+   "note": "sec-get 으로 저장해 본문을 읽었다.",
+   "kind": "filing",
+   "company_id": "meta",
+   "published_at_utc": "2026-10-26T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-EDGAR-0001628280-26-075541",
+   "title": "Meta 8-K (2026-11-18)",
+   "publisher": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001326801/000162828026075541/meta-20261118.htm",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "783437361a624f6b4392a7462c8f73a04466559d5e0e7ed544ec660ef85a4360",
+   "conflict_of_interest": null,
+   "note": "sec-get 으로 저장해 본문을 읽었다.",
+   "kind": "filing",
+   "company_id": "meta",
+   "published_at_utc": "2026-11-23T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-meta-20261104-bond15b",
+   "title": "Meta raises $15 billion in five-part US bond sale to fund AI expansion",
+   "publisher": "The Star (Reuters)",
+   "url": "https://www.thestar.com.my/business/business-news/2026/11/04/meta-raises-15-billionin-five-part-us-bond-sale-to-fund-ai-expansion",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "c4cdb7f69f88d1b4003d6c5ab3663b37747bc978d71bf9a86aace071db30a33c",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "meta",
+   "published_at_utc": "2026-11-04T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-meta-20261210-applied-digital",
+   "title": "How much does it take to build a data center for Meta?",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/2026/12/10/meta-ai-data-center-developer-louisiana-debt/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "138d8664dd4af1791395093e2b16bd5e90429276a2f833d9db67fb8469e03084",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "meta",
+   "published_at_utc": "2026-12-10T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-meta-20261215-cma-whatsapp",
+   "title": "Meta faces UK probe over blocking rival AI agents on WhatsApp",
+   "publisher": "Business Today",
+   "url": "https://www.businesstoday.in/technology/news/story/meta-faces-uk-probe-over-blocking-rival-ai-agents-on-whatsapp-what-you-need-to-know-573369-2026-12-15",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "97e7432933e075336c6821293843542cfb41039b8f988c31e06f49b5c33d522b",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "meta",
+   "published_at_utc": "2026-12-15T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-meta-20261219-india-summon",
+   "title": "India to call Meta over WhatsApp block on rival AI agents after Muse launch",
+   "publisher": "exchange4media",
+   "url": "https://www.exchange4media.com/digital-news/india-to-call-meta-over-whatsapp-block-on-rival-ai-agents-after-muse-launch-161485.html",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "f7c9c437d6c32b4b7be40b3a37c1d74609f89bfa149af2917b326b83d4c1913e",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "meta",
+   "published_at_utc": "2026-12-19T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-meta-20261221-d360f5dd",
+   "title": "Amazon strikes deal with AI agent Instinct after blocking Meta's Muse",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/2026/12/21/amazon-allows-personal-ai-agent-instinct-to-tap-its-online-store-for-shopping-recommendations/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "4ecb7af752b47703f10545a3176b83fe2a48d577f6f601dfc3178b801bdc0d44",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "meta",
+   "published_at_utc": "2026-12-21T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-meta-20261221-91847a01",
+   "title": "Meta Platforms Sued After Muse AI Agent Accessed Signal App",
+   "publisher": "Bloomberg Law",
+   "url": "https://news.bloomberglaw.com/privacy-and-data-security/meta-platforms-sued-after-muse-ai-agent-accessed-signal-app",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "651db2393c179260686b1f67dc694d1b98d3ee71e2b3734eccd07e222ea912ff",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "meta",
+   "published_at_utc": "2026-12-21T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-meta-20261109-muse-ember",
+   "title": "Meta's Muse Ember 1.0 Now Available in AI Gateway and Agent Runners",
+   "publisher": "Netlify",
+   "url": "https://www.netlify.com/changelog/meta-muse-ember-ai-gateway/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "82d87b6819a2d47c7b8ae0f377cb65d92a13b45ace8b34af2965bde19223f8ee",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "meta",
+   "published_at_utc": "2026-11-09T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-meta-20261207-chatgpt-ads",
+   "title": "ChatGPT Ads hits $3 billion run rate",
+   "publisher": "exchange4media",
+   "url": "https://www.exchange4media.com/digital-news/chatgpt-ads-hits-3-billion-run-rate-as-openais-overall-revenue-growth-stalls-161049.html",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "3b8c72eb35cc5d0dedce983b010efd0c0d04ddf99687a11db37b884f4d63e4c9",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "meta",
+   "published_at_utc": "2026-12-07T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-meta-20261028-youtube-q3",
+   "title": "YouTube's living room TV viewership now brings in one-third of its ad revenue",
+   "publisher": "Tubefilter",
+   "url": "https://www.tubefilter.com/2026/10/28/youtube-living-room-tv-ad-revenue-q3-2026-earnings/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "fb568c8465b2ed194003216b721bdf941e3c3de4a960bb8dcb5f198b0924f22d",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "meta",
+   "published_at_utc": "2026-10-28T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-meta-20261210-samsung-eyewear",
+   "title": "Samsung's Intelligent Eyewear smart glasses go on sale today",
+   "publisher": "SamMobile",
+   "url": "https://sammobile.com/news/samsung-intelligent-eyewear-smart-glasses-available-launch-price",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "1e2c945e95c296143fe219c3be6ed3f8747f8bded23ccadaf572d220d285e5ef",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "meta",
+   "published_at_utc": "2026-12-10T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-meta-20251021-galaxy-xr",
+   "title": "Samsung Galaxy XR launches: a $1,800 headset",
+   "publisher": "GSMArena",
+   "url": "https://m.gsmarena.com/samsung_galaxy_xr_launches_the_1800_headset_has_27mp_displays_runs_all_android_apps-amp-69992.php",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "96e2c6eb7409966dbfa3ed42210c09bd7addbce9e1a8b8f15b7bb0039186896f",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "meta",
+   "published_at_utc": "2025-10-21T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-meta-20260224-rcs-ga",
+   "title": "RCS Messaging Is Now Generally Available in Klaviyo",
+   "publisher": "Klaviyo",
+   "url": "https://www.klaviyo.com/blog/rcs-for-business-generally-available",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "64559ff2f3fb8357e564b811c740481040ec5883e7faceefced90ed8c2346760",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "meta",
+   "published_at_utc": "2026-02-24T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-EDGAR-0001628280-26-077532",
+   "title": "Tesla 8-K (2026-12-07)",
+   "publisher": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "c72d8d1040cef63db3221fc725fc445f0b50c86bfdf8f44abd38bb657dd14728",
+   "conflict_of_interest": null,
+   "note": "sec-get 으로 저장해 본문을 읽었다.",
+   "kind": "filing",
+   "company_id": "tesla",
+   "published_at_utc": "2026-12-07T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-tesla-20261215-eu-vote",
+   "title": "Tesla Assisted Driving EU approval vote",
+   "publisher": "Electrek",
+   "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "0764f3c954d85dc5eabfdfbd642f59ce8f4ce572e9f89739b3f455820ca0d789",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "tesla",
+   "published_at_utc": "2026-12-15T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-tesla-20261222-8cb30b5c",
+   "title": "Germany Approves Tesla Assisted Driving, Rollout Starts Now",
+   "publisher": "Tesla North",
+   "url": "https://teslanorth.com/2026/12/22/germany-tesla-assisted-driving-approval/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "1477364047207dee9844bca3062a0940f2266abb8e07cafa13d593e9158eeb0b",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "tesla",
+   "published_at_utc": "2026-12-22T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-tesla-20261219-ca-tentative",
+   "title": "California judge tentatively upholds DMV finding that Tesla misled buyers",
+   "publisher": "Drive Tesla",
+   "url": "https://driveteslacanada.ca/news/california-judge-tentatively-upholds-dmv-tesla-autopilot-fsd-finding/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "905a6c3f77d6bd5636e400c6be4e7faa8e006871ebd070004708be44c745e39a",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "tesla",
+   "published_at_utc": "2026-12-19T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-tesla-20261217-576f7b2c",
+   "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "90d728f69215295bda5e67f3ad6f0139967aae5c5043320ec2bfd91b95542fc6",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "tesla",
+   "published_at_utc": "2026-12-17T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-tesla-20261222-dcc867d2",
+   "title": "Tesla applies for a permit to test its autonomous vehicles in California",
+   "publisher": "Los Angeles Times",
+   "url": "https://www.latimes.com/business/story/2026-12-22/tesla-applies-for-permit-to-test-its-autonomous-vehicles-in-california",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "01b11d701a4fe387eca3aceb842a765019c4095f38d60a40eaa1041094f32453",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "tesla",
+   "published_at_utc": "2026-12-22T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-tesla-20260821-benchmark-bess",
+   "title": "Who shipped the most BESS cells and systems in H1 2026?",
+   "publisher": "Benchmark Mineral Intelligence",
+   "url": "https://source.benchmarkminerals.com/article/who-shipped-the-most-bess-cells-and-systems-in-h1-2026-",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "26029ddcbd2aebf1e255f0d695c5b24839ba09d4f7caae1a2111ddbc2176543c",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "tesla",
+   "published_at_utc": "2026-08-21T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-tesla-20260930-ionna",
+   "title": "IONNA tops 180 charging sites",
+   "publisher": "Electrek",
+   "url": "https://electrek.co/2026/09/30/ionna-tops-180-charging-sites-with-discounts-for-these-ev-drivers/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "55b023bdabe964571c6f3a146794fd536cf2b3ec44c09ddebeff7cc59cce1f09",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "tesla",
+   "published_at_utc": "2026-09-30T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-tesla-20261030-rivian-credits",
+   "title": "Rivian boosts revenue thanks to R2 and VW partnership",
+   "publisher": "electrive",
+   "url": "https://www.electrive.com/2026/10/30/rivian-boosts-revenue-thanks-to-r2-and-vw-partnership/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "1380334bfeee502f7baac4d17394b63c607c84811bcf988cbb08fb8c49759509",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "tesla",
+   "published_at_utc": "2026-10-30T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-tesla-20261208-byd-europe",
+   "title": "BYD outsold Tesla in four European markets in November 2026",
+   "publisher": "CarNewsChina",
+   "url": "https://carnewschina.com/2026/12/08/byd-outsold-tesla-in-four-european-markets-in-november-2026/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "bcffaa750d421135a5544ddd87c56ed0ed9c1ee139f523e125395e8bde6122cd",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "tesla",
+   "published_at_utc": "2026-12-08T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-tesla-20261209-spacex-lockup",
+   "title": "SpaceX's IPO Lockup Expires",
+   "publisher": "Tesla North",
+   "url": "https://teslanorth.com/2026/12/09/spacex-stock-ipo-lockup-december/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "417b92eb40391283133fd769580aa0c96a9a80c337603c104f89563f20d0f724",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "tesla",
+   "published_at_utc": "2026-12-09T00:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "evidence_id": "EV-meta-141",
+   "company_id": "meta",
+   "factors": [
+    "F9",
+    "F8"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-0001193125-26-431036",
+   "published_at_utc": "2026-10-26T00:00:00Z",
+   "title": "Meta 는 2026-10-26 약 $350억 규모의 보통주 선도매각·우선주 공모를 시작했고 약 $600억 ATM 프로그램은 Class C 주식 거래 개시 뒤에 열겠다고 밝혔다",
+   "excerpt": "These Offerings are part of a financing plan that consists of: • Concurrent underwritten offerings: Approximately $35 billion of underwritten public offerings, consisting of approximately $22.5 billion of Class A Common Stock and approximately $12.5 billion in Depositary Shares representing Preferred Stock; and … Future at-the-market offering: The Company plans to launch an approximately $60 billion at-the-market (“ATM”) program upon the commencement of trading of the",
+   "locator": "자유 작성 투자설명서(FWP) 'Financing Plan' 절",
+   "relevance": "사실: Meta 는 보통주 선도매각 약 $225억과 의무전환우선주 약 $125억 공모를 시작했고 2026년 설비투자 $135~145B 를 예상한다고 적었다. 추론: 회사는 AI 투자를 영업현금흐름에 더해 주식과 부채로 조달하고 있다. 선도매각 대금은 결제 전에는 들어오지 않는다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: Meta ⑨ 의 자금 조달 여력과 ⑧ 약정 축의 배경을 다시 본다.",
+   "horizon": "medium — 선도 결제와 ATM 시점에 따라 달라진다",
+   "counter_evidence": [],
+   "unverified": [
+    "선도매각 결제 시점과 최종 순수취액"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-meta-142",
+   "company_id": "meta",
+   "factors": [
+    "F9"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-0001628280-26-075541",
+   "published_at_utc": "2026-11-23T00:00:00Z",
+   "title": "Meta 는 Class C 재분류 주주소송의 재판 전·재판 기간에는 Class C 주식을 발행하지 않기로 합의했다(재판 시작 예정 2027-04-19)",
+   "excerpt": "with a trial scheduled to begin April 19, 2027, the Company has agreed that it will not issue any shares of Class C common stock, whether through a dividend or otherwise, during the pendency of the pre-trial and trial proceedings in the Court of Chancery.",
+   "locator": "8-K Item 8.01 첫 문단",
+   "relevance": "사실: Meta 는 재판 전·재판 절차 동안 Class C 주식을 발행하지 않겠다고 합의했고 재판은 2027-04-19 시작 예정이다. 추론: 약 $600억 ATM 은 Class C 거래 개시가 조건이라 적어도 2027년 4월 재판 절차가 끝날 때까지 열리기 어렵다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: Meta ⑨ 의 자금 조달 여력에서 ATM 을 쓸 수 있는 시점을 다시 본다.",
+   "horizon": "medium — 2027년 재판 일정에 달려 있다",
+   "counter_evidence": [],
+   "unverified": [
+    "소송 결과와 Class C 발행 재개 시점"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-meta-143",
+   "company_id": "meta",
+   "factors": [
+    "F9",
+    "F8"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-meta-20261104-bond15b",
+   "published_at_utc": "2026-11-04T00:00:00Z",
+   "title": "Meta 는 2026-11-03 AI 인프라 자금으로 5개 만기의 미국 달러 채권 $150억 발행에 나섰다",
+   "excerpt": "META Platforms said on Tuesday it is raising $15 billion through a five-part US dollar bond offering, as the Facebook parent turns to debt markets to help finance accelerating investments in AI infrastructure.",
+   "locator": "기사 첫 문단",
+   "relevance": "사실: Meta 는 $150억 달러 채권을 발행해 AI 인프라 투자를 조달한다고 밝혔다. 추론: SEC 에는 11월 12일 채권 발행 8-K 가 따로 있어 유로 채권도 이어졌고, 차입이 늘어난다.",
+   "channel": "press",
+   "conditional_impact": "재검토: Meta ⑨ 의 현금·차입 입력을 10-K 에서 다시 본다.",
+   "horizon": "medium — 4분기 10-K 에 반영",
+   "counter_evidence": [],
+   "unverified": [
+    "유로 채권 금액의 1차 원문 확인"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-meta-144",
+   "company_id": "meta",
+   "factors": [
+    "F8",
+    "F9"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-meta-20261210-applied-digital",
+   "published_at_utc": "2026-12-10T00:00:00Z",
+   "title": "Meta 는 Applied Digital 의 루이지애나 데이터센터를 15년 $75억에 임차한다(2026-12 보도)",
+   "excerpt": "Applied Digital has Meta signed to a 15-year, $7.5 billion lease at its Louisiana data center campus.",
+   "locator": "기사 첫 문단",
+   "relevance": "사실: Applied Digital 은 Meta 와 루이지애나 캠퍼스의 15년 $75억 임대차를 맺고 있다. 추론: Meta 의 개시 전 리스·장기 약정이 더 늘 수 있다.",
+   "channel": "press",
+   "conditional_impact": "재검토: Meta ⑧ 약정 축과 ⑨ 약정 커버리지 입력을 10-K 의 개시 전 리스에서 다시 본다.",
+   "horizon": "long — 15년 임차",
+   "counter_evidence": [],
+   "unverified": [
+    "9월 30일 개시 전 리스에 이미 들어 있는지"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-meta-145",
+   "company_id": "meta",
+   "factors": [
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-meta-20261215-cma-whatsapp",
+   "published_at_utc": "2026-12-15T00:00:00Z",
+   "title": "영국 CMA 가 Meta 에 경쟁 AI 비서의 WhatsApp 이용을 허용하라는 잠정 조치를 내리고 조사 중이다",
+   "excerpt": "UK's Competition and Markets Authority (CMA) has ordered the social media giant Meta to allow other AI assistants to operate on WhatsApp. The CMA is also investigating whether Meta breached UK competition law by restricting rival AI agents and potentially giving its own AI service an unfair advantage.",
+   "locator": "기사 첫 문단",
+   "relevance": "사실: CMA 는 Meta 에 다른 AI 비서가 WhatsApp 에서 운영하도록 허용하라고 명령하고 경쟁법 위반 여부를 조사한다. 추론: Meta 의 서비스 제공 방식을 묶는 구제 조치가 진행 중인 관할이 늘었다.",
+   "channel": "press",
+   "conditional_impact": "재검토: Meta ⑤ 의 규제 전선 성격, 관할 수, 구제 조치 진행 입력을 다시 본다.",
+   "horizon": "medium — 조사 종결까지",
+   "counter_evidence": [],
+   "unverified": [
+    "CMA 원 발표문의 범위와 기간"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-meta-146",
+   "company_id": "meta",
+   "factors": [
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-meta-20261219-india-summon",
+   "published_at_utc": "2026-12-19T00:00:00Z",
+   "title": "인도 정부는 WhatsApp 에서 경쟁 AI 비서를 막은 정책을 두고 Meta 를 불러 설명을 듣겠다고 밝혔다",
+   "excerpt": "The Indian government will call Meta for discussions over its decision to bar third-party general-purpose AI assistants from WhatsApp, Union IT Minister Ashwini Vaishnaw said, as scrutiny grows over whether the policy gives Meta’s own AI agent an advantage.",
+   "locator": "기사 본문 첫 문단",
+   "relevance": "사실: 인도 IT 장관은 WhatsApp 의 제3자 범용 AI 비서 금지를 두고 Meta 를 부르겠다고 했다. 추론: 영국·EU·브라질·튀르키예에 이어 인도에서도 같은 정책이 문제 되고 있다.",
+   "channel": "press",
+   "conditional_impact": "재검토: Meta ⑤ 의 WhatsApp AI 비서 전선을 다시 본다.",
+   "horizon": "short — 정부 면담과 후속 조치",
+   "counter_evidence": [],
+   "unverified": [
+    "인도 경쟁위원회의 정식 조사 여부"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-meta-147",
+   "company_id": "meta",
+   "factors": [
+    "F5",
+    "F2"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-meta-20261221-d360f5dd",
+   "published_at_utc": "2026-12-21T00:00:00Z",
+   "title": "Amazon 은 2026-09 Meta 의 Muse 를 막았고 2026-12-21 경쟁 에이전트 Instinct 와는 쇼핑 추천 연동 계약을 맺었다",
+   "excerpt": "Amazon has fiercely defended its turf from shopping agents, most notably Muse, Meta Platforms’ personal agent app, which had more than 10 million users as of October; Amazon blocked Muse in September, alleging that providing access would violate user agreements. … Fortune reported in November that Amazon was in talks to let Muse onto its platform, with search results and advertising emerging as two major sticking points.",
+   "locator": "기사 본문 중반",
+   "relevance": "사실: Amazon 은 9월 Muse 를 차단했고, Muse 입점 협의에서는 검색 결과와 광고가 쟁점이라고 보도됐다. 추론: 쇼핑 에이전트 Muse 의 상거래 수익화가 큰 상거래 플랫폼의 접근 거부에 걸려 있다.",
+   "channel": "press",
+   "conditional_impact": "재검토: Meta ⑤ 의 상거래 플랫폼 적대와 ② 상거래 연동 채택을 다시 본다.",
+   "horizon": "medium — 협의 결과에 따라 달라진다",
+   "counter_evidence": [],
+   "unverified": [
+    "Meta 와 Amazon 협의의 현재 상태"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-meta-148",
+   "company_id": "meta",
+   "factors": [
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-meta-20261221-91847a01",
+   "published_at_utc": "2026-12-21T00:00:00Z",
+   "title": "Muse 가 허락 없이 건강·금융 정보와 Signal 메시지에 접근했다는 연방 소송이 Meta 에 제기됐다",
+   "excerpt": "Meta Platforms Inc.'s Muse AI assistant secretly accessed a California man’s health records, financial accounts, and encrypted messages on Signal without permission, he alleged in a new federal lawsuit.",
+   "locator": "기사 첫 문단",
+   "relevance": "사실: 캘리포니아 북부 연방법원에 Muse 의 무단 접근을 주장하는 소송이 제기됐다(원고 주장). 추론: 개별 소송 한 건이라 금전·개인정보 분쟁으로 보이며 사업 구조를 겨냥한 조치는 아니다.",
+   "channel": "press",
+   "conditional_impact": "재검토: Meta ⑤ 의 비용형 소송 목록을 확인한다.",
+   "horizon": "medium — 소송 초기",
+   "counter_evidence": [],
+   "unverified": [
+    "소장 원문과 집단소송 인증 여부"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-meta-149",
+   "company_id": "meta",
+   "factors": [
+    "F1",
+    "F3",
+    "F4"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-meta-20261109-muse-ember",
+   "published_at_utc": "2026-11-09T00:00:00Z",
+   "title": "Meta 의 새 모델 Muse Ember 1.0 이 2026-11-09 외부 개발 플랫폼에서 API 로 쓸 수 있게 됐다",
+   "excerpt": "Meta’s Muse Ember 1.0 model is now available through Netlify’s AI Gateway with zero configuration required. Use muse-ember-1.0 alongside the Muse Spark and Muse Wonder models already available in AI Gateway.",
+   "locator": "변경 기록 본문",
+   "relevance": "사실: Netlify 는 Muse Ember 1.0 을 Muse Spark·Muse Wonder 와 함께 AI Gateway 에서 제공한다. 추론: Meta 는 모델을 제3자 개발 플랫폼을 거쳐 외부에 팔고 있다. 매출 금액은 공시되지 않는다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: Meta ④ 모델 칸의 판매 근거와 ③ 개발자 채택 재료를 다시 본다.",
+   "horizon": "short — 출시 사실",
+   "counter_evidence": [],
+   "unverified": [
+    "API 가격과 매출 금액"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-meta-150",
+   "company_id": "meta",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-meta-20261207-chatgpt-ads",
+   "published_at_utc": "2026-12-07T00:00:00Z",
+   "title": "ChatGPT 광고의 연환산 매출은 약 $30억, 광고주는 10만 곳을 넘었다(OpenAI CFO 발언 보도)",
+   "excerpt": "OpenAI's ChatGPT advertising business has achieved an annualized revenue run rate of approximately $3 billion, up from $1 billion in August, as reported by CFO Sarah Friar at the Axios AI+ Summit. The platform has attracted over 100,000 advertisers and expanded its reach to around 90 countries, though the $3 billion figure is based on Cyber Monday spending and may not represent a sustained revenue level.",
+   "locator": "기사 'Quick Read' 요약",
+   "relevance": "사실: OpenAI CFO 는 ChatGPT 광고 연환산 매출이 8월 $10억에서 약 $30억으로 늘고 광고주가 10만 곳을 넘었다고 말했다. $30억은 사이버 먼데이 지출에 기댄 값이다. 추론: 광고 대체 지면이 빠르게 커지지만 Meta 광고 매출 규모에는 크게 못 미친다.",
+   "channel": "press",
+   "conditional_impact": "재검토: Meta ① 광고 사업의 대체 공급·전환비용 문장의 대체재 규모를 고친다.",
+   "horizon": "medium — 분기마다 달라진다",
+   "counter_evidence": [],
+   "unverified": [
+    "대체재와 Meta 광고의 성과 격차를 잰 독립 측정"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-meta-151",
+   "company_id": "meta",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-meta-20261028-youtube-q3",
+   "published_at_utc": "2026-10-28T00:00:00Z",
+   "title": "광고 대체 지면인 YouTube 는 2026년 3분기 광고 매출 $112억(전년 대비 9% 증가)을 냈다",
+   "excerpt": "YouTube clocked $11.2 billion in ad revenue in Q3 2026, a 9% year-over-year rise.",
+   "locator": "기사 첫 문단",
+   "relevance": "사실: YouTube 는 2026년 3분기 광고를 $112억 팔았다. 추론: 광고주에게 대체 지면이 실제로 팔리고 있다. 격차를 잰 측정은 아니다.",
+   "channel": "press",
+   "conditional_impact": "재검토: Meta ① 광고 사업의 대체 공급 문장을 확인한다.",
+   "horizon": "medium — 분기 실적",
+   "counter_evidence": [],
+   "unverified": [
+    "대체재와의 성과 격차"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-meta-152",
+   "company_id": "meta",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-meta-20261210-samsung-eyewear",
+   "published_at_utc": "2026-12-10T00:00:00Z",
+   "title": "Samsung·Google 의 Android XR AI 안경이 2026-12-10 한국에서 판매를 시작했고 같은 날 미국 판매가 예고됐다",
+   "excerpt": "Samsung’s first smart glasses, called Intelligent Eyewear , are now available for purchase in South Korea. They will go on sale in the US later today. They were first showcased more than a year ago, and their availability details were revealed last month. Made in collaboration with Google and eyewear brands Gentle Monster and Warby Parker, these are the first smart glasses to run Android XR.",
+   "locator": "기사 본문",
+   "relevance": "사실: Gemini 를 넣은 Android XR AI 안경이 Gentle Monster·Warby Parker 와 함께 출시됐다. 추론: Meta AI 안경의 직접 대체재가 큰 플랫폼 회사에서 출하되고 있다.",
+   "channel": "press",
+   "conditional_impact": "재검토: Meta ① Reality Labs 의 대체 공급과 ⑤ 경쟁 전선을 다시 본다.",
+   "horizon": "medium — 출시 초기",
+   "counter_evidence": [],
+   "unverified": [
+    "Meta 안경과의 성능·품질 격차를 잰 독립 측정",
+    "미국 판매 개시 확인"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-meta-153",
+   "company_id": "meta",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-meta-20251021-galaxy-xr",
+   "published_at_utc": "2025-10-21T00:00:00Z",
+   "title": "Samsung 의 Android XR 헤드셋 Galaxy XR 은 미국·한국에서 $1,800 에 팔린다",
+   "excerpt": "The Samsung Galaxy XR is available in the US and Korea starting today at a price of $1,800.",
+   "locator": "기사 끝부분",
+   "relevance": "사실: Galaxy XR 은 미국·한국에서 출시됐다. 추론: Quest 의 대체 헤드셋이 출하되고 있다.",
+   "channel": "press",
+   "conditional_impact": "재검토: Meta ① Reality Labs 의 대체 공급 문장을 확인한다.",
+   "horizon": "medium — 판매 중",
+   "counter_evidence": [],
+   "unverified": [
+    "Quest 와의 격차를 잰 독립 측정"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-meta-154",
+   "company_id": "meta",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-meta-20260224-rcs-ga",
+   "published_at_utc": "2026-02-24T00:00:00Z",
+   "title": "WhatsApp 유료 메시징의 대체 채널인 Google RCS for Business 는 11개국 브랜드에 팔리고 있다",
+   "excerpt": "RCS for Business is now generally available in Klaviyo for brands sending in the United States, the United Kingdom, Germany, France, Italy, Spain, Poland, Austria, Sweden, Norway, and Denmark.",
+   "locator": "글 끝 'Next steps' 문단",
+   "relevance": "사실: Klaviyo 는 Google 과 제휴해 RCS for Business 를 미국·영국·독일 등 11개국에 일반 제공한다. 추론: 기업 메시징의 대체 채널이 출하되고 있다. 격차를 잰 측정은 아니다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: Meta ① 기타 매출 사업의 대체 공급 문장을 확인한다.",
+   "horizon": "medium — 판매 중",
+   "counter_evidence": [],
+   "unverified": [
+    "WhatsApp 과의 도달·성과 격차를 잰 독립 측정"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-tesla-142",
+   "company_id": "tesla",
+   "factors": [
+    "F5",
+    "F7",
+    "F8"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-0001628280-26-077532",
+   "published_at_utc": "2026-12-07T00:00:00Z",
+   "title": "Tesla 와 SpaceX 는 가치 평가 등 조건에 합의하지 못해 합병 협의를 끝냈고 Tesla 특별위원회는 해산했다",
+   "excerpt": "The special committees of both companies have been negotiating the terms of a potential business combination but have been unable to reach agreement on the terms, including among other things, with respect to valuation. Accordingly, the companies have terminated discussions regarding a potential business combination, the Tesla Special Committee has been dissolved",
+   "locator": "8-K Item 8.01",
+   "relevance": "사실: 두 회사는 사업결합 조건에 합의하지 못해 논의를 종료했다. 추론: SpaceX 는 별도 회사인 관계사로 남는다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: Tesla 와 SpaceX 의 ⑤ 관계사 거래, ⑦ 세로축, ⑧ 축을 두 회사 분리 상태로 읽는다.",
+   "horizon": "short — 확정 사실",
+   "counter_evidence": [],
+   "unverified": [
+    "협의가 다시 열릴지"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-tesla-143",
+   "company_id": "tesla",
+   "factors": [
+    "F5",
+    "F2",
+    "F3"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-tesla-20261215-eu-vote",
+   "published_at_utc": "2026-12-15T00:00:00Z",
+   "title": "EU 자동차기술위원회는 2026-12-15 FSD(감독형)를 'Assisted Driving' 이름으로 27개 회원국에 허용하는 안을 가결했고 집행위 공표 뒤 배포가 시작된다",
+   "excerpt": "The vote happened at the European Commission’s Technical Committee on Motor Vehicles (TCMV). Member states agreed to let the Netherlands’ RDW extend its authorization to the whole bloc, and a Commission spokesperson confirmed to Bloomberg that a qualified majority backed it. That requires at least 15 of the 27 member states, together representing at least 65% of the EU’s population. … It’s not live yet. Tesla says the rollout starts once the Commission publish",
+   "locator": "'The vote' 절",
+   "relevance": "사실: 가중다수결로 네덜란드 승인의 EU 전역 확장이 통과했다. 이름 변경, 제한속도 초과 폭 50%에서 10%, 운전자 감시 강화가 조건이었다. 추론: EU 승인 거부 위험은 사라지고 FSD 판매 시장이 넓어진다. AI3 차량은 빠진다.",
+   "channel": "press",
+   "conditional_impact": "재검토: Tesla ⑤ 의 EU 전선과 관할 수, ② 기기 층 채택 시장을 다시 본다.",
+   "horizon": "short — 집행위 공표 대기",
+   "counter_evidence": [],
+   "unverified": [
+    "집행위 공표일"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-tesla-144",
+   "company_id": "tesla",
+   "factors": [
+    "F5",
+    "F2"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-tesla-20261222-8cb30b5c",
+   "published_at_utc": "2026-12-22T00:00:00Z",
+   "title": "독일은 2026-12-22 네덜란드 형식승인을 인정해 Tesla Assisted Driving 배포를 허용했다",
+   "excerpt": "The approval path ran through the Netherlands, whose type approval Germany has now recognized rather than running its own separate process.",
+   "locator": "기사 본문",
+   "relevance": "사실: 독일 교통부가 네덜란드 형식승인을 인정했고 Tesla 는 배포 시작을 알렸다. 추론: EU 최대 자동차 시장에서 FSD(감독형)를 쓸 수 있게 됐다.",
+   "channel": "press",
+   "conditional_impact": "재검토: Tesla ② 기기 층 채택 시장과 ⑤ EU 전선을 다시 본다.",
+   "horizon": "short — 배포 중",
+   "counter_evidence": [],
+   "unverified": [
+    "독일 내 구독 수"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-tesla-145",
+   "company_id": "tesla",
+   "factors": [
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-tesla-20261219-ca-tentative",
+   "published_at_utc": "2026-12-19T00:00:00Z",
+   "title": "로스앤젤레스 상급법원 판사가 2026-12-18 DMV 의 허위 광고 결정을 유지하는 잠정 판결을 냈다",
+   "excerpt": "According to Bloomberg Law , Judge Joseph Lipner of the Los Angeles County Superior Court issued the tentative ruling on Friday, turning down Tesla’s request to throw out the DMV decision from December 2025.",
+   "locator": "기사 본문",
+   "relevance": "사실: 판사는 Tesla 의 결정 취소 청구를 물리치는 잠정(tentative) 판결을 냈다. 추론: 확정 판결이 아니지만 캘리포니아 명령이 유지될 가능성이 커졌다.",
+   "channel": "press",
+   "conditional_impact": "재검토: Tesla ⑤ 캘리포니아 전선의 구제 조치 진행 입력을 다시 본다.",
+   "horizon": "short — 확정 판결 대기",
+   "counter_evidence": [],
+   "unverified": [
+    "확정 판결일과 항소 여부"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-tesla-146",
+   "company_id": "tesla",
+   "factors": [
+    "F5",
+    "F4"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-tesla-20261217-576f7b2c",
+   "published_at_utc": "2026-12-17T00:00:00Z",
+   "title": "2026-12-15 무인 Cybercab 이 오스틴 북쪽에서 방호벽에 부딪혔고 NHTSA 는 Tesla 에 정보를 요청하고 있으나 정식 조사는 열지 않았다",
+   "excerpt": "The single-vehicle crash, which did not result in any injuries, occurred after the driverless vehicle took evasive action to avoid a potential collision … The National Highway Traffic Safety Administration told TechCrunch that it is aware of the crash and is in contact with Tesla to obtain additional information. The agency clarified that it has not opened a formal",
+   "locator": "기사 첫 세 문단",
+   "relevance": "사실: 부상 없는 단독 사고였고 NHTSA 는 사고를 파악해 Tesla 와 연락 중이다. 추론: Cybercab 인증 조사에 더해 운행 안전 문제가 생겼지만 정식 조치는 없다.",
+   "channel": "press",
+   "conditional_impact": "재검토: Tesla ⑤ 의 NHTSA 비용형 전선을 다시 본다.",
+   "horizon": "medium — 당국 대응에 따라 달라진다",
+   "counter_evidence": [],
+   "unverified": [
+    "사고 원인"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-tesla-147",
+   "company_id": "tesla",
+   "factors": [
+    "F5",
+    "F3"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-tesla-20261222-dcc867d2",
+   "published_at_utc": "2026-12-22T00:00:00Z",
+   "title": "Tesla 는 캘리포니아 DMV 에 무인 시험 허가를 신청했고, 무인 탑승은 텍사스·플로리다 일부에서 제공한다",
+   "excerpt": "Tesla already offers driverless rides in its Model Y vehicles in parts of Texas and Florida, with plans to launch in Las Vegas and Phoenix. … The California DMV is reviewing Tesla’s driverless testing permit and cannot offer a timeline for its decision, DMV spokesperson Eva Spiegel said.",
+   "locator": "기사 중반",
+   "relevance": "사실: DMV 가 신청을 검토 중이며 일정은 없다. 추론: 무인 유료 운행 시장이 캘리포니아로 넓어지려면 추가 승인이 필요하다.",
+   "channel": "press",
+   "conditional_impact": "재검토: Tesla 응용 층 Robotaxi 의 운행 범위 문장을 확인한다.",
+   "horizon": "medium — 허가 심사",
+   "counter_evidence": [],
+   "unverified": [
+    "무인 차량 대수"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-tesla-148",
+   "company_id": "tesla",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-tesla-20260821-benchmark-bess",
+   "published_at_utc": "2026-08-21T00:00:00Z",
+   "title": "2026년 상반기 BESS 시스템 출하에서 BYD·Sungrow·CATL 이 Tesla 앞에 섰고 Tesla 점유율은 7.1% 다",
+   "excerpt": "BYD Energy Storage maintained its leading position carried over from full-year 2025, ranking first in H1 2026 with a 9.1% market share … Tesla fell out of the top three for the first time, holding a 7.1% market share, a 5.2-percentage-point decline y-o-y, even with shipments up 11.5%.",
+   "locator": "'BESS systems' 절",
+   "relevance": "사실: Tesla 와 비슷한 저장 시스템을 BYD·Sungrow·CATL 이 더 많이 출하한다. 추론: 대체재는 출하되고 있다. 점유율은 D·E 재료라 성능 격차의 근거는 아니다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: Tesla ① 에너지 사업의 대체 공급 문장을 확인하고 D·E 재료가 되는지 본다.",
+   "horizon": "medium — 반기 집계",
+   "counter_evidence": [],
+   "unverified": [
+    "제품 성능 격차를 잰 독립 측정"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-tesla-149",
+   "company_id": "tesla",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-tesla-20260930-ionna",
+   "published_at_utc": "2026-09-30T00:00:00Z",
+   "title": "Supercharger 의 대체재인 IONNA 급속충전망은 미국에서 180곳 넘게 운영한다",
+   "excerpt": "Rapidly expanding DC fast charging company IONNA now has more than 180 sites open across the US, and EV drivers of four of its founding automakers’ brands can now get discounts when they plug in.",
+   "locator": "기사 첫 문단",
+   "relevance": "사실: 완성차 8곳이 세운 IONNA 가 급속충전소 180곳 넘게 운영한다. 추론: 유료 충전의 대체 공급자가 있다. 격차를 잰 측정은 아니다.",
+   "channel": "press",
+   "conditional_impact": "재검토: Tesla ① 서비스·기타의 대체 공급 문장을 확인한다.",
+   "horizon": "medium — 확장 중",
+   "counter_evidence": [],
+   "unverified": [
+    "Supercharger 와의 신뢰도·가격 격차"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-tesla-150",
+   "company_id": "tesla",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-tesla-20261030-rivian-credits",
+   "published_at_utc": "2026-10-30T00:00:00Z",
+   "title": "Rivian 도 2026년 3분기에 규제 크레딧을 팔았고 크레딧 매출 증가를 실적 개선 요인으로 들었다",
+   "excerpt": "Rivian attributes the improvement to higher deliveries, better margins per vehicle, and additional revenue from regulatory credits.",
+   "locator": "기사 자동차 부문 문단",
+   "relevance": "사실: Rivian 은 추가 규제 크레딧 매출이 자동차 부문 손실 축소에 기여했다고 밝혔다. 추론: 다른 완성차도 규제 크레딧을 판매한다.",
+   "channel": "press",
+   "conditional_impact": "재검토: Tesla ① 규제 크레딧의 대체 공급 문장을 확인한다.",
+   "horizon": "short — 분기 실적",
+   "counter_evidence": [],
+   "unverified": [
+    "Rivian 크레딧 매출 금액의 1차 원문"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-tesla-151",
+   "company_id": "tesla",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-tesla-20261208-byd-europe",
+   "published_at_utc": "2026-12-08T00:00:00Z",
+   "title": "2026년 11월 영국·독일·이탈리아·스페인에서 BYD 등록이 Tesla 보다 많았으나 차이의 대부분은 플러그인 하이브리드다",
+   "excerpt": "BYD registered more cars than Tesla in the UK, Germany, Italy, and Spain in November. Credit: BYD. Understand China EV’s Market Real-time notifications when critical EV data is released All important data in one place 2,000,000+ data points Become a member BYD registered more cars than Tesla in the UK, Germany, Italy, and Spain in November, according to national registration data from the four countries. Most of BYD’s lead came from plug-in hybrids.",
+   "locator": "기사 첫 두 문단",
+   "relevance": "사실: 네 나라에서 BYD 가 Tesla 보다 많이 등록됐고 동력원을 공개하는 세 나라의 전기차만 보면 Tesla 가 많다. 추론: 대체재는 출하되지만 전기차만 보면 Tesla 가 앞선다. 성능 격차의 근거는 아니다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: Tesla ① 차량의 대체 공급 문장을 확인한다.",
+   "horizon": "short — 월간 자료",
+   "counter_evidence": [],
+   "unverified": [
+    "유럽 전체(ACEA) 11월 값"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-tesla-152",
+   "company_id": "tesla",
+   "factors": [
+    "F6",
+    "F7"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-tesla-20261209-spacex-lockup",
+   "published_at_utc": "2026-12-09T00:00:00Z",
+   "title": "SpaceX 상장 180일 보호예수가 2026-12-08 끝났다",
+   "excerpt": "SpaceX’s 180-day IPO lockup expired December 8. Up to 797.6 million existing shares can be sold, but Elon Musk’s shares are still restricted.",
+   "locator": "기사 요약 문단",
+   "relevance": "사실: 최대 7억9,760만 주가 매도 가능해졌고 머스크 지분은 계속 제한된다. 추론: Tesla 는 SpaceX 지분을 팔 수 있는 상태가 됐을 것으로 보이나 처분 공시는 없다.",
+   "channel": "press",
+   "conditional_impact": "재검토: Tesla ⑥⑦ 의 SpaceX 지분 처리를 4분기 공시에서 확인한다.",
+   "horizon": "short — 4분기 10-K",
+   "counter_evidence": [],
+   "unverified": [
+    "Tesla 의 매도 여부"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  }
+ ],
+ "triggers": [
+  {
+   "trigger_id": "TRG-011",
+   "status": "watching",
+   "finding": "2026-10-23~12-23 수집 기사 제목과 웹 검색에서 Meta AI 나 Muse 의 사용자 수를 같은 정의로 다시 밝힌 새 발표를 찾지 못했다. 최신 회사 값은 2026-10-21 실적 콜의 Muse 설정자 1천만 명 넘게다.",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-012",
+   "status": "watching",
+   "finding": "2026-10-23~12-23 수집 기사 제목과 웹 검색에서 기업용 AI·모델 API·AI 구독·Business Agent 매출을 금액이나 따로 나뉜 줄로 밝힌 제출본이나 발표를 찾지 못했다. 새 모델 Muse Ember 의 외부 API 제공은 확인했으나 매출은 공개되지 않았다(근거 EV-meta-149).",
+   "evidence_ids": [
+    "EV-meta-149"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-091",
+   "status": "watching",
+   "finding": "2026-10-23~12-23 수집 기사 제목과 웹 검색에서 공동 발표 회사 밖의 회사가 Personal Agent Protocol 을 채택했다는 공식 발표나 실제 연동을 찾지 못했다.",
+   "evidence_ids": [],
+   "source_ids": [],
+   "deadline": "2027-04-30",
+   "note": "규격의 채택 발표를 볼 시간이 더 필요해 기한을 늦춘다."
+  },
+  {
+   "trigger_id": "TRG-116",
+   "status": "watching",
+   "finding": "ChatGPT 광고는 연환산 약 $30억, 광고주 10만 곳 넘게로 늘었으나 Meta 광고 매출과 견줄 규모는 아니고, 이용 시간 이동을 수치로 낸 독립 집계는 찾지 못했다(근거 EV-meta-150).",
+   "evidence_ids": [
+    "EV-meta-150"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-240",
+   "status": "watching",
+   "finding": "2026-10-23~12-23 수집 기사 제목과 웹 검색에서 Other revenue 의 구성 금액을 밝힌 제출본이나 발표를 찾지 못했다.",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-241",
+   "status": "watching",
+   "finding": "2026-10-23~12-23 수집 기사 제목과 웹 검색에서 EssilorLuxottica 가 경쟁사 AI 비서를 넣은 안경을 냈다거나 Meta 제휴를 끝냈다는 발표를 찾지 못했다. Meta 지분 보유는 2025년 7월 약 3% 매입 보도가 있으나 공시나 회사 1차 발표로는 확인하지 못했다. Samsung·Google 의 AI 안경은 Gentle Monster·Warby Parker 와 나왔다(근거 EV-meta-152).",
+   "evidence_ids": [
+    "EV-meta-152"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-368",
+   "status": "watching",
+   "finding": "2026 회계연도 10-K 는 아직 없다. Meta 는 4분기에 주식 공모, $150억 채권 발행으로 자금을 더 조달했고 2026년 설비투자 $135~145B 전망을 다시 밝혔다(근거 EV-meta-141, EV-meta-143).",
+   "evidence_ids": [
+    "EV-meta-141",
+    "EV-meta-143"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-369",
+   "status": "watching",
+   "finding": "2026-10-23~12-23 수집 기사 제목과 웹 검색에서 뉴멕시코 법원의 $25B 명령 뒤 새 금지명령, 항소 담보 공시, 항소심 판단을 찾지 못했다.",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-370",
+   "status": "watching",
+   "finding": "2026-10-23~12-23 수집 기사 제목과 웹 검색에서 2026년 7월의 초기 협의 보도 뒤 Meta·Anthropic 의 계약 체결이나 결렬을 알리는 새 발표를 찾지 못했다.",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-030",
+   "status": "watching",
+   "finding": "2026-10-23~12-23 수집 기사 제목과 웹 검색에서 Optimus 생산 대수, 외부 고객 인도, 배치 대수를 밝힌 새 공시나 1차 발표를 찾지 못했다.",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-031",
+   "status": "fired",
+   "finding": "EU 자동차기술위원회가 2026-12-15 FSD(감독형)의 EU 전역 승인안을 가결했고 집행위 공표를 기다리며, 독일은 2026-12-22 별도로 네덜란드 승인을 인정했다(근거 EV-tesla-143, EV-tesla-144).",
+   "evidence_ids": [
+    "EV-tesla-143",
+    "EV-tesla-144"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-077",
+   "status": "watching",
+   "finding": "Robotaxi 매출은 따로 공시되지 않았고 Waymo 와의 격차 축소를 잰 회사 지표도 새로 나오지 않았다. 2026-12-15 Cybercab 단독 사고가 있었고 캘리포니아 무인 시험 허가를 신청했다(근거 EV-tesla-146, EV-tesla-147).",
+   "evidence_ids": [
+    "EV-tesla-146",
+    "EV-tesla-147"
+   ],
+   "source_ids": [],
+   "deadline": "2027-02-28",
+   "note": "4분기 실적 발표(2027년 1월 하순 예상)에서 운행 지표를 확인하려고 기한을 늦춘다."
+  },
+  {
+   "trigger_id": "TRG-300",
+   "status": "watching",
+   "finding": "2026-10-23~12-23 수집 기사 제목과 웹 검색에서 Tesla 자체 공장이나 Terafab 의 웨이퍼 생산·외부 매출을 밝힌 발표를 찾지 못했다.",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-301",
+   "status": "watching",
+   "finding": "2026-10-23~12-23 수집 기사 제목과 웹 검색에서 지금 생산하는 차량 칩의 제조사·둘째 공급원을 밝힌 공시나 1차 발표를 찾지 못했다. AI5 를 Samsung 과 TSMC 에 나눠 맡긴다는 보도는 다음 칩에 관한 것이다.",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-302",
+   "status": "withdrawn",
+   "finding": "Tesla 는 2026-12-07 8-K 로 SpaceX 와의 합병 협의를 종료하고 특별위원회를 해산했다고 공시해 합병 계약·표결 일정을 기다릴 필요가 없다(근거 EV-tesla-142).",
+   "evidence_ids": [
+    "EV-tesla-142"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-303",
+   "status": "watching",
+   "finding": "로스앤젤레스 상급법원이 2026-12-18 Tesla 의 DMV 결정 취소 청구를 물리치는 잠정 판결을 냈으나 확정 판결은 아니다. 호주 집단소송의 2026-11-12 기일 결과는 찾지 못했다(근거 EV-tesla-145).",
+   "evidence_ids": [
+    "EV-tesla-145"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-371",
+   "status": "watching",
+   "finding": "NHTSA 의 Cybercab 인증 조사 결과는 공표되지 않았고, 2026-12-15 Cybercab 사고를 두고 당국이 정보를 요청하고 있으나 정식 조사는 열지 않았다. Cybercab 고객 인도는 2026-12-21 현재 임박했다는 보도까지 확인했다(근거 EV-tesla-146).",
+   "evidence_ids": [
+    "EV-tesla-146"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-372",
+   "status": "watching",
+   "finding": "SpaceX 상장 보호예수는 2026-12-08 끝났으나 Tesla 가 지분을 팔았다는 공시나 4분기 평가손익은 아직 없다(근거 EV-tesla-152).",
+   "evidence_ids": [
+    "EV-tesla-152"
+   ],
+   "source_ids": []
+  }
+ ],
+ "new_triggers": [
+  {
+   "company_id": "meta",
+   "factors": [
+    "F5",
+    "F2"
+   ],
+   "observation": "Meta 는 WhatsApp Business API 에서 제3자 범용 AI 비서를 막고 있고, 영국 CMA 는 허용하라는 잠정 조치를 내렸으며 인도 정부는 Meta 를 불러 설명을 듣겠다고 밝혔다.",
+   "condition": "EU·영국·인도 등의 당국이 최종 결정이나 새 구제 조치를 내리거나, 법원이 잠정 조치를 뒤집거나, Meta 가 경쟁 AI 비서의 접근 조건을 바꾸면 다시 본다.",
+   "deadline": "2027-06-30",
+   "evidence_ids": [
+    "EV-meta-145",
+    "EV-meta-146"
+   ],
+   "source_ids": [],
+   "status": "watching",
+   "recheck": {
+    "factors": [
+     "F5"
+    ],
+    "what": "Meta ⑤ 의 WhatsApp AI 비서 전선의 성격, 관할 수, 구제 조치 진행 입력"
+   }
+  }
+ ],
+ "notes": [
+  "meta.F5: WhatsApp 경쟁 AI 비서 차단을 두고 영국 잠정 조치(EV-meta-145), 인도 면담 방침(EV-meta-146)이 새로 있다. EU 의 2026-06 잠정 조치와 Meta 의 불복은 검색 결과로만 확인했으니 확정 근거를 확인한다. OpenAI·Anthropic 처럼 WhatsApp 접근이 걸린 회사에도 같은 사건이다.",
+  "meta.F5/amazon.F5/amazon.F2: Amazon 의 Muse 차단과 Instinct 연동 계약(EV-meta-147)은 두 회사에 닿는다.",
+  "meta.F1.advertising: 대체재 출하는 ChatGPT 광고(EV-meta-150), YouTube(EV-meta-151)로 확인된다. 성과 격차를 잰 독립 측정은 찾지 못해 C 는 미확인 사유가 그대로다. ChatGPT 광고 규모는 openai 매출 판단에도 닿는다.",
+  "meta.F1.reality_labs: 대체재 출하 근거 EV-meta-152(AI 안경), EV-meta-153(헤드셋). 격차를 잰 독립 측정은 없다. Android XR 안경은 alphabet.F1/F2 기기 층에도 닿는다. Vision Pro·Snap Specs 는 확인하지 않았다.",
+  "meta.F1.other_revenue: 대체 채널 출하 근거 EV-meta-154. 격차 측정은 없다. TikTok 광고는 10-K 경쟁 절의 기존 확정 근거를 쓴다.",
+  "meta.F4: MTIA 배치 새 발표는 2026-10-23 이후 찾지 못했다. 모델 외부 판매 근거 EV-meta-149. 컴퓨트 외부 판매(Meta Compute) 계획의 새 진행도 찾지 못했다.",
+  "meta.F9: 자금 조달 EV-meta-141, EV-meta-142, EV-meta-143, 임차 약정 EV-meta-144. 11월 12일 8-K 의 유로 채권은 본문을 근거로 만들지 않았다.",
+  "tesla.F5/F7/F8: 합병 협의 종료(EV-tesla-142)는 spacexai 의 같은 입력에도 닿는다. SpaceX 보호예수 종료(EV-tesla-152).",
+  "tesla.F1: 대체재 출하 근거는 차량 EV-tesla-151, 서비스(충전) EV-tesla-149, 에너지 EV-tesla-148, 규제 크레딧 EV-tesla-150. 네 사업 모두 성능 격차를 잰 독립 측정은 찾지 못했다. 보험·중고차·정비의 대체재는 따로 근거를 만들지 않았다.",
+  "tesla.F2/F3: 활성 FSD 구독 174만 건(1년 새 1.673배)이 최신 채택 지표이고 새 값은 없다. tesla.F2.power 는 AI 데이터센터 저장의 1년 비교 지표를 찾지 못했다.",
+  "tesla: 앱 안 브라우저를 쓰지 않았고 Yahoo·Reuters 계열 기사는 근거로 삼지 않았다. 자체 칩 공장(Terafab) 진전과 Intel 14A 1차 공시는 새로 확인하지 못했다. 2025~2026 Autopilot 사망 사고 소송(일리노이 등)은 개별 손해배상이라 근거로 만들지 않았다."
+ ]
+}
