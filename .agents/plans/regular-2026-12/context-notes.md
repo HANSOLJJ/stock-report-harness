@@ -11,3 +11,5 @@
 - TSMC 의 `ocf_ttm`·`fcf_ttm` 은 이어받은 관측(q3a)을 그대로 쓴다. 검토 재무제표 값과의 차이가 100만 달러에 못 미쳐 점수에 닿지 않는다. 바꿀 값은 `work/observations/finance.json` 의 `pending_replacements` 에 있다.
 - SpaceX 의 `revenue_ttm` 은 분기 값이지만 계산 코드가 `revenue_ttm_full` 을 먼저 읽으므로 고치지 않는다.
 - 판단 세션은 `work/judge/<회사>/` 에 판단 파일을 쓰고 `work/apply_judgments.py` 로 반영한다. 점수 확인은 `work/score.py` 로 한다(파일을 쓰지 않는다).
+- 이전 실행에서 결론이 난 트리거 37건은 판단이 가리키지 않음을 확인하고 이번 실행 목록에서 뺐다. 새 트리거 번호는 이전 실행의 가장 큰 번호 다음부터 매긴다.
+- ② 모델 층의 에이전트 실무 축은 AA-Briefcase 로 잰다. Artificial Analysis 가 GDPval-AA 를 이전 판으로 표시했다. 두 측정 모두 Anthropic 이 1위다.

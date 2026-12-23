@@ -44,7 +44,7 @@ def main() -> int:
     problems: list[str] = []
     warnings: list[str] = []
     counts = {"출처": 0, "근거": 0, "이전 트리거": 0, "새 트리거": 0}
-    next_trg = max(int(t[4:]) for t in trg) + 1
+    next_trg = max(int(t[4:]) for t in [*trg, *prev]) + 1
     files = sorted(PARTS.glob("*.json"))
     if only:
         files = [PARTS / f"{only}.json"]
