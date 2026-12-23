@@ -322,6 +322,9 @@ const INPUT_LABELS = {
   generation_gap: { label: '세대 격차', help: '세 축(종합 지능·에이전트 실무·코딩) 가운데 두 축 이상에서 독립 측정 1위이고, 2위가 따라오는 데 모델 6개월·칩·파운드리 12개월 이상 걸렸는가' },
   generation_gap_months: { label: '세대 격차 개월 수', help: '2위가 그 수준에 도달하는 데 걸린 개월 수. 임계는 모델 6개월, 칩·파운드리 12개월(대량 출하 기준)' },
   leap_independent: { label: '독립 측정', help: '성능 도약 주장이 독립 측정으로 확인됐는가. 아니면 성능 도약을 통과로 적어도 부분 통과로 계산한다' },
+  // 규칙 v3.0 이상 ② 층별 입력. 비운 배수는 "미확인" 으로 보인다(valueText).
+  adaptation: { label: '패러다임 적응', help: '새 판에 맞춘 제품을 냈고 그 제품의 채택 지표가 있는가' },
+  adoption_multiple: { label: '채택 지표의 1년 배수', help: '새 판용 제품의 이용자나 매출이 1년 사이 몇 배가 됐는가. 모르면 비운다' },
   // 2026-10-08 규칙 v2.0 ③ 가속도 지표 단계. 문장은 rules.md 3절 ③ 의 단계 표에서 왔다.
   acceleration_tier: { label: '가속도 지표 단계', help: 'a 매출 전부가 AI · b AI 지배 세그먼트·제품선 · c 대리 지표(최대 절반) · d AI 제품 사용량 시계열 · e 없음(점수 없음)' },
   acceleration_growth_rates: { label: '가속도 성장률 두 개', help: '같은 정의의 성장률 두 개(수준값 세 개)' },
@@ -340,7 +343,7 @@ function inputLabel(key) {
 
 // 2026-10-08 규칙 v2.0: 분기·개월 수(pricing_sustained_quarters·generation_gap_months)도 숫자 값이다. 양수에 + 를 붙이는 것은
 // 등급처럼 더하는 값에만 한다. key 를 주지 않는 자리는 지금처럼 붙인다.
-const COUNT_KEYS = new Set(['pricing_sustained_quarters', 'generation_gap_months']);
+const COUNT_KEYS = new Set(['pricing_sustained_quarters', 'generation_gap_months', 'adoption_multiple']);
 
 // 2026-10-14 규칙 v3.0 계획 S0b: ④ 층별 보유표({chip: 'sold', ...})·⑧ 축({customer: {status, rung, ...}})처럼 객체인
 // 판정 재료가 String(v) 를 거쳐 [object Object] 로 보였다. 객체는 짧은 요약으로 그리고, 고치기는 CLI(--json)로 한다.
@@ -370,7 +373,8 @@ function objectValueText(v, depth) {
 }
 
 function valueText(v, key) {
-  if (v !== null && typeof v === 'object') return objectValueText(v, 0);
+  if (v === null || v === undefined) return key === 'adoption_multiple' ? '미확인' : '없음';
+  if (typeof v === 'object') return objectValueText(v, 0);
   const s = String(v);
   if (VALUE_LABELS[s]) return VALUE_LABELS[s];
   if (COUNT_KEYS.has(key)) return s;

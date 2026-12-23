@@ -806,6 +806,9 @@ test('valueText: 객체 판정 재료는 요약으로, 스칼라는 지금 그�
   assert.equal(valueText('pass', 'x'), '충족');
   assert.equal(valueText(2, 'A'), '+2');
   assert.equal(valueText(9, 'generation_gap_months'), '9');
+  assert.equal(valueText(3, 'adoption_multiple'), '3');
+  assert.equal(valueText(null, 'adoption_multiple'), '미확인');
+  assert.equal(valueText(null, 'door_closed_at'), '없음');
   assert.equal(valueText('none', 'x'), 'none', '스칼라 선택지의 표시는 객체 요약용 표를 쓰지 않는다');
 });
 
