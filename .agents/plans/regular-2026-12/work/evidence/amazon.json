@@ -1,0 +1,428 @@
+{
+ "sources": [
+  {
+   "source_id": "SRC-WEB-amazon-20261119-walmart-q3",
+   "title": "Walmart releases Q3 FY27 earnings",
+   "publisher": "Walmart",
+   "url": "https://corporate.walmart.com/news/2026/11/walmart-releases-q3-fy27-earnings",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "7019c5cbe6c16bc424dfb2218b2a623943ecceef6fd1b9fd040a0be16c083da9",
+   "conflict_of_interest": null,
+   "note": "회사 실적 발표 페이지를 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "amazon",
+   "published_at_utc": "2026-11-19T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-amazon-20261103-shopify-q3",
+   "title": "Shopify Sustains Rapid Growth with Revenue Up 32% and Free Cash Flow Margin of 22%",
+   "publisher": "Shopify",
+   "url": "https://www.shopify.com/investors/press-releases/shopify-sustains-rapid-growth-with-revenue-up-32-and-free-cash-flow-margin-of-22",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "765f9e59616b55f022f46e831a375aa75896862b3e773d37a22d6e09f49107e1",
+   "conflict_of_interest": null,
+   "note": "회사 실적 보도자료를 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "amazon",
+   "published_at_utc": "2026-11-03T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-amazon-20261221-98d66367",
+   "title": "Amazon and Instinct partner to make agentic shopping easier",
+   "publisher": "About Amazon",
+   "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "a26667a9bf1c83666f42f7a25112e0a32874488ff3d083d63d8f42c80003bc77",
+   "conflict_of_interest": null,
+   "note": "회사 발표 본문을 저장해 읽었다.",
+   "kind": "news",
+   "company_id": "amazon",
+   "published_at_utc": "2026-12-21T13:30:16Z"
+  },
+  {
+   "source_id": "SRC-NEWS-amazon-20261215-aca6dd73",
+   "title": "Nvidia Gives Amazon Up to a Year to Pay for AI Chips, Report Says",
+   "publisher": "Yahoo Finance (Bloomberg)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-gives-amazon-pay-ai-065551225.html",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "7bee39233cf8ef76b40ccbdb44118c244712552682b8581d81ba2f5454c3789c",
+   "conflict_of_interest": null,
+   "note": "앱 안 브라우저로 읽음. 본문을 텍스트로 저장해 sha256 은 원문 바이트의 값이 아니다.",
+   "kind": "news",
+   "company_id": "amazon",
+   "published_at_utc": "2026-12-15T06:55:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-amazon-20261201-networkworld-trainium",
+   "title": "Amazon starts testing Trainium outside AWS as it targets customer data centers in 2027",
+   "publisher": "Network World",
+   "url": "https://www.networkworld.com/article/4254485/amazon-starts-testing-trainium-outside-aws-as-it-targets-customer-data-centers-in-2027.html",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "824878c836d2e6674d456d7dc41a6103c000e1fc9036c2ed9232e2a127589921",
+   "conflict_of_interest": null,
+   "note": "기사 본문을 저장해 읽었다.",
+   "kind": "news",
+   "company_id": "amazon",
+   "published_at_utc": "2026-12-01T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-amazon-20261221-538eac11",
+   "title": "X-energy, Amazon, Vistra Announce 1 GW Advanced SMR Project in Pennsylvania",
+   "publisher": "X-energy",
+   "url": "https://x-energy.com/news/x-energy-amazon-vistra-announce-1-gw-advanced-smr-project-in-pennsylvania/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "87a41c58020b98121e910aa0388f8191bb6104f051dc8cb2082f02ff86bc8343",
+   "conflict_of_interest": null,
+   "note": "회사 공동 발표 본문을 저장해 읽었다.",
+   "kind": "news",
+   "company_id": "amazon",
+   "published_at_utc": "2026-12-21T10:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-amazon-20261221-cc022524",
+   "title": "NLRB: Amazon Is Employer of DSP Drivers, Must Bargain with Teamsters Union",
+   "publisher": "International Brotherhood of Teamsters",
+   "url": "https://teamster.org/2026/12/nlrb-amazon-is-employer-of-dsp-drivers-must-bargain-with-teamsters-union/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "c9e031649c08dc46980f88fe681a52ce5651c9b3e927a3fce5260b964b6f855b",
+   "conflict_of_interest": null,
+   "note": "분쟁 당사자인 노조의 발표 본문을 저장해 읽었다. 같은 일을 다룬 Reuters 기사는 401 로 막혀 읽지 못했다.",
+   "kind": "news",
+   "company_id": "amazon",
+   "published_at_utc": "2026-12-21T18:10:06Z"
+  }
+ ],
+ "evidence": [
+  {
+   "evidence_id": "EV-amazon-136",
+   "company_id": "amazon",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-amazon-20261119-walmart-q3",
+   "published_at_utc": "2026-11-19T00:00:00Z",
+   "title": "Walmart U.S. 는 2026-10 로 끝난 분기에 전자상거래 23%, 장터 매출 50% 가까이, Walmart Connect 광고 36% 가 늘고 점유율을 얻었다고 밝혔다",
+   "excerpt": "Sales grew across categories, supported by share gains and eCommerce growth of 23%, including nearly 50% growth in marketplace sales. Walmart Connect advertising grew 36% (ex-VIZIO and Vibe).",
+   "locator": "Walmart U.S. 절 첫 문단",
+   "relevance": "사실: 경쟁 소매업체의 온라인 판매·판매자 장터·광고·매장 사업이 지금 팔리며 커지고 있다. 추론: Amazon 의 온라인 스토어, 제3자 판매자 서비스, 광고, 실물 매장에는 출하 중인 대체재가 있다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: 온라인 스토어·제3자 판매자 서비스·광고·실물 매장의 대체 공급 판정을 다시 본다.",
+   "horizon": "medium — 분기 실적",
+   "counter_evidence": [
+    "Amazon 은 2026년 3분기 광고 매출이 환율을 빼고 12% 늘었고 Prime Day 시점 이동의 영향이 있었다고 밝혔다."
+   ],
+   "unverified": [
+    "두 회사 상점·광고의 품질 격차를 잰 독립 측정"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-amazon-137",
+   "company_id": "amazon",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-amazon-20261103-shopify-q3",
+   "published_at_utc": "2026-11-03T00:00:00Z",
+   "title": "Shopify 의 2026년 3분기 거래액은 $1,191억으로 1년 전 $920억보다 늘었다",
+   "excerpt": "We powered $119 billion in GMV, while continuing to build commerce into every surface, every agent, and increasingly, everywhere",
+   "locator": "실적 보도자료의 사장 인용 문단",
+   "relevance": "사실: 판매자가 자기 상점을 여는 플랫폼의 거래액이 1년 전 $92,013M 에서 $119,145M 으로 늘었다(같은 자료의 표). 추론: Amazon 판매자에게는 자기 상점이라는 대체 경로가 지금 팔리고 있다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: 제3자 판매자 서비스의 대체 공급 판정을 다시 본다.",
+   "horizon": "medium — 분기 실적",
+   "counter_evidence": [],
+   "unverified": [
+    "Amazon 판매자가 Shopify 로 옮긴 비중"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-amazon-138",
+   "company_id": "amazon",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-amazon-20261119-walmart-q3",
+   "published_at_utc": "2026-11-19T00:00:00Z",
+   "title": "Walmart 는 Walmart+ 와 Sam's Club Plus 를 묶은 연 $120 회원제를 내놓았다",
+   "excerpt": "A new $120 annual bundle combines Walmart+ and Sam’s Club Plus, giving customers access to benefits ranging from delivery and streaming to fuel savings.",
+   "locator": "Two Memberships, One Big Move 절",
+   "relevance": "사실: 배송과 영상 혜택을 묶은 경쟁 회원제가 연 $120 에 팔린다. 추론: Prime 구독에는 출하 중인 대체재가 있다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: 구독 서비스의 대체 공급 판정을 다시 본다.",
+   "horizon": "medium — 상시 상품",
+   "counter_evidence": [],
+   "unverified": [
+    "묶음 회원 수",
+    "Prime 과의 혜택 격차를 잰 독립 측정"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-amazon-139",
+   "company_id": "amazon",
+   "factors": [
+    "F2",
+    "F1"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-000101872426000038",
+   "published_at_utc": "2026-10-29T00:00:00Z",
+   "title": "Alexa for Shopping 은 최근 12개월 동안 4억 명 넘는 고객이 썼고 상호작용이 1년 전보다 570% 늘었다",
+   "excerpt": "Continued to drive rapid adoption of Alexa for Shopping, its agentic shopping assistant, which was used by 400 million+ customers in the last 12 months, with customer interactions up 570% year-over-year.",
+   "locator": "8-K Ex.99.1 주요 성과 목록의 Alexa for Shopping 항목",
+   "relevance": "사실: 최근 12개월 이용 고객 4억 명 이상이 공시됐다. 추론: 2025년의 Rufus 3억 명 이상은 Alexa+ 를 합치기 전의 이름과 범위라 같은 정의가 아니며, 두 값을 그대로 나눠도 약 1.33배로 두 배에 못 미친다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: 사용자 플랫폼 층의 채택 배수 판정을 다시 본다. 상호작용 배수는 이용자 수가 아니다.",
+   "horizon": "medium — 분기 공시",
+   "counter_evidence": [],
+   "unverified": [
+    "같은 정의의 1년 전 Alexa for Shopping 이용자 수"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-amazon-140",
+   "company_id": "amazon",
+   "factors": [
+    "F1",
+    "F2"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-amazon-20261221-98d66367",
+   "published_at_utc": "2026-12-21T13:30:16Z",
+   "title": "Amazon 은 AI 개인 비서 Instinct 가 Alexa for Shopping 으로 Amazon 상품을 추천하게 하고 결제는 Amazon 앱·웹에서 받는다",
+   "excerpt": "Customers can continue the conversation with Alexa for Shopping on the Amazon app or website to research products, explore complementary items, and check out securely. The new experience is available to all U.S. Instinct customers.",
+   "locator": "발표문 Key takeaways",
+   "relevance": "사실: Amazon 이 외부 AI 에이전트 하나에 자사 상품 추천을 열되 결제는 자사 앱·웹에 남겼다. 추론: 외부 에이전트가 쇼핑의 입구가 되는 흐름에 조건부로 참여한다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: 온라인 스토어·제3자 판매자 서비스·구독의 전환비용과 AI 적응 판정을 다시 본다.",
+   "horizon": "short — 2026-12-21 시작",
+   "counter_evidence": [
+    "TechCrunch(2026-12-21)는 Meta 의 Muse 가 2026-09 에 차단된 뒤 합의가 없다고 전한다."
+   ],
+   "unverified": [
+    "계약 조건과 거래액",
+    "Instinct 이용자 수"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-amazon-141",
+   "company_id": "amazon",
+   "factors": [
+    "F3",
+    "F2"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-amazon-20261201-982c3126",
+   "published_at_utc": "2026-12-01T00:00:00Z",
+   "title": "자체 모델 Ergo 는 Amazon Bedrock 에서 입력 100만 토큰당 $1, 출력 $3 에 팔리고 가중치는 무료 라이선스로 공개됐다",
+   "excerpt": "It costs $1 per million input tokens and $3 per million output tokens … The license is free of charge. You can run, fine-tune, modify, and redistribute Ergo, and build it into commercial products, as long as you follow the acceptable use policy.",
+   "locator": "Built for speed 절과 License 절",
+   "relevance": "사실: Ergo 는 Bedrock 의 유료 추론 상품이고 AWS Trainium3 에서 제공되며, 가중치는 누구나 무료로 돌릴 수 있다. 추론: 거둘 장치는 Bedrock 과금으로 있으나 다른 곳에서도 돌 수 있어 전용 회수는 아니다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: 클라우드 층의 별도 수익모델 판정을 다시 본다.",
+   "horizon": "short — 출시됨",
+   "counter_evidence": [
+    "가중치가 무료 라이선스라 고객이 자기 장비나 다른 클라우드에서 돌릴 수 있다."
+   ],
+   "unverified": [
+    "Ergo 로 생긴 Bedrock 매출"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-amazon-142",
+   "company_id": "amazon",
+   "factors": [
+    "F9"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-amazon-20261215-aca6dd73",
+   "published_at_utc": "2026-12-15T06:55:00Z",
+   "title": "NVIDIA 가 Amazon 에 GPU 대금을 364일 안에 내는 조건을 줬다고 FT 를 인용해 Bloomberg 가 전했다",
+   "excerpt": "The contract gives Amazon 364 days to pay for deliveries of Nvidia's most advanced graphics processing units, the FT said, citing unnamed people familiar with the terms.",
+   "locator": "본문 둘째 문단",
+   "relevance": "사실: 익명 관계자를 인용한 보도가 있다. 추론: 확인되면 대금 지급이 늦춰져 매입 채무가 는다.",
+   "channel": "press",
+   "conditional_impact": "재검토: 게이트 3 의 완충을 볼 때 참고하되 공시 전에는 금액에 넣지 않는다.",
+   "horizon": "short — 다음 10-K 에서 확인",
+   "counter_evidence": [],
+   "unverified": [
+    "Amazon·NVIDIA 의 확인",
+    "금액"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-amazon-143",
+   "company_id": "amazon",
+   "factors": [
+    "F4"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-amazon-20261201-networkworld-trainium",
+   "published_at_utc": "2026-12-01T00:00:00Z",
+   "title": "Amazon 은 Trainium 시스템을 고객 데이터센터용으로 외부 환경에서 시험 중이며 2027년 말 공급 목표를 확인했다",
+   "excerpt": "“As we prepare to make Trainium available in customers’ own data centers, we’re testing how our systems perform in a range of environments,” an Amazon spokesperson told NetworkWorld. … Amazon also reaffirmed its late-2027 target for external availability",
+   "locator": "기사 본문 앞부분",
+   "relevance": "사실: 외부 판매는 시험 단계이고 판매 매출은 없다. 추론: AI 칩 설계·시스템 칸은 아직 자체 사용이다.",
+   "channel": "press",
+   "conditional_impact": "재검토: 판매 매출이 인식될 때 AI 칩 설계·시스템 칸을 다시 본다.",
+   "horizon": "medium — 2027년 말 목표",
+   "counter_evidence": [],
+   "unverified": [
+    "고객 이름과 계약 금액"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-amazon-144",
+   "company_id": "amazon",
+   "factors": [
+    "F8"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-amazon-20261221-538eac11",
+   "published_at_utc": "2026-12-21T10:00:00Z",
+   "title": "Amazon·Vistra·X-energy 가 펜실베이니아에 최대 960MW 소형모듈원자로를 짓는 공동 개발을 발표했다",
+   "excerpt": "advancing development for up to 960 MWe of new clean baseload capacity for the PJM market toward a final investment decision",
+   "locator": "발표문 첫 문단",
+   "relevance": "사실: 최종 투자 결정 전의 개발 합의다. 추론: 전력 확보를 장기 과제로 다루지만 당장의 공급은 늘지 않는다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: 전력 제약을 다루는 판단에서 참고한다.",
+   "horizon": "long — 최종 투자 결정 전",
+   "counter_evidence": [],
+   "unverified": [
+    "착공·상업 운전 시점"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-amazon-145",
+   "company_id": "amazon",
+   "factors": [
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-amazon-20261221-cc022524",
+   "published_at_utc": "2026-12-21T18:10:06Z",
+   "title": "NLRB 13지역이 Amazon 을 시카고 인근 배송 기사들의 공동 사용자로 보는 고발장을 냈다고 Teamsters 가 밝혔다",
+   "excerpt": "Region 13 of the National Labor Relations Board (NLRB) issued a groundbreaking complaint against Amazon, alleging that Amazon is a joint employer of all its delivery drivers at the DIL7 facility in Skokie, Ill., and has a duty to recognize and bargain with the Teamsters Union",
+   "locator": "발표문 첫 문단",
+   "relevance": "사실: 고발 단계이고 확정 판정이 아니다. 노조의 발표다. 추론: 배송 협력사 모델에 대한 노동 규제 압력이다.",
+   "channel": "press",
+   "conditional_impact": "재검토: 규제 전선에 노동 사건을 셀지 볼 때 참고한다.",
+   "horizon": "long — 심리 전",
+   "counter_evidence": [],
+   "unverified": [
+    "Amazon 의 답변",
+    "고발장 원문"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  }
+ ],
+ "triggers": [
+  {
+   "trigger_id": "TRG-114",
+   "status": "watching",
+   "finding": "Amazon 은 2026-12-21 외부 AI 비서 Instinct 와 상품 추천 제휴를 시작했다(근거 EV-amazon-140). AI 에이전트 운영사의 경유 거래액·수수료 매출 공시나 Amazon 의 에이전트 트래픽 감소·Prime 회원 수 공시는 2026-12-23 까지의 기사와 공시에서 찾지 못했다.",
+   "evidence_ids": [
+    "EV-amazon-140"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-200",
+   "status": "watching",
+   "finding": "2026-10-29 실적 발표는 Amazon Leo 첫 서비스를 2026년 안에 시작할 예정이라고 적는다. 2026-12-23 까지의 수집 기사와 검색에서 Leo 매출이나 가입자 공시를 찾지 못했다.",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-201",
+   "status": "watching",
+   "finding": "2026-10-29 실적 발표는 Zoox 가 라스베이거스에서 유료 운행을 시작했다고 적는다. Zoox 매출 줄이나 유료 운행 규모 공시는 2026-12-23 까지의 공시·수집 기사·검색에서 찾지 못했다.",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-202",
+   "status": "watching",
+   "finding": "Amazon 은 2026-12-01 Trainium 시스템을 외부 환경에서 시험 중이며 2027년 말 공급이 목표라고 밝혔다(근거 EV-amazon-143). 칩·랙 판매 매출이나 확정 판매 계약 공시는 2026-12-23 까지 찾지 못했다.",
+   "evidence_ids": [
+    "EV-amazon-143"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-203",
+   "status": "watching",
+   "finding": "2026-12-23 까지의 검색에서 Anthropic 의 자체 칩 출하나 OpenAI 가 AWS 약정을 줄이거나 물량을 옮겼다는 공시·1차 발표를 찾지 못했다. Anthropic 은 사내 칩 설계를 확인한 단계다.",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-204",
+   "status": "watching",
+   "finding": "2026-12-23 까지의 검색에서 FTC 반독점 소송의 판결이나 합의를 찾지 못했다. 확정 근거상 재판은 2027-03-29 로 잡혀 있다.",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-205",
+   "status": "watching",
+   "finding": "Rivian 지분 보유를 새로 밝힌 공시는 2026-12-23 까지 없다. 2026-10-29 뒤 Amazon 의 8-K 는 2026-12-04 사채 발행 1건이고, FY2026 10-K 는 아직 제출 전이다.",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-206",
+   "status": "watching",
+   "finding": "2026-12-23 까지의 검색에서 중동 리전 손실의 매출 영향 공시나 다른 리전으로 피해가 번졌다는 발표를 찾지 못했다. 확인한 가장 최근 상태 보도는 2026-09 의 것이다.",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-391",
+   "status": "watching",
+   "finding": "NVIDIA 가 Amazon 에 364일 지급 조건을 줬다는 보도를 본문으로 확인했다(근거 EV-amazon-142). 칩 매각 후 재임차나 지급 기한 연장을 올린 Amazon 의 8-K 는 2026-12-23 까지 없다.",
+   "evidence_ids": [
+    "EV-amazon-142"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-392",
+   "status": "watching",
+   "finding": "2026-12-23 까지의 수집 기사와 검색에서 AWS 게이트키퍼 지정에 대한 이의 제기 결과나 의무 시행을 찾지 못했다. 의무 기한은 2027-06 경이다.",
+   "evidence_ids": [],
+   "source_ids": []
+  }
+ ],
+ "new_triggers": [],
+ "notes": [
+  "amazon.F1.online_store / third_party_seller / advertising / subscriptions / physical_stores: 대체재 출하 근거는 EV-amazon-136·137·138 과 기존 EV-amazon-103(10-K 경쟁 절)이다. 성능·품질 격차를 잰 독립 측정은 찾지 못했다. other 줄은 구성 금액이 공시되지 않아 따로 찾지 않았다.",
+  "amazon.F2.user_platform: EV-amazon-139 의 4억 명은 '최근 12개월 이용 고객'이고 1년 전 같은 정의 값이 없다. 상호작용 570% 증가는 이용자 배수가 아니다. 두 배 이상으로 올릴 자료를 찾지 못했다.",
+  "amazon.F1.advertising: Amazon 3분기 광고 매출은 환율 제외 12% 증가이고 4분기는 10%대 후반을 예상한다(8-K Ex.99.1, SRC-EDGAR-000101872426000038). Walmart Connect 36% 는 범위(VIZIO·Vibe 제외, 미국)가 다르다.",
+  "amazon.F9: EV-amazon-142 는 NVIDIA 에도 닿는다(NVIDIA 의 지급 조건 연장, 같은 기사에 Meta 90일 유예 → meta.F9).",
+  "amazon.F5: EV-amazon-145 는 고발 단계다. 뉴욕시 Delivery Protection Act 는 통과됐다고 Teamsters 발표(같은 원문)가 적고, 2026-12-22 뉴욕 법원은 배달원 계정 정지 규제법(다른 법)을 막았다는 보도 제목이 있으나 본문은 확인하지 않았다.",
+  "amazon.F5: OpenAI 대출 조건·Broadcom 의 Jalapeño 보증 보도(Yahoo 2026-12-21)는 읽지 않았다. OpenAI 담당 판단에서 확인할 사안이다.",
+  "공통: sc.py brief 의 F9 출력이 published_at_utc 가 null 인 근거에서 TypeError 로 죽는다(scripts/scorecard/brief.py 122행)."
+ ]
+}

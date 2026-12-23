@@ -1,0 +1,441 @@
+{
+ "sources": [
+  {
+   "source_id": "SRC-WEB-microsoft-20261202-salesforce-q3",
+   "title": "Salesforce Delivers Record Third Quarter Fiscal 2027 Results",
+   "publisher": "Salesforce",
+   "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "47d5d4b204e4a93e6e81ed645b59b83b8cc7161b91583341de01a638ac85fa1d",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "microsoft",
+   "published_at_utc": "2026-12-02T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-microsoft-20261218-accenture-q1",
+   "title": "Accenture's first quarter income rises as margins widen",
+   "publisher": "Verdict",
+   "url": "https://www.verdict.co.uk/accentures-first-quarter-income-rises/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "42ce06d9454b4ccd1e1f4c98758364beef6a4b468f2d33c074a37fe5f4cd940b",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "microsoft",
+   "published_at_utc": "2026-12-18T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-microsoft-20261105-psn-mau",
+   "title": "PlayStation player base and monthly active users reached record high in September despite declining hardware sales, Sony reports",
+   "publisher": "AUTOMATON WEST",
+   "url": "https://automaton-media.com/en/news/playstation-player-base-and-monthly-active-users-reached-record-high-in-september-despite-declining-hardware-sales-sony-reports/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "9c30f1664b9d3a35f16e1bf3b202a7f8670b96ab68328c06aeb22cba5b4c39e8",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "microsoft",
+   "published_at_utc": "2026-11-05T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-microsoft-20261119-postgresql19",
+   "title": "PostgreSQL 19 Released!",
+   "publisher": "PostgreSQL Global Development Group",
+   "url": "https://www.postgresql.org/about/news/postgresql-19-released-3449/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "925427d320be22f997cb1249ddf35be3c8873c85c48795bc42f29c573478a964",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "microsoft",
+   "published_at_utc": "2026-11-19T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-microsoft-20251118-sql2025-ga",
+   "title": "SQL Server 2025 is Now Generally Available",
+   "publisher": "Microsoft Community Hub",
+   "url": "https://techcommunity.microsoft.com/blog/sqlserver/sql-server-2025-is-now-generally-available/4470570",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "540672b80334fbe313e14f43571afd84c9f51351024d3de0dd6bd6eff38bbee0",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "microsoft",
+   "published_at_utc": "2025-11-18T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-microsoft-20261016-cma-sms",
+   "title": "CMA takes first steps to ensure choice in business software",
+   "publisher": "Competition and Markets Authority",
+   "url": "https://www.gov.uk/government/news/cma-takes-first-steps-to-ensure-choice-in-business-software",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "2ad63f3cd41f2502a2cb6aa36e35fedf64ae24eb2b356d9d7063d9b710ac9343",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "microsoft",
+   "published_at_utc": "2026-10-16T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-microsoft-20261222-agcm-xbox",
+   "title": "Italy probes Google and Microsoft over moving subscription goalposts",
+   "publisher": "The Register",
+   "url": "https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "0f3fe1e7b604f8560c2430e8b430ebcdfe4279edb16bec89930bbd868ef2be1d",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "microsoft",
+   "published_at_utc": "2026-12-22T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-microsoft-20261222-b9efac0a",
+   "title": "Microsoft’s 25% price hike weakens case for prepaid Copilot Credits",
+   "publisher": "TechTarget",
+   "url": "https://www.techtarget.com/news/microsofts-25-price-hike-weakens-case-for-prepaid-copilot-credits/886632/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "ce5fff702062d5bd128cae99f14aa19d2b1c01f0262aa65523a92fac1b9d0fc1",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "microsoft",
+   "published_at_utc": "2026-12-22T00:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "evidence_id": "EV-microsoft-134",
+   "company_id": "microsoft",
+   "factors": [
+    "F1"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-000119312526323660",
+   "published_at_utc": "2026-07-29T00:00:00Z",
+   "title": "Microsoft 10-K 경쟁 절은 Office·Windows·LinkedIn·Dynamics·XBOX·서버 제품마다 경쟁 대체재가 있다고 적는다",
+   "excerpt": "Competitors to Office include software and global application vendors, web-based and mobile application companies, AI-first application companies, as well as local application developers. … Windows faces competition from various software products and from alternative platforms and devices. … Dynamics competes with cloud-based and on-premises business solution providers. … XBOX and our cloud gaming services face competition from various online gaming ecosystems and game streaming services. Our gaming platform competes with other console platforms.",
+   "locator": "Item 1 Business 의 Competition 절(Productivity and Business Processes, More Personal Computing)",
+   "relevance": "사실: 회사가 연차보고서에서 Office, Windows, Dynamics, XBOX 에 각각 경쟁 제품·플랫폼이 있다고 적는다. 추론: 이 사업들은 '동급 대체재 없음'이 아니다. 성능 격차는 재지 않는다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: Microsoft ① 의 m365_commercial·dynamics·windows_devices·xbox 대체 공급.",
+   "horizon": "long — 연차 공시",
+   "counter_evidence": [],
+   "unverified": [
+    "대체재와 Microsoft 제품의 성능·품질 격차"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-microsoft-135",
+   "company_id": "microsoft",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-microsoft-20261202-salesforce-q3",
+   "published_at_utc": "2026-12-02T00:00:00Z",
+   "title": "Salesforce 는 2026년 8~10월 매출이 1년 전보다 13% 늘어 $11.6B 이고 Sales·Service Cloud 라이선스를 팔고 있다",
+   "excerpt": "Revenue of $11.6 billion, up 13% Y/Y and in CC, including $470 million Informatica contribution … Led by the new Max edition, premium license mix grew nearly 30% Q/Q to approximately 6% of Sales and Service Cloud licenses",
+   "locator": "3분기 재무 하이라이트와 Company Highlights",
+   "relevance": "사실: Dynamics 365 의 CRM 과 겹치는 Salesforce 의 영업·서비스 제품이 팔리고 있고 매출이 늘고 있다. 추론: Dynamics 사업의 대체재가 출하 중이다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: Microsoft ① Industry solutions 의 대체 공급.",
+   "horizon": "medium — 분기 실적",
+   "counter_evidence": [],
+   "unverified": [
+    "Dynamics 365 와의 기능·가격 격차",
+    "매출 증가분 중 Informatica 를 뺀 영업·서비스 제품 몫"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-microsoft-136",
+   "company_id": "microsoft",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-microsoft-20261218-accenture-q1",
+   "published_at_utc": "2026-12-18T00:00:00Z",
+   "title": "Accenture 의 2026년 9~11월 컨설팅 매출은 $9.82B 로 1년 전보다 4% 늘었다",
+   "excerpt": "For the quarter ended 30 November 2026, revenue reached $19.44bn, up 4% in US dollars and 5% in local currency. … Consulting revenue increased 4% in US dollars to $9.82bn, and managed services revenue rose 3% to $9.62bn.",
+   "locator": "본문 둘째 문단과 컨설팅·매니지드 서비스 매출 문단",
+   "relevance": "사실: 다국적 컨설팅 회사가 컨설팅·운영 서비스를 팔고 있다. 10-K 는 Enterprise and partner services 의 경쟁자로 다국적 컨설팅 회사를 든다(EV-microsoft-083). 추론: 이 사업의 대체재가 출하 중이다.",
+   "channel": "press",
+   "conditional_impact": "재검토: Microsoft ① Frontier and support services 의 대체 공급.",
+   "horizon": "medium — 분기 실적",
+   "counter_evidence": [],
+   "unverified": [
+    "Microsoft 제품 지원 계약과 겹치는 Accenture 매출의 크기",
+    "지원 품질 격차"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-microsoft-137",
+   "company_id": "microsoft",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-microsoft-20261105-psn-mau",
+   "published_at_utc": "2026-11-05T00:00:00Z",
+   "title": "PlayStation 월간 활성 사용자는 2026년 9월 1억 2,700만 계정으로 1년 전보다 7% 늘었다",
+   "excerpt": "monthly active users (MAU) on PlayStation (4 and 5) reached 127 million accounts in September, marking 7% growth year-on-year and a new record high. Total playtime during the second quarter also increased by 4% year-on-year.",
+   "locator": "본문 첫 문단(GameBiz 인용)",
+   "relevance": "사실: XBOX 와 겨루는 콘솔 플랫폼이 1억이 넘는 사용자에게 서비스하고 늘고 있다. 추론: XBOX 의 대체재가 출하 중이다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: Microsoft ① XBOX 의 대체 공급.",
+   "horizon": "medium — 분기 실적",
+   "counter_evidence": [],
+   "unverified": [
+    "Sony 1차 발표 자료의 같은 값(2차 보도로 읽었다)",
+    "XBOX 와의 성능·콘텐츠 격차"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-microsoft-138",
+   "company_id": "microsoft",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-microsoft-20261119-postgresql19",
+   "published_at_utc": "2026-11-19T00:00:00Z",
+   "title": "오픈소스 데이터베이스 PostgreSQL 19 가 2026-11-19 에 나왔고 상용 제품에 섞어 써도 되는 무료 라이선스다",
+   "excerpt": "PostgreSQL is the world's most advanced open source database, with a global community of thousands of users, contributors, companies and organizations. … This OSI-certified license is widely appreciated as flexible and business-friendly, since it does not restrict the use of PostgreSQL with commercial and proprietary applications.",
+   "locator": "About PostgreSQL 과 Licence 절",
+   "relevance": "사실: SQL Server 와 겨루는 무료 오픈소스 데이터베이스의 새 주 버전이 배포 중이다. 추론: 서버 라이선스 사업의 대체재가 출하 중이다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: Microsoft ① Productivity and server licensing 의 대체 공급.",
+   "horizon": "long — 주 버전 수명",
+   "counter_evidence": [],
+   "unverified": [
+    "SQL Server 와의 성능 격차를 잰 독립 측정"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-microsoft-139",
+   "company_id": "microsoft",
+   "factors": [
+    "F2"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-microsoft-20251118-sql2025-ga",
+   "published_at_utc": "2025-11-18T00:00:00Z",
+   "title": "SQL Server 2025 는 벡터 검색 같은 AI 기능을 엔진에 넣어 일반 공개됐고 활성 데이터베이스가 10만 개라고 밝혔다",
+   "excerpt": "SQL Server 2025 is experiencing significant momentum, as evidenced by 10,000 organizations participating in the public preview and 100,000 active SQL Server 2025 databases. … essential AI building blocks like vector embedding, text chunking, and DiskANN indexing are natively supported.",
+   "locator": "본문 앞부분의 채택 문단과 AI 기능 문단",
+   "relevance": "사실: 온프레미스 서버 제품에 AI 기능이 들어가 팔리고 채택 지표가 있다. 추론: 데이터 플랫폼 층은 새 판용 제품을 냈고 채택 지표가 있는 상태일 수 있다. 1년 전의 같은 정의 값은 없다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: Microsoft ② 데이터 플랫폼의 패러다임 적응.",
+   "horizon": "medium — 제품 주기",
+   "counter_evidence": [],
+   "unverified": [
+    "일반 공개 1년 전의 같은 정의 값",
+    "AI 기능을 실제로 쓰는 데이터베이스의 몫"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-microsoft-140",
+   "company_id": "microsoft",
+   "factors": [
+    "F2",
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-microsoft-008",
+   "published_at_utc": "2026-01-28T00:00:00Z",
+   "title": "Microsoft 는 SQL Server 2025 의 IaaS 채택이 이전 버전의 2배를 넘는다고 밝혔다",
+   "excerpt": "For example, when it comes to cloud migrations, our new SQL Server has over 2X the IaaS adoption of the previous version.",
+   "locator": "실적 통화 Satya Nadella 발언(핵심 사업 문단)",
+   "relevance": "사실: 새 SQL Server 의 채택 지표를 회사가 이전 버전과 견줘 밝혔다. 추론: 버전 사이 비교라 1년 전 대비 채택 배수로는 쓸 수 없다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: Microsoft ② 데이터 플랫폼의 패러다임 적응.",
+   "horizon": "medium — 분기 발표",
+   "counter_evidence": [],
+   "unverified": [
+    "비교 시점과 정의(IaaS 채택의 단위)"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-microsoft-141",
+   "company_id": "microsoft",
+   "factors": [
+    "F5",
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-microsoft-20261016-cma-sms",
+   "published_at_utc": "2026-10-16T00:00:00Z",
+   "title": "영국 CMA 는 Microsoft 업무 소프트웨어 생태계를 전략적 시장 지위로 지정하는 안을 냈고 전환 장벽이 힘의 근거라고 보았다",
+   "excerpt": "The Competition and Markets Authority (CMA) is proposing to designate Microsoft with strategic market status (SMS) in its business software ecosystem and will now consult before making a final decision. … Microsoft’s strength in business software comes from the barriers customers face when switching, limiting their choice and weakening the constraints of other software developers",
+   "locator": "보도자료 첫 문단과 CMA 판단 요약 둘째 항목",
+   "relevance": "사실: 잠정 결정이며 최종 결정 법정 기한은 2027-02-13 이다(CMA 사건 페이지). 조사 대상에 PC 운영체제, 생산성 제품군, 보안, 서버 운영체제, 관계형 데이터베이스가 들고 Copilot 과의 공정 경쟁, 끼워팔기, 클라우드 라이선스 관행이 개입 검토 영역이다. 추론: 확정되면 번들·라이선스 관행이 제한될 수 있고, 전환 장벽이 크다는 판단은 ① 전환비용의 정성 근거다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: Microsoft ⑤ 규제 노출과 ① 전환비용.",
+   "horizon": "medium — 2027-02-13 최종 결정",
+   "counter_evidence": [],
+   "unverified": [
+    "최종 결정과 실제 시정 조치",
+    "갱신률 같은 수치"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-microsoft-142",
+   "company_id": "microsoft",
+   "factors": [
+    "F5",
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-microsoft-20261222-agcm-xbox",
+   "published_at_utc": "2026-12-22T00:00:00Z",
+   "title": "이탈리아 경쟁 당국이 Xbox Game Pass 클라우드 게임 시간 제한을 소비자 보호 위반 여부로 조사하기 시작했다",
+   "excerpt": "Over in Microsoft's corner, the AGCM is investigating whether Redmond's decision to put a timer on Xbox Cloud Gaming runs afoul of consumer protection laws. … Microsoft announced in September that it would do away with unlimited cloud gaming from November, introducing monthly streaming allowances of 15 hours for Game Pass Ultimate subscribers, 10 hours for Premium customers, and just five hours for those on the Essential tier.",
+   "locator": "기사 본문 Microsoft 부분",
+   "relevance": "사실: 소비자 보호 조사이며 독점 조사가 아니다. 11월부터 월 스트리밍 시간 한도가 생겼고 초과분은 돈을 더 낸다. 회사는 가입자의 약 4% 가 영향받는다고 추정했다. 추론: XBOX 구독의 실질 가격 인상이지만 그 뒤 매출·해지 수치는 없다.",
+   "channel": "press",
+   "conditional_impact": "재검토: Microsoft ① XBOX 가격 실측과 ⑤ 규제 노출.",
+   "horizon": "medium — 조사 진행",
+   "counter_evidence": [],
+   "unverified": [
+    "AGCM 1차 발표문",
+    "시간 제한 뒤 구독자 변화"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-microsoft-143",
+   "company_id": "microsoft",
+   "factors": [
+    "F1",
+    "F3"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-microsoft-20261222-b9efac0a",
+   "published_at_utc": "2026-12-22T00:00:00Z",
+   "title": "Microsoft 는 2027-01-01 부터 선불 Copilot Credits 팩 정가를 $200 에서 $250 로 올리고 Dynamics 365 에이전트의 크레딧 차감을 작업 복잡도 기준으로 바꾼다",
+   "excerpt": "Microsoft will raise the monthly list price of a pack of 25,000 Copilot Credits from $200 to $250 beginning Jan. 1, the company announced Dec. 16. … Beginning in January, Microsoft will change how certain Dynamics 365 agents consume credits. Instead of charging a fixed number of credits per action, Microsoft will base consumption on the complexity of the task.",
+   "locator": "기사 첫머리와 Dynamics 365 에이전트 문단",
+   "relevance": "사실: 에이전트 사용량 과금의 선불 정가 인상이며 종량 단가는 1 크레딧당 0.8 센트 수준으로 남는다(선불이 25% 비싸진다). 추론: 가격 결정력을 잰 실측은 아니고, 인상 뒤 매출은 아직 없다.",
+   "channel": "press",
+   "conditional_impact": "재검토: Microsoft ① 가격 실측(Industry solutions, Microsoft 365)과 ③ 에이전트 과금.",
+   "horizon": "short — 2027년 1월 시행",
+   "counter_evidence": [],
+   "unverified": [
+    "Microsoft 1차 발표문",
+    "인상 뒤 구매 변화"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  }
+ ],
+ "triggers": [
+  {
+   "trigger_id": "TRG-007",
+   "status": "watching",
+   "finding": "FY27 1분기 실적 통화(2026-10-29)는 Microsoft 365 Copilot 좌석 5만 개를 넘는 고객 수가 1년 새 8배 넘게 늘고 Microsoft 365 상업용 유료 좌석이 5% 늘었다고 밝혔으나, Copilot 유료 좌석 총수와 이탈은 밝히지 않았다. 2026-12-14~12-23 수집 기사 제목과 웹 검색에서 Copilot 좌석 총수나 이탈에 관한 새 발표를 찾지 못했다.",
+   "observation": "Microsoft 365 Copilot 유료 좌석은 2026-06-30 3,000만 개를 넘었다. 2026-10-29 실적 통화는 좌석 5만 개를 넘는 고객이 1년 새 8배 넘게 늘고 Microsoft 365 상업용 유료 좌석이 5% 늘었다고 밝혔으나 Copilot 유료 좌석 총수와 이탈은 밝히지 않았다. Microsoft 는 2027-01-01 부터 선불 Copilot Credits 팩 정가를 25% 올린다.",
+   "evidence_ids": [
+    "EV-microsoft-143"
+   ]
+  },
+  {
+   "trigger_id": "TRG-008",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사 제목과 웹 검색에서 Microsoft 와 OpenAI 의 계약 변경 공시나 Microsoft 365 고객 이탈 수치를 찾지 못했다."
+  },
+  {
+   "trigger_id": "TRG-009",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사 제목과 웹 검색에서 에이전트 실무 독립 측정에 오른 Microsoft 새 결과나 Autopilot 채택 수치를 찾지 못했다."
+  },
+  {
+   "trigger_id": "TRG-088",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사 제목과 웹 검색에서 유럽 정부기관의 Microsoft 365 이탈 실행이나 유럽 상업용 좌석 감소 공시를 찾지 못했다."
+  },
+  {
+   "trigger_id": "TRG-117",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사 제목과 웹 검색에서 신흥 AI 기업의 문서 도구 때문에 Microsoft 365 좌석을 줄였다는 회사 발표나 공시를 찾지 못했다."
+  },
+  {
+   "trigger_id": "TRG-170",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사 제목과 웹 검색에서 Maia 배치 수량, 추론 몫, 외부 판매에 관한 새 발표를 찾지 못했다. 다음 실적 발표와 10-Q 는 2027년 1월 말에 나오므로 그 뒤에 확인한다.",
+   "deadline": "2027-02-15",
+   "note": "2027년 1월 말 분기 실적 발표와 10-Q 를 본 뒤 확인하려고 기한을 늦춘다."
+  },
+  {
+   "trigger_id": "TRG-220",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사 제목과 웹 검색에서 OpenAI 의 Jalapeño 대규모 배치, 컴퓨트 외부 판매, Microsoft 의 OpenAI 약정 축소 공시를 찾지 못했다. OpenAI 는 2026년 말부터 자체 인프라에 배치를 시작한다는 계획을 밝힌 상태다."
+  },
+  {
+   "trigger_id": "TRG-393",
+   "status": "watching",
+   "finding": "2026-12-31 분기의 10-Q 는 아직 제출 전이다. 2026-12-14~12-23 수집 기사 제목과 웹 검색에서 새 차입 공시를 찾지 못했다."
+  },
+  {
+   "trigger_id": "TRG-394",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사 제목과 웹 검색에서 Microsoft 의 외부 용량 약정 축소나 미개시 리스 감소를 알리는 10-Q·8-K 는 찾지 못했고, Oracle GPU 클러스터 비갱신은 12-14~15 보도에 머문다."
+  }
+ ],
+ "new_triggers": [
+  {
+   "company_id": "microsoft",
+   "factors": [
+    "F5",
+    "F1"
+   ],
+   "observation": "영국 CMA 는 2026-10-16 Microsoft 업무 소프트웨어 생태계를 전략적 시장 지위로 지정하는 안을 냈고, 최종 결정 법정 기한은 2027-02-13 이다.",
+   "condition": "CMA 가 지정 여부를 최종 결정하거나 끼워팔기·라이선스·Copilot 경쟁에 관한 행위 요구를 정하면",
+   "deadline": "2027-02-28",
+   "evidence_ids": [
+    "EV-microsoft-141"
+   ],
+   "source_ids": [],
+   "status": "watching",
+   "recheck": {
+    "factors": [
+     "F5",
+     "F1"
+    ],
+    "what": "Microsoft ⑤ 의 규제 노출과 ① 업무 소프트웨어 전환비용"
+   }
+  }
+ ],
+ "notes": [
+  "microsoft.F1.m365_commercial: 대체재 출하 근거는 EV-microsoft-134(10-K 경쟁 절), 기존 EV-alphabet-086·087(Google Workspace), EV-microsoft-003(OpenAI Pages)다. 격차를 잰 독립 측정은 찾지 못했다.",
+  "microsoft.F1.dynamics: EV-microsoft-135(Salesforce)와 134. LinkedIn 채용 플랫폼 경쟁은 10-K 경쟁 절 본문('LinkedIn faces competition from online professional networks; recruiting …')에 있으나 따로 근거로 만들지 않았다. ServiceNow 는 확인하지 않았다.",
+  "microsoft.F1.windows_devices: 대체재 출하는 EV-microsoft-134 와 기존 EV-apple-104(2026-09 분기 Mac 순매출 $10,792M, 1년 전 $8,726M). ChromeOS 는 따로 근거를 만들지 않았다.",
+  "microsoft.F1.search_advertising: 대체재 출하는 기존 EV-alphabet-131(Google Search & other +12%)과 EV-openai-151(ChatGPT 광고 연환산 $10억)로 충분하다. 새 근거 없음.",
+  "microsoft.F1.xbox: EV-microsoft-137(PlayStation)과 134. Steam 은 따로 확인하지 않았다. 2026-12-22 Xbox 네트워크 장애 보도가 여럿 있으나 이탈 관측이 아니라 근거로 만들지 않았다.",
+  "microsoft.F1.enterprise_partner_services: EV-microsoft-136(Accenture)과 기존 EV-microsoft-083.",
+  "microsoft.F1.productivity_server_licensing: EV-microsoft-138(PostgreSQL 19)과 134. 성능 격차 독립 측정은 없다.",
+  "microsoft.F2.outside: Frontier Co. 는 2026-07 출범이라 '지난 1년 330개 넘는 프로젝트·164개 고객'(EV-microsoft-092)의 1년 전 값이 없다. 배수를 계산할 수 없다.",
+  "microsoft.F2.data_platform: EV-microsoft-139·140 은 AI 기능 출시와 채택 지표를 준다. 1년 전 같은 정의 값이 없어 배수는 비어 있다(140 은 이전 버전 대비). Oracle 데이터 플랫폼을 미확인으로 둔 잣대와 함께 본다(Oracle 에도 같은 수준의 자료가 있는지 대조해야 한다).",
+  "EV-microsoft-141(CMA)은 Amazon 에는 지정 대상이 아니지만 같은 발표에 AWS·Microsoft 클라우드 선택 조치가 나온다. Alphabet ⑤ 에는 EV-microsoft-142 와 같은 기사의 Gemini 사용 한도 조사(AGCM)가 닿는다.",
+  "microsoft: 자체 모델의 Copilot 투입, OpenAI·Anthropic 관계, Azure 용량 계약, 자체 칩은 2026-12-14~23 에 새 사건을 찾지 못했다. 기존 근거(EV-microsoft-125·126·128·131~133)가 최신이다. Copilot+ PC 온디바이스 모델 Aion 1.0 교체 보도(12-22)는 판단 재료가 아니라 근거로 만들지 않았다."
+ ]
+}

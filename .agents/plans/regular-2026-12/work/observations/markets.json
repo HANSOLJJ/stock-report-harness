@@ -1,0 +1,1352 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC-MKT-cloud_infra-003",
+      "title": "Cloud Market Growth Rate Surges to Well Over 50% per Year; Q3 Revenues Reach $168 Billion",
+      "publisher": "Synergy Research Group",
+      "url": "https://www.srgresearch.com/articles/cloud-market-growth-rate-surges-to-well-over-50-per-year-q3-revenues-reach-168-billion",
+      "published_at_utc": "2026-10-29T00:00:00Z",
+      "accessed_at": "2026-12-23",
+      "sha256": "721bccc743c6db3d49fddcb134563cf0a59304e2d2bf219eca5dc5c54cd184e0",
+      "conflict_of_interest": null,
+      "note": "점유율은 본문 문장에만 있다.",
+      "kind": "news",
+      "company_id": "_market"
+    },
+    {
+      "source_id": "SRC-MKT-cloud_infra-004",
+      "title": "Cloud Market Growth Rate Rises Again in Q3; Biggest Ever Sequential Increase",
+      "publisher": "Synergy Research Group",
+      "url": "https://www.srgresearch.com/articles/cloud-market-growth-rate-rises-again-in-q3-biggest-ever-sequential-increase",
+      "published_at_utc": "2025-10-31T00:00:00Z",
+      "accessed_at": "2026-12-23",
+      "sha256": "77fe70b64b136f7823f3db473f4213bc0c49fdede504dd649b91fa74e7610b80",
+      "conflict_of_interest": null,
+      "note": "점유율은 본문 문장에만 있다.",
+      "kind": "news",
+      "company_id": "_market"
+    },
+    {
+      "source_id": "SRC-MKT-foundry-003",
+      "title": "Global Top Ten Foundry Revenue Rises 13.9% QoQ in 3Q26 as Advanced-Node Shipments Ramp Up and Mature-Node Price Hikes Take Effect, Says TrendForce",
+      "publisher": "TrendForce",
+      "url": "https://www.trendforce.com/presscenter/news/20261210-13349.html",
+      "published_at_utc": "2026-12-10T00:00:00Z",
+      "accessed_at": "2026-12-23",
+      "sha256": null,
+      "conflict_of_interest": null,
+      "note": "순위표(https://img.trendforce.com/EDM/2026/12/20261209_114636_foundry-1.jpg)는 본문 이미지다. 스크립트 요청은 인증서 오류로 실패해 앱 안 브라우저로 읽었다(sha256 없음).",
+      "kind": "news",
+      "company_id": "_market"
+    },
+    {
+      "source_id": "SRC-MKT-foundry-004",
+      "title": "Consumer Electronics and AI Product Launches Lift 3Q25 Top-10 Foundry Revenue by 8.1%, Says TrendForce",
+      "publisher": "TrendForce",
+      "url": "https://www.trendforce.com/presscenter/news/20251212-12834.html",
+      "published_at_utc": "2025-12-12T00:00:00Z",
+      "accessed_at": "2026-12-23",
+      "sha256": null,
+      "conflict_of_interest": null,
+      "note": "순위표(https://img.trendforce.com/EDM/2025/12/20251212_123227_3.jpg)는 본문 이미지다. 앱 안 브라우저로 읽었다(sha256 없음).",
+      "kind": "news",
+      "company_id": "_market"
+    },
+    {
+      "source_id": "SRC-MKT-ev_bev-005",
+      "title": "Global Electric Vehicle Market Share: Quarterly (Counterpoint Research, Q3 2026 update)",
+      "publisher": "Counterpoint Research",
+      "url": "https://counterpointresearch.com/en/insights/global-electric-vehicle-market-share-quarterly",
+      "published_at_utc": "2026-11-30T00:00:00Z",
+      "accessed_at": "2026-12-23",
+      "sha256": "31404913b9a6fa72972f864248ffd671e0b74079748c8ae889db994a56b102a4",
+      "conflict_of_interest": null,
+      "note": "Q3 2026 Highlights 표(Q4 2024~Q3 2026 여덟 분기). 이 표는 행 이름과 본문 'Top OEM Analysis' 서술이 서로 맞는다.",
+      "kind": "news",
+      "company_id": "_market"
+    },
+    {
+      "source_id": "SRC-MKT-tablets-002",
+      "title": "Omdia: Global tablet shipments fall 23% to 32 million in Q3 2026",
+      "publisher": "Omdia",
+      "url": "https://omdia.tech.informa.com/pr/2026/nov/global-tablet-shipments-fall-23percent-to-32-million-in-q3-2026",
+      "published_at_utc": "2026-11-05T00:00:00Z",
+      "accessed_at": "2026-12-23",
+      "sha256": null,
+      "conflict_of_interest": null,
+      "note": "표는 그림이다(worldwide-tablet-shipments-3q26.png). 스크립트 요청이 403 이라 앱 안 브라우저로 읽었다(sha256 없음). Omdia PC Horizon Service(sell-in), November 2026.",
+      "kind": "news",
+      "company_id": "_market"
+    },
+    {
+      "source_id": "SRC-MKT-wearables-002",
+      "title": "IDC Wearable Devices Market Trends (Q3 2026, updated 2026-12-17)",
+      "publisher": "IDC",
+      "url": "https://www.idc.com/promo/wearablevendor/",
+      "published_at_utc": "2026-12-17T00:00:00Z",
+      "accessed_at": "2026-12-23",
+      "sha256": "0f564106f3f40ae88157e2725bf4def4cc25c52dccfa1362b02cfa736d0158c9",
+      "conflict_of_interest": null,
+      "note": "'Five Period Market Share' 표(2025Q3~2026Q3, 출하 대수 비중). 표 아래 출처 줄은 '2026Q2' 로 적혀 있으나 열 머리글과 본문은 2026Q3 다.",
+      "kind": "news",
+      "company_id": "_market"
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "_market.cloud_infra.amazon.2026-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.26,
+      "unit": "ratio",
+      "as_of": "2026-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-cloud_infra-003",
+      "status": "verified",
+      "period": {
+        "start": "2026-07-01",
+        "end": "2026-09-30"
+      },
+      "basis": {
+        "market_id": "cloud_infra",
+        "constituent": "amazon",
+        "statement": "Q3’s worldwide market share for these companies was 26%, 19%, and 16%, respectively.",
+        "location": "Synergy Research Group 2026-10-29 보도자료, 문장 속 점유율 세 개 가운데 1번째(Amazon, Microsoft, Google 순)"
+      },
+      "raw": "26%",
+      "note": "점유율은 정수 %로만 발표된다."
+    },
+    {
+      "observation_id": "_market.cloud_infra.microsoft.2026-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.19,
+      "unit": "ratio",
+      "as_of": "2026-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-cloud_infra-003",
+      "status": "verified",
+      "period": {
+        "start": "2026-07-01",
+        "end": "2026-09-30"
+      },
+      "basis": {
+        "market_id": "cloud_infra",
+        "constituent": "microsoft",
+        "statement": "Q3’s worldwide market share for these companies was 26%, 19%, and 16%, respectively.",
+        "location": "Synergy Research Group 2026-10-29 보도자료, 문장 속 점유율 세 개 가운데 2번째(Amazon, Microsoft, Google 순)"
+      },
+      "raw": "19%",
+      "note": "점유율은 정수 %로만 발표된다."
+    },
+    {
+      "observation_id": "_market.cloud_infra.google.2026-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.16,
+      "unit": "ratio",
+      "as_of": "2026-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-cloud_infra-003",
+      "status": "verified",
+      "period": {
+        "start": "2026-07-01",
+        "end": "2026-09-30"
+      },
+      "basis": {
+        "market_id": "cloud_infra",
+        "constituent": "google",
+        "statement": "Q3’s worldwide market share for these companies was 26%, 19%, and 16%, respectively.",
+        "location": "Synergy Research Group 2026-10-29 보도자료, 문장 속 점유율 세 개 가운데 3번째(Amazon, Microsoft, Google 순)"
+      },
+      "raw": "16%",
+      "note": "점유율은 정수 %로만 발표된다."
+    },
+    {
+      "observation_id": "_market.cloud_infra.amazon.2025-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.29,
+      "unit": "ratio",
+      "as_of": "2025-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-cloud_infra-004",
+      "status": "verified",
+      "period": {
+        "start": "2025-07-01",
+        "end": "2025-09-30"
+      },
+      "basis": {
+        "market_id": "cloud_infra",
+        "constituent": "amazon",
+        "statement": "Their Q3 worldwide market shares were 29%, 20% and 13% respectively.",
+        "location": "Synergy Research Group 2025-10-31 보도자료, 문장 속 점유율 세 개 가운데 1번째(Amazon, Microsoft, Google 순)"
+      },
+      "raw": "29%",
+      "note": "점유율은 정수 %로만 발표된다."
+    },
+    {
+      "observation_id": "_market.cloud_infra.microsoft.2025-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.2,
+      "unit": "ratio",
+      "as_of": "2025-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-cloud_infra-004",
+      "status": "verified",
+      "period": {
+        "start": "2025-07-01",
+        "end": "2025-09-30"
+      },
+      "basis": {
+        "market_id": "cloud_infra",
+        "constituent": "microsoft",
+        "statement": "Their Q3 worldwide market shares were 29%, 20% and 13% respectively.",
+        "location": "Synergy Research Group 2025-10-31 보도자료, 문장 속 점유율 세 개 가운데 2번째(Amazon, Microsoft, Google 순)"
+      },
+      "raw": "20%",
+      "note": "점유율은 정수 %로만 발표된다."
+    },
+    {
+      "observation_id": "_market.cloud_infra.google.2025-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.13,
+      "unit": "ratio",
+      "as_of": "2025-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-cloud_infra-004",
+      "status": "verified",
+      "period": {
+        "start": "2025-07-01",
+        "end": "2025-09-30"
+      },
+      "basis": {
+        "market_id": "cloud_infra",
+        "constituent": "google",
+        "statement": "Their Q3 worldwide market shares were 29%, 20% and 13% respectively.",
+        "location": "Synergy Research Group 2025-10-31 보도자료, 문장 속 점유율 세 개 가운데 3번째(Amazon, Microsoft, Google 순)"
+      },
+      "raw": "13%",
+      "note": "점유율은 정수 %로만 발표된다."
+    },
+    {
+      "observation_id": "_market.foundry.tsmc.2026-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.74,
+      "unit": "ratio",
+      "as_of": "2026-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-foundry-003",
+      "status": "verified",
+      "period": {
+        "start": "2026-07-01",
+        "end": "2026-09-30"
+      },
+      "basis": {
+        "market_id": "foundry",
+        "constituent": "tsmc",
+        "statement": "tsmc | 3Q26 매출 US$46,704M | 3Q26 점유율 74.0%",
+        "location": "TrendForce 2026-12-10 보도자료 본문 이미지 표, tsmc 행, Market Share 3Q26 열"
+      },
+      "raw": "74.0%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.foundry.samsung.2026-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.054,
+      "unit": "ratio",
+      "as_of": "2026-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-foundry-003",
+      "status": "verified",
+      "period": {
+        "start": "2026-07-01",
+        "end": "2026-09-30"
+      },
+      "basis": {
+        "market_id": "foundry",
+        "constituent": "samsung",
+        "statement": "samsung | 3Q26 매출 US$3,431M | 3Q26 점유율 5.4%",
+        "location": "TrendForce 2026-12-10 보도자료 본문 이미지 표, samsung 행, Market Share 3Q26 열"
+      },
+      "raw": "5.4%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.foundry.smic.2026-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.051,
+      "unit": "ratio",
+      "as_of": "2026-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-foundry-003",
+      "status": "verified",
+      "period": {
+        "start": "2026-07-01",
+        "end": "2026-09-30"
+      },
+      "basis": {
+        "market_id": "foundry",
+        "constituent": "smic",
+        "statement": "smic | 3Q26 매출 US$3,190M | 3Q26 점유율 5.1%",
+        "location": "TrendForce 2026-12-10 보도자료 본문 이미지 표, smic 행, Market Share 3Q26 열"
+      },
+      "raw": "5.1%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.foundry.umc.2026-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.037,
+      "unit": "ratio",
+      "as_of": "2026-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-foundry-003",
+      "status": "verified",
+      "period": {
+        "start": "2026-07-01",
+        "end": "2026-09-30"
+      },
+      "basis": {
+        "market_id": "foundry",
+        "constituent": "umc",
+        "statement": "umc | 3Q26 매출 US$2,320M | 3Q26 점유율 3.7%",
+        "location": "TrendForce 2026-12-10 보도자료 본문 이미지 표, umc 행, Market Share 3Q26 열"
+      },
+      "raw": "3.7%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.foundry.globalfoundries.2026-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.03,
+      "unit": "ratio",
+      "as_of": "2026-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-foundry-003",
+      "status": "verified",
+      "period": {
+        "start": "2026-07-01",
+        "end": "2026-09-30"
+      },
+      "basis": {
+        "market_id": "foundry",
+        "constituent": "globalfoundries",
+        "statement": "globalfoundries | 3Q26 매출 US$1,899M | 3Q26 점유율 3.0%",
+        "location": "TrendForce 2026-12-10 보도자료 본문 이미지 표, globalfoundries 행, Market Share 3Q26 열"
+      },
+      "raw": "3.0%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.foundry.huahong_group.2026-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.022,
+      "unit": "ratio",
+      "as_of": "2026-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-foundry-003",
+      "status": "verified",
+      "period": {
+        "start": "2026-07-01",
+        "end": "2026-09-30"
+      },
+      "basis": {
+        "market_id": "foundry",
+        "constituent": "huahong_group",
+        "statement": "huahong_group | 3Q26 매출 US$1,418M | 3Q26 점유율 2.2%",
+        "location": "TrendForce 2026-12-10 보도자료 본문 이미지 표, huahong_group 행, Market Share 3Q26 열"
+      },
+      "raw": "2.2%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.foundry.tower.2026-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.008,
+      "unit": "ratio",
+      "as_of": "2026-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-foundry-003",
+      "status": "verified",
+      "period": {
+        "start": "2026-07-01",
+        "end": "2026-09-30"
+      },
+      "basis": {
+        "market_id": "foundry",
+        "constituent": "tower",
+        "statement": "tower | 3Q26 매출 US$526M | 3Q26 점유율 0.8%",
+        "location": "TrendForce 2026-12-10 보도자료 본문 이미지 표, tower 행, Market Share 3Q26 열"
+      },
+      "raw": "0.8%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.foundry.nexchip.2026-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.008,
+      "unit": "ratio",
+      "as_of": "2026-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-foundry-003",
+      "status": "verified",
+      "period": {
+        "start": "2026-07-01",
+        "end": "2026-09-30"
+      },
+      "basis": {
+        "market_id": "foundry",
+        "constituent": "nexchip",
+        "statement": "nexchip | 3Q26 매출 US$498M | 3Q26 점유율 0.8%",
+        "location": "TrendForce 2026-12-10 보도자료 본문 이미지 표, nexchip 행, Market Share 3Q26 열"
+      },
+      "raw": "0.8%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.foundry.vis.2026-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.008,
+      "unit": "ratio",
+      "as_of": "2026-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-foundry-003",
+      "status": "verified",
+      "period": {
+        "start": "2026-07-01",
+        "end": "2026-09-30"
+      },
+      "basis": {
+        "market_id": "foundry",
+        "constituent": "vis",
+        "statement": "vis | 3Q26 매출 US$491M | 3Q26 점유율 0.8%",
+        "location": "TrendForce 2026-12-10 보도자료 본문 이미지 표, vis 행, Market Share 3Q26 열"
+      },
+      "raw": "0.8%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.foundry.psmc.2026-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.007,
+      "unit": "ratio",
+      "as_of": "2026-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-foundry-003",
+      "status": "verified",
+      "period": {
+        "start": "2026-07-01",
+        "end": "2026-09-30"
+      },
+      "basis": {
+        "market_id": "foundry",
+        "constituent": "psmc",
+        "statement": "psmc | 3Q26 매출 US$467M | 3Q26 점유율 0.7%",
+        "location": "TrendForce 2026-12-10 보도자료 본문 이미지 표, psmc 행, Market Share 3Q26 열"
+      },
+      "raw": "0.7%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.foundry.tsmc.2025-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.71,
+      "unit": "ratio",
+      "as_of": "2025-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-foundry-004",
+      "status": "verified",
+      "period": {
+        "start": "2025-07-01",
+        "end": "2025-09-30"
+      },
+      "basis": {
+        "market_id": "foundry",
+        "constituent": "tsmc",
+        "statement": "tsmc | 3Q25 매출 US$33,063M | 3Q25 점유율 71.0%",
+        "location": "TrendForce 2025-12-12 보도자료 본문 이미지 표, tsmc 행, Market Share 3Q25 열"
+      },
+      "raw": "71.0%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.foundry.samsung.2025-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.068,
+      "unit": "ratio",
+      "as_of": "2025-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-foundry-004",
+      "status": "verified",
+      "period": {
+        "start": "2025-07-01",
+        "end": "2025-09-30"
+      },
+      "basis": {
+        "market_id": "foundry",
+        "constituent": "samsung",
+        "statement": "samsung | 3Q25 매출 US$3,184M | 3Q25 점유율 6.8%",
+        "location": "TrendForce 2025-12-12 보도자료 본문 이미지 표, samsung 행, Market Share 3Q25 열"
+      },
+      "raw": "6.8%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.foundry.smic.2025-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.051,
+      "unit": "ratio",
+      "as_of": "2025-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-foundry-004",
+      "status": "verified",
+      "period": {
+        "start": "2025-07-01",
+        "end": "2025-09-30"
+      },
+      "basis": {
+        "market_id": "foundry",
+        "constituent": "smic",
+        "statement": "smic | 3Q25 매출 US$2,382M | 3Q25 점유율 5.1%",
+        "location": "TrendForce 2025-12-12 보도자료 본문 이미지 표, smic 행, Market Share 3Q25 열"
+      },
+      "raw": "5.1%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.foundry.umc.2025-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.042,
+      "unit": "ratio",
+      "as_of": "2025-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-foundry-004",
+      "status": "verified",
+      "period": {
+        "start": "2025-07-01",
+        "end": "2025-09-30"
+      },
+      "basis": {
+        "market_id": "foundry",
+        "constituent": "umc",
+        "statement": "umc | 3Q25 매출 US$1,975M | 3Q25 점유율 4.2%",
+        "location": "TrendForce 2025-12-12 보도자료 본문 이미지 표, umc 행, Market Share 3Q25 열"
+      },
+      "raw": "4.2%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.foundry.globalfoundries.2025-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.036,
+      "unit": "ratio",
+      "as_of": "2025-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-foundry-004",
+      "status": "verified",
+      "period": {
+        "start": "2025-07-01",
+        "end": "2025-09-30"
+      },
+      "basis": {
+        "market_id": "foundry",
+        "constituent": "globalfoundries",
+        "statement": "globalfoundries | 3Q25 매출 US$1,688M | 3Q25 점유율 3.6%",
+        "location": "TrendForce 2025-12-12 보도자료 본문 이미지 표, globalfoundries 행, Market Share 3Q25 열"
+      },
+      "raw": "3.6%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.foundry.huahong_group.2025-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.026,
+      "unit": "ratio",
+      "as_of": "2025-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-foundry-004",
+      "status": "verified",
+      "period": {
+        "start": "2025-07-01",
+        "end": "2025-09-30"
+      },
+      "basis": {
+        "market_id": "foundry",
+        "constituent": "huahong_group",
+        "statement": "huahong_group | 3Q25 매출 US$1,213M | 3Q25 점유율 2.6%",
+        "location": "TrendForce 2025-12-12 보도자료 본문 이미지 표, huahong_group 행, Market Share 3Q25 열"
+      },
+      "raw": "2.6%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.foundry.tower.2025-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.009,
+      "unit": "ratio",
+      "as_of": "2025-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-foundry-004",
+      "status": "verified",
+      "period": {
+        "start": "2025-07-01",
+        "end": "2025-09-30"
+      },
+      "basis": {
+        "market_id": "foundry",
+        "constituent": "tower",
+        "statement": "tower | 3Q25 매출 US$396M | 3Q25 점유율 0.9%",
+        "location": "TrendForce 2025-12-12 보도자료 본문 이미지 표, tower 행, Market Share 3Q25 열"
+      },
+      "raw": "0.9%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.foundry.nexchip.2025-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.009,
+      "unit": "ratio",
+      "as_of": "2025-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-foundry-004",
+      "status": "verified",
+      "period": {
+        "start": "2025-07-01",
+        "end": "2025-09-30"
+      },
+      "basis": {
+        "market_id": "foundry",
+        "constituent": "nexchip",
+        "statement": "nexchip | 3Q25 매출 US$409M | 3Q25 점유율 0.9%",
+        "location": "TrendForce 2025-12-12 보도자료 본문 이미지 표, nexchip 행, Market Share 3Q25 열"
+      },
+      "raw": "0.9%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.foundry.vis.2025-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.009,
+      "unit": "ratio",
+      "as_of": "2025-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-foundry-004",
+      "status": "verified",
+      "period": {
+        "start": "2025-07-01",
+        "end": "2025-09-30"
+      },
+      "basis": {
+        "market_id": "foundry",
+        "constituent": "vis",
+        "statement": "vis | 3Q25 매출 US$412M | 3Q25 점유율 0.9%",
+        "location": "TrendForce 2025-12-12 보도자료 본문 이미지 표, vis 행, Market Share 3Q25 열"
+      },
+      "raw": "0.9%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.foundry.psmc.2025-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.008,
+      "unit": "ratio",
+      "as_of": "2025-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-foundry-004",
+      "status": "verified",
+      "period": {
+        "start": "2025-07-01",
+        "end": "2025-09-30"
+      },
+      "basis": {
+        "market_id": "foundry",
+        "constituent": "psmc",
+        "statement": "psmc | 3Q25 매출 US$363M | 3Q25 점유율 0.8%",
+        "location": "TrendForce 2025-12-12 보도자료 본문 이미지 표, psmc 행, Market Share 3Q25 열"
+      },
+      "raw": "0.8%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.ev_bev.byd.2026-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.17,
+      "unit": "ratio",
+      "as_of": "2026-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-ev_bev-005",
+      "status": "verified",
+      "period": {
+        "start": "2026-07-01",
+        "end": "2026-09-30"
+      },
+      "basis": {
+        "market_id": "ev_bev",
+        "constituent": "byd",
+        "statement": "BYD Auto 행 Q3 2026 열 17%",
+        "location": "Global Passenger BEV Market Share 표(Q3 2026 판), 'BYD Auto' 행 Q3 2026 열"
+      },
+      "raw": "17%",
+      "note": "Counterpoint 가 정수 % 로 낸다. BEV 만 센다."
+    },
+    {
+      "observation_id": "_market.ev_bev.byd.2025-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.16,
+      "unit": "ratio",
+      "as_of": "2025-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-ev_bev-005",
+      "status": "verified",
+      "period": {
+        "start": "2025-07-01",
+        "end": "2025-09-30"
+      },
+      "basis": {
+        "market_id": "ev_bev",
+        "constituent": "byd",
+        "statement": "BYD Auto 행 Q3 2025 열 16%",
+        "location": "Global Passenger BEV Market Share 표(Q3 2026 판), 'BYD Auto' 행 Q3 2025 열"
+      },
+      "raw": "16%",
+      "note": "Counterpoint 가 정수 % 로 낸다. BEV 만 센다."
+    },
+    {
+      "observation_id": "_market.ev_bev.tesla.2026-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.11,
+      "unit": "ratio",
+      "as_of": "2026-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-ev_bev-005",
+      "status": "verified",
+      "period": {
+        "start": "2026-07-01",
+        "end": "2026-09-30"
+      },
+      "basis": {
+        "market_id": "ev_bev",
+        "constituent": "tesla",
+        "statement": "Tesla 행 Q3 2026 열 11%",
+        "location": "Global Passenger BEV Market Share 표(Q3 2026 판), 'Tesla' 행 Q3 2026 열"
+      },
+      "raw": "11%",
+      "note": "Counterpoint 가 정수 % 로 낸다. BEV 만 센다."
+    },
+    {
+      "observation_id": "_market.ev_bev.tesla.2025-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.13,
+      "unit": "ratio",
+      "as_of": "2025-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-ev_bev-005",
+      "status": "verified",
+      "period": {
+        "start": "2025-07-01",
+        "end": "2025-09-30"
+      },
+      "basis": {
+        "market_id": "ev_bev",
+        "constituent": "tesla",
+        "statement": "Tesla 행 Q3 2025 열 13%",
+        "location": "Global Passenger BEV Market Share 표(Q3 2026 판), 'Tesla' 행 Q3 2025 열"
+      },
+      "raw": "13%",
+      "note": "Counterpoint 가 정수 % 로 낸다. BEV 만 센다."
+    },
+    {
+      "observation_id": "_market.ev_bev.geely.2026-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.1,
+      "unit": "ratio",
+      "as_of": "2026-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-ev_bev-005",
+      "status": "verified",
+      "period": {
+        "start": "2026-07-01",
+        "end": "2026-09-30"
+      },
+      "basis": {
+        "market_id": "ev_bev",
+        "constituent": "geely",
+        "statement": "Geely Holding Group 행 Q3 2026 열 10%",
+        "location": "Global Passenger BEV Market Share 표(Q3 2026 판), 'Geely Holding Group' 행 Q3 2026 열"
+      },
+      "raw": "10%",
+      "note": "Counterpoint 가 정수 % 로 낸다. BEV 만 센다."
+    },
+    {
+      "observation_id": "_market.ev_bev.geely.2025-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.1,
+      "unit": "ratio",
+      "as_of": "2025-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-ev_bev-005",
+      "status": "verified",
+      "period": {
+        "start": "2025-07-01",
+        "end": "2025-09-30"
+      },
+      "basis": {
+        "market_id": "ev_bev",
+        "constituent": "geely",
+        "statement": "Geely Holding Group 행 Q3 2025 열 10%",
+        "location": "Global Passenger BEV Market Share 표(Q3 2026 판), 'Geely Holding Group' 행 Q3 2025 열"
+      },
+      "raw": "10%",
+      "note": "Counterpoint 가 정수 % 로 낸다. BEV 만 센다."
+    },
+    {
+      "observation_id": "_market.tablets.apple.2026-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.36,
+      "unit": "ratio",
+      "as_of": "2026-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-tablets-002",
+      "status": "verified",
+      "period": {
+        "start": "2026-07-01",
+        "end": "2026-09-30"
+      },
+      "basis": {
+        "market_id": "tablets",
+        "constituent": "apple",
+        "statement": "apple | 11,581천 대 | 36.0%",
+        "location": "Worldwide tablet shipments 표(Omdia PC Market Pulse: Q3 2026), apple 행, Q3 2026 market share 열"
+      },
+      "raw": "36.0%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.tablets.apple.2025-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.382,
+      "unit": "ratio",
+      "as_of": "2025-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-tablets-002",
+      "status": "verified",
+      "period": {
+        "start": "2025-07-01",
+        "end": "2025-09-30"
+      },
+      "basis": {
+        "market_id": "tablets",
+        "constituent": "apple",
+        "statement": "apple | 15,979천 대 | 38.2%",
+        "location": "Worldwide tablet shipments 표(Omdia PC Market Pulse: Q3 2026), apple 행, Q3 2025 market share 열"
+      },
+      "raw": "38.2%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.tablets.samsung.2026-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.169,
+      "unit": "ratio",
+      "as_of": "2026-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-tablets-002",
+      "status": "verified",
+      "period": {
+        "start": "2026-07-01",
+        "end": "2026-09-30"
+      },
+      "basis": {
+        "market_id": "tablets",
+        "constituent": "samsung",
+        "statement": "samsung | 5,425천 대 | 16.9%",
+        "location": "Worldwide tablet shipments 표(Omdia PC Market Pulse: Q3 2026), samsung 행, Q3 2026 market share 열"
+      },
+      "raw": "16.9%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.tablets.samsung.2025-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.166,
+      "unit": "ratio",
+      "as_of": "2025-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-tablets-002",
+      "status": "verified",
+      "period": {
+        "start": "2025-07-01",
+        "end": "2025-09-30"
+      },
+      "basis": {
+        "market_id": "tablets",
+        "constituent": "samsung",
+        "statement": "samsung | 6,929천 대 | 16.6%",
+        "location": "Worldwide tablet shipments 표(Omdia PC Market Pulse: Q3 2026), samsung 행, Q3 2025 market share 열"
+      },
+      "raw": "16.6%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.tablets.lenovo.2026-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.127,
+      "unit": "ratio",
+      "as_of": "2026-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-tablets-002",
+      "status": "verified",
+      "period": {
+        "start": "2026-07-01",
+        "end": "2026-09-30"
+      },
+      "basis": {
+        "market_id": "tablets",
+        "constituent": "lenovo",
+        "statement": "lenovo | 4,093천 대 | 12.7%",
+        "location": "Worldwide tablet shipments 표(Omdia PC Market Pulse: Q3 2026), lenovo 행, Q3 2026 market share 열"
+      },
+      "raw": "12.7%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.tablets.lenovo.2025-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.087,
+      "unit": "ratio",
+      "as_of": "2025-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-tablets-002",
+      "status": "verified",
+      "period": {
+        "start": "2025-07-01",
+        "end": "2025-09-30"
+      },
+      "basis": {
+        "market_id": "tablets",
+        "constituent": "lenovo",
+        "statement": "lenovo | 3,658천 대 | 8.7%",
+        "location": "Worldwide tablet shipments 표(Omdia PC Market Pulse: Q3 2026), lenovo 행, Q3 2025 market share 열"
+      },
+      "raw": "8.7%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.tablets.xiaomi.2026-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.073,
+      "unit": "ratio",
+      "as_of": "2026-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-tablets-002",
+      "status": "verified",
+      "period": {
+        "start": "2026-07-01",
+        "end": "2026-09-30"
+      },
+      "basis": {
+        "market_id": "tablets",
+        "constituent": "xiaomi",
+        "statement": "xiaomi | 2,346천 대 | 7.3%",
+        "location": "Worldwide tablet shipments 표(Omdia PC Market Pulse: Q3 2026), xiaomi 행, Q3 2026 market share 열"
+      },
+      "raw": "7.3%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.tablets.xiaomi.2025-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.063,
+      "unit": "ratio",
+      "as_of": "2025-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-tablets-002",
+      "status": "verified",
+      "period": {
+        "start": "2025-07-01",
+        "end": "2025-09-30"
+      },
+      "basis": {
+        "market_id": "tablets",
+        "constituent": "xiaomi",
+        "statement": "xiaomi | 2,623천 대 | 6.3%",
+        "location": "Worldwide tablet shipments 표(Omdia PC Market Pulse: Q3 2026), xiaomi 행, Q3 2025 market share 열"
+      },
+      "raw": "6.3%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.tablets.huawei.2026-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.057,
+      "unit": "ratio",
+      "as_of": "2026-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-tablets-002",
+      "status": "verified",
+      "period": {
+        "start": "2026-07-01",
+        "end": "2026-09-30"
+      },
+      "basis": {
+        "market_id": "tablets",
+        "constituent": "huawei",
+        "statement": "huawei | 1,848천 대 | 5.7%",
+        "location": "Worldwide tablet shipments 표(Omdia PC Market Pulse: Q3 2026), huawei 행, Q3 2026 market share 열"
+      },
+      "raw": "5.7%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.tablets.huawei.2025-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.078,
+      "unit": "ratio",
+      "as_of": "2025-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-tablets-002",
+      "status": "verified",
+      "period": {
+        "start": "2025-07-01",
+        "end": "2025-09-30"
+      },
+      "basis": {
+        "market_id": "tablets",
+        "constituent": "huawei",
+        "statement": "huawei | 3,243천 대 | 7.8%",
+        "location": "Worldwide tablet shipments 표(Omdia PC Market Pulse: Q3 2026), huawei 행, Q3 2025 market share 열"
+      },
+      "raw": "7.8%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.wearables.apple.2026-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.169,
+      "unit": "ratio",
+      "as_of": "2026-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-wearables-002",
+      "status": "verified",
+      "period": {
+        "start": "2026-07-01",
+        "end": "2026-09-30"
+      },
+      "basis": {
+        "market_id": "wearables",
+        "constituent": "apple",
+        "statement": "Apple 행 2026Q3 열 16.9%",
+        "location": "Five Period Market Share: Top 5 by Company (Units) 표, Apple 행, 2026Q3 열"
+      },
+      "raw": "16.9%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.wearables.apple.2025-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.189,
+      "unit": "ratio",
+      "as_of": "2025-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-wearables-002",
+      "status": "verified",
+      "period": {
+        "start": "2025-07-01",
+        "end": "2025-09-30"
+      },
+      "basis": {
+        "market_id": "wearables",
+        "constituent": "apple",
+        "statement": "Apple 행 2025Q3 열 18.9%",
+        "location": "Five Period Market Share: Top 5 by Company (Units) 표, Apple 행, 2025Q3 열"
+      },
+      "raw": "18.9%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.wearables.xiaomi.2026-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.111,
+      "unit": "ratio",
+      "as_of": "2026-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-wearables-002",
+      "status": "verified",
+      "period": {
+        "start": "2026-07-01",
+        "end": "2026-09-30"
+      },
+      "basis": {
+        "market_id": "wearables",
+        "constituent": "xiaomi",
+        "statement": "Xiaomi 행 2026Q3 열 11.1%",
+        "location": "Five Period Market Share: Top 5 by Company (Units) 표, Xiaomi 행, 2026Q3 열"
+      },
+      "raw": "11.1%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.wearables.xiaomi.2025-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.109,
+      "unit": "ratio",
+      "as_of": "2025-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-wearables-002",
+      "status": "verified",
+      "period": {
+        "start": "2025-07-01",
+        "end": "2025-09-30"
+      },
+      "basis": {
+        "market_id": "wearables",
+        "constituent": "xiaomi",
+        "statement": "Xiaomi 행 2025Q3 열 10.9%",
+        "location": "Five Period Market Share: Top 5 by Company (Units) 표, Xiaomi 행, 2025Q3 열"
+      },
+      "raw": "10.9%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.wearables.huawei.2026-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.087,
+      "unit": "ratio",
+      "as_of": "2026-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-wearables-002",
+      "status": "verified",
+      "period": {
+        "start": "2026-07-01",
+        "end": "2026-09-30"
+      },
+      "basis": {
+        "market_id": "wearables",
+        "constituent": "huawei",
+        "statement": "Huawei 행 2026Q3 열 8.7%",
+        "location": "Five Period Market Share: Top 5 by Company (Units) 표, Huawei 행, 2026Q3 열"
+      },
+      "raw": "8.7%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.wearables.huawei.2025-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.078,
+      "unit": "ratio",
+      "as_of": "2025-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-wearables-002",
+      "status": "verified",
+      "period": {
+        "start": "2025-07-01",
+        "end": "2025-09-30"
+      },
+      "basis": {
+        "market_id": "wearables",
+        "constituent": "huawei",
+        "statement": "Huawei 행 2025Q3 열 7.8%",
+        "location": "Five Period Market Share: Top 5 by Company (Units) 표, Huawei 행, 2025Q3 열"
+      },
+      "raw": "7.8%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.wearables.samsung.2026-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.064,
+      "unit": "ratio",
+      "as_of": "2026-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-wearables-002",
+      "status": "verified",
+      "period": {
+        "start": "2026-07-01",
+        "end": "2026-09-30"
+      },
+      "basis": {
+        "market_id": "wearables",
+        "constituent": "samsung",
+        "statement": "Samsung 행 2026Q3 열 6.4%",
+        "location": "Five Period Market Share: Top 5 by Company (Units) 표, Samsung 행, 2026Q3 열"
+      },
+      "raw": "6.4%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.wearables.samsung.2025-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.079,
+      "unit": "ratio",
+      "as_of": "2025-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-wearables-002",
+      "status": "verified",
+      "period": {
+        "start": "2025-07-01",
+        "end": "2025-09-30"
+      },
+      "basis": {
+        "market_id": "wearables",
+        "constituent": "samsung",
+        "statement": "Samsung 행 2025Q3 열 7.9%",
+        "location": "Five Period Market Share: Top 5 by Company (Units) 표, Samsung 행, 2025Q3 열"
+      },
+      "raw": "7.9%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.wearables.imagine_marketing.2026-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.062,
+      "unit": "ratio",
+      "as_of": "2026-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-wearables-002",
+      "status": "verified",
+      "period": {
+        "start": "2026-07-01",
+        "end": "2026-09-30"
+      },
+      "basis": {
+        "market_id": "wearables",
+        "constituent": "imagine_marketing",
+        "statement": "Imagine Marketing 행 2026Q3 열 6.2%",
+        "location": "Five Period Market Share: Top 5 by Company (Units) 표, Imagine Marketing 행, 2026Q3 열"
+      },
+      "raw": "6.2%",
+      "note": null
+    },
+    {
+      "observation_id": "_market.wearables.imagine_marketing.2025-09-30",
+      "company_id": "_market",
+      "metric": "market_share",
+      "value": 0.076,
+      "unit": "ratio",
+      "as_of": "2025-09-30",
+      "observed_at": "2026-12-23",
+      "kind": "actual",
+      "source_id": "SRC-MKT-wearables-002",
+      "status": "verified",
+      "period": {
+        "start": "2025-07-01",
+        "end": "2025-09-30"
+      },
+      "basis": {
+        "market_id": "wearables",
+        "constituent": "imagine_marketing",
+        "statement": "Imagine Marketing 행 2025Q3 열 7.6%",
+        "location": "Five Period Market Share: Top 5 by Company (Units) 표, Imagine Marketing 행, 2025Q3 열"
+      },
+      "raw": "7.6%",
+      "note": null
+    }
+  ],
+  "notes": [
+    "갱신: cloud_infra·foundry·ev_bev·tablets·tv_viewing·wearables 를 2026년 3분기와 2025년 3분기로 읽었다. 두 기간은 같은 출처다.",
+    "smartphones·pcs 는 2026년 3분기 관측이 이미 있고 ai_chatbots·ai_models_api·desktop_os·search_engines·social_media 도 3분기 값이 있어 다시 받지 않고 유지했다. semiconductors 는 연간(2025) 자료라 유지했다.",
+    "tv_viewing: Nielsen 은 2026년 9월 구간부터 Gauge 산정 방법을 currency(Big Data + Panel) 기준으로 바꿨고, 이 변경이 결과와 이전 달 대비 추세에 영향을 준다고 밝혔다. 2026 3분기는 7·8월(이전 방법)과 9월(새 방법)이 섞여 있고 2025 3분기는 이전 방법이다. 새 방법으로 다시 계산한 과거 값은 확인하지 못했다.",
+    "wearables: IDC 페이지 표 아래 출처 줄이 '2026Q2' 로 적혀 있으나 열 머리글(2026Q3)과 본문을 따랐다.",
+    "tv_viewing 의 2026년 3분기 값은 9월부터 바뀐 Nielsen 산정 방법과 옛 방법이 섞여 1년 전과 견줄 수 없어 합치지 않는다. 같은 방법으로 잰 2026년 2분기와 2025년 2분기 값을 쓴다."
+  ]
+}

@@ -1,0 +1,792 @@
+{
+ "sources": [
+  {
+   "source_id": "SRC-EDGAR-000104617926000878",
+   "title": "TSMC 6-K (2026-12-17) TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas",
+   "publisher": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "a10c50da28f9d8418ff2967315d77520be5691528e1f2128901d218e510e207a",
+   "conflict_of_interest": null,
+   "note": "sec-get 으로 6-K 본문을 저장해 읽었다.",
+   "kind": "filing",
+   "company_id": "tsmc",
+   "published_at_utc": "2026-12-17T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-EDGAR-000104617926000801-EX991",
+   "title": "TSMC 6-K (2026-11-13) 첨부 99.1 — 2026 3분기 검토 연결재무제표",
+   "publisher": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "d72d60497d17fd66b08e6f98cd980449bf39e3de8ef36d48a9b2cd842b79d920",
+   "conflict_of_interest": null,
+   "note": "저장된 SEC 원문을 읽었다.",
+   "kind": "filing",
+   "company_id": "tsmc",
+   "published_at_utc": "2026-11-13T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-tsmc-20261214-a0a38c75",
+   "title": "TSMC Reportedly Plans 10% Price Hike As Chip Demand Tightens",
+   "publisher": "TradingView (Stocktwits)",
+   "url": "https://www.tradingview.com/news/stocktwits:fae9ce0eb094b:0-tsmc-reportedly-plans-10-price-hike-as-chip-demand-tightens-stock-ticks-higher-overnight/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "8b1ae5f874d0254660846967745d7da71a2a8257c49bd71c607dfab95c73ca19",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 본문을 저장해 읽었다.",
+   "kind": "news",
+   "company_id": "tsmc",
+   "published_at_utc": "2026-12-14T08:19:42Z"
+  },
+  {
+   "source_id": "SRC-EDGAR-000170904826000261",
+   "title": "GlobalFoundries 6-K (2026 3분기) 경영진 분석",
+   "publisher": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001709048/000170904826000261/gfs-20260930_d2.htm",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "a39797d084f0c84063f00364fd3a6d6127bd30c9e25c58f116df914a97e2efeb",
+   "conflict_of_interest": null,
+   "note": "sec-get 으로 본문을 저장해 읽었다.",
+   "kind": "filing",
+   "company_id": "tsmc",
+   "published_at_utc": "2026-11-04T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-tsmc-20261028-umc3q",
+   "title": "UMC Reports Third Quarter 2026 Results",
+   "publisher": "UMC 보도자료(StockAnalysis 게재)",
+   "url": "https://stockanalysis.com/news/pr/290511-umc-reports-third-quarter-2026-results/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "4b38f502169a1f015adea6d7d2c629f6ba397d9b56f6bfae85efc4b9050a7163",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 본문을 저장해 읽었다.",
+   "kind": "news",
+   "company_id": "tsmc",
+   "published_at_utc": "2026-10-28T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-tsmc-20261120-anthropic-close",
+   "title": "Anthropic closes initial public offering and concurrent private placement",
+   "publisher": "Anthropic",
+   "url": "https://www.anthropic.com/news/ipo-close",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "e68504c70da5f10b9ed3c82399766b4d01eb9203fed484337545bed54e5639cb",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 본문을 저장해 읽었다.",
+   "kind": "news",
+   "company_id": "tsmc",
+   "published_at_utc": "2026-11-20T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-tsmc-20261223-8eaf5581",
+   "title": "Intel reportedly taps TSMC for more Nova Lake chips",
+   "publisher": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261222VL227/intel-tsmc-manufacturing-taiwan-demand.html",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "ff2176189c28bb84479c6f913b6065c27469b25d23023af185a97209aba829d7",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 유료 벽 앞에 공개된 첫 문단만 읽었다.",
+   "kind": "news",
+   "company_id": "tsmc",
+   "published_at_utc": "2026-12-23T00:20:46Z"
+  },
+  {
+   "source_id": "SRC-WEB-tsmc-20261215-morganlewis-bis",
+   "title": "BIS Announces Worldwide Controls on Critical Quantum and Semiconductor Technologies",
+   "publisher": "Morgan Lewis",
+   "url": "https://www.morganlewis.com/ja/pubs/2026/12/bis-announces-worldwide-controls-on-critical-quantum-and-semiconductor-technologies",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "3f323b76c69a316aa13d69a9a0d4e25b13f65b854d2a40950ba940d3279a179c",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 본문을 저장해 읽었다.",
+   "kind": "news",
+   "company_id": "tsmc",
+   "published_at_utc": "2026-12-15T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-apple-20261216-micron",
+   "title": "Micron and Apple expand partnership with American-made memory",
+   "publisher": "Apple",
+   "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "a7c7cf2f8c5db9d9269ad363213c534a882d7dc1f5e04ee79184ddeae71ee07b",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 본문을 저장해 읽었다.",
+   "kind": "news",
+   "company_id": "apple",
+   "published_at_utc": "2026-12-16T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-apple-20261217-4deab1e6",
+   "title": "Apple Limits Daily Siri AI Usage, Users Must Upgrade to Eligible iCloud+ Plan",
+   "publisher": "AASTOCKS",
+   "url": "https://www.aastocks.com/en/usq/news/comment.aspx?source=AAFN&id=NOW.1560007&catg=1",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "82eaeac9e719b376b1af9c0e5415b304107b58744243a6c262838768f4a6bbb4",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 본문을 저장해 읽었다.",
+   "kind": "news",
+   "company_id": "apple",
+   "published_at_utc": "2026-12-17T00:46:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-apple-20261116-9to5mac-limits",
+   "title": "Apple reveals how iCloud+ increases Siri AI and Apple Intelligence usage limits",
+   "publisher": "9to5Mac",
+   "url": "https://9to5mac.com/2026/11/16/apple-intelligence-siri-ai-usage-limits/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "596abd9c1e1146831a632296796f3aa64394e886427e1707e4d9915045d6d3f9",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 본문을 저장해 읽었다.",
+   "kind": "news",
+   "company_id": "apple",
+   "published_at_utc": "2026-11-16T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-apple-20261223-support127901",
+   "title": "Learn about iCloud+ with Apple Intelligence and Siri AI",
+   "publisher": "Apple Support",
+   "url": "https://support.apple.com/en-us/127901",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "b68d98fe58edd482f7d1bdf7b0a8b026fa7713ac19e34ea396496a30c0fd51d1",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 본문을 저장해 읽었다. 페이지에 게시일이 없어 열람일을 적었다.",
+   "kind": "news",
+   "company_id": "apple",
+   "published_at_utc": "2026-12-23T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-apple-20261221-japan-watch",
+   "title": "Third-Party Smartwatches in Japan Will Reply to iPhones in 2027",
+   "publisher": "iThinkDifferent",
+   "url": "https://www.ithinkdiff.com/smartwatches-japan-iphone-notification-replies/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "40e72cb072c440963fcbdcdea6975ddf901695494a81fc4d604f445748dfa749",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 본문을 저장해 읽었다.",
+   "kind": "news",
+   "company_id": "apple",
+   "published_at_utc": "2026-12-21T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-apple-20261222-korea-kmcc",
+   "title": "Apple ordered to publicly acknowledge App Store violations in South Korea",
+   "publisher": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/22/apple-ordered-to-publicly-acknowledge-app-store-violations-in-south-korea/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "d61141c7051dac8aedb4c30c2bc1c0b79987c2944157e9433512e040e5fc3dd8",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 본문을 저장해 읽었다.",
+   "kind": "news",
+   "company_id": "apple",
+   "published_at_utc": "2026-12-22T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-apple-20261216-homecollection",
+   "title": "Select Apple Home Collection items are now available",
+   "publisher": "MacTech",
+   "url": "https://www.mactech.com/2026/12/16/select-apple-home-collection-items-are-now-available/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "d778477131b54ae39a0887139efc96d42bbbfc457d756ba52e512312dd909fc4",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 본문을 저장해 읽었다.",
+   "kind": "news",
+   "company_id": "apple",
+   "published_at_utc": "2026-12-16T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-apple-20261203-omdia-wearable",
+   "title": "Omdia: Global wearable band shipments rebound in 3Q26 as ASPs hit record highs",
+   "publisher": "Omdia",
+   "url": "https://omdia.tech.informa.com/pr/2026/dec/global-wearable-band-shipments-rebound-in-3q26-as-asps-hit-record-highs",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "2bb48a7a7d9c86ad411bb4a376b95835116767422ac8804d2ac6855b43510f4a",
+   "conflict_of_interest": null,
+   "note": "403 이라 앱 안 브라우저로 읽음. 인용에 쓰는 문단만 저장해 sha256 은 원문 바이트가 아니다.",
+   "kind": "news",
+   "company_id": "apple",
+   "published_at_utc": "2026-12-03T00:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "evidence_id": "EV-tsmc-155",
+   "company_id": "tsmc",
+   "factors": [
+    "F8",
+    "F5"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-000104617926000878",
+   "published_at_utc": "2026-12-17T00:00:00Z",
+   "title": "TSMC 가 텍사스 Brazos County 에 2나노 공장을 짓고 운영하겠다는 투자 계획을 6-K 로 발표했다",
+   "excerpt": "TSMC (TWSE: 2330, NYSE: TSM) today announced its investment plan to build and operate an advanced semiconductor fab in Brazos County, Texas with the mutual understanding and commitment to support from the U.S. federal government, the State of Texas and local stakeholders. … This facility will utilize TSMC’s 2-nanometer technology for semiconductor wafer fabrication",
+   "locator": "6-K 2026-12-17 보도자료 첫 두 문단",
+   "relevance": "사실: 회사가 토지 매입을 시작했고 장비·설비 부품을 발주했으며 총 자본 지출을 약 US$22.6십억으로 추정한다. 추론: 대만 밖 첨단 생산 계획이 늘었으나 가동 전이라 현재 생산 지역 집중은 그대로다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: ⑧ 지정학 축의 생산 지역 서술과 ⑤ 의 미국 관세 전선 서술.",
+   "horizon": "long — 착공·가동 전 계획",
+   "counter_evidence": [],
+   "unverified": [
+    "가동 시점"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-tsmc-156",
+   "company_id": "tsmc",
+   "factors": [
+    "F2"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-000104617926000801-EX991",
+   "published_at_utc": "2026-11-13T00:00:00Z",
+   "title": "2026년 3분기 TSMC 의 3나노 이하(2·3나노) 웨이퍼 매출은 1년 전 같은 분기의 2.52배다",
+   "excerpt": "2-nanometer $ 103,129,543 $ - … 3-nanometer 396,618,245 198,608,328",
+   "locator": "연결재무제표 주석 20 공정별 웨이퍼 매출(단위 NT$ 천), 3분기 3개월 두 열",
+   "relevance": "사실: 2나노와 3나노 웨이퍼 매출 합은 2026년 3분기 NT$499,747,788천, 2025년 3분기 NT$198,608,328천이다(정의가 같은 3개월 값). 추론: 배수는 2.52 다. 같은 표의 7나노 이하 합은 NT$959,999,933천 대 NT$639,036,723천으로 1.50배, HPC 플랫폼 매출은 1.815배다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: ② 파운드리 층의 채택 배수에 어느 지표를 쓸지(2·3나노는 공정 세대 이동이 섞인다).",
+   "horizon": "current — 분기 공시",
+   "counter_evidence": [
+    "7나노 이하 합산은 약 1.50배, HPC 플랫폼 매출은 1.815배다."
+   ],
+   "unverified": [
+    "공정별 매출 가운데 AI 수요의 몫"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-tsmc-157",
+   "company_id": "tsmc",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-tsmc-20261214-a0a38c75",
+   "published_at_utc": "2026-12-14T08:19:42Z",
+   "title": "TSMC 가 다음 분기에 성숙 공정 가격을 약 10% 올리려 한다는 대만 매체 인용 보도가 나왔다",
+   "excerpt": "According to a Money UDN report, citing Taiwan's supply chain sources, TSMC plans to increase prices for mature manufacturing processes by about 10% next quarter",
+   "locator": "Mature-Node Supply Constraints 절 첫 문장",
+   "relevance": "사실: 경제일보(Money UDN)를 인용한 보도이고 회사 확인은 없다. 추론: 성숙·특수 공정을 쓰는 사업의 가격 방향 재료지만 시행 전 계획이라 가격 실측이 아니다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: ① iot·automotive·dce·others 의 가격 실측.",
+   "horizon": "short — 2027년 1분기",
+   "counter_evidence": [],
+   "unverified": [
+    "회사 확인",
+    "적용 고객과 품목"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-tsmc-158",
+   "company_id": "tsmc",
+   "factors": [
+    "F1"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-000170904826000261",
+   "published_at_utc": "2026-11-04T00:00:00Z",
+   "title": "경쟁 파운드리 GlobalFoundries 는 2026년 3분기 자동차 매출이 20.3%, 가정·산업용 IoT 매출이 48.8% 늘었다",
+   "excerpt": "Home and Industrial IoT revenue increased 48.8%, reflecting growth across multiple product categories, including sensing and display and connectivity and tracking. Automotive end market revenue increased 20.3%, continuing share gains and content expansion across automotive processing and networking.",
+   "locator": "MD&A 3분기 최종시장별 매출 설명",
+   "relevance": "사실: GlobalFoundries 3분기 자동차 매출은 US$368백만, 가정·산업용 IoT 는 US$384백만이다. 추론: 자동차·IoT 칩을 만드는 경쟁 파운드리의 대체 공급이 지금 출하되고 있다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: ① automotive·iot 의 대체 공급.",
+   "horizon": "current — 분기 공시",
+   "counter_evidence": [],
+   "unverified": [
+    "TSMC 와의 성능·품질 격차를 잰 독립 측정"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-tsmc-159",
+   "company_id": "tsmc",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-tsmc-20261028-umc3q",
+   "published_at_utc": "2026-10-28T00:00:00Z",
+   "title": "경쟁 파운드리 UMC 는 2026년 3분기 웨이퍼 매출의 32% 를 소비자 가전용, 16% 를 기타용 칩에서 냈다",
+   "excerpt": "Business from consumer applications accounted for 32%, while other segments was 16% of revenue. … Consumer consists of ICs used for DVD players, DTV, STB, MP3/MP4, flash controller, game consoles, DSC, smart cards, toys, etc.",
+   "locator": "Revenue Breakdown by Application 절과 각주 (2)",
+   "relevance": "사실: 3분기 매출은 NT$74.24십억, 가동률 92% 다. 추론: TV·셋톱박스·카메라 칩(dce)과 기타 칩의 대체 공급이 지금 대량 출하되고 있다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: ① dce·others 의 대체 공급.",
+   "horizon": "current — 분기 발표",
+   "counter_evidence": [],
+   "unverified": [
+    "TSMC 와의 격차를 잰 독립 측정",
+    "TSMC 기타 줄의 구성"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-tsmc-160",
+   "company_id": "tsmc",
+   "factors": [
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-tsmc-20261120-anthropic-close",
+   "published_at_utc": "2026-11-20T00:00:00Z",
+   "title": "Anthropic 이 TSMC Partners 를 포함한 투자자에게 Class N 주식을 파는 사모를 종결했다고 발표했다",
+   "excerpt": "Anthropic closed the concurrent sale of an aggregate of 313,253,007 shares of Class N common stock to Advanced Micro Devices, Inc., Broadcom Inc., Google LLC, Micron Technology, Inc., Microsoft Corporation, NVIDIA Corporation, and TSMC Partners, Ltd. at the public offering price of $83.00 per share",
+   "locator": "발표문 사모 문단",
+   "relevance": "사실: TSMC Partners 의 약정 금액은 424B4 의 약 $500M(근거 EV-tsmc-154)이고 발표는 사모가 종결됐다고 적는다. 추론: TSMC 가 고객 법인 Anthropic 의 주주가 됐다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: ⑤ 지분 동맹(고객에 건 지분). 같은 사건이 닿는 Anthropic ⑤ 도 같은 성격으로 읽는다.",
+   "horizon": "current — 종결",
+   "counter_evidence": [],
+   "unverified": [
+    "발표문의 게시일(상장 2026-11-19 직후로 본 날짜)",
+    "OpenAI 지분 취득의 집행"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-tsmc-161",
+   "company_id": "tsmc",
+   "factors": [
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-tsmc-20261223-8eaf5581",
+   "published_at_utc": "2026-12-23T00:20:46Z",
+   "title": "Intel 이 Nova Lake 연산 타일의 TSMC 2나노 위탁을 늘릴 계획이라는 보도가 나왔다",
+   "excerpt": "Intel is reportedly planning to expand orders with TSMC for its next-generation Nova Lake processors to ease pressure on its own manufacturing capacity, with several mainstream and high-end compute tile designs expected to use TSMC's advanced 2nm technology.",
+   "locator": "기사 첫 문단(유료 벽 앞)",
+   "relevance": "사실: 2차 보도이고 Intel·TSMC 공시가 아니다. 추론: Intel 이 자체 공정만으로 물량을 채우지 못한다는 신호이지만 경쟁사 편입을 판정할 확정 근거는 아니다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: ⑤ 경쟁사 편입(Intel).",
+   "horizon": "medium — 제품 출하 전",
+   "counter_evidence": [],
+   "unverified": [
+    "위탁 물량·계약",
+    "유료 벽 뒤 본문"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-tsmc-162",
+   "company_id": "tsmc",
+   "factors": [
+    "F5",
+    "F8"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-tsmc-20261215-morganlewis-bis",
+   "published_at_utc": "2026-12-15T00:00:00Z",
+   "title": "미국 BIS 의 후면 전력 공급 기술 세계 대상 허가 요건이 2026-12-15 발효했고 동맹국에도 적용된다",
+   "excerpt": "interim final rule that will impose worldwide licensing requirements on certain quantum-enabling equipment, cryogenic chip-design software, and BSPD software and technology. The requirements extend to allied destinations as well as countries of concern, with limited license-exception eligibility. … The IFR was released on December 11 for public inspection, and took effect on December 15, 2026.",
+   "locator": "LawFlash 도입부와 EFFECTIVE DATE 절",
+   "relevance": "사실: 잠정 최종 규칙이고 의견 접수는 2027-02-16 까지다. 추론: A16(후면 전력 공급)의 설계 도구·공정 기술 이전에 허가가 필요해지나 완제품 칩에 대한 조치는 이 발췌에 없다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: ⑤ 적대 전선에 넣을 성격인지(세계 대상 규제이고 TSMC 를 특정하지 않는다), ⑧.",
+   "horizon": "medium — A16 양산 전",
+   "counter_evidence": [],
+   "unverified": [
+    "TSMC 의 영향 공시",
+    "대만 대상 허가의 거부 여부",
+    "BIS 관보 원문"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-apple-130",
+   "company_id": "apple",
+   "factors": [
+    "F8",
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-apple-20261216-micron",
+   "published_at_utc": "2026-12-16T00:00:00Z",
+   "title": "Apple 이 자체 셀룰러 모뎀용 메모리를 Micron 미국 공장에서 사는 약 $8.5B 약정을 발표했다",
+   "excerpt": "This partnership encompasses approximately $8.5 billion in direct financial commitments, which provide for memory product purchases from Micron’s Manassas, Virginia, facility. … Production is expected to begin in 2028 and last beyond 2030. … While memory for consumer products remains constrained",
+   "locator": "발표문 2·3번째 문단과 Ternus 인용",
+   "relevance": "사실: 모뎀용 LPDDR5X 의 공동 개발·구매이고 생산은 2028년 시작 예정이다. 추론: 공급을 사 오는 조달 관계이며 당장의 메모리 제약은 풀지 않는다. 회사는 소비자 제품용 메모리가 계속 제약돼 있다고 밝혔다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: ⑧ 공급 축(메모리 제약), ⑤ 는 조달이라 동맹으로 세지 않는 기존 읽기에 대 본다.",
+   "horizon": "long — 2028년 생산",
+   "counter_evidence": [],
+   "unverified": [],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-apple-131",
+   "company_id": "apple",
+   "factors": [
+    "F1",
+    "F3",
+    "F4"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-apple-20261217-4deab1e6",
+   "published_at_utc": "2026-12-17T00:46:00Z",
+   "title": "iOS 27.3 부터 Siri AI 서버 기능의 하루 한도가 시행됐고 유료 iCloud+ 요금제로 한도를 올릴 수 있다",
+   "excerpt": "Once users reach the limit, advanced Siri requests will be suspended until the quota is reset near midnight, unless users upgrade to an eligible iCloud+ plan. According to the introduction, the restriction was launched with iOS 27.3",
+   "locator": "기사 본문 첫 두 문단",
+   "relevance": "사실: 기사는 Apple 이 별도 AI 구독 상품은 내지 않고 iCloud+ 에 얹었다고 적는다. 추론: AI 사용량을 더 사는 유료 경로가 팔리기 시작했으나 가입·매출 수치는 없다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: ① iPhone·iPad·Services 의 AI 수익화, ③ 수익모델, ④ 모델 칸.",
+   "horizon": "current — 출시",
+   "counter_evidence": [],
+   "unverified": [
+    "유료 업그레이드 가입자·매출"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-apple-132",
+   "company_id": "apple",
+   "factors": [
+    "F1",
+    "F4"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-apple-20261223-support127901",
+   "published_at_utc": "2026-12-23T00:00:00Z",
+   "title": "Apple 지원 문서는 27.3 부터 iCloud+ 요금제로 AI 서버 기능 사용 한도를 늘릴 수 있다고 적는다",
+   "excerpt": "Some features rely on powerful server models and have limits where increased access is available with eligible iCloud+ plans, starting with the 27.3 release.",
+   "locator": "Apple Intelligence and Siri AI feature categories 절",
+   "relevance": "사실: 대상에는 Siri AI, 사진 편집, 단축어, Private Cloud Compute 를 쓰는 제3자 앱이 든다. 추론: 유료 경로는 기존 iCloud+ 구독이고 별도 가격의 AI 상품은 아니다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: ① AI 수익화, ④ 모델 칸.",
+   "horizon": "current — 시행",
+   "counter_evidence": [],
+   "unverified": [
+    "게시일",
+    "국가별 적용 범위"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-apple-133",
+   "company_id": "apple",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-apple-20261221-japan-watch",
+   "published_at_utc": "2026-12-21T00:00:00Z",
+   "title": "Apple 은 2027년 일본에서 제3자 스마트워치가 iPhone 알림을 보고 답장할 수 있게 열 계획이다",
+   "excerpt": "Apple plans to let third-party smartwatches in Japan show iPhone notifications and reply to them in 2027. The plan also adds proximity pairing and Wi-Fi sharing for those watches, three features that Apple already offers accessory makers in the European Union.",
+   "locator": "기사 첫 두 문장",
+   "relevance": "사실: 일본 공정거래위원회의 모바일 소프트웨어 경쟁법 첫 연간 보고서를 옮긴 보도다. 추론: Apple Watch 와 iPhone 의 연결 우위가 일본에서 좁아지는 방향이다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: ① wearables_home_accessories·iPhone 의 전환비용.",
+   "horizon": "medium — 2027년 시행",
+   "counter_evidence": [],
+   "unverified": [
+    "일본 공정위 보고서 원문(403 으로 막힘)",
+    "시행 시점"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-apple-134",
+   "company_id": "apple",
+   "factors": [
+    "F1",
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-apple-20261222-korea-kmcc",
+   "published_at_utc": "2026-12-22T00:00:00Z",
+   "title": "한국 방송미디어통신위원회의 App Store 시정명령에 따라 Apple 은 2027-02-23 까지 외부 결제 링크 허용과 수수료 구조 변경을 이행해야 한다",
+   "excerpt": "The KMCC has given Apple until February 23, 2027, to implement the corrective measures, following tomorrow’s deadline to submit its implementation plan. That includes allowing developers to link to external payment websites, revising its commission structure, and improving its app review procedures.",
+   "locator": "기사 후반부",
+   "relevance": "사실: 과징금은 208.1억 원이고 Apple 은 위원회 판단에 이견을 밝히며 법적 대응을 검토한다고 했다. 추론: 한 나라의 App Store 수수료·결제 조건이 규제로 바뀌는 적대 사건이다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: ⑤ 적대 전선(한국 관할 비용형), ① 전환비용·수수료.",
+   "horizon": "short — 2027-02 이행 기한",
+   "counter_evidence": [],
+   "unverified": [
+    "이행 방안 내용",
+    "소송 여부"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-apple-135",
+   "company_id": "apple",
+   "factors": [
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-apple-20261216-homecollection",
+   "published_at_utc": "2026-12-16T00:00:00Z",
+   "title": "Apple Home Collection 가운데 LG 제품의 판매가 2026-12-16 시작됐다",
+   "excerpt": "Select Apple Home Collection accessories — including the LG Video Doorbell, Indoor Cam, Outdoor Cam, Floodlight Cam, Smart Deadbolt Lock, Smart Thermostat, and Temperature Sensor — are now available. You can purchase them at Apple Store locations, on the Apple Store online , and in the Apple Store app in select regions.",
+   "locator": "기사 첫 두 문장",
+   "relevance": "사실: 판매 중인 품목은 LG 제품이고 Schneider Electric 제품은 목록에 없다. 추론: LG 와의 관계가 운영 중인 판매 관계가 됐으나 수수료 분배·독자 판매 조건은 공개되지 않았다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: ⑤ 상업 동맹 폭(LG Electronics).",
+   "horizon": "current — 판매 중",
+   "counter_evidence": [],
+   "unverified": [
+    "매출·수수료 분배 조건",
+    "LG 의 독자 판매 여부"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-apple-136",
+   "company_id": "apple",
+   "factors": [
+    "F1"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-000032019326000026",
+   "published_at_utc": "2026-11-03T00:00:00Z",
+   "title": "Apple 10-K 는 스마트폰·PC·태블릿·웨어러블·서비스마다 큰 설치 기반과 저가 제품을 가진 경쟁자가 있다고 적는다",
+   "excerpt": "The Company is focused on expanding its market opportunities related to smartphones, personal computers, tablets, wearables and accessories, and services. The Company’s products, services and technologies face substantial competition from companies that have significant technical, marketing, distribution and other resources, as well as established hardware, software, and service offerings with large customer bases.",
+   "locator": "Item 1 Business — Competition 절",
+   "relevance": "사실: 회사는 세 사업이 속한 시장 모두에 경쟁 제품이 있다고 적는다. 추론: 대체 제품이 팔린다는 회사 측 진술이며 격차를 잰 측정은 아니다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: ① 세 사업의 대체 공급.",
+   "horizon": "current — 연간 공시",
+   "counter_evidence": [],
+   "unverified": [
+    "격차를 잰 독립 측정"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-apple-137",
+   "company_id": "apple",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-apple-20261203-omdia-wearable",
+   "published_at_utc": "2026-12-03T00:00:00Z",
+   "title": "2026년 3분기 삼성·Google·Garmin 은 새 기기와 함께 스마트워치 값을 올렸고 Apple 은 시작가를 유지했으며 Apple 스마트워치 출하는 1년 전보다 10% 줄었다",
+   "excerpt": "While Samsung, Google, and Garmin raised prices alongside the introduction of new devices and features, Apple maintained starting prices for its latest Series and Ultra models. … The absence of a Watch SE refresh weighed on volumes, with Apple’s smartwatch shipments declining 10% YoY.",
+   "locator": "보도자료 중반 ASP 문단과 Apple 문단",
+   "relevance": "사실: 경쟁 스마트워치와 손목 밴드가 함께 출하되고 Google Fitbit Air 는 3분기 110만 대가 나갔다. 추론: 웨어러블의 대체 제품은 지금 팔리고 있다. 이 집계는 손목 착용 기기만 담아 IDC 웨어러블 전체와 정의가 다르다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: ① wearables_home_accessories 의 대체 공급과 가격 실측(Watch 는 시작가 동결).",
+   "horizon": "current — 분기 집계",
+   "counter_evidence": [],
+   "unverified": [
+    "AirPods·홈 기기 시장",
+    "Apple Watch 매출"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  }
+ ],
+ "triggers": [
+  {
+   "trigger_id": "TRG-016",
+   "status": "fired",
+   "finding": "TSMC 는 2026-12-17 6-K 로 텍사스 Brazos County 에 2나노 공장을 짓고 운영하는 투자 계획(총 자본 지출 약 US$22.6십억)을 발표했고 토지 매입과 장비 발주를 시작했다(근거 EV-tsmc-155). 2026-12-16 6-K 는 TSMC Arizona 이사 선임 결의이며 텍사스와 관계없다.",
+   "deadline": "2027-03-31",
+   "evidence_ids": [
+    "EV-tsmc-155"
+   ],
+   "source_ids": [
+    "SRC-EDGAR-000104617926000878"
+   ]
+  },
+  {
+   "trigger_id": "TRG-018",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사 제목과 웹 검색에서 Intel 의 TSMC 위탁 물량을 밝힌 Intel·TSMC 공시나 1차 발표는 찾지 못했다. DIGITIMES 는 2026-12-23 Intel 이 Nova Lake 연산 타일의 TSMC 2나노 주문을 늘릴 계획이라고 보도했다(근거 EV-tsmc-161).",
+   "deadline": "2027-03-31",
+   "evidence_ids": [
+    "EV-tsmc-161"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-103",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사 제목과 웹 검색에서 Samsung 이나 Micron 이 TSMC 베이스 다이를 쓴 HBM 의 출하·계약을 발표한 자료는 찾지 못했다.",
+   "deadline": "2027-06-30",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-140",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사 제목과 웹 검색에서 Sony 합작법인의 설립 종결이나 TSMC 출자 실행 발표는 찾지 못했다.",
+   "deadline": "2027-06-30",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-141",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사 제목과 웹 검색에서 TSMC 의 Terafab 계약 발표나 Terafab 생산 칩 출하는 찾지 못했다.",
+   "deadline": "2027-03-31",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-142",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사 제목과 웹 검색에서 Samsung 2나노나 Intel 18A-P·14A 의 외부 고객 대량 출하를 확인한 회사 발표는 찾지 못했다.",
+   "deadline": "2027-06-30",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-143",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사 제목과 웹 검색에서 중국 정부가 TSMC 를 대상으로 수출 통제를 확정·시행한 발표는 찾지 못했다.",
+   "deadline": "2027-03-31",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-145",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사 제목과 웹 검색에서 GlobalFoundries 인터포저 양산 시작 발표는 찾지 못했다.",
+   "deadline": "2028-06-30",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-375",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사 제목과 웹 검색에서 애리조나 두 번째 공장의 양산 시작 발표는 찾지 못했다.",
+   "deadline": "2027-12-31",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-376",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사 제목과 웹 검색에서 희토류 통제로 인한 장비·부품 차질 발표는 찾지 못했다.",
+   "deadline": "2027-06-30",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-377",
+   "status": "watching",
+   "finding": "4분기 실적 발표는 2027년 1월 예정이라 2026-12-23 까지 매출총이익률과 2나노 비중의 새 값은 없다.",
+   "deadline": "2027-02-28",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-408",
+   "status": "watching",
+   "finding": "Morgan Lewis(2026-12-15)는 후면 전력 공급 설계 도구·공정 기술의 세계 대상 허가 요건이 2026-12-15 발효했다고 확인했다(근거 EV-tsmc-162). A16 일정·고객 영향을 밝힌 TSMC 공시나 대만 대상 허가 거부의 1차 자료는 찾지 못했다.",
+   "deadline": "2027-06-30",
+   "evidence_ids": [
+    "EV-tsmc-162"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-409",
+   "status": "fired",
+   "finding": "Anthropic 은 TSMC Partners, Ltd. 가 포함된 Class N 사모를 종결했다고 발표했고(근거 EV-tsmc-160) 424B4 는 TSMC Partners 의 금액을 약 $500M 로 적었다(근거 EV-tsmc-154). OpenAI 지분 취득의 집행은 확인하지 못했다.",
+   "deadline": "2027-03-31",
+   "evidence_ids": [
+    "EV-tsmc-160",
+    "EV-tsmc-154"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-019",
+   "status": "watching",
+   "finding": "Apple Home Collection 의 LG 제품이 2026-12-16 판매를 시작했다(근거 EV-apple-135). 매출·수수료 분배 조건과 LG·Schneider Electric 의 독자 판매 여부를 밝힌 공시·1차 발표는 찾지 못했다.",
+   "deadline": "2027-02-15",
+   "evidence_ids": [
+    "EV-apple-135"
+   ],
+   "source_ids": [],
+   "observation": "Apple Home Collection 의 LG 제품은 2026-12-16 부터 Apple Store 에서 팔린다. 매출·수수료 분배 조건과 LG·Schneider Electric 의 독자 판매 여부는 공개되지 않았고 Schneider Electric 제품은 아직 판매 목록에 없다."
+  },
+  {
+   "trigger_id": "TRG-020",
+   "status": "watching",
+   "finding": "12월 분기 실적은 2027년 1월 말 예정이라 2026-12-23 까지 iPhone·iPad·Mac 매출의 새 값은 없다.",
+   "deadline": "2027-02-15",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-021",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사 제목과 웹 검색에서 Baltra 양산·배치를 확인한 Apple 공시·1차 발표와 양산 지연·취소 보도는 찾지 못했다.",
+   "deadline": "2027-12-31",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-084",
+   "status": "watching",
+   "finding": "iOS 27.3 부터 AI 서버 기능의 하루 한도가 시행됐고 유료 iCloud+ 요금제로 한도를 올릴 수 있다(근거 EV-apple-131, EV-apple-132). 유료 가입·매출은 12월 분기 실적 발표 전이라 공개되지 않았다.",
+   "deadline": "2027-02-15",
+   "evidence_ids": [
+    "EV-apple-131",
+    "EV-apple-132"
+   ],
+   "source_ids": [],
+   "observation": "Apple 은 iOS 27.3 부터 Siri AI 등 서버 모델 기능에 하루 사용 한도를 두고 유료 iCloud+ 요금제로 한도를 늘려 준다. 별도 AI 구독 상품은 없고 AI 관련 유료 가입·매출은 공개되지 않았다."
+  },
+  {
+   "trigger_id": "TRG-085",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사 제목과 웹 검색에서 Siri AI·Apple Intelligence 의 사용자 수나 사용 빈도 지표를 밝힌 발표는 찾지 못했다.",
+   "deadline": "2027-02-15",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-115",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사 제목과 웹 검색에서 신흥 AI 기업의 소비자 기기 출하·매출 공시나 에이전트 플랫폼 개발자 매출 공시는 찾지 못했다.",
+   "deadline": "2027-06-30",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-130",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사 제목과 웹 검색에서 항소법원 판결·합의·계약 변경 공시는 찾지 못했다. 항소심은 계류 중이다.",
+   "deadline": "2027-06-30",
+   "evidence_ids": [],
+   "source_ids": []
+  }
+ ],
+ "new_triggers": [],
+ "notes": [
+  "tsmc.F2.foundry: 같은 정의 1년 배수는 2·3나노 2.52배(EV-tsmc-156), 7나노 이하 합산 약 1.50배, HPC 플랫폼 1.815배다. 어느 지표를 AI 채택 지표로 쓸지는 판단 세션이 정한다. 2·3나노 배수는 공정 세대 이동이 섞인다.",
+  "tsmc.F1.iot·automotive: GlobalFoundries 3분기 출하(EV-tsmc-158). tsmc.F1.dce·others: UMC 3분기 출하(EV-tsmc-159). 격차를 잰 독립 측정은 찾지 못했다.",
+  "tsmc.F1: 성숙 공정 10% 인상은 다음 분기 계획 보도(EV-tsmc-157)라 실측이 아니다. 첨단 공정 점유율 74% 는 EV-tsmc-148 에 있다.",
+  "tsmc.F5/F8: 미국 의회의 중국 칩 법안 전달 보도(2026-12-22, 24/7 Wall St.)는 NVIDIA 세션 소관이며 TSMC 직접 조항은 확인하지 않았다. DIGITIMES 는 TSMC 가 중국 자동차 칩 업체에 안정 공급을 약속하고 N3A 협력을 2027년 목표로 한다고 보도했다(유료, 첫 문장만 확인).",
+  "tsmc.F5: Anthropic 지분(EV-tsmc-160)은 anthropic.F5 에도 닿는다. 같은 사건이 amd·broadcom·google·micron·microsoft·nvidia ⑤ 에도 닿는다.",
+  "apple.F1: Mac 대체 제품 출하는 EV-apple-065·066, iPhone·iPad 는 EV-apple-063 과 EV-apple-136, 웨어러블은 EV-apple-137 을 쓴다. 성능 격차를 잰 독립 측정은 세 사업 모두 찾지 못했다.",
+  "apple.F1.wearables_home_accessories: Omdia 는 2026년 3분기 손목 착용 기기만 잰다(브랜드별 순위는 저장한 원문에 없다). IDC 2026년 3분기 브랜드별 웨어러블 값은 찾지 못했다.",
+  "apple.F8: Vision Pro 판매 축소(Bloomberg 2026-12-16)와 Mac mini 휴스턴 조립 시작은 기사 제목·보도 수준이라 근거로 만들지 않았다. Micron 약정은 EV-apple-130.",
+  "apple.F5: 한국 시정명령(EV-apple-134)은 Google 도 대상이라 google.F5 에도 닿는다. 일본 워치 개방(EV-apple-133)은 apple 만 해당한다."
+ ]
+}

@@ -1,0 +1,535 @@
+{
+ "sources": [
+  {
+   "source_id": "SRC-SEC-alphabet-000165204426000018",
+   "title": "Alphabet Form 10-K (FY2025)",
+   "publisher": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+   "accessed_at": "2026-10-07",
+   "sha256": "1addacf888e46a85f47e3d7e1d47b72b6aabe452f66875b8e4386d59bd922cf6",
+   "conflict_of_interest": null,
+   "note": "접수번호 0001652044-26-000018",
+   "kind": "filing",
+   "company_id": "alphabet",
+   "published_at_utc": "2026-02-05T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-EDGAR-000106528026000290",
+   "title": "Netflix Third Quarter 2026 Letter to Shareholders (Exhibit 99.1)",
+   "publisher": "Netflix (SEC EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm",
+   "accessed_at": "2026-12-23T03:40:00Z",
+   "sha256": "577198e59a2e51d9e38182bb6efdf426468409be7794a89730c83fe34f14292c",
+   "conflict_of_interest": null,
+   "note": "sec-get 으로 받아 본문을 읽었다",
+   "kind": "filing",
+   "company_id": "alphabet",
+   "published_at_utc": "2026-10-20T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-EDGAR-000175100826000068",
+   "title": "AppLovin Announces Third Quarter 2026 Financial Results (Exhibit 99.1)",
+   "publisher": "AppLovin (SEC EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000068/exhibit991-3q26earningspre.htm",
+   "accessed_at": "2026-12-23T03:40:00Z",
+   "sha256": "c4aee610fb9e84c024941ac00a002275f3defdd2638f13aa9eb95ee2fc2803fa",
+   "conflict_of_interest": null,
+   "note": "sec-get 으로 받아 본문을 읽었다",
+   "kind": "filing",
+   "company_id": "alphabet",
+   "published_at_utc": "2026-11-04T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-alphabet-20261218-gemini-helium",
+   "title": "Gemini Helium: fast AI for high-volume workloads",
+   "publisher": "Google (The Keyword)",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "accessed_at": "2026-12-23T03:40:00Z",
+   "sha256": "b9e17b94d25b75c2c80664e60b845d442a4049e4eb86006be51e7ea8d12823f4",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 받아 본문을 읽었다",
+   "kind": "news",
+   "company_id": "alphabet",
+   "published_at_utc": "2026-12-18T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-alphabet-20261214-gemini-agent",
+   "title": "Google Launches Consumer-Focused Gemini Agent in Select Markets",
+   "publisher": "Thurrott",
+   "url": "https://www.thurrott.com/a-i/344868/google-launches-consumer-focused-gemini-agent-in-select-markets",
+   "accessed_at": "2026-12-23T03:40:00Z",
+   "sha256": "f9687fa21ffe67fe743671c4f62fc7c2601489818d19f48a87ccfec7dfb207ca",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 받아 본문을 읽었다",
+   "kind": "news",
+   "company_id": "alphabet",
+   "published_at_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-alphabet-20261216-ftc-coppa",
+   "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children's Privacy Law",
+   "publisher": "U.S. Federal Trade Commission",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+   "accessed_at": "2026-12-23T03:40:00Z",
+   "sha256": "abb73bab2ca7e96aec2c786749cc0b8ca4a3134cd7eede67dc85da204290835b",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 받아 본문을 읽었다",
+   "kind": "news",
+   "company_id": "alphabet",
+   "published_at_utc": "2026-12-16T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-alphabet-20261217-four-states",
+   "title": "Four state AGs take top AI makers to court for reckless development risks",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/2026/12/17/four-state-ags-take-top-ai-makers-to-court-for-reckless-development-risks/",
+   "accessed_at": "2026-12-23T03:40:00Z",
+   "sha256": "03d798093594a5b1560ea81ed38fb6af8c6b295dba6e0958e568d66460b29bd2",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 받아 본문을 읽었다",
+   "kind": "news",
+   "company_id": "alphabet",
+   "published_at_utc": "2026-12-17T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-alphabet-20261221-agcm",
+   "title": "Antitrust, istruttorie su Google e Microsoft per modifiche unilaterali agli abbonamenti digitali",
+   "publisher": "Teleborsa",
+   "url": "https://www.teleborsa.it/News/2026/12/21/antitrust-istruttorie-su-google-e-microsoft-per-modifiche-unilaterali-agli-abbonamenti-digitali-245.html",
+   "accessed_at": "2026-12-23T03:40:00Z",
+   "sha256": "b934831fda0144730a3860d47a77e4a496ebce6124671ef280845b8e6e40582b",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 받아 이탈리아어 본문을 읽었다",
+   "kind": "news",
+   "company_id": "alphabet",
+   "published_at_utc": "2026-12-21T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-alphabet-20261125-workspace-mcp",
+   "title": "Built for trust and control: New AI agent protections and developer tools in Google Workspace",
+   "publisher": "Google Workspace Blog",
+   "url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace",
+   "accessed_at": "2026-12-23T03:40:00Z",
+   "sha256": "707e5f261e8a5d0ca2752bcc6389619e2f25dddd50e4a406be3de1282f80e1a7",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 받아 본문을 읽었다",
+   "kind": "news",
+   "company_id": "alphabet",
+   "published_at_utc": "2026-11-25T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-alphabet-20261223-vertex-pricing",
+   "title": "Vertex AI generative AI pricing",
+   "publisher": "Google Cloud",
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+   "accessed_at": "2026-12-23T03:40:00Z",
+   "sha256": "b3023b27ce70c88b5541c3a5f4408e09760b1751e8100c57579f298845df5e5e",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 받아 Gemma 요금표를 읽었다. 게시일이 없는 요금 페이지라 열람일을 게시일로 적었다",
+   "kind": "news",
+   "company_id": "alphabet",
+   "published_at_utc": "2026-12-23T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-alphabet-20260402-gemma4-gcp",
+   "title": "Introducing Gemma 4 on Google Cloud: Our most capable open models yet",
+   "publisher": "Google Cloud Blog",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemma-4-available-on-google-cloud",
+   "accessed_at": "2026-12-23T03:40:00Z",
+   "sha256": "db55f61eec855e62d028345e28dfa5815f672c613cfb66f830b26ff685d68f09",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 받아 본문을 읽었다",
+   "kind": "news",
+   "company_id": "alphabet",
+   "published_at_utc": "2026-04-03T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-alphabet-20261029-q3-call",
+   "title": "Alphabet (GOOGL) Q3 2026 Earnings Call Transcript",
+   "publisher": "The Motley Fool",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/10/29/alphabet-googl-q3-2026-earnings-call-transcript/",
+   "accessed_at": "2026-12-23T03:40:00Z",
+   "sha256": "01e84744bfc2a741dbf00a244d2cf185cfebe3a45aa9033555aa9cdb3aefc874",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 받아 통화 녹취를 읽었다",
+   "kind": "news",
+   "company_id": "alphabet",
+   "published_at_utc": "2026-10-29T00:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "evidence_id": "EV-alphabet-160",
+   "company_id": "alphabet",
+   "factors": [
+    "F1"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-SEC-alphabet-000165204426000018",
+   "published_at_utc": "2026-02-05T00:00:00Z",
+   "title": "Alphabet 10-K 는 검색·광고·영상·구독·기기 사업마다 경쟁 대상을 열거한다",
+   "excerpt": "• general purpose search engines and information services; … • online advertising platforms and networks, i ncluding online shopping and streaming services; … • digital content and application platform providers; … • AI model developers and providers of AI products and services; • companies that design, manufacture, and market consumer hardware products, including businesses that have developed proprietary platforms; • providers of digital video services;",
+   "locator": "Item 1 Business, Competition 절의 경쟁 대상 목록",
+   "relevance": "사실: 회사는 검색 엔진·정보 서비스, 온라인 광고 플랫폼·네트워크, 콘텐츠·앱 플랫폼, AI 제품, 소비자 기기, 디지털 영상 서비스를 경쟁 대상으로 적는다. 추론: 검색 광고, YouTube 광고, Google Network, 구독·플랫폼·기기 사업마다 대체 공급이 있다는 회사 자신의 진술이다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: Alphabet ① 검색·YouTube·Network·구독 사업의 대체 공급 판정에서 대체재 출하를 확인한 것으로 볼 수 있는지 다시 본다.",
+   "horizon": "long — 연간 보고서의 구조 진술이다",
+   "counter_evidence": [],
+   "unverified": [
+    "경쟁 대체재와의 성능·품질 격차를 잰 값은 이 절에 없다"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-alphabet-161",
+   "company_id": "alphabet",
+   "factors": [
+    "F1"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-000106528026000290",
+   "published_at_utc": "2026-10-20T00:00:00Z",
+   "title": "Netflix 는 광고 요금제와 광고 매출을 운영하며 2027년 15개국에 더 넓힌다",
+   "excerpt": "The core of our service is streaming TV, film and live events, monetized via subscription and advertising. … Also, we will introduce our advertising tier to 15 new countries in 2027.",
+   "locator": "주주서한의 전략 설명 문단과 광고 기술 문단",
+   "relevance": "사실: Netflix 는 스트리밍 영상을 구독과 광고로 거두며 광고 요금제를 2027년 15개국에 더 낸다. 추론: 영상 광고주에게 YouTube 광고의 대체 매체가, 시청자에게 YouTube 구독의 대체 서비스가 지금 팔리고 있다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: Alphabet ① YouTube 광고와 구독 사업의 대체 공급 판정을 다시 본다.",
+   "horizon": "medium — 광고 요금제 확대가 진행 중이다",
+   "counter_evidence": [],
+   "unverified": [
+    "Netflix 와 YouTube 의 광고 효과 격차를 잰 자료는 확인하지 못했다"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-alphabet-162",
+   "company_id": "alphabet",
+   "factors": [
+    "F1"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-000175100826000068",
+   "published_at_utc": "2026-11-04T00:00:00Z",
+   "title": "AppLovin 은 광고주가 고객에게 닿고 매출을 내게 하는 광고 플랫폼을 팔며 2026년 3분기 매출이 55% 늘었다",
+   "excerpt": "record revenue of $2.18 billion, up 55% year-over-year … The company provides end-to-end advertising solutions for businesses to reach, monetize and grow their global audiences.",
+   "locator": "보도자료 첫 문단과 About AppLovin 절",
+   "relevance": "사실: AppLovin 은 광고주·게시자용 광고 솔루션을 팔며 2026년 3분기 매출이 $2.18B 로 전년 대비 55% 늘었다. 추론: Google Network(AdSense·AdMob·Ad Manager)의 대체 광고 네트워크가 지금 출하되고 있다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: Alphabet ① Google Network 의 대체 공급 판정을 다시 본다.",
+   "horizon": "medium — 분기 실적에 나타난 현재 상태다",
+   "counter_evidence": [],
+   "unverified": [
+    "AppLovin 과 Google Network 의 겹치는 고객 범위와 성과 격차를 잰 자료는 확인하지 못했다"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-alphabet-163",
+   "company_id": "alphabet",
+   "factors": [
+    "F2",
+    "F3"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-alphabet-20261218-gemini-helium",
+   "published_at_utc": "2026-12-18T00:00:00Z",
+   "title": "Google 이 Gemini Helium 을 냈고 Artificial Analysis 지능 지수 v5.1 에서 55(xhigh)로 같은 급 1위라고 밝혔다",
+   "excerpt": "Helium also leads its class on the updated Artificial Analysis Intelligence Index v5.1 with a score of 55 at its xhigh thinking level — up from 50 for Gemini Hydrogen, and behind only larger frontier models. Helium is priced at $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window.",
+   "locator": "발표문 성능·가격 문단",
+   "relevance": "사실: Google 은 Helium 을 Gemini API·Antigravity·Gemini 앱·AI Mode 에 내놓고 입력 100만 토큰당 $1.50 로 판다. 지수 값은 Google 이 옮긴 Artificial Analysis 값이다. 추론: 소형·고속 모델 급에서 새 판 제품이 출하됐고, 지수에서 더 큰 최전선 모델들 뒤에 있다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: Alphabet ② 모델 층의 성능 도약 판정에 새 모델이 영향을 주는지 본다.",
+   "horizon": "short — 모델 판이 수주 단위로 바뀐다",
+   "counter_evidence": [],
+   "unverified": [
+    "Artificial Analysis 원 페이지에서 지수 값을 직접 확인하지 않았다"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-alphabet-164",
+   "company_id": "alphabet",
+   "factors": [
+    "F1",
+    "F3"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-alphabet-20261214-gemini-agent",
+   "published_at_utc": "2026-12-14T00:00:00Z",
+   "title": "Google 이 Gmail·캘린더·사진과 묶인 소비자용 Gemini 에이전트를 4개국에 무료(사용 한도)로 냈다",
+   "excerpt": "Google announced today a big revamp of its Gemini app with a new Gemini agent for consumers launching in the U.S., Canada, Australia, and South Korea. … it will be free to use with usage thresholds.",
+   "locator": "기사 첫 문단과 제공 범위 문단",
+   "relevance": "사실: 소비자용 Gemini 에이전트가 4개국에서 무료(사용 한도 있음)로 제공되고 Google 서비스와 묶인다. 추론: 사용자 플랫폼 층의 무료 AI 비서 제공 방식이며 Meta 등 경쟁사가 같은 방식을 쓴다.",
+   "channel": "press",
+   "conditional_impact": "재검토: Alphabet ③ 사용자 플랫폼의 모방 불가능성과 ① 검색·구독 사업의 잠금 설명을 다시 본다.",
+   "horizon": "medium — 지역 확대가 예정돼 있다",
+   "counter_evidence": [],
+   "unverified": [
+    "에이전트 이용자 수는 공개되지 않았다"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-alphabet-165",
+   "company_id": "alphabet",
+   "factors": [
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-alphabet-20261216-ftc-coppa",
+   "published_at_utc": "2026-12-16T00:00:00Z",
+   "title": "FTC 는 Google 이 Gemini 를 13세 미만에게 기본으로 켠 건에 $1B 벌금과 행위 시정 명령안을 냈다",
+   "excerpt": "In addition to the $1 billion penalty for violating COPPA, the proposed order also requires Google to provide a version of its search service that does not include any SI-powered chatbot modes to users under the age of 13. … The FTC filed the complaint and stipulated final order in the U.S. District Court for the Northern District of California.",
+   "locator": "보도자료 명령 내용 문단과 표결·제소 문단",
+   "relevance": "사실: FTC 와 Google 은 $1B 벌금과, 13세 미만에게 AI 챗봇 모드 없는 검색 제공·부모 통제·데이터 삭제를 담은 명령안을 법원에 냈다. 법원 승인 전이다. 추론: 미국의 개인정보·아동보호 전선이며 검색의 AI 기능 제공 방식 일부를 제한한다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: Alphabet ⑤ 적대 전선과 구제 조치 판정, ⑨ 현금 유출을 다시 본다.",
+   "horizon": "medium — 법원 승인과 이행이 남아 있다",
+   "counter_evidence": [],
+   "unverified": [
+    "법원 승인 여부",
+    "지급 시점과 회계 인식 분기"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-alphabet-166",
+   "company_id": "alphabet",
+   "factors": [
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-alphabet-20261217-four-states",
+   "published_at_utc": "2026-12-17T00:00:00Z",
+   "title": "미국 4개 주 법무장관이 Google 을 포함한 AI 개발사에 고위험 모델 개발·출시를 막아 달라고 제소했다",
+   "excerpt": "The states—Kentucky, Rhode Island, New Mexico, and New Hampshire—filed the case against OpenAI, Anthropic, Google, DeepSeek, Meta, SpaceX, Alibaba, Moonshot AI, and Z.ai. … The lawsuit is seeking an expedited preliminary injunction",
+   "locator": "기사 'States sue' 절",
+   "relevance": "사실: 켄터키·로드아일랜드·뉴멕시코·뉴햄프셔가 로드아일랜드 연방법원에 Google 등을 상대로 제소하고 신속 잠정 금지명령을 구한다. 금전 제재는 구하지 않는다. 추론: 모델 개발·출시 자체를 겨냥한 적대이나 법원 판단 전이다.",
+   "channel": "press",
+   "conditional_impact": "재검토: Alphabet 및 같은 소송의 다른 피고 회사의 ⑤ 적대 전선을 다시 본다.",
+   "horizon": "medium — 잠정 금지명령 판단이 먼저 나온다",
+   "counter_evidence": [],
+   "unverified": [
+    "소장 원문과 청구 원인 확인",
+    "법원 판단"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-alphabet-167",
+   "company_id": "alphabet",
+   "factors": [
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-alphabet-20261221-agcm",
+   "published_at_utc": "2026-12-21T00:00:00Z",
+   "title": "이탈리아 경쟁·소비자 당국이 Gemini 구독의 사용 한도 안내와 변경 방식에 조사를 열었다",
+   "excerpt": "L'Autorità Garante della Concorrenza e del Mercato (AGCM) ha avviato due istruttorie nei confronti di Google e Microsoft per le modifiche unilaterali ai loro servizi digitali in abbonamento . Per Google l'indagine riguarda anche le informazioni date ai consumatori sui limiti di utilizzo dei servizi di intelligenza artificiale.",
+   "locator": "기사 첫 두 문장",
+   "relevance": "사실: 이탈리아 AGCM 은 Google Ireland 의 AI 구독(Gemini) 사용 한도 정보와 한도 산정 방식 변경을 소비자법 위반 여부로 조사한다. 추론: 구독 사업에 대한 소비자보호 전선이며 관할 하나가 더해진다.",
+   "channel": "press",
+   "conditional_impact": "재검토: Alphabet ⑤ 적대 전선과 관할 수를 다시 본다. 같은 조사의 Microsoft 건도 함께 본다.",
+   "horizon": "medium — 조사 개시 단계다",
+   "counter_evidence": [],
+   "unverified": [
+    "AGCM 1차 보도자료를 직접 열지 않았다",
+    "조사 결론"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-alphabet-168",
+   "company_id": "alphabet",
+   "factors": [
+    "F1",
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-alphabet-20261125-workspace-mcp",
+   "published_at_utc": "2026-11-25T00:00:00Z",
+   "title": "Google Workspace 는 외부 AI 에이전트가 2027-02-01 부터 Workspace MCP 서버·CLI 로만 접속하게 한다",
+   "excerpt": "Our new Workspace AI Tools Addendum now requires AI agents to connect through the Workspace MCP servers or CLI instead of traditional REST APIs (technical enforcement begins on February 1, 2027).",
+   "locator": "발표문 'Governed MCP and CLI agent access' 항목",
+   "relevance": "사실: 외부 AI 에이전트의 Workspace 접속은 2027-02-01 부터 Google 이 관리하는 MCP 서버·CLI 로 제한되고 원자료 영구 저장·모델 학습 사용이 금지된다. 추론: Meta Muse·SpaceX Grok·OpenAI·Anthropic 에이전트가 Google 서비스에 닿는 조건을 Google 이 정한다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: Alphabet ① 구독·클라우드의 잠금, ⑤ 상대 회사와의 관계, 그리고 외부 에이전트를 파는 회사의 ⑤·⑧ 유통 의존을 다시 본다.",
+   "horizon": "medium — 시행일이 정해져 있다",
+   "counter_evidence": [],
+   "unverified": [
+    "에이전트별 접속 거절 사례",
+    "과금 조건"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-alphabet-169",
+   "company_id": "alphabet",
+   "factors": [
+    "F3"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-alphabet-20261223-vertex-pricing",
+   "published_at_utc": "2026-12-23T00:00:00Z",
+   "title": "Google Cloud 는 Gemma 4 26B 를 토큰당 요금을 받는 관리형 서비스로 판다",
+   "excerpt": "Gemma 4 26B Input $0.15 Output $0.60 Cache Hit $0.015",
+   "locator": "요금 페이지 Gemma 표(100만 토큰당 USD)",
+   "relevance": "사실: Vertex AI 요금표에 Gemma 4 26B 의 입력 100만 토큰당 $0.15, 출력 $0.60 가 올라 있다. 추론: 무료 가중치 모델을 Google Cloud 가 관리형으로 유료 제공해 거두는 장치가 있다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: Alphabet ③ 클라우드 층의 별도 수익모델 판정을 다시 본다. Amazon·Alibaba 의 개방 모델 회수 장치와 같은 잣대로 본다.",
+   "horizon": "medium — 요금표가 바뀔 수 있다",
+   "counter_evidence": [],
+   "unverified": [
+    "Gemma 로 생긴 Google Cloud 매출 금액은 공시되지 않는다"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-alphabet-170",
+   "company_id": "alphabet",
+   "factors": [
+    "F3"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-alphabet-20260402-gemma4-gcp",
+   "published_at_utc": "2026-04-03T00:00:00Z",
+   "title": "Google Cloud 는 Gemma 4 를 Vertex AI 자체 배포와 Model Garden 관리형 서버리스로 제공한다",
+   "excerpt": "Deploy Gemma 4 to your own Vertex AI endpoints. Select the model from Model Garden and provision the specific compute resources your application requires. … we’re thrilled to announce that Gemma 4 26B MoE model will be available as fully managed and serverless on Model Garden over the coming days.",
+   "locator": "발표문 'Where you can get started with Gemma 4' 의 Vertex AI 항목",
+   "relevance": "사실: 고객은 Gemma 4 를 Google Cloud 컴퓨트에 올려 쓰거나 관리형 서버리스로 부른다. 추론: 두 경로 모두 Google Cloud 사용료가 붙는다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: Alphabet ③ 클라우드 층의 별도 수익모델 판정을 다시 본다.",
+   "horizon": "medium — 제공 중인 서비스다",
+   "counter_evidence": [],
+   "unverified": [
+    "Gemma 사용에 따른 매출 금액"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-alphabet-171",
+   "company_id": "alphabet",
+   "factors": [
+    "F2",
+    "F4",
+    "F8"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-alphabet-20261029-q3-call",
+   "published_at_utc": "2026-10-29T00:00:00Z",
+   "title": "Alphabet 은 2026년 3분기 통화에서 TPU 를 쓰는 고객이 100곳에 가깝다고 밝혔다",
+   "excerpt": "Nearly 100 customers use TPUs today, and we're seeing strong and growing demand from many others.",
+   "locator": "녹취의 CEO 발언, TorchTPU 설명 뒤 문장",
+   "relevance": "사실: 회사는 TPU 사용 고객이 100곳에 가깝다고 밝혔고 1년 전 같은 정의의 수치는 함께 말하지 않았다. 추론: TPU 채택 고객이 여럿이어서 ⑧ 고객 축의 집중 판단에 참고가 된다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: Alphabet ② 칩 설계·시스템 층의 채택 지표와 ④ 판매 칸, ⑧ 고객 축을 다시 본다.",
+   "horizon": "medium — 분기 통화 시점 값이다",
+   "counter_evidence": [],
+   "unverified": [
+    "1년 전 같은 정의의 고객 수",
+    "고객별 비중"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  }
+ ],
+ "triggers": [
+  {
+   "trigger_id": "TRG-104",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 기사와 검색에서 EU 법원의 집행정지 판단, 명령 이행 개시, 영국 경쟁항소심판소의 Play 스토어 수수료 판결에 관한 새 발표를 찾지 못했다.",
+   "evidence_ids": [
+    "EV-alphabet-138",
+    "EV-alphabet-152",
+    "EV-alphabet-153"
+   ],
+   "source_ids": [
+    "SRC-NEWS-alphabet-20260930-623b47a2",
+    "SRC-WEB-alphabet-903"
+   ]
+  },
+  {
+   "trigger_id": "TRG-121",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 기사와 웹 검색에서 Intersect 전력 설비의 가동, AI 데이터센터 전력 공급 계약, 전력 판매 매출에 관한 새 발표를 찾지 못했다.",
+   "evidence_ids": [
+    "EV-alphabet-097",
+    "EV-alphabet-148",
+    "EV-alphabet-145"
+   ],
+   "source_ids": [
+    "SRC-EDGAR-000165204426000071",
+    "SRC-EDGAR-000165204426000084"
+   ]
+  },
+  {
+   "trigger_id": "TRG-122",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 검색에서 EU 집행위의 Google 디지털시장법 시정 조치 평가 결론(이행 인정, 불이행 결정, 추가 벌금, 새 명령)에 관한 새 발표를 찾지 못했다."
+  },
+  {
+   "trigger_id": "TRG-388",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 기사와 검색에서 TPU 시스템 매출 금액, 상위 고객 비중, 10% 이상 고객에 관한 Alphabet 의 새 공시를 찾지 못했다. 2026년 3분기 통화에서는 TPU 사용 고객이 100곳에 가깝다고만 밝혔다(근거 EV-alphabet-171)."
+  },
+  {
+   "trigger_id": "TRG-389",
+   "status": "watching",
+   "finding": "Alphabet 2026년 4분기 실적과 2027년 설비투자 전망 금액은 2026-12-23 까지 발표되지 않았다."
+  },
+  {
+   "trigger_id": "TRG-390",
+   "status": "watching",
+   "finding": "2026년 연간 보고서(10-K)는 2026-12-23 까지 제출되지 않았고, Anthropic 동시 사모 참여를 이름으로 밝힌 Alphabet 8-K 를 찾지 못했다."
+  }
+ ],
+ "new_triggers": [
+  {
+   "company_id": "alphabet",
+   "factors": [
+    "F5"
+   ],
+   "observation": "Kentucky·Rhode Island·New Mexico·New Hampshire 법무장관이 2026-12 Google 등 AI 개발사를 상대로 고위험 모델의 개발·출시를 막아 달라는 소송을 로드아일랜드 연방법원에 냈고 신속 잠정 금지명령을 구한다.",
+   "condition": "법원이 잠정 금지명령 신청을 인용하거나 기각하면",
+   "deadline": "2027-06-30",
+   "evidence_ids": [
+    "EV-alphabet-166"
+   ],
+   "source_ids": [
+    "SRC-WEB-alphabet-20261217-four-states"
+   ],
+   "status": "watching",
+   "recheck": {
+    "factors": [
+     "F5"
+    ],
+    "what": "4개 주 AI 개발 금지 소송의 잠정 금지명령 판단이 Google 과 다른 피고의 모델 출시를 제한하는지"
+   }
+  }
+ ],
+ "notes": [
+  "alphabet.F1.search: 대체재 출하는 ChatGPT 광고(EV-openai-105, EV-openai-151)와 Bing(EV-alphabet-031), 10-K 경쟁 절(EV-alphabet-160)로 확인된다. 성능·품질 격차를 잰 독립 측정은 찾지 못했다. WSJ 2026-12-22 기사 'AI 답변이 광고 사업을 압박'은 401 로 막혀 읽지 못했다.",
+  "alphabet.F1.youtube_ads: EV-alphabet-160, EV-alphabet-161(Netflix), Meta 광고 노출(EV-meta-122). 격차 측정 없음.",
+  "alphabet.F1.network: EV-alphabet-160, EV-alphabet-162(AppLovin). 격차 측정 없음.",
+  "alphabet.F1.consumer_subscriptions: EV-alphabet-160, EV-alphabet-161, ChatGPT 구독(EV-openai-150), iCloud·App Store(EV-apple-049). 격차 측정 없음.",
+  "alphabet.F1.other_bets: 경쟁 자율주행 출하는 Zoox 유료 운행(EV-alphabet-119, EV-amazon-084)으로 확인된다. 요금·운행 격차 측정은 찾지 않았다.",
+  "alphabet.F2.chip_design·systems: 같은 정의로 지금과 1년 전을 함께 재는 TPU 지표를 찾지 못했다. 고객 수 '100곳에 가깝다'(EV-alphabet-171)는 1년 전 값이 없고, TPU 시스템 매출은 2026년 2분기부터라 전년 비교값이 없다. 배수는 비워 둔다.",
+  "alphabet.F2.data_platform: BigQuery 쿼리 속도·비용 개선 발언은 채택 지표가 아니라 쓰지 않았다. F2.device 채택 지표는 찾지 않았다.",
+  "alphabet.F3.cloud: Gemma 4 유료 제공은 EV-alphabet-169(요금표)·EV-alphabet-170(발표)로 확인된다. 매출 금액은 공시되지 않는다.",
+  "다른 회사 F5: EV-alphabet-166(4개 주 소송)은 openai·anthropic·meta·spacex-xai·alibaba 도 피고다. EV-alphabet-167 AGCM 은 Microsoft(Xbox)도 별건 조사다. EV-alphabet-168(Workspace MCP 강제)은 meta·spacex-xai(Muse·Grok 접근 제한 보도)와 openai·anthropic 에이전트에도 닿는다.",
+  "alphabet.F8 고객: Meta 가 Crux AI 를 통해 Google TPU 를 5년 임차하는 협의가 2026-12 초 보도됐고 2026-12-23 까지 서명 발표는 확인하지 못해 근거로 만들지 않았다.",
+  "alphabet.F5: 검색·애드테크 사건에서 2026-12-14~12-23 항소심 결정은 찾지 못했다. 12월 신규 Google Cloud 대형 다년 계약 발표도 확인하지 못했다."
+ ]
+}

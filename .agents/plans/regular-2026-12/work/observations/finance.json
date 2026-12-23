@@ -1,0 +1,1013 @@
+{
+ "sources": [
+  {
+   "source_id": "SRC-EDGAR-000119312526497485",
+   "title": "10-Q 2026-12-15",
+   "publisher": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+   "accessed_at": "2026-12-23T03:27:36Z",
+   "sha256": "9b7bec7d2c0f6d0476cfdb41a3d01dd8d0dfcc5298105eba8f46f34842b95dca",
+   "conflict_of_interest": null,
+   "note": "10-Q 제출일 2026-12-15",
+   "kind": "filing",
+   "company_id": "oracle"
+  }
+ ],
+ "observations": [
+  {
+   "observation_id": "oracle.net_cash.12q3.regular2612",
+   "company_id": "oracle",
+   "metric": "net_cash",
+   "value": -153116000000,
+   "unit": "USD",
+   "as_of": "2026-11-30",
+   "observed_at": "2026-12-23",
+   "kind": "derived",
+   "source_id": "SRC-EDGAR-000119312526497485",
+   "status": "verified",
+   "basis": {
+    "measured_as_of": "2026-11-30",
+    "form": "10-Q",
+    "accession": "0001193125-26-497485",
+    "taxonomy": "us-gaap",
+    "definition": "현금및현금성자산 + **시장성** 유가증권(단기·비유동) − 총차입금 − 리스부채(유동+비유동). 지분법 투자·비상장 지분·제한 현금은 넣지 않는다 — securities_scope 참조",
+    "components": {
+     "cash_and_marketable_securities": 34738000000,
+     "cash_and_marketable_securities_concepts": [
+      {
+       "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+       "value": 33884000000
+      },
+      {
+       "tag": "us-gaap:AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+       "value": 854000000
+      }
+     ],
+     "noncurrent_marketable_securities": "없음. 10-Q 는 시장성 채무증권 전부가 1년 안에 만기라고 적는다",
+     "debt_ex_lease": 134851000000,
+     "debt_concepts": [
+      "us-gaap:NotesPayableCurrent 9,924",
+      "us-gaap:LongTermNotesAndLoans 124,927"
+     ],
+     "operating_lease": 42488000000,
+     "finance_lease": 10515000000,
+     "lease_total": 53003000000,
+     "debt_incl_lease": 187854000000
+    },
+    "excluded": {
+     "refundable_customer_prepayments": "환급해야 하는 고객 선수금 유동 6,500 · 비유동 6,800(백만 달러)은 총차입금·리스부채가 아니라 빼지 않았다",
+     "nonmarketable_investments": "비시장성 지분(주로 TikTok USDS Joint Venture 15% 지분법 투자)은 넣지 않는다",
+     "restricted_cash": "제한 현금은 넣지 않는다"
+    }
+   },
+   "raw": "34,738 − 134,851 − 53,003 = −153,116 (백만 달러)",
+   "note": "2026-11-30 10-Q 재무상태표 기준. 환급 대상 고객 선수금 133억 달러는 정의 밖이라 반영하지 않는다."
+  },
+  {
+   "observation_id": "oracle.offbalance_B.10q.regular2612",
+   "company_id": "oracle",
+   "metric": "offbalance_B",
+   "value": 325196000000,
+   "unit": "USD",
+   "as_of": "2026-11-30",
+   "observed_at": "2026-12-23",
+   "kind": "derived",
+   "source_id": "SRC-EDGAR-000119312526497485",
+   "status": "verified",
+   "basis": {
+    "measured_as_of": "2026-11-30",
+    "aggregation": "sum_of_components",
+    "mixed_as_of": false,
+    "location": "10-Q (2026-11-30) Note 7 Leases and Other Commitments — 미개시 리스 약정 문단과 Unconditional Obligations 표",
+    "components": [
+     {
+      "label": "Lease commitments not yet commenced (2026-11-30)",
+      "value": 263000000000
+     },
+     {
+      "label": "Unconditional purchase and certain other obligations (2026-11-30)",
+      "value": 62196000000
+     }
+    ],
+    "scope_note": "아마존 B종(미개시 리스 + 무조건 구매 약정)과 같은 범위다. 두 성분 모두 같은 10-Q 의 2026-11-30 값이다."
+   },
+   "raw": "미개시 리스 $263B(15~19년) + 무조건 구매 약정 $62.196B = $325.196B (2026-11-30)",
+   "note": "미개시 리스 금액은 10-Q 가 10억 달러 단위로 반올림해 적는다."
+  },
+  {
+   "observation_id": "oracle.rpo_next12m_share.10q.regular2612",
+   "company_id": "oracle",
+   "metric": "rpo_next12m_share",
+   "value": 0.15,
+   "unit": "ratio",
+   "as_of": "2026-11-30",
+   "observed_at": "2026-12-23",
+   "kind": "actual",
+   "source_id": "SRC-EDGAR-000119312526497485",
+   "status": "verified",
+   "basis": {
+    "measured_as_of": "2026-11-30",
+    "form": "10-Q",
+    "accession": "0001193125-26-497485",
+    "location": "10-Q Note 1 Remaining Performance Obligations 문단"
+   },
+   "raw": "Remaining performance obligations were $638 billion as of November 30, 2026, of which we expect to recognize approximately 15% as revenues over the next twelve months, 39% over the subsequent month 13 to month 36, 33% over the subsequent month 37 to month 60 and the remainder thereafter.",
+   "note": "회사 표현은 '약 15%' 다."
+  },
+  {
+   "observation_id": "oracle.undrawn_credit.10q.regular2612",
+   "company_id": "oracle",
+   "metric": "undrawn_credit",
+   "value": 10000000000,
+   "unit": "USD",
+   "as_of": "2026-11-30",
+   "observed_at": "2026-12-23",
+   "kind": "actual",
+   "source_id": "SRC-EDGAR-000119312526497485",
+   "status": "verified",
+   "basis": {
+    "form": "10-Q",
+    "accession": "0001193125-26-497485",
+    "measured_as_of": "2026-11-30",
+    "definition": "설계 지침 6.4 런웨이 분자의 `조건이 확인된 확정 미인출 여신`",
+    "components": [
+     {
+      "facility": "Revolving Credit Agreement (unsecured, five-year)",
+      "capacity": 10000000000,
+      "outstanding": 0,
+      "maturity": "2031-03-06",
+      "source_id": "SRC-SEC-ORCL-10K-FY2026"
+     }
+    ],
+    "how_confirmed": "10-K FY2026 주석 6 의 $10.0B 회전 약정과, 그 뒤 차입 약정에 다른 중요한 변동이 없다는 10-Q Note 4 문장. 10-Q 는 회전 약정 잔액을 따로 적지 않는다",
+    "excluded": [
+     {
+      "what": "Supplier Credit Agreement 약정 한도 $15.7B (2026-11-30 차입 0)",
+      "why": "공급자가 주는 담보부 지연인출 대출이고 지정한 장비 구매에만 쓸 수 있으며 차입액이 그 장비 매입가를 넘을 수 없다. 일반 용도 여신이 아니라 아마존의 공급자 금융 Loan Facility 와 같은 처리로 넣지 않는다"
+     },
+     {
+      "what": "상업어음 프로그램",
+      "why": "약정 여신이 아니다"
+     }
+    ],
+    "sensitivity": {
+     "with_supplier_credit": 25700000000,
+     "runway_years_as_recorded": 1.0165,
+     "runway_years_with_supplier_credit": 1.3802
+    }
+   },
+   "raw": "회전 약정 $10.0B, 2026-11-30 확인 가능한 인출 없음",
+   "note": "공급자 여신 $15.7B 를 넣으면 런웨이가 1.02년에서 1.38년이 된다. 범위를 회전 약정 하나로 좁혔다."
+  },
+  {
+   "observation_id": "palantir.net_cash.12q3.regular2612",
+   "company_id": "palantir",
+   "metric": "net_cash",
+   "value": 10290400000,
+   "unit": "USD",
+   "as_of": "2026-09-30",
+   "observed_at": "2026-12-23",
+   "kind": "derived",
+   "source_id": "SRC-EDGAR-000132165526000048",
+   "status": "verified",
+   "basis": {
+    "measured_as_of": "2026-09-30",
+    "form": "10-Q",
+    "accession": "0001321655-26-000048",
+    "taxonomy": "us-gaap",
+    "definition": "현금및현금성자산 + **시장성** 유가증권(단기·비유동) − 총차입금 − 리스부채(유동+비유동). 지분법 투자·비상장 지분·제한 현금은 넣지 않는다 — securities_scope 참조",
+    "mixed_as_of": true,
+    "mixed_as_of_detail": [
+     {
+      "component": "유동 운용리스부채 45,864천",
+      "as_of": "2025-12-31",
+      "source_id": "SRC-SEC-palantir-000132165526000011",
+      "source": "10-K 리스 주석",
+      "why": "10-Q 는 유동분을 Other current liabilities 353,103천에 합쳐 적고 따로 보여 주지 않는다"
+     }
+    ],
+    "components": {
+     "cash_and_marketable_securities": 10561531000,
+     "cash_and_marketable_securities_concepts": [
+      {
+       "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+       "value": 3619414000
+      },
+      {
+       "tag": "us-gaap:MarketableSecuritiesCurrent (대차대조표 Marketable securities)",
+       "value": 6942117000
+      }
+     ],
+     "debt_ex_lease": 0,
+     "debt_note": "2014 Credit Facility 인출 잔액 0 (10-Q Note 6)",
+     "operating_lease": 271131000,
+     "operating_lease_concepts": [
+      "us-gaap:OperatingLeaseLiabilityNoncurrent 225,267천 (2026-09-30)",
+      "us-gaap:OperatingLeaseLiabilityCurrent 45,864천 (2025-12-31)"
+     ],
+     "finance_lease": null,
+     "lease_total": 271131000,
+     "debt_incl_lease": 271131000
+    },
+    "excluded": {
+     "privately_held_equity": 217000000,
+     "restricted_cash": 33403000
+    },
+    "sensitivity": {
+     "noncurrent_lease_only": 10336264000
+    }
+   },
+   "raw": "3,619,414 + 6,942,117 − 0 − 271,131 = 10,290,400 (천 달러)",
+   "note": "유동 리스부채만 2025-12-31 값이다. 비유동분만 빼면 10,336,264천 달러다."
+  },
+  {
+   "observation_id": "oracle.net_borrowing_ttm.12q3.regular2612",
+   "company_id": "oracle",
+   "metric": "net_borrowing_ttm",
+   "value": 32882000000,
+   "unit": "USD",
+   "as_of": "2026-11-30",
+   "observed_at": "2026-12-23",
+   "kind": "derived",
+   "source_id": "SRC-EDGAR-000119312526497485",
+   "status": "verified",
+   "period": {
+    "start": "2025-12-01",
+    "end": "2026-11-30"
+   },
+   "basis": {
+    "formula": "부채 발행 − 부채 상환(TTM)",
+    "components": {
+     "senior_notes_and_term_loan_proceeds": {
+      "fy26": 46093000000,
+      "prior_h1": 17880000000,
+      "curr_h1": 9951000000,
+      "ttm": 38164000000
+     },
+     "short_term_capex_financing_net": {
+      "fy26": 3345000000,
+      "prior_h1": 1198000000,
+      "curr_h1": 4009000000,
+      "ttm": 6156000000
+     },
+     "commercial_paper_net": {
+      "fy26": -2285000000,
+      "prior_h1": -312000000,
+      "curr_h1": 0,
+      "ttm": -1973000000
+     },
+     "debt_repayments": {
+      "fy26": 6942000000,
+      "prior_h1": 2122000000,
+      "curr_h1": 4645000000,
+      "ttm": 9465000000
+     },
+     "fy26_source_id": "SRC-SEC-ORCL-10K-FY2026"
+    }
+   },
+   "raw": "38,164 + 6,156 − 1,973 − 9,465 = 32,882 (백만 달러)",
+   "note": "설비투자 관련 단기 금융과 상업어음 순증감을 차입으로 센다. 단기 설비 금융을 빼면 26,726 이다."
+  },
+  {
+   "observation_id": "alphabet.net_borrowing_ttm.12q3.regular2612",
+   "company_id": "alphabet",
+   "metric": "net_borrowing_ttm",
+   "value": 96572000000,
+   "unit": "USD",
+   "as_of": "2026-09-30",
+   "observed_at": "2026-12-23",
+   "kind": "derived",
+   "source_id": "SRC-EDGAR-000165204426000084",
+   "status": "verified",
+   "period": {
+    "start": "2025-10-01",
+    "end": "2026-09-30"
+   },
+   "basis": {
+    "formula": "부채 발행 − 부채 상환(TTM)",
+    "components": {
+     "issuance": 111784000000,
+     "repayments": 15212000000,
+     "construction": "9M 2026 + FY2025 − 9M 2025 (발행 85,222+64,564−38,002, 상환 8,879+32,427−26,094)"
+    }
+   },
+   "raw": "111,784 − 15,212 = 96,572 (백만 달러)",
+   "note": "현금흐름표의 Proceeds from issuance of debt, net of costs 와 Repayments of debt."
+  },
+  {
+   "observation_id": "apple.net_borrowing_ttm.12q3.regular2612",
+   "company_id": "apple",
+   "metric": "net_borrowing_ttm",
+   "value": -18307000000,
+   "unit": "USD",
+   "as_of": "2026-09-26",
+   "observed_at": "2026-12-23",
+   "kind": "derived",
+   "source_id": "SRC-EDGAR-000032019326000026",
+   "status": "verified",
+   "period": {
+    "start": "2025-09-28",
+    "end": "2026-09-26"
+   },
+   "basis": {
+    "formula": "부채 발행 − 부채 상환(TTM)",
+    "components": {
+     "long_term_debt_issuance": 0,
+     "long_term_debt_repayments": 12396000000,
+     "commercial_paper_net": -5911000000
+    }
+   },
+   "raw": "0 − 12,396 − 5,911 = −18,307 (백만 달러)",
+   "note": "회계연도 2026 10-K 현금흐름표. 상업어음 순상환을 포함한다."
+  },
+  {
+   "observation_id": "amazon.net_borrowing_ttm.12q3.regular2612",
+   "company_id": "amazon",
+   "metric": "net_borrowing_ttm",
+   "value": 126153000000,
+   "unit": "USD",
+   "as_of": "2026-09-30",
+   "observed_at": "2026-12-23",
+   "kind": "derived",
+   "source_id": "SRC-EDGAR-000101872426000040",
+   "status": "verified",
+   "period": {
+    "start": "2025-10-01",
+    "end": "2026-09-30"
+   },
+   "basis": {
+    "formula": "부채 발행 − 부채 상환(TTM)",
+    "components": {
+     "short_term_proceeds": 22882000000,
+     "long_term_proceeds": 130027000000,
+     "short_term_repayments": 22735000000,
+     "long_term_repayments": 4021000000
+    }
+   },
+   "raw": "22,882 + 130,027 − 22,735 − 4,021 = 126,153 (백만 달러)",
+   "note": "10-Q 현금흐름표의 최근 12개월 열. 금융리스·금융채무 원금 상환은 넣지 않는다."
+  },
+  {
+   "observation_id": "meta.net_borrowing_ttm.12q3.regular2612",
+   "company_id": "meta",
+   "metric": "net_borrowing_ttm",
+   "value": 54816000000,
+   "unit": "USD",
+   "as_of": "2026-09-30",
+   "observed_at": "2026-12-23",
+   "kind": "derived",
+   "source_id": "SRC-EDGAR-000162828026066773",
+   "status": "verified",
+   "period": {
+    "start": "2025-10-01",
+    "end": "2026-09-30"
+   },
+   "basis": {
+    "formula": "부채 발행 − 부채 상환(TTM)",
+    "components": {
+     "issuance": {
+      "curr_ytd": 24910000000,
+      "prior_fy": 29906000000,
+      "prior_ytd": 0,
+      "ttm": 54816000000
+     },
+     "repayments": 0
+    }
+   },
+   "raw": "54,816 − 0 (백만 달러)",
+   "note": "현금흐름표에 사채 상환 줄이 없다. 금융리스 원금 상환은 넣지 않는다."
+  },
+  {
+   "observation_id": "nvidia.net_borrowing_ttm.12q3.regular2612",
+   "company_id": "nvidia",
+   "metric": "net_borrowing_ttm",
+   "value": 23896000000,
+   "unit": "USD",
+   "as_of": "2026-10-25",
+   "observed_at": "2026-12-23",
+   "kind": "derived",
+   "source_id": "SRC-EDGAR-000104581026000101",
+   "status": "verified",
+   "period": {
+    "start": "2025-10-27",
+    "end": "2026-10-25"
+   },
+   "basis": {
+    "formula": "부채 발행 − 부채 상환(TTM)",
+    "components": {
+     "issuance": 24896000000,
+     "repayments": 1000000000
+    }
+   },
+   "raw": "24,896 − 1,000 = 23,896 (백만 달러)",
+   "note": "직전 회계연도와 전년 9개월에는 발행·상환이 없어 당해 9개월 값이 최근 1년 값이다."
+  },
+  {
+   "observation_id": "tesla.net_borrowing_ttm.12q3.regular2612",
+   "company_id": "tesla",
+   "metric": "net_borrowing_ttm",
+   "value": 1486000000,
+   "unit": "USD",
+   "as_of": "2026-09-30",
+   "observed_at": "2026-12-23",
+   "kind": "derived",
+   "source_id": "SRC-EDGAR-000162828026066775",
+   "status": "verified",
+   "period": {
+    "start": "2025-10-01",
+    "end": "2026-09-30"
+   },
+   "basis": {
+    "formula": "부채 발행 − 부채 상환(TTM)",
+    "components": {
+     "issuance": 7188000000,
+     "repayments": 5702000000,
+     "construction": "9M 2026 + FY2025 − 9M 2025 (발행 5,834+5,586−4,232, 상환 4,954+5,546−4,798)"
+    }
+   },
+   "raw": "7,188 − 5,702 = 1,486 (백만 달러)",
+   "note": "부채 발행비와 금융리스 원금 상환은 넣지 않는다."
+  },
+  {
+   "observation_id": "palantir.net_borrowing_ttm.12q3.regular2612",
+   "company_id": "palantir",
+   "metric": "net_borrowing_ttm",
+   "value": 0,
+   "unit": "USD",
+   "as_of": "2026-09-30",
+   "observed_at": "2026-12-23",
+   "kind": "derived",
+   "source_id": "SRC-EDGAR-000132165526000048",
+   "status": "verified",
+   "period": {
+    "start": "2025-10-01",
+    "end": "2026-09-30"
+   },
+   "basis": {
+    "formula": "부채 발행 − 부채 상환(TTM)",
+    "components": {
+     "issuance": 0,
+     "repayments": 0,
+     "evidence": "현금흐름표 재무활동에 차입·상환 줄이 없고 10-Q 는 2026-09-30 인출 잔액이 없다고 적는다"
+    }
+   },
+   "raw": "0 − 0",
+   "note": "확인한 0 이다. 2025년 말에도 인출 잔액이 없다(10-K)."
+  },
+  {
+   "observation_id": "tsmc.net_borrowing_ttm.12q3.regular2612",
+   "company_id": "tsmc",
+   "metric": "net_borrowing_ttm",
+   "value": 472984571.25,
+   "unit": "USD",
+   "as_of": "2026-09-30",
+   "observed_at": "2026-12-23",
+   "kind": "derived",
+   "source_id": "SRC-EDGAR-000104617926000801",
+   "status": "verified",
+   "period": {
+    "start": "2025-10-01",
+    "end": "2026-09-30"
+   },
+   "basis": {
+    "formula": "부채 발행 − 부채 상환(TTM)",
+    "components": {
+     "original_currency": "TWD",
+     "unit_scale_original": "NT$ thousand",
+     "fx_rate": 31.37,
+     "bond_issuance": 77600000,
+     "long_term_bank_loan_proceeds": 14981500,
+     "bond_repayments": 75961100,
+     "long_term_bank_loan_repayments": 1465556,
+     "hedging_bank_loans_net": -317318,
+     "construction": "FY2025 − 9M 2025 + 9M 2026",
+     "fy_source_id": "SRC-SEC-TSM-6K-FY2025"
+    }
+   },
+   "raw": "NT$천 77,600,000 + 14,981,500 − 75,961,100 − 1,465,556 − 317,318 = 14,837,526 ÷ 31.37",
+   "note": "헤지용 은행차입 순증감을 포함한다. 리스 원금 상환은 넣지 않는다."
+  },
+  {
+   "observation_id": "spacex-xai.net_borrowing_ttm.12q3.regular2612",
+   "company_id": "spacex-xai",
+   "metric": "net_borrowing_ttm",
+   "value": 16253000000,
+   "unit": "USD",
+   "as_of": "2026-09-30",
+   "observed_at": "2026-12-23",
+   "kind": "derived",
+   "source_id": "SRC-EDGAR-000162828026066880",
+   "status": "verified",
+   "period": {
+    "start": "2025-10-01",
+    "end": "2026-09-30"
+   },
+   "basis": {
+    "formula": "부채 발행 − 부채 상환(TTM)",
+    "components": {
+     "proceeds": {
+      "fy25": 16055000000,
+      "prior_9m": 10947000000,
+      "curr_9m": 51834000000,
+      "ttm": 56942000000
+     },
+     "repayments": {
+      "fy25": 6858000000,
+      "prior_9m": 6014000000,
+      "curr_9m": 39845000000,
+      "ttm": 40689000000
+     },
+     "fy25_source_id": "SRC-SEC-SPCX-S1A-2026"
+    }
+   },
+   "raw": "56,942 − 40,689 = 16,253 (백만 달러)",
+   "note": "현금흐름표의 debt and other financing obligations 줄이다. 발행비·상환 프리미엄·금융리스 원금 상환은 넣지 않는다."
+  },
+  {
+   "observation_id": "oracle.debt_ebitda.12q3.regular2612",
+   "company_id": "oracle",
+   "metric": "debt_ebitda",
+   "value": 4.8323,
+   "unit": "ratio",
+   "as_of": "2026-11-30",
+   "observed_at": "2026-12-23",
+   "kind": "derived",
+   "source_id": "SRC-EDGAR-000119312526497485",
+   "status": "verified",
+   "period": {
+    "start": "2025-12-01",
+    "end": "2026-11-30"
+   },
+   "basis": {
+    "formula": "(부채 + 운용리스 부채 + 금융리스 부채) ÷ (영업이익 TTM + 감가상각 TTM)",
+    "debt_and_leases": 187854000000,
+    "debt": 134851000000,
+    "lease_liabilities": 53003000000,
+    "operating_income_ttm": 25756000000,
+    "depreciation_amortization_ttm": 13119000000,
+    "ebitda_ttm": 38875000000,
+    "ex_lease_ratio": 3.4688,
+    "da_components": {
+     "depreciation": {
+      "fy26": 7623,
+      "prior_h1": 3055,
+      "curr_h1": 7325
+     },
+     "amortization_of_intangibles": {
+      "fy26": 1671,
+      "prior_h1": 826,
+      "curr_h1": 381
+     }
+    }
+   },
+   "raw": "187,854 ÷ 38,875 (백만 달러)",
+   "note": "리스 부채를 포함한 비율."
+  },
+  {
+   "observation_id": "alphabet.debt_ebitda.12q3.regular2612",
+   "company_id": "alphabet",
+   "metric": "debt_ebitda",
+   "value": 0.8127,
+   "unit": "ratio",
+   "as_of": "2026-09-30",
+   "observed_at": "2026-12-23",
+   "kind": "derived",
+   "source_id": "SRC-EDGAR-000165204426000084",
+   "status": "verified",
+   "period": {
+    "start": "2025-10-01",
+    "end": "2026-09-30"
+   },
+   "basis": {
+    "formula": "(부채 + 운용리스 부채 + 금융리스 부채) ÷ (영업이익 TTM + 감가상각 TTM)",
+    "debt_and_leases": 150331000000,
+    "debt": 126118000000,
+    "lease_liabilities": 24213000000,
+    "operating_income_ttm": 156976000000,
+    "depreciation_amortization_ttm": 27995000000,
+    "ebitda_ttm": 184971000000,
+    "ex_lease_ratio": 0.6818,
+    "da_line": "Depreciation of property and equipment",
+    "da_components": {
+     "curr_ytd": 21955,
+     "prior_fy": 21136,
+     "prior_ytd": 15096
+    }
+   },
+   "raw": "150,331 ÷ 184,971 (백만 달러)",
+   "note": "감가상각은 유형자산 감가상각 줄이다. 무형자산 상각은 현금흐름표에 따로 없어 넣지 않았다."
+  },
+  {
+   "observation_id": "apple.debt_ebitda.12q3.regular2612",
+   "company_id": "apple",
+   "metric": "debt_ebitda",
+   "value": 0.5509,
+   "unit": "ratio",
+   "as_of": "2026-09-26",
+   "observed_at": "2026-12-23",
+   "kind": "derived",
+   "source_id": "SRC-EDGAR-000032019326000026",
+   "status": "verified",
+   "period": {
+    "start": "2025-09-28",
+    "end": "2026-09-26"
+   },
+   "basis": {
+    "formula": "(부채 + 운용리스 부채 + 금융리스 부채) ÷ (영업이익 TTM + 감가상각 TTM)",
+    "debt_and_leases": 94479000000,
+    "debt": 80111000000,
+    "lease_liabilities": 14368000000,
+    "operating_income_ttm": 158063000000,
+    "depreciation_amortization_ttm": 13423000000,
+    "ebitda_ttm": 171486000000,
+    "ex_lease_ratio": 0.4672,
+    "da_line": "Depreciation and amortization"
+   },
+   "raw": "94,479 ÷ 171,486 (백만 달러)",
+   "note": "리스 부채를 포함한 비율."
+  },
+  {
+   "observation_id": "amazon.debt_ebitda.12q3.regular2612",
+   "company_id": "amazon",
+   "metric": "debt_ebitda",
+   "value": 1.6063,
+   "unit": "ratio",
+   "as_of": "2026-09-30",
+   "observed_at": "2026-12-23",
+   "kind": "derived",
+   "source_id": "SRC-EDGAR-000101872426000040",
+   "status": "verified",
+   "period": {
+    "start": "2025-10-01",
+    "end": "2026-09-30"
+   },
+   "basis": {
+    "formula": "(부채 + 운용리스 부채 + 금융리스 부채) ÷ (영업이익 TTM + 감가상각 TTM)",
+    "debt_and_leases": 295115000000,
+    "debt": 180332000000,
+    "lease_liabilities": 114783000000,
+    "operating_income_ttm": 104366000000,
+    "depreciation_amortization_ttm": 79353000000,
+    "ebitda_ttm": 183719000000,
+    "ex_lease_ratio": 0.9816,
+    "da_line": "Depreciation and amortization of property and equipment and capitalized content costs, operating lease assets, and other (최근 12개월 열)",
+    "sensitivity": {
+     "depreciation_of_property_only": 53958,
+     "ratio": 1.864
+    }
+   },
+   "raw": "295,115 ÷ 183,719 (백만 달러)",
+   "note": "감가상각 줄에 콘텐츠 자본화 비용과 운용리스 자산 상각이 함께 들어 있다. 유형자산 감가상각(53,958)만 쓰면 1.86 이다."
+  },
+  {
+   "observation_id": "meta.debt_ebitda.12q3.regular2612",
+   "company_id": "meta",
+   "metric": "debt_ebitda",
+   "value": 1.1011,
+   "unit": "ratio",
+   "as_of": "2026-09-30",
+   "observed_at": "2026-12-23",
+   "kind": "derived",
+   "source_id": "SRC-EDGAR-000162828026066773",
+   "status": "verified",
+   "period": {
+    "start": "2025-10-01",
+    "end": "2026-09-30"
+   },
+   "basis": {
+    "formula": "(부채 + 운용리스 부채 + 금융리스 부채) ÷ (영업이익 TTM + 감가상각 TTM)",
+    "debt_and_leases": 114842000000,
+    "debt": 83669000000,
+    "lease_liabilities": 31173000000,
+    "operating_income_ttm": 79380000000,
+    "depreciation_amortization_ttm": 24920000000,
+    "ebitda_ttm": 104300000000,
+    "ex_lease_ratio": 0.8022,
+    "da_line": "Depreciation and amortization",
+    "da_components": {
+     "curr_ytd": 19509,
+     "prior_fy": 18616,
+     "prior_ytd": 13205
+    }
+   },
+   "raw": "114,842 ÷ 104,300 (백만 달러)",
+   "note": "금융리스 부채는 별도 줄이 없어 분자에 들어 있지 않다. 비율은 하한이다."
+  },
+  {
+   "observation_id": "nvidia.debt_ebitda.12q3.regular2612",
+   "company_id": "nvidia",
+   "metric": "debt_ebitda",
+   "value": 0.1591,
+   "unit": "ratio",
+   "as_of": "2026-10-25",
+   "observed_at": "2026-12-23",
+   "kind": "derived",
+   "source_id": "SRC-EDGAR-000104581026000101",
+   "status": "verified",
+   "period": {
+    "start": "2025-10-27",
+    "end": "2026-10-25"
+   },
+   "basis": {
+    "formula": "(부채 + 운용리스 부채 + 금융리스 부채) ÷ (영업이익 TTM + 감가상각 TTM)",
+    "debt_and_leases": 38713000000,
+    "debt": 32371000000,
+    "lease_liabilities": 6342000000,
+    "operating_income_ttm": 239090000000,
+    "depreciation_amortization_ttm": 4190000000,
+    "ebitda_ttm": 243280000000,
+    "ex_lease_ratio": 0.1331,
+    "da_line": "Depreciation and amortization",
+    "da_components": {
+     "curr_ytd": 3378,
+     "prior_fy": 2843,
+     "prior_ytd": 2031
+    }
+   },
+   "raw": "38,713 ÷ 243,280 (백만 달러)",
+   "note": "리스 부채를 포함한 비율."
+  },
+  {
+   "observation_id": "tesla.debt_ebitda.12q3.regular2612",
+   "company_id": "tesla",
+   "metric": "debt_ebitda",
+   "value": 1.617,
+   "unit": "ratio",
+   "as_of": "2026-09-30",
+   "observed_at": "2026-12-23",
+   "kind": "derived",
+   "source_id": "SRC-EDGAR-000162828026066775",
+   "status": "verified",
+   "period": {
+    "start": "2025-10-01",
+    "end": "2026-09-30"
+   },
+   "basis": {
+    "formula": "(부채 + 운용리스 부채 + 금융리스 부채) ÷ (영업이익 TTM + 감가상각 TTM)",
+    "debt_and_leases": 16445000000,
+    "debt": 9267000000,
+    "lease_liabilities": 7178000000,
+    "operating_income_ttm": 3466000000,
+    "depreciation_amortization_ttm": 6704000000,
+    "ebitda_ttm": 10170000000,
+    "ex_lease_ratio": 0.9112,
+    "da_line": "Depreciation, amortization and impairment",
+    "da_components": {
+     "curr_ytd": 5061,
+     "prior_fy": 6148,
+     "prior_ytd": 4505
+    },
+    "fy_source": "10-K 2025 (accession 0001628280-26-003952)"
+   },
+   "raw": "16,445 ÷ 10,170 (백만 달러)",
+   "note": "감가상각 줄에 손상차손이 함께 들어 있다."
+  },
+  {
+   "observation_id": "palantir.debt_ebitda.12q3.regular2612",
+   "company_id": "palantir",
+   "metric": "debt_ebitda",
+   "value": 0.0808,
+   "unit": "ratio",
+   "as_of": "2026-09-30",
+   "observed_at": "2026-12-23",
+   "kind": "derived",
+   "source_id": "SRC-EDGAR-000132165526000048",
+   "status": "verified",
+   "period": {
+    "start": "2025-10-01",
+    "end": "2026-09-30"
+   },
+   "basis": {
+    "formula": "(부채 + 운용리스 부채 + 금융리스 부채) ÷ (영업이익 TTM + 감가상각 TTM)",
+    "debt_and_leases": 271131000.0,
+    "debt": 0,
+    "lease_liabilities": 271131000.0,
+    "operating_income_ttm": 3326241000.0,
+    "depreciation_amortization_ttm": 29049000.0,
+    "ebitda_ttm": 3355290000.0,
+    "ex_lease_ratio": 0.0,
+    "mixed_as_of": "유동 운용리스부채 45,864천은 2025-12-31(10-K) 값, 비유동 225,267천은 2026-09-30 값",
+    "da_line": "Depreciation and amortization"
+   },
+   "raw": "271 ÷ 3,355 (백만 달러)",
+   "note": "차입금이 없고 분자는 운용리스 부채뿐이다."
+  },
+  {
+   "observation_id": "spacex-xai.debt_ebitda.12q3.regular2612",
+   "company_id": "spacex-xai",
+   "metric": "debt_ebitda",
+   "value": 3.8513,
+   "unit": "ratio",
+   "as_of": "2026-09-30",
+   "observed_at": "2026-12-23",
+   "kind": "derived",
+   "source_id": "SRC-EDGAR-000162828026066880",
+   "status": "verified",
+   "period": {
+    "start": "2025-10-01",
+    "end": "2026-09-30"
+   },
+   "basis": {
+    "formula": "(부채 + 운용리스 부채 + 금융리스 부채) ÷ (영업이익 TTM + 감가상각 TTM)",
+    "debt_and_leases": 39218000000,
+    "debt": 38844000000,
+    "lease_liabilities": 374000000,
+    "operating_income_ttm": -668000000,
+    "depreciation_amortization_ttm": 10851000000,
+    "ebitda_ttm": 10183000000,
+    "ex_lease_ratio": 3.8146,
+    "da_line": "Depreciation and amortization",
+    "da_components": {
+     "curr_ytd": 8934,
+     "prior_fy": 6701,
+     "prior_ytd": 4784
+    },
+    "fy25_source_id": "SRC-SEC-SPCX-S1A-2026"
+   },
+   "raw": "39,218 ÷ 10,183 (백만 달러)",
+   "note": "부채에는 금융리스와 실패한 판매후리스 거래가 들어 있다. 비유동 운용리스는 Other liabilities 에 합쳐져 있어 분자에 없으므로 비율은 하한이다."
+  },
+  {
+   "observation_id": "tsmc.debt_ebitda.12q3.regular2612",
+   "company_id": "tsmc",
+   "metric": "debt_ebitda",
+   "value": 0.2961,
+   "unit": "ratio",
+   "as_of": "2026-09-30",
+   "observed_at": "2026-12-23",
+   "kind": "derived",
+   "source_id": "SRC-EDGAR-000104617926000801",
+   "status": "verified",
+   "period": {
+    "start": "2025-10-01",
+    "end": "2026-09-30"
+   },
+   "basis": {
+    "formula": "(부채 + 운용리스 부채 + 금융리스 부채) ÷ (영업이익 TTM + 감가상각 TTM)",
+    "debt_and_leases": 34100791000.000004,
+    "debt": 32884260000.000004,
+    "lease_liabilities": 1216531000.0,
+    "operating_income_ttm": 91390380000.0,
+    "depreciation_amortization_ttm": 23790382000.0,
+    "ebitda_ttm": 115180762000.0,
+    "ex_lease_ratio": 0.2855,
+    "fx_rate": 31.37,
+    "da_line": "Depreciation expense + Amortization expense",
+    "da_ntd_thousand": {
+     "fy25": [
+      679683958,
+      8412412
+     ],
+     "prior_9m": [
+      519704707,
+      6279555
+     ],
+     "curr_9m": [
+      577300259,
+      6891921
+     ],
+     "ttm": 746304288
+    },
+    "fy_source_id": "SRC-SEC-TSM-6K-FY2025"
+   },
+   "raw": "34,101 ÷ 115,181 (백만 달러)",
+   "note": "원통화 값을 31.37 로 환산했다."
+  },
+  {
+   "observation_id": "alibaba.debt_ebitda.12q3.regular2612",
+   "company_id": "alibaba",
+   "metric": "debt_ebitda",
+   "value": 2.7241,
+   "unit": "ratio",
+   "as_of": "2026-09-30",
+   "observed_at": "2026-12-23",
+   "kind": "derived",
+   "source_id": "SRC-EDGAR-000110465926130115",
+   "status": "verified",
+   "period": {
+    "start": "2025-10-01",
+    "end": "2026-09-30"
+   },
+   "basis": {
+    "formula": "(부채 + 운용리스 부채 + 금융리스 부채) ÷ (영업이익 TTM + 감가상각 TTM)",
+    "debt_and_leases": 41886778999.99999,
+    "debt": 38737170000.0,
+    "lease_liabilities": 3149609000.0,
+    "operating_income_ttm": 7839084000.0,
+    "depreciation_amortization_ttm": 7537402000.0,
+    "ebitda_ttm": 15376486000.0,
+    "ex_lease_ratio": 2.5192,
+    "fx_rate": 6.898,
+    "da_rmb_million": {
+     "depreciation": {
+      "fy26": 37067,
+      "prior_h1": 15074,
+      "curr_h1": 25233
+     },
+     "amortization": {
+      "fy26": 5079,
+      "prior_h1": 1633,
+      "curr_h1": 1321
+     },
+     "ttm": 51993
+    },
+    "fy_source_id": "SRC-SEC-BABA-20F-FY2026",
+    "mixed_as_of": "리스부채는 2026-03-31 값이다"
+   },
+   "raw": "41,887 ÷ 15,376 (백만 달러)",
+   "note": "감가상각 줄에 손상차손과 토지사용권 운용리스 비용이 들어 있다."
+  }
+ ],
+ "notes": [
+  "Oracle 실적 8-K 기반 관측(매출·영업이익·순이익·세전이익·현금·FCF·SBC·희석주식수·매출총이익률·RPO)은 10-Q XBRL 값과 같아 새로 만들지 않았다.",
+  "Oracle 상위 고객 비중: 10-Q 에서 새 수치를 찾지 못했다. 10-K FY2026 기준 not_applicable 관측을 그대로 둔다.",
+  "Oracle 고객 선수금: 10-Q 는 상반기 유입 11,867백만과 환급 대상 잔액 13,300백만(유동 6,500·비유동 6,800)만 적고 선수금 총잔액은 적지 않는다. customer_prepayments 는 총잔액 지표라 만들지 않았다. 환급 조치는 2026-11 미국 규제 요건 때문이라고 10-Q 가 적으며 ⑤·⑨ 판단에서 볼 사실이다.",
+  "Oracle equity_investment_gains_ttm: TikTok USDS JV 는 지분법 투자라 ASC 321 정의 밖이고 지분증권 평가손익 줄을 따로 확인하지 않아 만들지 않았다.",
+  "Alibaba net_borrowing_ttm: 보도자료가 6개월 차입·상환 내역을 항목별로 주지 않아(순은행차입 14,802백만 위안만 서술) 최근 1년 값을 만들지 않았다.",
+  "SpaceX revenue_ttm 관측은 2026년 3분기 단일 분기값(14,575M)이다. 12개월 값은 revenue_ttm_full 32,043M 이고 net_income·fcf·operating_income 은 2025-10-01~2026-09-30 이다(10-Q 9개월 열로 확인). Anthropic 네 지표는 모두 같은 최근 1년이다(424B4 분기표 합으로 매출·영업손익 확인). 나머지 회사는 네 지표 기간 끝이 같다. OpenAI 는 fcf_ttm not_disclosed 하나뿐이다.",
+  "TSMC 설비투자 차이 126,522달러: tsmc.fcf_ttm.q3a 는 3분기 값을 발표 슬라이드의 반올림(NT$ 십억 둘째 자리)으로 만들어 검토 재무제표 값과 다르다. tsmc.capex_ttm.12q3 이 맞다. 영업이익·순이익·매출 q3a 도 같은 조립 방식이다(확인하지 않음).",
+  "TSMC ocf_ttm·fcf_ttm 의 검토 재무제표 값은 pending_replacements 에 있다. 같은 기간의 q3a 관측과 값이 달라 검증기가 함께 두는 것을 막는다. 합치려면 조율자가 tsmc.ocf_ttm.q3a·tsmc.fcf_ttm.q3a 를 source_conflict 로 표시해야 한다. 차이는 1백만 달러 미만이다."
+ ],
+ "pending_replacements": [
+  {
+   "observation_id": "tsmc.ocf_ttm.12q3.regular2612",
+   "company_id": "tsmc",
+   "metric": "ocf_ttm",
+   "value": 99701163914.56805,
+   "unit": "USD",
+   "as_of": "2026-09-30",
+   "observed_at": "2026-12-23",
+   "kind": "derived",
+   "source_id": "SRC-EDGAR-000104617926000801",
+   "status": "verified",
+   "period": {
+    "start": "2025-10-01",
+    "end": "2026-09-30"
+   },
+   "basis": {
+    "period_basis": "ttm",
+    "accounting_standard": "Taiwan-IFRS",
+    "original_currency": "TWD",
+    "unit_scale_original": "NT$ thousand",
+    "fx_rate": 31.37,
+    "ocf_ttm_ntd_thousand": 3127625512,
+    "capex_ttm_ntd_thousand": 1646876781,
+    "ocf_components_ntd_thousand": {
+     "fy25": 2274975625,
+     "prior_9m": 1549466838,
+     "curr_9m": 2402116725
+    },
+    "capex_components_ntd_thousand": {
+     "fy25": 1272410529,
+     "prior_9m": 915504525,
+     "curr_9m": 1289970777
+    },
+    "location": "2026-11-13 6-K 검토 연결현금흐름표 9개월 열과 FY2025 6-K 연간 연결현금흐름표",
+    "fy_source_id": "SRC-SEC-TSM-6K-FY2025",
+    "formula": "FY2025 − 2025년 9개월 + 2026년 9개월"
+   },
+   "raw": "OCF 3,127,625,512 NT$천 ÷ 31.37",
+   "note": "3분기 검토 연결재무제표의 천 NT$ 단위 값이다. 설비투자 관측 tsmc.capex_ttm.12q3 과 같은 값을 쓴다."
+  },
+  {
+   "observation_id": "tsmc.fcf_ttm.12q3.regular2612",
+   "company_id": "tsmc",
+   "metric": "fcf_ttm",
+   "value": 47202701020.08288,
+   "unit": "USD",
+   "as_of": "2026-09-30",
+   "observed_at": "2026-12-23",
+   "kind": "derived",
+   "source_id": "SRC-EDGAR-000104617926000801",
+   "status": "verified",
+   "period": {
+    "start": "2025-10-01",
+    "end": "2026-09-30"
+   },
+   "basis": {
+    "period_basis": "ttm",
+    "accounting_standard": "Taiwan-IFRS",
+    "original_currency": "TWD",
+    "unit_scale_original": "NT$ thousand",
+    "fx_rate": 31.37,
+    "ocf_ttm_ntd_thousand": 3127625512,
+    "capex_ttm_ntd_thousand": 1646876781,
+    "ocf_components_ntd_thousand": {
+     "fy25": 2274975625,
+     "prior_9m": 1549466838,
+     "curr_9m": 2402116725
+    },
+    "capex_components_ntd_thousand": {
+     "fy25": 1272410529,
+     "prior_9m": 915504525,
+     "curr_9m": 1289970777
+    },
+    "location": "2026-11-13 6-K 검토 연결현금흐름표 9개월 열과 FY2025 6-K 연간 연결현금흐름표",
+    "fy_source_id": "SRC-SEC-TSM-6K-FY2025",
+    "formula": "ocf_ttm − capex_ttm"
+   },
+   "raw": "OCF 3,127,625,512 − CapEx 1,646,876,781 = 1,480,748,731 NT$천 ÷ 31.37",
+   "note": "3분기 검토 연결재무제표의 천 NT$ 단위 값이다. 설비투자 관측 tsmc.capex_ttm.12q3 과 같은 값을 쓴다."
+  }
+ ]
+}
