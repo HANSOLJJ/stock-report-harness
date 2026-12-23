@@ -1,0 +1,120 @@
+{
+ "company": "apple",
+ "factor": "F1",
+ "business": "iphone_services",
+ "changes": {
+  "substitutes": "ships_unmeasured",
+  "components": [
+   {
+    "name": "iPhone",
+    "layer": "device",
+    "customer": "consumer",
+    "lines": [
+     "iphone"
+    ],
+    "market": "smartphones",
+    "ai_monetized": "no"
+   },
+   {
+    "name": "iPad",
+    "layer": "device",
+    "customer": "consumer",
+    "lines": [
+     "ipad"
+    ],
+    "market": "tablets",
+    "ai_monetized": "no"
+   },
+   {
+    "name": "Services(App Store·광고·라이선스·AppleCare·클라우드·디지털 콘텐츠·결제)",
+    "layer": "user_platform",
+    "customer": "trade",
+    "lines": [
+     "services"
+    ],
+    "market": null,
+    "ai_monetized": "partial"
+   }
+  ]
+ },
+ "judgment": {
+  "replace": [
+   [
+    "iPhone·iPad·Services 묶음은",
+    "iPhone·iPad·Services 묶음은 A 6 + B 3 + C 0.4 = 9.4 를 함께 쓰고 D·E 는 구성마다 잰다. iPhone 은 9.4 + D 2 + E 4 = 15.4, iPad 는 9.4 + D 4 + E 0 = 13.4, Services 는 9.4 + D·E 미확인 3.2 = 12.6 이고, AI 수익화가 '예'가 아닌 사업의 상한 16 에는 셋 다 닿지 않는다. 세 구성 점수를 2026 회계연도 매출(iPhone $254,098M, iPad $27,929M, Services $123,301M) 몫으로 합친 묶음 점수는 14.41 이다. iPhone 의 D 시장 순위는 스마트폰 출하 대수(Counterpoint 브랜드 상위 5곳, 2026년 3분기)에서 Samsung 23% 다음인 Apple 22% 의 2위라 2 다. 두 값은 정수 % 로 반올림된 값이라 실제 구간이 Samsung [22.5, 23.5), Apple [21.5, 22.5) 이고, 두 구간은 겹치지 않으므로 순위가 확정된다. E 점유율 방향은 2025년 3분기 18% 에서 2026년 3분기 22% 로 4%p(반올림 폭 낮은 끝 3%p) 올라 4 다. iPad 의 D 시장 순위는 태블릿 출하 대수(Omdia 상위 5개 회사, 2026년 3분기)에서 Apple 이 36% 로 1위이고 2위 Samsung 16.9% 의 2배를 넘어 4, E 점유율 방향은 1년 전 38.2% 에서 2.2%p 내려 0 이다. Services 는 조사기관의 무료 정기 시장 자료가 없고, 회사가 공시에서 꼽은 경쟁자 가운데 같은 단위의 숫자를 공시한 회사로 시장을 짤 수 없어 D·E 가 각 1.6(미확인)이다. iPhone·iPad 고객은 기기를 사는 소비자이고, Services 는 App Store 수수료와 광고·검색 라이선스처럼 개발자·광고주가 Apple 기기 사용자에게 닿으려 내는 돈을 중심으로 적어 거래 유형으로 두었다. Services 의 구성 금액은 공시되지 않아 어느 고객 유형이 가장 큰지는 미확인이다."
+   ],
+   [
+    "가격 실측은 3 이다",
+    "가격 실측은 3 이다. iPhone Pro 시작가는 2024-09 $999 에서 2025-09 $1,099, 2026-09 $1,199 로 내리지 않고 올랐고, iPad 는 2026-06-25 메모리·저장 칩 원가 급등을 이유로 값을 올렸다(예: iPad Air 128GB $599 에서 $749 로, Reuters). 최근 2개 분기인 2026년 6월 분기와 9월 분기의 묶음 매출(iPhone + iPad + Services)은 $91,182M(1년 전 $78,586M)과 $95,385M(1년 전 $84,727M)으로 모두 1년 전 같은 분기보다 늘었고(계산), iPhone 만 봐도 $54,252M(1년 전 $44,582M)과 $57,583M(1년 전 $49,025M)으로 늘었다. iPad 는 인상 뒤 첫 분기인 9월 분기에 $6,229M 으로 1년 전 $6,952M 보다 10% 줄었다. B 는 묶음 사업의 매출로 정하므로 묶음 전체가 두 분기 늘어난 3 이고, 묶음 매출의 7% 인 iPad 의 인상 뒤 감소는 구성의 일이라 칸을 바꾸지 않는다. 회사는 iPhone 증가를 Pro 모델 판매 증가로 설명하고 9월 분기 증가 요인을 가격과 원가·구성으로 가른 설명이 없어 4 가 아니다."
+   ],
+   [
+    "미국 법원 명령으로 App Store 의",
+    "미국 법원 명령으로 App Store 의 앱 밖 구매 수수료가 막혀 있고, EU 는 App Store 밖 안내 제한을 없애라고, 한국은 2027-02-23 까지 외부 결제 링크를 허용하고 수수료 구조를 바꾸라고 명령해, Services 의 가격인 수수료 일부가 규제로 눌려 있다. 회사가 스스로 낮춘 가격 인하가 아니어서 B 를 0 으로 내리지 않는다."
+   ],
+   [
+    "대체 공급은 미확인이다",
+    "대체 공급은 '출하되지만 격차 미측정'이다. 10-K 는 스마트폰·태블릿의 경쟁 플랫폼으로 Android 를 꼽고 스마트폰·태블릿·서비스마다 큰 고객 기반을 가진 경쟁자가 있다고 적으며, 2026년 3분기 출하 집계에서 Samsung 이 스마트폰 23%, 태블릿 16.9% 를 차지해 대체 기기가 팔리는 것이 확인된다. Apple 과의 성능·품질 격차를 잰 독립 측정은 확정 근거에 없다."
+   ],
+   [
+    "AI 수익화는 두 구성 사업",
+    "AI 수익화는 iPhone·iPad 는 아니오, Services 는 부분이다. Apple Intelligence 와 Siri AI 는 지원 기기에서 하루 한도까지 무료이고, 기기 가격 인상의 이유로 공시와 회사 발표가 든 것은 메모리 등 부품 원가라 두 기기에는 AI 에 따로 내는 돈이 없다. Services 에서는 iOS 27.3 부터 200GB 이상 유료 iCloud+ 요금제가 서버 모델 기능의 하루 한도를 늘려 주므로 AI 를 더 쓰려고 내는 요금이 생겼다. 그 가입자와 매출은 공시되지 않았고(미확인), 고객이나 매출의 과반이 AI 에 따로 돈을 낸다는 공시도 AI 가 Services 의 단가를 올렸다는 회사 발표도 없어 '예'가 아니다. ④ 가 같은 요금을 근거로 모델 칸을 판매로 둔 것과 같은 사실을 읽었다."
+   ]
+  ]
+ },
+ "up": {
+  "add": [
+   "iOS 27.3 부터 200GB 이상 유료 iCloud+ 요금제가 Siri AI 를 비롯한 서버 모델 기능의 하루 사용 한도를 늘려 준다. [EV-apple-132, EV-apple-131]"
+  ]
+ },
+ "down": {
+  "replace": [
+   [
+    "서버 모델을 쓰는 Apple Intelligence",
+    "Siri AI 와 Apple Intelligence 는 지원 기기에서 하루 한도까지 무료다. [EV-apple-132, EV-apple-037]"
+   ]
+  ],
+  "add": [
+   "2026년 3분기 태블릿 출하에서 Apple 점유율은 36% 로 1년 전 38.2% 보다 낮고 출하는 28% 줄었다. [EV-apple-138]",
+   "10-K 는 스마트폰·태블릿·서비스에서 큰 고객 기반을 가진 경쟁자와 상당한 경쟁을 한다고 적는다. [EV-apple-136]",
+   "10-K 는 스마트폰·태블릿의 경쟁 플랫폼으로 Android 를 꼽는다. [EV-apple-063]",
+   "한국 규제기관은 App Store 의 외부 결제 링크 허용과 수수료 구조 변경을 2027-02-23 까지 이행하라고 명령했다. [EV-apple-134]"
+  ]
+ },
+ "cite": [
+  "EV-apple-131",
+  "EV-apple-132",
+  "EV-apple-134",
+  "EV-apple-136",
+  "EV-apple-138"
+ ],
+ "reconfirm": [
+  "EV-apple-006",
+  "EV-apple-007",
+  "EV-apple-035",
+  "EV-apple-036",
+  "EV-apple-037",
+  "EV-apple-038",
+  "EV-apple-040",
+  "EV-apple-042",
+  "EV-apple-049",
+  "EV-apple-053",
+  "EV-apple-055",
+  "EV-apple-063",
+  "EV-apple-069",
+  "EV-apple-071",
+  "EV-apple-078",
+  "EV-apple-079",
+  "EV-apple-080",
+  "EV-apple-087",
+  "EV-apple-090",
+  "EV-apple-091",
+  "EV-apple-103",
+  "EV-apple-104",
+  "EV-apple-131",
+  "EV-apple-132",
+  "EV-apple-134",
+  "EV-apple-136",
+  "EV-apple-138"
+ ],
+ "reason": "경쟁 기기 출하를 확인해 대체 공급 칸을 옮기고, 유료 iCloud+ 의 AI 한도 확대를 근거로 Services 의 AI 수익화를 부분으로 옮긴다"
+}

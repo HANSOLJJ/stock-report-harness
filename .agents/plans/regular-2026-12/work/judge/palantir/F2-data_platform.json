@@ -1,0 +1,43 @@
+{
+ "company": "palantir",
+ "factor": "F2",
+ "layer": "data_platform",
+ "changes": {},
+ "judgment": {
+  "replace": [
+   [
+    "데이터 플랫폼 ② 는",
+    "데이터 플랫폼 ② 는 성능 도약을 잴 독립 측정이 확정되지 않은 층이라 (패러다임 적응 미확인 2 + 표준 선점 0) × 2 = 4 다."
+   ],
+   [
+    "패러다임 적응은",
+    "패러다임 적응은 미확인이다. 회사는 생성형 AI 플랫폼 AIP 로 AI 에이전트·자동화 개발 도구와 AI 응용을 팔고 부트캠프(며칠짜리 도입 실습)에서 실제 고객 데이터로 업무 흐름을 돌리지만, AIP 고객 수나 사용량 같은 채택 지표를 공시하지 않는다. 2026-07-01~09-30 의 미국 상업 매출(1년 전보다 148% 증가)과 미국 상업 고객 수(686곳, 1년 전보다 29% 증가, 2차 녹취)는 Foundry·Gotham 을 함께 담은 값이고 그 가운데 AIP 몫은 공시되지 않아 AI 제품만의 채택 지표가 아니다. 2026-12 Thinking Machines 의 오픈웨이트 모델과 미세조정 플랫폼을 AIP 에서 쓰게 한 것은 새 판용 기능의 출시이지 채택 지표가 아니다."
+   ],
+   [
+    "성능 도약은",
+    "같은 층의 Oracle·Microsoft·Alphabet 도 제품 전체의 매출이나 도입 수를 AI 채택으로 쓰지 않아 미확인으로 매긴다. Oracle 의 멀티클라우드 데이터베이스 매출 증가와 Microsoft 의 SQL Server 2025 도입 수를 뺀 것과 같은 기준이다."
+   ]
+  ]
+ },
+ "up": null,
+ "down": null,
+ "cite": [
+  "EV-palantir-073",
+  "EV-palantir-078"
+ ],
+ "reconfirm": [
+  "EV-palantir-013",
+  "EV-palantir-029",
+  "EV-palantir-040",
+  "EV-palantir-053",
+  "EV-palantir-073",
+  "EV-palantir-078",
+  "EV-palantir-093",
+  "EV-palantir-096",
+  "EV-oracle-053",
+  "EV-oracle-093",
+  "EV-microsoft-139",
+  "EV-microsoft-140"
+ ],
+ "reason": "칸은 그대로다. 고객 수와 매출 증가가 AI 제품만의 지표가 아닌 이유와 같은 층의 Oracle·Microsoft 와 같은 기준임을 적는다"
+}

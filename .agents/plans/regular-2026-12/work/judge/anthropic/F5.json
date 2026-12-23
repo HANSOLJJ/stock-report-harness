@@ -1,0 +1,167 @@
+{
+ "company": "anthropic",
+ "factor": "F5",
+ "changes": {
+  "fronts": [
+   {
+    "name": "미국 국방부 공급망 위험 지정과 군 계약 배제",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "yes",
+    "evidence_ids": [
+     "EV-anthropic-217",
+     "EV-anthropic-147",
+     "EV-anthropic-046",
+     "EV-anthropic-010",
+     "EV-anthropic-002",
+     "EV-anthropic-271",
+     "EV-anthropic-285"
+    ]
+   },
+   {
+    "name": "미국 FTC 민사조사명령(소비자 보호·데이터·제품 안전)",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-anthropic-218",
+     "EV-anthropic-229",
+     "EV-anthropic-006",
+     "EV-anthropic-265"
+    ]
+   },
+   {
+    "name": "EU AI Office 의 AI 에이전트 사고 조사",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "EU",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-anthropic-146"
+    ]
+   },
+   {
+    "name": "음악 출판사들의 저작권 소송(Reservoir 포함)",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-anthropic-220",
+     "EV-anthropic-164",
+     "EV-anthropic-266"
+    ]
+   },
+   {
+    "name": "Claude 구독 광고에 대한 소비자 집단소송",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-anthropic-220"
+    ]
+   },
+   {
+    "name": "켄터키·로드아일랜드·뉴멕시코·뉴햄프셔의 고위험 모델 개발 금지 소송",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-alphabet-166"
+    ]
+   }
+  ]
+ },
+ "judgment": {
+  "replace": [
+   [
+    "Anthropic ⑤ 는 중립점",
+    "Anthropic ⑤ 는 중립점 12 + 동맹 3 + 적대 −4 = 11 이다. 동맹은 받은 투자 가운데 묶임 증거가 있는 Amazon·Google·AMD 세 곳이 지분 동맹이라 3(2곳 이상)이고, 경쟁사 편입과 상업 동맹 폭은 0 이다. 적대는 비용형 전선 여섯(관할 미국·EU 둘)에 기본 −2 와 구제 조치 진행 −2 를 더한 −4 이고, 구조형 전선은 없다."
+   ],
+   [
+    "국방부 전선은 비용형",
+    "국방부 전선은 비용형이고 구제 조치가 진행 중이다. 항소법원은 2026-09-25 2대1 로 국방부의 공급망 위험 지정이 적법하다고 판단했고, Anthropic 은 2026-10-13 재판부 재심리나 전원합의체 재심리를 청구했으며 정부는 2026-11-18 이에 반대했다. 법원이 재심리를 받아들였는지는 확정 근거에 없다(미확인). CNBC 는 2026-12-15 국방부 CIO 실이 국방부의 Anthropic 사용 금지에 대한 임시 면제 권한을 가진다고 보도해 금지가 기준일에 이어지고 있다. 군 계약 배제는 국방부에 파는 길을 막는 판매 금지라 규칙의 구제 조치로 세고, 배제가 지금 유지되고 있어 진행 중이다. 배제는 군 조달 시장에 파는 길을 막는 것이지 회사가 하는 AI 판매 사업 자체의 정당성을 겨냥하지 않으므로 관계의 종류로 비용형이다. 정부 기관 계약 매출이 약 1% 라는 공시는 영향의 크기를 보여 줄 뿐 성격을 가르는 기준이 아니다."
+   ],
+   [
+    "Cursor(SpaceX 소유)",
+    "Grok Build(SpaceX 가 인수한 Cursor 를 이은 개발 도구)·GitHub Copilot(Microsoft 소유)·Meta 는 경쟁사이거나 경쟁사 소유인 고객이지만 구조형 전선으로 세지 않는다. 구조형의 '주요 고객'은 공개 제출본의 고객 집중 공시 기준과 ⑧ 고객 축의 첫 칸 경계와 같은 인식 매출 10% 이상으로 읽는다. 424B4 는 2026년 1~9월에 매출 10% 를 넘은 단일 고객이 없다고 적어, 세 고객 모두 그 기간 매출의 10% 이하로 확인된다. 2026년 상반기 표의 고객 C(11%)는 이름이 없어 누구인지 미확인이고, 공시된 가장 최근 창인 1~9월로 판정한다."
+   ]
+  ],
+  "add": [
+   "켄터키·로드아일랜드·뉴멕시코·뉴햄프셔가 2026-12 로드아일랜드 연방법원에 낸 소송은 비용형 전선으로 세고 구제 조치는 진행 중이 아니다. 네 주는 Anthropic 을 OpenAI·Google·Meta·SpaceX 등과 함께 피고로 삼아 독립 검증을 거치지 않은 고위험 모델의 개발·출시를 멈추라는 예비 금지명령을 청구했지만, 법원이 판단하지 않아 지금 시행되는 금지가 없다. 금전 제재를 구하지 않고 특정 고위험 개발을 겨냥할 뿐 AI 판매 사업 전체의 정당성을 겨냥하지 않아 비용형이고, OpenAI ⑤ 에도 같은 성격으로 넣는다. 금지명령이 시행되면 구제 조치 진행으로 바뀐다."
+  ]
+ },
+ "up": null,
+ "down": {
+  "replace": [
+   [
+    "항소법원은 2026-09-25",
+    "항소법원은 2026-09-25 2대1 로 국방부의 공급망 위험 지정이 적법하다고 판단했고, Anthropic 이 2026-10-13 낸 재심리 청구에 정부는 2026-11-18 반대했다. [EV-anthropic-217, EV-anthropic-147, EV-anthropic-285]"
+   ],
+   [
+    "FTC 는 2026-10 Anthropic 에",
+    "FTC 는 2026-10 Anthropic 에 소비자 보호·데이터 보호·프라이버시 관행과 제품 안전에 관한 민사조사명령을 보냈고, 임원 증언도 요구했다. [EV-anthropic-218, EV-anthropic-265, EV-anthropic-229]"
+   ],
+   [
+    "2026-01~10 여러 음악 출판사가",
+    "2026-01~10 Concord·Universal 등 여러 음악 출판사가 북부 캘리포니아 연방지법에 Anthropic 을 상대로 저작권 소송을 냈고, Claude 구독 광고가 기만이라는 소비자 집단소송도 여럿 걸려 있다. [EV-anthropic-220, EV-anthropic-266]"
+   ]
+  ],
+  "drop": [
+   "424B4 는 FTC 가 2026-10",
+   "424B4 는 2026-01~10 Concord"
+  ],
+  "add": [
+   "켄터키·로드아일랜드·뉴멕시코·뉴햄프셔는 2026-12 Anthropic 을 포함한 AI 회사들을 상대로 독립 검증 없는 고위험 모델 개발·출시를 멈추라는 연방 소송을 내고 예비 금지명령을 청구했다. [EV-alphabet-166]"
+  ]
+ },
+ "cite": [
+  "EV-alphabet-166",
+  "EV-anthropic-285"
+ ],
+ "reconfirm": [
+  "EV-alphabet-166",
+  "EV-anthropic-285",
+  "EV-anthropic-211",
+  "EV-anthropic-208",
+  "EV-anthropic-210",
+  "EV-anthropic-209",
+  "EV-anthropic-244",
+  "EV-anthropic-246",
+  "EV-anthropic-247",
+  "EV-anthropic-245",
+  "EV-anthropic-274",
+  "EV-anthropic-165",
+  "EV-anthropic-214",
+  "EV-anthropic-260",
+  "EV-anthropic-217",
+  "EV-anthropic-147",
+  "EV-anthropic-046",
+  "EV-anthropic-010",
+  "EV-anthropic-002",
+  "EV-anthropic-271",
+  "EV-anthropic-218",
+  "EV-anthropic-229",
+  "EV-anthropic-265",
+  "EV-anthropic-006",
+  "EV-anthropic-146",
+  "EV-anthropic-220",
+  "EV-anthropic-266",
+  "EV-anthropic-164",
+  "EV-anthropic-219",
+  "EV-anthropic-221",
+  "EV-anthropic-213",
+  "EV-amazon-086",
+  "EV-amazon-087",
+  "EV-amazon-091",
+  "EV-microsoft-010",
+  "EV-spacex-xai-013",
+  "EV-meta-014",
+  "EV-meta-017"
+ ],
+ "reason": "네 주의 고위험 모델 개발 금지 소송을 비용형 전선으로 더하고 국방부 재심리 청구의 경과를 반영했다."
+}

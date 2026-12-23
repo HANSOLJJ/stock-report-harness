@@ -1,0 +1,24 @@
+{
+ "company": "oracle",
+ "factor": "F9",
+ "changes": {},
+ "judgment": null,
+ "up": {
+  "replace": [
+   [
+    "회전여신 $10.0B 는",
+    "회전여신 $10.0B 는 2026-05-31 미인출이고 2031-03-06 만기이며, 2분기 10-Q 는 새로 적은 사채·여신 말고는 연차보고서의 차입 약정에 중요한 변동이 없다고 적는다. [EV-oracle-016, EV-oracle-116]"
+   ]
+  ]
+ },
+ "down": null,
+ "cite": [
+  "EV-oracle-116"
+ ],
+ "reconfirm": [
+  "EV-oracle-116",
+  "EV-oracle-016",
+  "EV-oracle-102"
+ ],
+ "reason": "회전여신이 그대로라는 문장에 2분기 10-Q 근거를 단다"
+}

@@ -1,0 +1,132 @@
+{
+  "company": "alibaba",
+  "factor": "F5",
+  "changes": {
+    "fronts": [
+      {
+        "name": "EU 디지털서비스법 AliExpress 위반 결정(벌금·조치 명령)",
+        "nature": "cost",
+        "status": "ongoing",
+        "jurisdiction": "EU",
+        "remedy_in_progress": "yes",
+        "evidence_ids": [
+          "EV-alibaba-108",
+          "EV-alibaba-052",
+          "EV-alibaba-128"
+        ]
+      },
+      {
+        "name": "미 국방부 중국 군사기업 목록 등재(국방부 조달 금지)와 삭제 소송",
+        "nature": "cost",
+        "status": "ongoing",
+        "jurisdiction": "US",
+        "remedy_in_progress": "yes",
+        "evidence_ids": [
+          "EV-alibaba-102",
+          "EV-alibaba-072"
+        ]
+      },
+      {
+        "name": "미국 증권사기 집단소송(Wistisen v. Alibaba, S.D.N.Y.)",
+        "nature": "cost",
+        "status": "ongoing",
+        "jurisdiction": "US",
+        "remedy_in_progress": "no",
+        "evidence_ids": [
+          "EV-alibaba-107"
+        ]
+      },
+      {
+        "name": "시장감독총국 베이징 지국의 자회사 Hangzhou Taomei 부정경쟁 조사",
+        "nature": "cost",
+        "status": "ongoing",
+        "jurisdiction": "China",
+        "remedy_in_progress": "no",
+        "evidence_ids": [
+          "EV-alibaba-106"
+        ]
+      },
+      {
+        "name": "미국 4개 주 법무장관의 고위험 AI 모델 개발 금지 소송",
+        "nature": "cost",
+        "status": "ongoing",
+        "jurisdiction": "US",
+        "remedy_in_progress": "no",
+        "evidence_ids": [
+          "EV-alphabet-166"
+        ],
+        "note": "신속 예비 금지명령을 청구했고 법원 판단은 없다. Alphabet·OpenAI·Anthropic·Meta·SpaceX 도 함께 피고다"
+      }
+    ]
+  },
+  "judgment": [
+    "Alibaba ⑤ 는 중립점 12 + 동맹 4 + 적대 −6 = 10 이다. 동맹은 지분 동맹 3(Ant Group·Moonshot AI 두 곳)과 상업 동맹 폭 1(Apple 한 상대)로 프로그램이 배정했다. 적대는 비용형 전선뿐이라 기본 −2, 구제 조치 진행 −2(EU 조치 명령, 미 국방부 조달 금지), 관할 셋(EU·미국·중국) −2 로 −6 이다.",
+    "Ant Group 은 지분 동맹이다. 알리바바가 Ant Group 지분 33% 를 보유해 Ant 가 잘되면 알리바바가 잘되고, Ant Group 계열은 알리바바 클라우드에 회계 2026년(2025-04-01~2026-03-31) RMB19,134M 을 낸다. 20-F 는 Jack Ma 가 Ant 지분을 지배했던 것을 과거형으로 적어 같은 지배주주 아래 관계사로 보지 않는다. 알리바바가 Alipay 결제 수수료를 내는 쪽은 조달이라 세지 않는다.",
+    "Moonshot AI 는 지분 동맹이다. 알리바바는 약 US$0.8B 를 넣어 지분 약 36% 를 가진다. Moonshot 이 Qwen 과 겨루는 모델 회사라 경쟁사 편입 후보이지만, Moonshot 이 알리바바 클라우드를 약정으로 쓴다는 확정 근거가 없어 지분 동맹으로만 센다. Alphabet 이 SpaceX 지분을 지분 동맹으로 센 것과 같은 잣대다.",
+    "Apple 은 상업 동맹이다. Apple 은 알리바바와 협력해 Qwen 을 선택된 Apple Intelligence 기능에 넣는다고 밝혔고, 2026-12 중국 본토에서 Apple Intelligence 를 내며 Qwen 을 Siri·Writing Tools·Visual Intelligence 에 넣었다. Apple 은 알리바바의 기술 지원으로 중국용 자체 모델을 만들었고, 중국 공업정보화부가 Apple Intelligence 에 쓸 Qwen 을 승인했다는 보도가 있다. Apple 이 잘될수록 Qwen 사용이 늘고 중국에서는 승인받은 현지 모델이 있어야 해 바로 떠나기 어렵다. Qwen 이 기본으로 꺼져 있고 사용자가 설정에서 켜야 한다는 2차 보도가 있어 실제 사용 규모는 미확인이다. Alphabet 이 Apple 과의 Gemini 공동 개발을 상업 동맹으로 센 것과 같은 잣대이고, Apple 쪽에서 이 관계는 모델을 사 오는 조달이다. 같은 출시를 두 회사에서 다르게 읽는 이유는 관계의 종류(파는 쪽·사는 쪽)다.",
+    "동맹으로 세지 않은 것: Microsoft 가 Qwen 오픈웨이트로 Microsoft-Decision-1 을 만든 것과 Qwen 파생 모델 15만 개는 대가 없는 사용이다. Amazon Bedrock 의 Qwen 은 여러 제공사 모델을 함께 파는 매대에 언제든 빠질 수 있는 입점이다. NVIDIA 체화 AI 도구를 PAI 에 넣은 협력은 알리바바가 사 오는 쪽이라 조달이다. Brooklyn Nets 기술·클라우드 협력은 알리바바 회장이 소유한 구단과의 관계라 같은 지배 아래 관계로 본다. 알리바바만 받은 정부 계약은 확정 근거에서 찾지 못했다.",
+    "적대는 모두 비용형이다. EU 집행위는 AliExpress 에 디지털서비스법 위반으로 벌금 €5.5억을 매기고 조치를 명령했으며 이행을 감시하고, 회사는 그 충당금을 2026년 4~9월 일반관리비에 반영했다. 미 국방부는 Alibaba Group 을 중국 군사기업 목록에 올려 국방부가 알리바바에서 조달할 수 없게 했고 알리바바는 등재 삭제 소송을 냈다. 연방법원은 2026-10 이 목록에 따른 로비 제한의 집행을 멈추는 가처분을 내렸지만 등재와 조달 금지는 그대로다. 켄터키·로드아일랜드·뉴멕시코·뉴햄프셔 법무장관의 고위험 AI 모델 소송도 진행 중이다. 미국 뉴욕남부 연방지법에 증권사기 집단소송이 걸려 있다. 시장감독총국 베이징 지국이 여행 예약 자회사 Hangzhou Taomei 를 부정경쟁 혐의로 조사한다. 모두 져도 커머스·클라우드 수요가 남는 비용이고, 국방부 조달 금지는 회사가 미군 조달 사업이 없다고 적어 시장 일부 차단이다.",
+    "미국의 첨단 칩 수출 통제, 2026-11-16 미국 상무부 원격 접속 규칙, NVIDIA 의 H200 과 중국용 칩 네 종의 중국 출하 중단, 중국 사이버공간관리국의 칩 구매 중단 요청은 NVIDIA 쪽에서는 파는 시장을 막는 비용형 전선이지만, 알리바바에게는 사 오는 공급과 연산 접근을 막는 조치라 ⑧ 의 지정학 축에서 센다. 같은 사건을 관계의 종류(파는 쪽·사는 쪽)에 따라 다른 항목에서 읽는다. 국방부 목록 등재는 알리바바가 파는 쪽으로 막힌 조치라 여기서 센다. 수출통제현대화법(S.6088)은 국방부 목록에 오른 회사의 해외 자회사까지 칩 제한을 넓히는 내용이고 상원과 하원을 통과했지만, 대통령이 서명하지 않아 ⑤⑧ 어디에도 점수로 넣지 않는다.",
+    "알리바바 클라우드 부문 부사장이 지분 50% 를 가진 회사가 NVIDIA 칩 밀반출 수사와 연결된 업체에서 제한된 서버를 빌려 Megaspeed 관련 데이터센터에 두었다는 보도가 있으나, 알리바바는 잘못으로 지목되지 않았고 그 회사가 알리바바에 연산 자원을 넘긴 문서도 나오지 않아 전선으로 세지 않는다. 알리바바 계열사의 미국 제재 목록 등재와 2026-11 미국 주주 소송은 확정 근거에 없어 전선으로 세지 않았다(미확인). 비용형 관할 셋과 구제 조치 진행이 이미 세어져 있어 이 사건들이 전선으로 확인돼도 띠 안의 값은 같고, 등재 소송이 알리바바 쪽으로 끝나도 EU 조치 명령이 남아 구제 조치 감점은 그대로다.",
+    "Anthropic 이 알리바바의 대규모 증류를 공개 주장했고 미국 정부가 알리바바·DeepSeek 이 모델을 빼냈다고 밝혔다는 보도가 있으나, 소송·제재·차단 절차로 이어진 사실이 확정 근거에 없어 전선으로 세지 않는다. 2026-09 중국 당국의 AI 데이터 보안 조사 보도는 DeepSeek·Moonshot 을 대상으로 하고 알리바바는 이름이 나오지 않는다.",
+    "구조형 전선은 없다. 20-F 에 최대 고객·10% 이상 고객 공시가 없고, 경쟁사가 소유한 고객이 알리바바 제품의 대체품을 내놓고 물량을 옮긴다는 근거도 없다. 최대 파트너와의 긴장은 확정 근거로 가르지 못했고(미확인), 구조형 전선이 없어 점수에 닿지 않는다. 금액은 점수에 쓰지 않는다.",
+    "켄터키·로드아일랜드·뉴멕시코·뉴햄프셔 법무장관은 Alibaba 를 비롯한 AI 개발사에 고위험 AI 모델 개발을 막아 달라고 제소하고 신속 예비 금지명령을 청구했다(2026-12-17 보도). 특정 모델의 개발을 다투는 소송이라 비용형이고, 법원 판단이 없어 구제 조치는 진행 중이 아니다. 피고인 다른 회사에도 같은 전선으로 읽는다. 미국 관할과 구제 조치 감점은 이미 세어져 있어 적대 −6 은 그대로다. 금지명령이 나오면 구제 조치를 다시 본다."
+  ],
+  "up": [
+    "알리바바는 2026-03-31 현재 Ant Group 지분 33% 를 보유한다. [EV-alibaba-110]",
+    "Ant Group 계열은 알리바바 클라우드에 회계 2026년 RMB19,134M 을 냈다. [EV-alibaba-089]",
+    "알리바바는 Moonshot AI 에 약 US$0.8B 를 넣어 지분 약 36% 를 가진다. [EV-alibaba-093]",
+    "알리바바는 Qwen 이 Apple Intelligence 경험에 들어간다고 확인했다. [EV-alibaba-032]",
+    "Apple 은 알리바바와 협력해 Qwen 을 선택된 Apple Intelligence 기능에 넣는다고 밝혔다. [EV-alibaba-145]",
+    "Apple 은 2026-12 중국 본토에서 Apple Intelligence 를 내며 Qwen 을 Siri·Writing Tools·Visual Intelligence 에 넣었다. [EV-alibaba-144]",
+    "Apple 은 알리바바의 기술 지원으로 중국 시장용 자체 대형 언어모델을 만들어 중국 당국 승인을 받았다. [EV-apple-022]",
+    "중국 공업정보화부가 Apple Intelligence 에 쓸 Qwen 을 승인했다는 보도가 있다. [EV-alibaba-103]",
+    "미국 연방법원은 국방부 목록에 따른 로비 제한의 집행을 멈추는 가처분을 내렸다. 등재 자체는 그대로다. [EV-alibaba-163]"
+  ],
+  "down": [
+    "Qwen 은 중국 Apple Intelligence 에서 기본으로 꺼져 있어 사용자가 설정에서 직접 켜야 하고(2차 보도), 쓰려면 Qwen 계정이나 Apple 계정으로 로그인해야 한다. [EV-apple-128, EV-alibaba-164]",
+    "EU 집행위는 AliExpress 에 디지털서비스법 위반으로 벌금 €5.5억을 매기고 조치를 명령했으며, 이행하지 않으면 이행강제금을 매길 수 있다. [EV-alibaba-108]",
+    "EU 벌금 충당금이 2026년 4~6월 영업이익을 줄였고, 회사는 그 €5.5억 충당금을 2026년 4~9월 일반관리비에 반영했다. [EV-alibaba-052, EV-alibaba-128]",
+    "미 국방부는 Alibaba Group 을 중국 군사기업 목록에 올렸고 목록 기업에서 직간접으로 조달할 수 없다. [EV-alibaba-102]",
+    "알리바바는 국방부 목록 등재를 지우라는 소송을 산호세 연방법원에 냈다. [EV-alibaba-072]",
+    "뉴욕남부 연방지법에 알리바바와 경영진을 상대로 한 증권사기 집단소송이 걸려 있다. [EV-alibaba-107]",
+    "시장감독총국 베이징 지국은 알리바바 자회사 Hangzhou Taomei 를 부정경쟁 혐의로 조사한다. [EV-alibaba-106]",
+    "Anthropic 은 2026년 5~7월 알리바바 귀속 증류 교환을 1억 5,100만 건 넘게 관측했다고 주장했다. [EV-alibaba-012]",
+    "켄터키·로드아일랜드·뉴멕시코·뉴햄프셔는 Alibaba 를 포함한 AI 개발사에 고위험 모델 개발을 막아 달라고 제소하고 신속 예비 금지명령을 청구했다. [EV-alphabet-166]",
+    "알리바바 임원이 지배하는 상하이 회사가 NVIDIA 칩 밀반출 수사와 연결된 업체들의 주요 연산 고객이었다는 보도가 있다. 전선으로 세지 않는다. [EV-alibaba-162]"
+  ],
+  "cite": [
+    "EV-alphabet-166",
+    "EV-alibaba-162",
+    "EV-alibaba-163",
+    "EV-alibaba-164"
+  ],
+  "reconfirm": [
+    "EV-alibaba-012",
+    "EV-alibaba-032",
+    "EV-alibaba-052",
+    "EV-alibaba-072",
+    "EV-alibaba-089",
+    "EV-alibaba-093",
+    "EV-alibaba-102",
+    "EV-alibaba-103",
+    "EV-alibaba-106",
+    "EV-alibaba-107",
+    "EV-alibaba-108",
+    "EV-alibaba-110",
+    "EV-alibaba-128",
+    "EV-alibaba-144",
+    "EV-alibaba-145",
+    "EV-alibaba-148",
+    "EV-alibaba-160",
+    "EV-alibaba-162",
+    "EV-alibaba-163",
+    "EV-alibaba-164",
+    "EV-apple-022",
+    "EV-apple-128",
+    "EV-alphabet-166",
+    "EV-nvidia-157",
+    "EV-nvidia-159"
+  ],
+  "reason": "4개 주의 고위험 모델 소송을 비용형 전선으로 더하고 국방부 목록 가처분과 서명 전 법안의 읽기를 적는다"
+}

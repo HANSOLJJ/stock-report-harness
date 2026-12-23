@@ -1,0 +1,217 @@
+{
+ "company": "apple",
+ "factor": "F5",
+ "changes": {
+  "fronts": [
+   {
+    "name": "미국 법무부 스마트폰 독점 소송",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-apple-024"
+    ]
+   },
+   {
+    "name": "Epic Games 사건 App Store 수수료 금지 명령과 대법원 심리",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "yes",
+    "evidence_ids": [
+     "EV-apple-078"
+    ]
+   },
+   {
+    "name": "EU 디지털시장법 위반 결정과 중지 명령",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "EU",
+    "remedy_in_progress": "yes",
+    "evidence_ids": [
+     "EV-apple-079",
+     "EV-apple-025"
+    ]
+   },
+   {
+    "name": "영국 Amazon 장터 판매자 제한 소비자 집단소송",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "UK",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-apple-084"
+    ]
+   },
+   {
+    "name": "Taction 햅틱 특허 배상 평결",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-apple-044"
+    ]
+   },
+   {
+    "name": "Masimo 심박 측정 특허 배상 판결과 이자",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-apple-005"
+    ]
+   },
+   {
+    "name": "Siri AI 기능 지연 소비자 집단소송 합의 승인 절차",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-apple-045",
+     "EV-apple-067"
+    ]
+   },
+   {
+    "name": "X·SpaceXAI 의 반독점 청구",
+    "nature": "cost",
+    "status": "ended",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-apple-034",
+     "EV-apple-093"
+    ]
+   },
+   {
+    "name": "한국 앱 장터 결제 시정명령",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "Korea",
+    "remedy_in_progress": "yes",
+    "evidence_ids": [
+     "EV-apple-134",
+     "EV-alphabet-180",
+     "EV-alphabet-181"
+    ]
+   },
+   {
+    "name": "OpenAI 의 불법·불공정 영업 행위 반소",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-openai-196",
+     "EV-openai-197"
+    ]
+   }
+  ]
+ },
+ "judgment": {
+  "replace": [
+   [
+    "Apple ⑤ 는",
+    "Apple ⑤ 는 중립점 12 + 동맹 3 + 적대 −6 = 9 다. 동맹은 경쟁사 편입 3(Google)으로 프로그램이 배정했다. 적대는 비용형 전선뿐이라 기본 −2, 구제 조치 진행 −2, 관할 네 곳(미국·EU·영국·한국) −2 로 −6 이다."
+   ],
+   [
+    "같은 Google 과의 Gemini 제휴는",
+    "같은 Google 과의 Gemini 제휴는 Apple 쪽에서 Gemini 와 Google 클라우드 기술을 사 오는 조달이라 ⑤ 에서 세지 않고 ⑧ 공급 축에서 본다. Alphabet 쪽에서는 공동 개발로 모델을 공급하는 고객 관계라 상업 동맹으로 세지만, 관계의 방향이 반대라 Apple 쪽 읽기가 다르다. 한 상대와의 관계는 한 줄로 적고 검색 라이선스만 동맹으로 센다. 중국 Apple Intelligence 에 Alibaba Qwen 을 넣은 협력(2026-12 출시, Apple 이 Alibaba 와 협력했다고 밝혔다는 보도)도 Apple 이 모델 공급을 받는 쪽이라 Gemini 와 같은 조달로 읽어 ⑤ 에서 세지 않고 ⑧ 에서 본다. Alibaba 쪽에서 Apple 은 모델을 받아 가는 상대라 관계의 방향이 반대이고, 읽기가 갈리는 이유는 관계의 종류(공급자인가 고객인가)다. 대가가 오가는 방향과 계약 조건은 공개되지 않았고(미확인), Qwen 은 기본 꺼짐이라 사용자가 켜고 로그인해야 하며 복잡한 요청은 독립 Qwen 앱으로 보낸다."
+   ],
+   [
+    "Apple Home Collection 은 상업 동맹으로",
+    "Apple Home Collection(LG Electronics·Schneider Electric 과 함께 설계한 집 안 기기 제품군)은 상업 동맹으로 세지 않는다. LG 는 Apple 과 함께 만들었다고 밝혔고 LG 의 초인종·카메라·도어록·온도 조절기는 2026-12-16 Apple 매장에서 판매를 시작해, 네 질문의 1번(공동개발)으로는 동맹 후보다. 그러나 매출·수수료를 어떻게 나누는지(2번)와 LG·Schneider 가 Apple 밖에서 같은 제품을 팔아 떠날 수 있는지(3번)는 발표에 없고, 실적 통화에서도 회사는 핵심 파트너와 협업하는 프로그램이라고만 소개했다(미확인). 2번은 동맹의 필수 조건이라 미확인을 가점 쪽으로 풀지 않는다. Schneider Electric 제품의 판매 시작은 확인되지 않았다. 조건이 알려지면 다시 본다."
+   ],
+   [
+    "App Store 개발자 전체는",
+    "App Store 개발자 전체는 특정 상대와의 계약 동맹이 아니라 장터 참여자라 ① 의 참여자 효과에서 센다. Alibaba 의 중국용 모델 공급, Broadcom·TSMC 의 칩 개발·생산, Micron 과 함께 개발해 사기로 한 모뎀용 메모리는 Apple 이 사 오는 조달이라 세지 않는다. 그 회사만 받은 정부 계약은 확정 근거에 없다."
+   ],
+   [
+    "적대는 모두 비용형이다",
+    "적대는 모두 비용형이다. 미국 법무부의 스마트폰 독점 소송, Epic Games 사건의 App Store 수수료 금지 명령, EU 디지털시장법 위반 결정, 한국 앱 장터 시정명령, 영국 장터 판매자 제한 집단소송, Taction·Masimo 특허 배상, Siri AI 지연 소비자 집단소송, OpenAI 의 반소는 규제기관·경쟁사·소비자가 Apple 에 건 조사·소송으로 져도 iPhone 수요가 남는다."
+   ],
+   [
+    "구제 조치는 진행 중이다",
+    "구제 조치는 진행 중이다. 미국 법원은 앱 밖 구매 수수료를 막는 금지 명령을 냈고 수정 절차와 대법원 심리가 이어지며, EU 는 €500M 벌금과 함께 App Store 밖 안내 제한을 없애라는 중지 명령을 냈고 Apple 이 항소했다. 한국 방송미디어통신위원회는 외부 결제 링크 허용과 수수료 구조 변경을 2027-02-23 까지 이행하라고 명령했다. 이행 기한이 걸린 명령이라 구제 조치로 세고, 같은 명령을 받은 Alphabet 에도 같은 읽기를 댄다. 법무부 소송은 형평법상 구제를 구하는 단계라 아직 내려진 구제 조치가 없다."
+   ]
+  ],
+  "add": [
+   "OpenAI 는 Apple 이 2026-07 낸 영업비밀 침해·계약 위반 소송에서 2026-11-27 Apple 의 불법·불공정 영업 행위를 주장하는 반소를 냈고, Apple 은 반소 12건의 기각과 증거개시 정지를 신청했다. Apple 이 원고인 본소는 적대 전선이 아니고, Apple 이 피고가 된 반소는 전선으로 센다. 법원 판단이 없어 구제 조치는 진행 중이 아니다. 반소를 당한 다른 회사에도 같은 잣대를 댄다."
+  ]
+ },
+ "up": {
+  "replace": [
+   [
+    "Apple Home Collection 은 LG",
+    "Apple Home Collection 은 LG Electronics·Schneider Electric 과 함께 설계했고 LG 제품이 2026-12-16 Apple 매장에서 판매를 시작했다(수익을 나누는 조건이 확인되지 않아 점수에 넣지 않는다). [EV-apple-082, EV-apple-092, EV-apple-135]"
+   ]
+  ]
+ },
+ "down": {
+  "replace": [
+   [
+    "중국 Apple Intelligence 의 Qwen 은",
+    "중국 Apple Intelligence 의 Qwen 은 기본 꺼짐이라 설정에서 켜고 로그인해야 하며 복잡한 요청은 독립 Qwen 앱으로 보낸다(2차 보도). [EV-apple-128, EV-alibaba-164]"
+   ]
+  ],
+  "add": [
+   "한국 방송미디어통신위원회는 App Store 의 외부 결제 링크 허용과 수수료 구조 변경을 2027-02-23 까지 이행하라고 Apple 에 명령했다. [EV-apple-134, EV-alphabet-181]",
+   "OpenAI 는 2026-11-27 Apple 이 불법·불공정 영업 행위를 했다며 반소를 냈고, Apple 은 반소 12건의 기각을 신청했다. [EV-openai-196, EV-openai-197]"
+  ]
+ },
+ "cite": [
+  "EV-apple-130",
+  "EV-apple-134",
+  "EV-apple-135",
+  "EV-alphabet-180",
+  "EV-alphabet-181",
+  "EV-alibaba-164",
+  "EV-openai-196",
+  "EV-openai-197"
+ ],
+ "reconfirm": [
+  "EV-apple-005",
+  "EV-apple-014",
+  "EV-apple-023",
+  "EV-apple-024",
+  "EV-apple-025",
+  "EV-apple-026",
+  "EV-apple-027",
+  "EV-apple-028",
+  "EV-apple-034",
+  "EV-apple-044",
+  "EV-apple-045",
+  "EV-apple-063",
+  "EV-apple-067",
+  "EV-apple-068",
+  "EV-apple-078",
+  "EV-apple-079",
+  "EV-apple-082",
+  "EV-apple-084",
+  "EV-apple-092",
+  "EV-apple-093",
+  "EV-apple-097",
+  "EV-apple-098",
+  "EV-apple-099",
+  "EV-apple-100",
+  "EV-apple-101",
+  "EV-apple-117",
+  "EV-apple-122",
+  "EV-apple-124",
+  "EV-apple-128",
+  "EV-apple-130",
+  "EV-apple-134",
+  "EV-apple-135",
+  "EV-meta-138",
+  "EV-meta-139",
+  "EV-alphabet-180",
+  "EV-alphabet-181",
+  "EV-alibaba-164",
+  "EV-openai-196",
+  "EV-openai-197"
+ ],
+ "reason": "한국 앱 장터 시정명령과 OpenAI 반소를 전선으로 더하고 Home Collection 의 판매 시작을 반영한다"
+}

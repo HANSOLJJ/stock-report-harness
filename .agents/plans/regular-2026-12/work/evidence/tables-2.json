@@ -1,0 +1,183 @@
+{
+ "sources": [],
+ "evidence": [
+  {
+   "evidence_id": "EV-alphabet-183",
+   "company_id": "alphabet",
+   "factors": [
+    "F1"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-000165204426000084",
+   "published_at_utc": "2026-10-29T00:00:00Z",
+   "title": "Alphabet 의 2026년 3분기 유료 클릭은 8%, 클릭당 비용은 4% 늘고 Network 노출은 14% 줄고 노출당 비용은 14% 늘었다",
+   "excerpt": "from the three and nine months ended September 30, 2025 to the three and nine months ended September 30, 2026: … Three Months Ended Nine Months Ended September 30, 2026 September 30, 2026 Google Search & other Paid clicks change 8 % 11 % Cost-per-click change 4 % 4 % Google Network Impressions change (14) % (11) % Cost-per-impression change 14 % 11 %",
+   "locator": "10-Q MD&A Monetization Metrics 표(49쪽)",
+   "relevance": "사실: 1년 전 대비 석 달 기준은 유료 클릭 +8%, 클릭당 비용 +4%, 노출 −14%, 노출당 비용 +14%이고, 아홉 달 기준은 차례로 +11%, +4%, −11%, +11%다. 추론: 검색과 네트워크의 단가가 모두 1년 전보다 높다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: alphabet 의 검색·네트워크 광고 가격 결정력 판단에서 단가 상승이 이어지는지 다시 본다.",
+   "horizon": "medium — 분기마다 갱신되는 공시",
+   "counter_evidence": [],
+   "unverified": [],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-alphabet-184",
+   "company_id": "alphabet",
+   "factors": [
+    "F1"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-000165204426000071",
+   "published_at_utc": "2026-07-23T00:00:00Z",
+   "title": "Alphabet 의 2026년 2분기 유료 클릭은 13%, 클릭당 비용은 3% 늘고 Network 노출은 12% 줄고 노출당 비용은 13% 늘었다",
+   "excerpt": "from the three and six months ended June 30, 2025 to the three and six months ended June 30, 2026: … Three Months Ended Six Months Ended June 30, 2026 June 30, 2026 Google Search & other Paid clicks change 13 % 13 % Cost-per-click change 3 % 4 % Google Network Impressions change (12) % (10) % Cost-per-impression change 13 % 10 %",
+   "locator": "10-Q MD&A Monetization Metrics 표",
+   "relevance": "사실: 1년 전 대비 석 달 기준은 유료 클릭 +13%, 클릭당 비용 +3%, 노출 −12%, 노출당 비용 +13%이고, 여섯 달 기준은 차례로 +13%, +4%, −10%, +10%다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: alphabet 의 검색·네트워크 광고 가격 결정력 판단에서 단가 상승이 이어지는지 다시 본다.",
+   "horizon": "medium — 분기마다 갱신되는 공시",
+   "counter_evidence": [],
+   "unverified": [],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-alphabet-185",
+   "company_id": "alphabet",
+   "factors": [
+    "F1"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-SEC-alphabet-000165204426000048",
+   "published_at_utc": "2026-04-30T00:00:00Z",
+   "title": "Alphabet 의 2026년 1분기 유료 클릭은 13%, 클릭당 비용은 5% 늘고 Network 노출은 9% 줄고 노출당 비용은 6% 늘었다",
+   "excerpt": "from the three months ended March 31, 2025 to the three months ended March 31, 2026: … Google Search & other Paid clicks change 13 % Cost-per-click change 5 % Google Network Impressions change (9) % Cost-per-impression change 6 %",
+   "locator": "10-Q MD&A Monetization Metrics 표",
+   "relevance": "사실: 1년 전 대비 석 달 기준으로 유료 클릭 +13%, 클릭당 비용 +5%, 노출 −9%, 노출당 비용 +6%다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: alphabet 의 검색·네트워크 광고 가격 결정력 판단에서 단가 상승이 이어지는지 다시 본다.",
+   "horizon": "medium — 분기마다 갱신되는 공시",
+   "counter_evidence": [],
+   "unverified": [],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-alphabet-186",
+   "company_id": "alphabet",
+   "factors": [
+    "F5"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-000165204426000084",
+   "published_at_utc": "2026-10-29T00:00:00Z",
+   "title": "Alphabet 은 Epic 소송에서 2026년 7월 명령 변경 신청을 Epic 과 함께 철회했고 2024년 10월의 구제 명령을 이행하고 있다",
+   "excerpt": "The presiding judge issued a remedies decision in October 2024, ordering a variety of alterations to our business models and operations and contractual agreements for Android and Google Play. … In July 2026, Epic and Google jointly withdrew the motion to modify the injunction, and Google is complying with the October 2024 remedies decision.",
+   "locator": "10-Q 주석 10 Legal Matters, Google Play 항목(33~34쪽)",
+   "relevance": "사실: 2024년 10월 구제 결정이 Android 와 Google Play 의 사업 모델·계약 변경을 명령했고, 2026년 7월 변경 신청 철회 뒤 Google 은 그 결정을 따르고 있다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: alphabet 의 Google Play 에 대한 법원 명령의 영향 판단에서 이행 상태를 다시 본다.",
+   "horizon": "medium — 분기마다 갱신되는 공시",
+   "counter_evidence": [],
+   "unverified": [],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-oracle-115",
+   "company_id": "oracle",
+   "factors": [
+    "F7",
+    "F9"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-000119312526497485",
+   "published_at_utc": "2026-12-15T00:00:00Z",
+   "title": "Oracle 의 2026-11-30 비상장 지분·채무 투자 잔액은 $25억이고 대부분이 지분 15%인 TikTok USDS 합작법인 투자다",
+   "excerpt": "Our non-marketable equity securities and debt investments totaled $ 2.5 billion and $ 2.3 billion as of November 30, 2026 and May 31, 2026, respectively … The substantial majority of the non-marketable investments we held as of November 30, 2026 were with TikTok USDS Joint Venture LLC, an equity method investee in which we have an ownership interest of 15 %.",
+   "locator": "10-Q 주석 1, Non-Marketable Investments",
+   "relevance": "사실: $25억(2026-05-31 은 $23억)은 비상장 지분·채무 투자 전체의 잔액이고, 그 대부분이 TikTok USDS 합작법인이다. 합작법인만의 잔액은 따로 적혀 있지 않다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: oracle 의 투자 노출 판단에서 합작법인 투자의 크기를 다시 본다.",
+   "horizon": "medium — 분기마다 갱신되는 공시",
+   "counter_evidence": [],
+   "unverified": [
+    "TikTok USDS 합작법인 투자만의 잔액"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-oracle-116",
+   "company_id": "oracle",
+   "factors": [
+    "F9"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-000119312526497485",
+   "published_at_utc": "2026-12-15T00:00:00Z",
+   "title": "Oracle 은 2026-05-31 연차보고서에 적은 차입 약정에 그 밖의 중요한 변동이 없다고 밝혔다",
+   "excerpt": "There have been no other significant changes in our notes payable or other borrowing arrangements that were disclosed in our Annual Report on Form 10-K for the fiscal year ended May 31, 2026.",
+   "locator": "10-Q 주석 4 NOTES PAYABLE AND OTHER BORROWINGS 마지막 문단",
+   "relevance": "사실: 같은 주석이 적은 2026년 11월 선순위 사채 $100억 발행과 공급사 담보부 지연인출 여신 외에는 차입 약정의 중요한 변동이 없다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: oracle 의 차입 조건·만기 판단에서 연차보고서의 약정 내용이 유지되는지 다시 본다.",
+   "horizon": "medium — 분기마다 갱신되는 공시",
+   "counter_evidence": [],
+   "unverified": [],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-microsoft-145",
+   "company_id": "microsoft",
+   "factors": [
+    "F9"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-000119312526436133",
+   "published_at_utc": "2026-10-28T00:00:00Z",
+   "title": "Microsoft 의 2026년 7~9월 분기 영업활동 현금흐름은 $580억, 설비투자는 $393.67억이고 1년 전 같은 분기는 $450.57억과 $193.94억이다",
+   "excerpt": "CASH FLOWS STATEMENTS (In millions) (Unaudited) Three Months Ended September 30, 2026 2025 … Net cash from operations 58,000 45,057 … Additions to property and equipment ( 39,367 ) ( 19,394 )",
+   "locator": "10-Q 현금흐름표(6쪽)",
+   "relevance": "사실: 영업활동 현금흐름은 $58,000M(1년 전 $45,057M), 유형자산 취득은 $39,367M(1년 전 $19,394M)이다. 추론: 두 값의 차이는 $18,633M 으로 1년 전 $25,663M 보다 작다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: microsoft 의 현금흐름으로 투자를 감당하는 정도를 다시 본다.",
+   "horizon": "medium — 분기마다 갱신되는 공시",
+   "counter_evidence": [],
+   "unverified": [],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-palantir-107",
+   "company_id": "palantir",
+   "factors": [
+    "F4"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-000132165526000048",
+   "published_at_utc": "2026-11-03T00:00:00Z",
+   "title": "Palantir 의 2026년 1~9월 매출은 $58.81억, 영업이익은 $27.51억이고 3분기는 $23.13억과 $10.85억이다",
+   "excerpt": "Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 Revenue $ 2,313,411 $ 1,181,092 $ 5,881,458 $ 3,068,644 … Income from operations 1,084,845 393,256 2,750,847 838,621",
+   "locator": "10-Q Condensed Consolidated Statements of Operations(4쪽)",
+   "relevance": "사실: 단위는 천 달러다. 2026년 1~9월 매출 5,881,458, 영업이익 2,750,847(1년 전 3,068,644, 838,621), 3분기 석 달 매출 2,313,411, 영업이익 1,084,845(1년 전 1,181,092, 393,256)이다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: palantir 의 수익성 판단에서 최근 기간의 매출과 영업이익을 다시 본다.",
+   "horizon": "medium — 분기마다 갱신되는 공시",
+   "counter_evidence": [],
+   "unverified": [],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  }
+ ],
+ "triggers": [],
+ "new_triggers": [],
+ "notes": [
+  "alphabet.F5 애드테크: 2026-09-30 10-Q 는 구제 결정이 2026년 9월에 이미 나왔고 최종 판결 입력이 남았다고 적는다. 같은 내용이 EV-alphabet-139 에 있어 새 근거를 만들지 않았다.",
+  "alphabet.F1: 직전 두 분기의 검색 지표는 EV-alphabet-051·052 에도 있고, Network 노출 지표까지 담은 근거가 EV-alphabet-184·185 다.",
+  "microsoft.F8: EV-microsoft-128 발췌 끝의 ‘,” he said.’ 는 저장된 원문에 없다. 근거 파일은 고치지 않았다."
+ ]
+}

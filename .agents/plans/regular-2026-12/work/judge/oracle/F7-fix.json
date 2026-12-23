@@ -1,0 +1,30 @@
+{
+ "company": "oracle",
+ "factor": "F7",
+ "changes": {},
+ "judgment": {
+  "replace": [
+   [
+    "세로축은 돌아옴이다",
+    "세로축은 돌아옴이다. Oracle 은 TikTok 미국 합작법인(TikTok USDS Joint Venture LLC) 지분 15% 를 지분법으로 갖고, 2026-11-30 비상장 지분·채무 투자 전체 잔액 $2.5B 의 대부분이 이 합작법인 투자다(2분기 10-Q 주석 1). 합작법인 몫만의 금액은 공시되지 않았다. 합작법인은 미국 사용자 데이터와 추천 알고리즘을 Oracle 의 미국 클라우드 환경에서 운영하며(합작법인 설립 발표), Oracle 은 TikTok 을 용량을 늘려 맞출 OCI 최대 계약 고객으로 들었다(회사 1차 발표)."
+   ]
+  ]
+ },
+ "up": null,
+ "down": {
+  "replace": [
+   [
+    "Oracle 은 TikTok USDS Joint Venture LLC 지분",
+    "Oracle 은 TikTok USDS Joint Venture LLC 지분 15% 를 지분법으로 갖고, 2026-11-30 비상장 지분·채무 투자 전체 잔액 $2.5B 의 대부분이 이 합작법인 투자다. [EV-oracle-115]"
+   ]
+  ]
+ },
+ "cite": [
+  "EV-oracle-115"
+ ],
+ "reconfirm": [
+  "EV-oracle-115",
+  "EV-oracle-075"
+ ],
+ "reason": "합작법인 투자 잔액을 2026-11-30 값으로 바꾼다"
+}

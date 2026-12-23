@@ -1,0 +1,57 @@
+{
+ "company": "apple",
+ "factor": "F1",
+ "business": "mac",
+ "changes": {
+  "substitutes": "ships_unmeasured"
+ },
+ "judgment": {
+  "replace": [
+   [
+    "Mac ① 은",
+    "Mac ① 은 A 4 + B 미확인 1.6 + C 0.4 + D 0 + E 2.9 = 8.9 다. 고객은 PC 를 사는 소비자·기업이다. D 시장 순위는 전통 PC 출하 대수(IDC 상위 5개 회사, 2026년 3분기)에서 Apple 이 9.5% 로 Lenovo 23.8%·HP 16.5%·Dell 12.1% 다음 4위라 0, E 점유율 방향은 1년 전 8.5% 에서 9.5% 로 1.0%p(반올림 폭 낮은 끝 0.9%p) 올라 2.9 다."
+   ],
+   [
+    "가격 실측은 미확인",
+    "가격 실측은 미확인이다. Apple 은 2026-06-25 메모리·저장 칩 원가 급등을 이유로 Mac 가격을 올렸다(예: MacBook Air 512GB $1,099 에서 $1,299 로, Reuters). 인상 뒤 첫 분기인 2026년 9월 분기 Mac 매출은 $10,792M 으로 1년 전 $8,726M 보다 24% 늘었으나, 인상 뒤 매출이 한 분기뿐이고 그 앞 6월 분기는 인상 전 가격이라 '최근 2개 분기 모두 인상·유지 뒤 증가' 칸을 채우는지 가를 수 없다. 회사는 12월 분기에 Mac 공급이 주로 메모리 때문에 제약된다고 밝혔다(실적 통화 전사)."
+   ],
+   [
+    "대체 공급은 미확인",
+    "대체 공급은 '출하되지만 격차 미측정'이다. Lenovo·HP·Dell 의 PC 가 팔리고 있고 10-K 는 PC 의 경쟁 플랫폼으로 Windows 를 꼽는다. Mac 과의 성능·품질 격차를 잰 독립 측정은 확정 근거에 없고, 출하 점유율은 D·E 의 재료라 격차의 근거로 쓰지 않는다."
+   ],
+   [
+    "AI 수익화는 아니오",
+    "AI 수익화는 아니오다. Mac 의 Apple Intelligence 는 하루 한도까지 무료이고, 한도를 늘리는 유료 iCloud+ 요금은 Services 줄에서 센다."
+   ]
+  ]
+ },
+ "up": null,
+ "down": {
+  "add": [
+   "Lenovo·HP·Dell 이 PC 를 팔고 있고 10-K 는 Windows 를 PC 의 경쟁 플랫폼으로 꼽는다. [EV-apple-066, EV-apple-063]"
+  ]
+ },
+ "cite": [
+  "EV-apple-063",
+  "EV-apple-132",
+  "EV-apple-136"
+ ],
+ "reconfirm": [
+  "EV-apple-040",
+  "EV-apple-055",
+  "EV-apple-063",
+  "EV-apple-065",
+  "EV-apple-066",
+  "EV-apple-071",
+  "EV-apple-072",
+  "EV-apple-089",
+  "EV-apple-090",
+  "EV-apple-091",
+  "EV-apple-103",
+  "EV-apple-104",
+  "EV-apple-118",
+  "EV-apple-132",
+  "EV-apple-136"
+ ],
+ "reason": "Windows PC 의 출하를 확인해 대체 공급 칸을 옮긴다"
+}

@@ -1,0 +1,57 @@
+{
+ "sources": [],
+ "evidence": [
+  {
+   "evidence_id": "EV-openai-200",
+   "company_id": "openai",
+   "factors": [
+    "F6"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-openai-20261111-q3-revenue",
+   "published_at_utc": "2026-11-11T00:00:00Z",
+   "title": "OpenAI 는 기업가치 $1.25T 로 $110억을 확보했다(2026-11-11 보도)",
+   "excerpt": "OpenAI is raising capital ahead of a possible public listing and recently secured $11 billion at a $1.25 trillion valuation, below its initial $1.5 trillion target.",
+   "locator": "기사 끝에서 둘째 문단",
+   "relevance": "사실: 진행 중인 라운드에서 $110억이 기업가치 $1.25T 에 들어왔다고 보도됐다. 추론: 실제로 돈이 오간 가장 최근의 가격이라 2026-03-31 라운드의 $852B 보다 지금 가격에 가깝다.",
+   "conditional_impact": "재검토: ⑥ 의 밸류를 이 값으로 바꾸고 최근 1년 보정 매출 창을 2026-09-30 까지로 맞춘다.",
+   "horizon": "short — 라운드 마감까지",
+   "unverified": [
+    "조달 전 기준인지 조달 후 기준인지",
+    "라운드 전체의 마감 여부",
+    "감사받지 않은 2차 보도 값"
+   ],
+   "channel": "press",
+   "counter_evidence": [],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-anthropic-293",
+   "company_id": "anthropic",
+   "factors": [
+    "F7",
+    "F9"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-000162828026074944",
+   "published_at_utc": "2026-11-19T00:00:00Z",
+   "title": "Anthropic 424B4 분기 손익표의 영업손익은 2026년 2분기 +$974M, 3분기 −$567M 이다",
+   "excerpt": "Operating income (loss) (935) (1,200) (3,089) (2,836) (1,667) 974 (567)",
+   "locator": "Anthropic 424B4 (2026-11-19) MD&A Quarterly Results of Operations 표, p.165. 열은 2025년 1분기부터 2026년 3분기까지 오름차순이고 단위는 백만 달러다",
+   "relevance": "사실: 분기 영업손익은 2025년 4분기 −$2,836M, 2026년 1분기 −$1,667M, 2분기 +$974M, 3분기 −$567M 이다. 추론: 네 분기 합은 −$4,096M 이다.",
+   "conditional_impact": "재검토: ⑨ 게이트 1 과 ⑦ 조달 의존 판단의 영업손익을 이 표로 통일한다.",
+   "horizon": "short — 다음 분기 보고까지",
+   "unverified": [
+    "표는 검토(unaudited) 값이다."
+   ],
+   "channel": "disclosure",
+   "counter_evidence": [],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  }
+ ],
+ "notes": [
+  "조율 세션이 저장된 원문에서 직접 만든 근거다."
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "company": "apple",
+ "factor": "F7",
+ "changes": {},
+ "judgment": null,
+ "up": null,
+ "down": null,
+ "cite": [],
+ "reconfirm": [
+  "EV-apple-029",
+  "EV-apple-069",
+  "EV-apple-108",
+  "EV-apple-116"
+ ],
+ "reason": "고객 구성과 매출채권 집중을 다시 읽어 두 칸을 재확인한다"
+}

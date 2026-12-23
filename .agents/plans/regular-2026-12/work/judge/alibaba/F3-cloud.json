@@ -1,0 +1,91 @@
+{
+ "company": "alibaba",
+ "factor": "F3",
+ "layer": "cloud",
+ "changes": {
+  "imitators": 4
+ },
+ "judgment": {
+  "replace": [
+   [
+    "별도 수익모델은",
+    "별도 수익모델은 '다른 수익 구조와 회수 장치는 있으나 회수 매출이 확인되지 않음'(4)이다. Qwen 의 가중치는 누구나 내려받고, 같은 Qwen 계열을 Model Studio 가 소비량·구독 요금을 받고 팔아 거둘 장치가 있다. 2026-07-01~09-30 AI 관련 제품 매출은 RMB17,918M 이고 AI 모델·응용 서비스 연환산 매출이 RMB300억을 넘었다는 보도(2026-12-18)도 있지만, 영상 모델 등이 섞인 값이고 가중치를 공개한 Qwen 에서 나온 매출은 따로 공시되지 않는다. Qwen 은 Amazon Bedrock·Novita AI 에서도 팔려 그 호스팅 매출은 그 회사들이 가져가는 것으로 본다(추론). 가중치를 공개한 자체 모델을 자기 클라우드에서 요금을 받고 돌리는 Alphabet(Gemma 4)·Amazon(Ergo)·Microsoft(Phi)도 같은 칸으로 읽는다."
+   ],
+   [
+    "모방 불가능성은",
+    "모방 불가능성은 0(이미 따라 했음)이다. 나 말고 개방형 모델을 무료로 내놓고 자기 클라우드·칩으로 거두는 같은 방식을 이미 쓰는 회사는 Gemma 4 를 공개하고 Google Cloud 로 거두는 Alphabet, Ergo 를 공개하고 Bedrock 으로 거두는 Amazon, Phi-4 를 공개하고 Azure AI Foundry 로 거두는 Microsoft, Nemotron 을 공개하고 GPU 로 거두는 NVIDIA 네 곳이다. 거둘 장치가 확인되지 않은 Meta 의 공개 모델은 세지 않는다."
+   ],
+   [
+    "가속도는 지표 단계 b",
+    "가속도는 지표 단계 b(AI 관련 제품 매출)로 쟀다. 분기 매출이 2026-01-01~03-31 RMB8,971M, 04-01~06-30 RMB12,376M, 07-01~09-30 RMB17,918M 이라 이어진 두 기간의 성장 배수를 만들 수 있다. 1년 전 금액은 공시되지 않고 '세 자릿수 증가'라는 하한만 있어 1년 전 대비 배수를 두 개 만들 수 없으므로, 길이가 91일·92일로 같은 이어진 두 기간을 견줬다. 지난 배수 1.3796 을 92일로 환산한 1.384 와 이번 배수 1.448 의 비는 1.046 이라 곡선 값이 약 4.39 다(계산). 더 좋은 지표가 있으면 낮은 단계를 쓰지 않으므로 단계 c(클라우드 외부 고객 매출) 대신 이 값을 쓴다."
+   ],
+   [
+    "AI 관련 제품선은",
+    "AI 관련 제품 매출은 2026-03-31 까지는 Cloud Intelligence Group, 그 뒤로는 자체 칩 회사 T-Head 를 합친 AI Cloud and Compute Services 안에 있다. 회사가 같은 이름의 제품군으로 세 자릿수 성장 분기를 11·12·13번째로 이어 세어 같은 정의로 읽었다. 클라우드 외부 고객 매출의 1년 전 대비 배수는 같은 세 분기에 1.40, 1.45, 1.64 다."
+   ]
+  ]
+ },
+ "up": {
+  "replace": [
+   [
+    "2026년 9월 분기 AI",
+    "2026-07-01~09-30 AI 관련 제품 매출은 RMB17,918M 으로 바로 앞 분기 RMB12,376M 의 1.448배다(계산). [EV-alibaba-116, EV-alibaba-016]"
+   ],
+   [
+    "2026년 6월 분기 AI",
+    "2026-04-01~06-30 AI 관련 제품 매출 RMB12,376M 은 바로 앞 분기 RMB8,971M 의 1.380배다(계산). [EV-alibaba-016, EV-alibaba-070]"
+   ],
+   [
+    "클라우드 외부 고객 매출",
+    "클라우드 외부 고객 매출의 1년 전 대비 성장률은 2026-01-01~03-31 40%, 04-01~06-30 45%, 07-01~09-30 64% 로 올랐다. [EV-alibaba-070, EV-alibaba-016, EV-alibaba-116]"
+   ],
+   [
+    "회사는 모델·응용 서비스",
+    "알리바바의 AI 모델·응용 서비스 연환산 매출이 RMB300억을 넘었다는 2026-12-18 보도가 있다. [EV-alibaba-157]"
+   ]
+  ]
+ },
+ "down": {
+  "replace": [
+   [
+    "Alphabet 은 Gemma 4",
+    "Google 은 자사 개방형 모델 가운데 가장 성능이 좋은 Gemma 4 를 Apache 2.0 라이선스로 냈고, Google Cloud 에서 토큰당 요금을 받고 판다. [EV-alibaba-022, EV-alphabet-169]"
+   ],
+   [
+    "Microsoft 는 Phi-4 를 MIT",
+    "Microsoft 는 Phi-4 를 MIT 라이선스의 오픈 모델로 공개하고 Azure AI Foundry 와 Hugging Face 에 내놓았다. [EV-microsoft-102, EV-microsoft-106]"
+   ]
+  ],
+  "drop": [
+   "Microsoft 는 Phi-4 를 Azure"
+  ],
+  "add": [
+   "Amazon 은 자체 모델 Ergo 의 가중치를 무료 라이선스로 공개하고 Bedrock 에서 100만 토큰당 입력 $1·출력 $3 에 판다. [EV-amazon-141]"
+  ]
+ },
+ "cite": [
+  "EV-alibaba-157",
+  "EV-alphabet-169",
+  "EV-amazon-141"
+ ],
+ "reconfirm": [
+  "EV-alibaba-016",
+  "EV-alibaba-022",
+  "EV-alibaba-023",
+  "EV-alibaba-024",
+  "EV-alibaba-061",
+  "EV-alibaba-070",
+  "EV-alibaba-078",
+  "EV-alibaba-098",
+  "EV-alibaba-116",
+  "EV-alibaba-126",
+  "EV-alibaba-157",
+  "EV-alphabet-169",
+  "EV-amazon-141",
+  "EV-anthropic-129",
+  "EV-microsoft-102",
+  "EV-microsoft-106",
+  "EV-nvidia-089"
+ ],
+ "reason": "Amazon 의 Ergo 를 더해 모방자를 네 곳으로 맞춘다. 별도 수익모델은 이미 매긴 Alphabet·Amazon 클라우드와 같은 기준(가중치 공개와 자기 클라우드의 요금)으로 4 를 유지한다"
+}

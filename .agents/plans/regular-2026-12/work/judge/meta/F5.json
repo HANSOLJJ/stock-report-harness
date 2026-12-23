@@ -1,0 +1,256 @@
+{
+ "company": "meta",
+ "factor": "F5",
+ "changes": {
+  "fronts": [
+   {
+    "name": "미국 FTC 독점 소송 항소",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-meta-116",
+     "EV-meta-096",
+     "EV-meta-010"
+    ]
+   },
+   {
+    "name": "미국 뉴멕시코 청소년 소송 민사 벌금 판결과 금지명령 심리",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-meta-114",
+     "EV-meta-131"
+    ]
+   },
+   {
+    "name": "미국 플로리다 청소년 이용 제한 임시 금지명령 청구",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-meta-052"
+    ]
+   },
+   {
+    "name": "미국 52개 주·준주·워싱턴 DC 검찰총장 청소년 합의의 이용 변경 이행",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "yes",
+    "evidence_ids": [
+     "EV-meta-115",
+     "EV-meta-052"
+    ]
+   },
+   {
+    "name": "미국 로드아일랜드 사기·제한 품목 광고 방치 소송",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-meta-132"
+    ]
+   },
+   {
+    "name": "미국 AI 학습 저작권 소송",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-meta-118",
+     "EV-meta-133",
+     "EV-meta-098"
+    ]
+   },
+   {
+    "name": "EU 디지털시장법 '광고 없는 구독' 결정 불복",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "EU",
+    "remedy_in_progress": "yes",
+    "evidence_ids": [
+     "EV-meta-028",
+     "EV-meta-095"
+    ]
+   },
+   {
+    "name": "EU WhatsApp Business API AI 챗봇 배제 반독점 조사와 임시 조치",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "EU",
+    "remedy_in_progress": "yes",
+    "evidence_ids": [
+     "EV-meta-117",
+     "EV-meta-094"
+    ]
+   },
+   {
+    "name": "EU 디지털서비스법 미성년자 보호 절차",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "EU",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-meta-097"
+    ]
+   },
+   {
+    "name": "브라질 WhatsApp Business API 경쟁 조사",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "Brazil",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-meta-117",
+     "EV-meta-094"
+    ]
+   },
+   {
+    "name": "튀르키예 WhatsApp Business API 경쟁 조사",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "Turkey",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-meta-117",
+     "EV-meta-094"
+    ]
+   },
+   {
+    "name": "영국 Ofcom 온라인 안전 자료 요구 다툼",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "UK",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-meta-008"
+    ]
+   },
+   {
+    "name": "러시아 WhatsApp 접근 제한",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "Russia",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-meta-046"
+    ]
+   },
+   {
+    "name": "미국 4개 주 법무장관의 고위험 AI 모델 개발 금지 소송",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-alphabet-166"
+    ]
+   },
+   {
+    "name": "영국 CMA 의 WhatsApp 경쟁 AI 비서 배제 조사와 잠정 조치",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "UK",
+    "remedy_in_progress": "yes",
+    "evidence_ids": [
+     "EV-meta-145"
+    ]
+   },
+   {
+    "name": "미국 Muse 개인정보 무단 접근 소송",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-meta-148"
+    ]
+   }
+  ]
+ },
+ "judgment": {
+  "replace": [
+   [
+    "적대는 모두 비용형이다",
+    "적대는 모두 비용형이다. FTC 독점 소송 항소, 주 정부의 청소년 소송(뉴멕시코 민사 벌금 판결과 금지명령 심리, 플로리다 임시 금지명령 청구, 52개 주·준주·워싱턴 DC 검찰총장 합의 이행), 로드아일랜드의 사기·제한 품목 광고 방치 소송, 4개 주의 고위험 AI 모델 소송, Muse 의 개인정보 소송, AI 학습 저작권 소송, EU 디지털시장법·디지털서비스법 절차, EU·영국·브라질·튀르키예의 WhatsApp AI 비서 배제 조사, 영국 Ofcom 자료 요구 다툼, 러시아의 WhatsApp 접근 제한은 규제기관·소송 상대가 낸 것이고 져도 광고 수요가 남는다. 전선은 상대와 사건마다 센다."
+   ],
+   [
+    "구제 조치가 진행 중이다",
+    "구제 조치가 진행 중이다. EU 집행위원회는 2026-06 WhatsApp 에 범용 AI 회사에게 Business API 를 무료로 열라는 임시 조치를 내렸고 Meta 는 불복할 예정이다. 영국 CMA 도 2026-12 경쟁 AI 비서의 WhatsApp 이용을 허용하라는 잠정 조치를 내려 같은 성격으로 센다. 디지털시장법 결정 뒤 Meta 는 덜 개인화된 광고를 크게 바꿨고 불복 중에도 모델을 더 바꾸라는 요구가 나올 수 있다. 52개 주·준주·워싱턴 DC 검찰총장과의 합의(최대 약 $18.59B, 약 $12.7B 는 10년 분할)는 청소년 이용을 바꾸는 이행이 남고 2026-09-30 현재 합의 조건이 채워지지 않아 끝난 사건으로 보지 않는다. FTC 소송은 1심이 Meta 손을 들어 지금 내려진 구제 조치가 없다."
+   ],
+   [
+    "경쟁사가 자기 상점에서 Muse",
+    "다음은 적대 전선으로 세지 않는다. Amazon 이 자기 상점에서 Muse 에이전트를 막은 일과 Google Workspace 가 2027-02-01 부터 외부 AI 에이전트의 접속 경로를 제한하는 일은 경쟁사가 자기 플랫폼에서 하는 상업적 차단이고 규제기관·소송 상대의 조치가 아니다. 인도 정부가 WhatsApp 의 AI 비서 배제를 두고 Meta 를 부르겠다고 한 것은 면담 방침이고 조사 개시가 아니다. 2026-10-30 시행된 상업 약관이 연결된 웹사이트 콘텐츠를 AI 학습에 쓰게 하는 데 법률 전문가·게시자가 항의하는 것도 조사나 소송이 아니다. 이란의 인터넷 차단은 한 나라 전체의 인터넷을 끊은 것이라 Meta 를 겨냥하지 않았고, 러시아는 WhatsApp 접근을 겨냥해 제한해 전선으로 센다. 노르웨이의 AI 안경 한시 금지는 법안 제출 전 제안이다. 금액은 점수에 쓰지 않는다."
+   ]
+  ],
+  "add": [
+   "켄터키·로드아일랜드·뉴멕시코·뉴햄프셔 법무장관은 Meta 를 비롯한 AI 개발사에 고위험 AI 모델 개발을 막아 달라고 제소하고 신속 예비 금지명령을 청구했다(2026-12-17 보도). 특정 모델의 개발을 다투는 소송이라 비용형이고, 법원 판단이 없어 구제 조치는 진행 중이 아니다. 피고인 다른 회사에도 같은 전선으로 읽는다.",
+   "Muse 가 허락 없이 건강 기록·금융 계좌와 Signal 메시지에 접근했다는 소송이 2026-12 캘리포니아 북부 연방법원에 제기됐다. 제품 기능 하나를 다투는 소송이라 비용형이고 법원 판단이 없다.",
+   "Oracle 은 동맹으로 세지 않는다. Oracle 이 Meta 의 최신 모델과 Muse Code 를 자기 고객에게 제공하기로 했으나, 서로 떠나지 못하게 묶는 조건은 확정 근거에 없다. Google 의 Gemini 를 Oracle 이 되파는 관계를 Alphabet 의 동맹으로 세지 않은 것과 같은 잣대다. 세더라도 상업 동맹 상대가 EssilorLuxottica 와 둘이라 점수는 같다."
+  ]
+ },
+ "up": null,
+ "down": {
+  "add": [
+   "켄터키·로드아일랜드·뉴멕시코·뉴햄프셔는 Meta 를 포함한 AI 개발사에 고위험 모델 개발을 막아 달라고 제소하고 신속 예비 금지명령을 청구했다. [EV-alphabet-166]",
+   "영국 CMA 는 2026-12 Meta 에 경쟁 AI 비서의 WhatsApp 이용을 허용하라고 명령하고 경쟁법 위반을 조사하고 있다. [EV-meta-145]",
+   "Muse 가 허락 없이 건강 기록·금융 계좌와 Signal 메시지에 접근했다는 연방 소송이 제기됐다. [EV-meta-148]",
+   "인도 정부는 WhatsApp 의 외부 AI 비서 배제를 두고 Meta 를 불러 논의하겠다고 밝혔다(조사 개시 전이라 점수에 넣지 않는다). [EV-meta-146]",
+   "Amazon 은 2026-09 자기 상점에서 Muse 를 막았고, Muse 를 들이는 협의를 한다는 보도가 있다(상업적 차단이라 점수에 넣지 않는다). [EV-meta-147]"
+  ]
+ },
+ "cite": [
+  "EV-alphabet-166",
+  "EV-alphabet-168",
+  "EV-meta-145",
+  "EV-meta-146",
+  "EV-meta-147",
+  "EV-meta-148",
+  "EV-oracle-106"
+ ],
+ "reconfirm": [
+  "EV-meta-008",
+  "EV-meta-010",
+  "EV-meta-012",
+  "EV-meta-028",
+  "EV-meta-034",
+  "EV-meta-046",
+  "EV-meta-052",
+  "EV-meta-053",
+  "EV-meta-072",
+  "EV-meta-090",
+  "EV-meta-093",
+  "EV-meta-094",
+  "EV-meta-095",
+  "EV-meta-096",
+  "EV-meta-097",
+  "EV-meta-098",
+  "EV-meta-100",
+  "EV-meta-114",
+  "EV-meta-115",
+  "EV-meta-116",
+  "EV-meta-117",
+  "EV-meta-118",
+  "EV-meta-131",
+  "EV-meta-132",
+  "EV-meta-133",
+  "EV-meta-136",
+  "EV-meta-138",
+  "EV-meta-139",
+  "EV-meta-145",
+  "EV-meta-146",
+  "EV-meta-147",
+  "EV-meta-148",
+  "EV-alphabet-166",
+  "EV-alphabet-168",
+  "EV-oracle-106"
+ ],
+ "reason": "4개 주 소송, 영국 CMA 잠정 조치, Muse 개인정보 소송을 전선으로 더하고 인도 면담 방침은 세지 않는다"
+}

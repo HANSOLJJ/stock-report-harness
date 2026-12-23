@@ -1,0 +1,78 @@
+{
+ "company": "alibaba",
+ "factor": "F3",
+ "layer": "user_platform",
+ "changes": {
+  "imitators": 6
+ },
+ "judgment": {
+  "replace": [
+   [
+    "별도 수익모델은",
+    "별도 수익모델은 '다른 수익 구조와 회수 장치는 있으나 회수 매출이 확인되지 않음'(4)이다. 회사는 Qwen 앱 통합이 커머스의 고객 도달을 넓힌다고 밝히고 2.5억 명이 Qwen 앱으로 첫 AI 쇼핑을 했다고 공시했지만, 그로 늘어난 고객관리 매출(판매자가 내는 광고·수수료)은 공시되지 않는다. 2026-07-01~09-30 고객관리 매출은 보고 기준으로 1년 전보다 5% 줄었고 같은 기준으로는 1% 늘었다. 무료 AI 가 거두는 쪽의 매출이나 그 직접 동인을 늘렸다고 회사가 밝힌 Amazon(Rufus 의 추가 판매)·Alphabet(AI 기능이 이끈 검색 질의 증가)과 이 점이 다르고, 무료 AI 비서가 늘린 매출을 밝히지 않은 Meta·Microsoft·SpaceX 와 같은 칸이다."
+   ],
+   [
+    "모방 불가능성은",
+    "모방 불가능성은 0(이미 따라 했음)이다. 나 말고 무료 AI 비서·답변을 주고 광고·쇼핑·구독에서 거두는 같은 방식을 이미 쓰는 회사는 Alphabet(검색의 AI 답변과 광고), Meta(Meta AI 와 광고), OpenAI(ChatGPT 무료·Go 요금제 광고), SpaceX(Grok 무료 등급과 X 광고·구독), Amazon(AI 쇼핑 비서와 상점 매출), Microsoft(소비자용 Copilot 앱과 검색 광고) 여섯 곳이다. 중국의 DeepSeek·Tencent Yuanbao 도 2026-06-24 보도 때 무료였으나 그 회수 장치는 확정 근거에 없어 세지 않았다."
+   ],
+   [
+    "가속도는 자료 없음",
+    "가속도는 자료 없음(만점의 40%, 2.4)이다. 회사가 밝힌 Qwen 앱 월간 사용자는 2026년 3월 2.95억 명 한 값뿐이고, AI 쇼핑 사용자 2.5억 명은 출시 뒤 누적이라 같은 정의의 두 배수가 서지 않는다. 조사기관이 집계한 월간 사용자(2026년 5월 1.67억 명, 9월 1.58억 명)는 회사 발표와 정의가 달라 쓰지 않는다. AI Labs and Applications 매출의 1년 전 대비 배수(2026-04-01~06-30 1.158, 2026-07-01~09-30 1.508)는 모델 연구·Qwen 소비자 사업·업무용 QwenWork 를 묶은 세그먼트의 값이고, 이 층의 회수 장치인 고객관리 매출과 다른 돈줄이라 쓰지 않는다."
+   ]
+  ]
+ },
+ "up": {
+  "replace": [
+   [
+    "AI Labs and Applications 매출은",
+    "AI Labs and Applications 매출은 2026-07-01~09-30 에 RMB4,435M 으로 1년 전보다 51% 늘었다(이 층의 가속도 지표로 쓰지 않는다). [EV-alibaba-121]"
+   ]
+  ]
+ },
+ "down": {
+  "replace": [
+   [
+    "2026년 9월 분기 고객관리",
+    "2026-07-01~09-30 고객관리 매출은 1년 전보다 5% 줄었고 같은 기준으로는 1% 늘었다. [EV-alibaba-118]"
+   ],
+   [
+    "AI Labs and Applications 조정",
+    "AI Labs and Applications 의 조정 EBITA(주식보상·상각 전 영업손익) 손실은 2026-07-01~09-30 에 RMB10,503M 으로 1년 전 RMB3,435M 보다 커졌고, 회사는 AI 투자와 Qwen 앱 추론 비용 증가를 이유로 든다. [EV-alibaba-122]"
+   ]
+  ],
+  "add": [
+   "Amazon 의 AI 쇼핑 비서 Rufus 는 고객 3억 명 넘게 썼고 2025년 연환산 약 $120억의 추가 판매에 기여했다. [EV-amazon-082]",
+   "Microsoft 는 소비자용 Copilot 앱의 일간 사용자를 1년 사이 세 배 가까이 늘렸고, 검색·광고를 한 매출 줄로 판다. [EV-microsoft-097, EV-microsoft-084]"
+  ]
+ },
+ "cite": [
+  "EV-alibaba-155",
+  "EV-alibaba-156",
+  "EV-amazon-082",
+  "EV-microsoft-097",
+  "EV-microsoft-084"
+ ],
+ "reconfirm": [
+  "EV-alibaba-083",
+  "EV-alibaba-099",
+  "EV-alibaba-100",
+  "EV-alibaba-109",
+  "EV-alibaba-118",
+  "EV-alibaba-121",
+  "EV-alibaba-122",
+  "EV-alibaba-155",
+  "EV-alibaba-156",
+  "EV-alphabet-101",
+  "EV-alphabet-104",
+  "EV-meta-031",
+  "EV-meta-049",
+  "EV-openai-105",
+  "EV-openai-151",
+  "EV-spacex-xai-069",
+  "EV-spacex-xai-086",
+  "EV-amazon-082",
+  "EV-microsoft-097",
+  "EV-microsoft-084"
+ ],
+ "reason": "무료 AI 비서를 주고 다른 데서 거두는 회사에 Amazon·Microsoft 를 더해 여섯 곳으로 맞춘다. 별도 수익모델 칸을 회수 매출이 확인된 회사와 견준 이유를 적는다"
+}

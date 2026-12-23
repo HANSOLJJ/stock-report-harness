@@ -1,0 +1,30 @@
+{
+ "company": "palantir",
+ "factor": "F4",
+ "changes": {
+  "non_ai_margin_evidence": [
+   "EV-palantir-107",
+   "EV-palantir-015",
+   "EV-palantir-085"
+  ]
+ },
+ "judgment": null,
+ "up": {
+  "replace": [
+   [
+    "회사 전체 영업이익률은",
+    "회사 전체 최근 1년(2025-10-01~2026-09-30) 영업이익률은 45.6% 로 2025년 31.6% 보다 높다. 2026년 1~9월 영업이익은 $2,750,847천이다(비율은 계산). [EV-palantir-107, EV-palantir-015]"
+   ]
+  ]
+ },
+ "down": null,
+ "cite": [
+  "EV-palantir-107"
+ ],
+ "reconfirm": [
+  "EV-palantir-107",
+  "EV-palantir-015",
+  "EV-palantir-085"
+ ],
+ "reason": "최근 1년 영업이익률의 1~9월 영업이익에 손익계산서 근거를 단다"
+}

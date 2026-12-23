@@ -1,0 +1,40 @@
+{
+ "company": "tesla",
+ "factor": "F2",
+ "layer": "power",
+ "changes": {},
+ "judgment": {
+  "replace": [
+   [
+    "패러다임 적응은 미확인이다",
+    "패러다임 적응은 미확인이다. Megapack(전력회사·데이터센터용 대형 저장 장치)이 AI 데이터센터에 들어갔지만, AI 데이터센터에 판 전체 물량이나 고객 수 같은 채택 지표는 공시되지 않는다. 공시된 것은 관계사 xAI·SpaceX 한 곳과의 거래뿐이라 시장의 채택 지표로 쓰지 않았다. Tesla 가 인식한 매출은 2025년 $430M, 2026년 1~9월 $626M 이고, SpaceX 가 유형자산으로 기록한 구매액은 2026년 1~9월 $480M 이다. 전체 저장 배치(2026년 3분기 13.7GWh, 1년 전 12.5GWh)와 회사가 밝힌 사상 최대 저장 수주·백로그는 AI 데이터센터와 무관한 수요가 섞여 있고 그 몫이 공시되지 않아 이 경로의 지표가 아니다."
+   ]
+  ]
+ },
+ "up": {
+  "replace": [
+   [
+    "Tesla 는 2026년 9개월",
+    "Tesla 는 Megapack 매출을 SpaceX 에서 2026년 3분기 $221M, 1~9월 $626M 인식했고, SpaceX 는 Tesla 에서 산 Megapack 을 같은 기간 $151M, $480M 유형자산으로 기록했다. [EV-tesla-113, EV-tesla-136]"
+   ]
+  ],
+  "add": [
+   "SpaceX 에 대한 매출채권에는 아직 인도하지 않은 Megapack 청구 $588M 이 들어 있다. [EV-tesla-113]"
+  ]
+ },
+ "down": null,
+ "cite": [
+  "EV-tesla-136"
+ ],
+ "reconfirm": [
+  "EV-tesla-044",
+  "EV-tesla-076",
+  "EV-tesla-088",
+  "EV-tesla-089",
+  "EV-tesla-105",
+  "EV-tesla-106",
+  "EV-tesla-113",
+  "EV-tesla-136"
+ ],
+ "reason": "AI 데이터센터 저장의 시장 단위 채택 지표가 여전히 없어 미확인을 유지한다. SpaceX 와의 거래를 같은 기간의 두 회사 금액으로 맞춘다"
+}

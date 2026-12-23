@@ -1,0 +1,17 @@
+{
+ "company": "tesla",
+ "factor": "F2",
+ "layer": "outside",
+ "changes": {},
+ "judgment": null,
+ "up": null,
+ "down": null,
+ "cite": [],
+ "reconfirm": [
+  "EV-tesla-080",
+  "EV-tesla-081",
+  "EV-tesla-111",
+  "EV-tesla-123"
+ ],
+ "reason": "규제 크레딧 사업에 새 판용 제품과 규격이 없다는 판정을 10-Q 발췌로 다시 확인했다"
+}

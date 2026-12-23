@@ -1,0 +1,41 @@
+{
+ "company": "spacex-xai",
+ "factor": "F3",
+ "layer": "cloud",
+ "changes": {},
+ "judgment": {
+  "replace": [
+   [
+    "SpaceX 의 클라우드 서비스는",
+    "SpaceX 의 클라우드 서비스는 AWS·Azure·Google Cloud·Oracle 과 같은 곳에서 같은 방식(GPU 컴퓨트를 기간 계약의 고정 요금으로 빌려줌)으로 돈을 번다. 그래서 별도 수익모델은 0 이다. Starlink 이익이 SI(초지능, Super Intelligence) 세그먼트를 받치는 것은 다른 흑자 사업이 있다는 사실이라 ③ 의 점수가 아니다."
+   ],
+   [
+    "모방 불가능성은 0",
+    "모방 불가능성은 0(이미 따라 했음)이다. 나 말고 GPU 컴퓨트를 기간 계약·사용량 과금으로 빌려주는 같은 방식을 이미 쓰는 회사는 Amazon(AWS)·Microsoft(Azure)·Alphabet(Google Cloud)·Oracle(OCI) 네 곳이고, Google·Amazon·Microsoft 는 자체 AI 칩도 운용한다. SpaceX(xAI) 도 Oracle OCI 의 용량을 사는 고객이다. Meta 가 Anthropic 에 컴퓨트를 빌려주려 협의한다는 2026-10 보도는 계약 체결이 확인되지 않아 세지 않는다."
+   ]
+  ]
+ },
+ "up": null,
+ "down": {
+  "replace": [
+   [
+    "AI 세그먼트는 X 광고와",
+    "SI 세그먼트는 X 광고와, 구독·데이터 라이선스·Grok 모델 API 접근과 클라우드 서비스를 묶은 SI 솔루션·인프라로 매출을 낸다. [EV-spacex-xai-069]"
+   ]
+  ]
+ },
+ "cite": [],
+ "reconfirm": [
+  "EV-spacex-xai-067",
+  "EV-spacex-xai-069",
+  "EV-spacex-xai-102",
+  "EV-spacex-xai-108",
+  "EV-spacex-xai-109",
+  "EV-spacex-xai-110",
+  "EV-spacex-xai-121",
+  "EV-nvidia-038",
+  "EV-oracle-030",
+  "EV-amazon-038"
+ ],
+ "reason": "두 분기 매출 배수 7.05 와 19.56 을 10-Q 표에서 다시 확인했다. 칸은 그대로 두고 SI 의 뜻을 적는다"
+}

@@ -1,0 +1,52 @@
+{
+ "company": "anthropic",
+ "factor": "F7",
+ "changes": {},
+ "judgment": {
+  "replace": [
+   [
+    "확인된 조달 의존 고객은",
+    "확인된 조달 의존 고객은 SpaceX 의 개발 도구 Grok Build 다. Grok Build 는 SpaceX 가 2026-08-14 인수를 마친 Cursor 를 이은 제품이라 SpaceX 의 자금으로 대금을 낸다. SpaceX 는 2026년 3분기에 영업이익 $2,791M 을 냈지만 최근 1년(2025-10~2026-09) 전체로는 영업손실 약 $0.7B 이고(계산), 2026년 1~9월 설비투자 $48,069M 이 영업현금흐름 $13,097M 을 크게 넘어 자기 영업이익으로 대금을 내는 고객으로 읽지 않는다. 424B4 는 2026년 1~9월에 매출 10% 를 넘은 단일 고객이 없다고 적어, 이 고객의 몫은 그 기간 매출의 10% 이하로 공개 제출본에서 좁혀진다. 상한이 공시로 확인된 몫을 작음으로 읽는 것은 Alibaba 의 조달 의존 고객 몫을 공시 상한(15.4%)으로 작음이라 읽은 잣대와 같다. SpaceX 의 Grok Bot 이 Claude 를 쓰기 시작한 것은 2026-10 이고 Grok Build 개발자가 Claude 로 옮겼다는 보도도 11월까지의 일이라, 10월 뒤 늘어난 몫은 그 공시 창 밖에 있고 크기는 미확인이다."
+   ],
+   [
+    "Anthropic 자신의 조달은",
+    "Anthropic 자신의 조달은 이 항목의 입력이 아니다. 424B4 로 재면 최근 1년(2025-10~2026-09) 매출 $35,282M 에 영업손실이 $4,096M 이고, 잉여현금흐름은 +$5,011M(영업현금흐름 $5,956M − 설비투자 $945M)이다(계산). 해지할 수 없는 구매 약정과 미개시 리스 약 $765.0B 는 이 현금흐름을 크게 넘고, 2026년 1~9월 재무활동 현금흐름 $110.7B 는 대부분 우선주 발행에서 왔다. 약정 대금의 원천이 투자 유치라 Anthropic 은 자기 공급자(Amazon·Google·Microsoft·SpaceX·Broadcom)에게 조달 의존 고객이고, 이것은 공급자 쪽 ⑦ 의 입력이다. 조달이 끊겨 못 버티는지는 Anthropic ⑨ 에서, 약정 규모는 Anthropic ⑧ 에서 센다."
+   ],
+   [
+    "SpaceX 는 Anthropic 에 데이터센터",
+    "SpaceX 는 Anthropic 에 데이터센터 용량을 빌려주는 컴퓨트 공급자이기도 하다. Anthropic 이 SpaceX 에 내는 컴퓨트 대금과 SpaceX 가 Grok Build·Grok Bot 에 쓰려고 Anthropic 에 내는 모델 대금은 서로 사고파는 대금 거래라 세로축의 돌아옴으로 세지 않는다."
+   ]
+  ]
+ },
+ "up": null,
+ "down": {
+  "add": [
+   "Grok Build 안에서 Grok 의 몫은 2026-08 약 39% 에서 11월 약 19% 로 내려갔고 개발자 대부분이 Claude 로 옮겼다는 보도가 있어, 조달 의존 고객이 사는 Claude 양이 늘고 있다(2차 보도). [EV-anthropic-286]",
+   "SpaceX 의 2026년 1~9월 설비투자는 $48,069M 으로 영업현금흐름 $13,097M 을 크게 넘는다. [EV-spacex-xai-112]"
+  ]
+ },
+ "cite": [
+  "EV-anthropic-286",
+  "EV-anthropic-232",
+  "EV-anthropic-235",
+  "EV-spacex-xai-111",
+  "EV-spacex-xai-112"
+ ],
+ "reconfirm": [
+  "EV-anthropic-260",
+  "EV-anthropic-261",
+  "EV-anthropic-223",
+  "EV-anthropic-286",
+  "EV-anthropic-232",
+  "EV-anthropic-235",
+  "EV-anthropic-249",
+  "EV-anthropic-250",
+  "EV-anthropic-062",
+  "EV-anthropic-247",
+  "EV-anthropic-244",
+  "EV-spacex-xai-013",
+  "EV-spacex-xai-111",
+  "EV-spacex-xai-112"
+ ],
+ "reason": "Anthropic 자신의 손익·현금흐름을 424B4 최근 1년 값으로, SpaceX 의 손익을 2026년 3분기까지로 바꿔 적었다. 가로축과 세로축은 그대로다."
+}

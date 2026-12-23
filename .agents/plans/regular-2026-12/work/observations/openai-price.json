@@ -1,0 +1,59 @@
+{
+ "sources": [],
+ "observations": [
+  {
+   "observation_id": "openai.post_money_valuation.2026-11-11.regular2612",
+   "company_id": "openai",
+   "metric": "post_money_valuation",
+   "value": 1250000000000,
+   "unit": "USD",
+   "as_of": "2026-11-11",
+   "observed_at": "2026-12-23",
+   "kind": "actual",
+   "source_id": "SRC-WEB-openai-20261111-q3-revenue",
+   "status": "verified",
+   "basis": {
+    "statement": "recently secured $11 billion at a $1.25 trillion valuation",
+    "cross_check": "Fortune 2026-12-20: 'OpenAI closed $11 billion of that round in early November'. CNBC 2026-10-31: 라운드의 희망 기업가치 $1.25T",
+    "scope": "$20B 를 목표로 한 라운드 가운데 먼저 마감된 $11B 의 가격이다. 조달 전 기준인지 조달 후 기준인지는 보도에 없다. 조달 전 기준이면 $1.261T 이고 ⑥ 점수는 같다."
+   },
+   "raw": "recently secured $11 billion at a $1.25 trillion valuation, below its initial $1.5 trillion target",
+   "note": "근거 등급: 2차 보도. 실제로 돈이 들어온 가장 최근 가격이라 쓴다. 2026-03-31 라운드의 $852B 를 두고 매출 창만 2026-09-30 으로 옮기면 감점이 줄어드는 쪽으로만 움직인다."
+  },
+  {
+   "observation_id": "openai.ps_ratio.2026-09-30.regular2612",
+   "company_id": "openai",
+   "metric": "ps_ratio",
+   "value": 44.01,
+   "unit": "ratio",
+   "as_of": "2026-09-30",
+   "observed_at": "2026-12-23",
+   "kind": "estimate",
+   "source_id": "SRC-WEB-openai-20261111-q3-revenue",
+   "status": "verified",
+   "basis": {
+    "formula": "post_money_valuation ÷ 최근 1년 보정 매출(2025-10-01~2026-09-30)",
+    "derivation": "$1.25T ÷ (2025년 4분기 + 2026년 1분기 $5.7B + 2분기 $6.7B + 3분기 약 $10.0B). 2025년 4분기는 회사 발표로 범위를 정했다. 아래 끝은 3개월 × $1B÷3 = $1.0B(2024년 말 분기 매출 $1B), 위 끝은 3개월 × $2B = $6.0B(2026-03-31 월매출 $2B). 최근 1년 매출 $23.4B~$28.4B, 배수 44.01~53.42. 값은 범위의 낮은 끝이고 점수는 두 끝의 가운데 배수로 낸다.",
+    "estimate_range": [
+     44.01,
+     53.42
+    ],
+    "range_is_source_given": false,
+    "inputs": {
+     "valuation": "SRC-WEB-openai-20261111-q3-revenue (Dataconomy, 2차 보도)",
+     "q1_2026_revenue": "$5.7B — SRC-WEB-openai-902 (2차 보도)",
+     "q2_2026_revenue": "$6.7B — SRC-WEB-openai-901 (2차 보도)",
+     "q3_2026_revenue": "약 $10B — SRC-WEB-openai-20261111-q3-revenue (2차 보도)",
+     "q4_2025_bounds": "SRC-WEB-openai-001 (회사 1차)"
+    },
+    "assumption": "월매출이 2025년 4분기에 2024년 말 수준 아래로 내려가지 않았고 2026년 3월 수준을 넘지 않았다.",
+    "not_used": "유출 문서로 전해진 2025년 매출은 쓰지 않았다. 연환산 매출도 분모로 쓰지 않는다.",
+    "alternatives": "밸류를 $852B 로 두면 배수 30.0~36.41 로 점수는 −12 다."
+   },
+   "raw": "OpenAI’s third-quarter revenue rose about 50% from the previous quarter to roughly $10 billion",
+   "note": "근거 등급: 분기 매출과 밸류는 2차 보도, 2025년 4분기 범위는 회사 1차 발표. 밸류와 매출의 시점을 함께 옮겼다."
+  }
+ ],
+ "notes": [],
+ "pending_replacements": []
+}

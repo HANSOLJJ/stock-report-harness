@@ -1,0 +1,189 @@
+{
+ "company": "spacex-xai",
+ "factor": "F5",
+ "changes": {
+  "fronts": [
+   {
+    "name": "EU DSA 위반 벌금 €120M 이의 제기",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "EU",
+    "remedy_in_progress": "yes",
+    "evidence_ids": [
+     "EV-spacex-xai-037",
+     "EV-spacex-xai-139",
+     "EV-spacex-xai-151"
+    ],
+    "note": "집행위가 2026-07-16 X 의 조치 계획을 받아들였고 X 는 여섯 달 안에 이행한 뒤 감사 결과를 내야 한다. 벌금 결정에 대한 일반법원 이의는 별도로 계류 중이다"
+   },
+   {
+    "name": "영국 Ofcom 의 X 불법 콘텐츠·Grok 딥페이크 조사",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "UK",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-spacex-xai-087"
+    ]
+   },
+   {
+    "name": "네덜란드 SDBN·SOMI 집단소송(GDPR·DSA)",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "Netherlands",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-spacex-xai-088"
+    ]
+   },
+   {
+    "name": "미국 Grok 안전장치 사건(이미지 기능 집단소송·볼티모어시 소송·버지니아 법무장관 위반 통지·도박과 자살 답변 소송)",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-spacex-xai-089",
+     "EV-spacex-xai-119",
+     "EV-spacex-xai-152"
+    ]
+   },
+   {
+    "name": "미국 NAACP 의 Colossus II 가스터빈 청정대기법 소송",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-spacex-xai-090"
+    ]
+   },
+   {
+    "name": "미국 Vidstream 특허 배심 평결 항소",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-spacex-xai-091"
+    ]
+   },
+   {
+    "name": "켄터키·로드아일랜드·뉴멕시코·뉴햄프셔의 고위험 모델 개발 금지 소송",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-alphabet-166"
+    ]
+   },
+   {
+    "name": "OpenAI 가 Musk v. Altman 에서 Musk·X.AI 에 낸 반소",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-openai-177",
+     "EV-openai-178"
+    ],
+    "note": "X.AI 는 2026-08-10 반소에 답변했고 최종 판결이 없다. 반소의 청구 내용은 사건 기록 목록으로만 확인된다"
+   },
+   {
+    "name": "Google 의 AI 컴퓨트 구매(경쟁자인 고객)",
+    "nature": "structural_unknown",
+    "status": "ongoing",
+    "evidence_ids": [
+     "EV-spacex-xai-001",
+     "EV-spacex-xai-009",
+     "EV-spacex-xai-124",
+     "EV-alphabet-011",
+     "EV-anthropic-084"
+    ]
+   }
+  ]
+ },
+ "judgment": [
+  "SpaceX ⑤ 는 중립점 12 + 동맹 0 + 적대 −7.2 = 4.8 을 정수로 반올림해 5 다. 동맹으로 셀 관계(맺은 출자, 묶임 증거가 있는 받은 투자, 네 질문을 통과한 상업 관계)가 확정 근거에 없다. 적대에는 비용형 전선 여덟과 구조형인지 미확인인 전선 하나(Google)가 있다. Google 전선을 구조형으로 세면 구조형 띠 −8 이고, 빼면 비용형 기본 −2 에 EU 디지털서비스법(DSA) 결정의 구제 조치 진행 −2 와 관할 네 곳(미국·EU·영국·네덜란드) −2 를 더한 −6 이다. 구조형인지 미확인이면 나쁜 쪽에서 좋은 쪽으로 40% 간 값을 쓰므로 −8 + 0.4 × 2 = −7.2 이다.",
+  "미국 정부는 상업 동맹으로 세지 않는다. Space Force 의 큰 계약 둘을 중심으로 Starshield 에 $6B 넘는 다년 정부 계약을 받았고 NASA·전쟁부·조달청·정보기관과 직접 계약을 맺고 있지만, 그 Space Force 계약을 SpaceX 만 받았는지, 같은 사업에서 경쟁사도 같은 조건으로 받았는지는 8-K·S-1/A·10-Q 와 이번 실행의 확정 근거(2026-10-22 기준)에서 확인하지 못했다(미확인). 그 회사만 받은 계약이라는 근거가 없어 정부 상업 동맹에서 뺐다. 국방부 CDAO 프런티어 AI 계약(네 회사)과 기밀망 AI 배치 협약(여덟 회사), 2026-12 국방부 산하 국방혁신단(DIU)의 무인 함대 지휘 소프트웨어 시제품 계약(Palantir·Anduril·SpaceX)은 다른 회사도 함께 받아 세지 않는다.",
+  "지분 동맹은 0 이다. SpaceX 가 지분을 건 상대는 확정 근거에 없다. 받은 투자는 투자자가 SpaceX 를 떠나기 어렵게 묶였다는 증거(독점·우선 조항, 투자자 제품의 핵심에 SpaceX 제품을 넣은 주력 편입, 이정표 조건부 추가 출자 약정)가 공시·회사 1차 발표·등급을 적은 2차 보도로 확인될 때만 지분 동맹으로 센다. Tesla 가 가진 SpaceX 보통주 $2.00B(1% 미만, xAI 우선주에서 전환)는 같은 지배주주 아래 관계사의 지분이라 묶임 증거와 관계없이 세지 않는다. Alphabet 은 2025년 말 SpaceX 지분 약 6% 를 가졌고, Google 이 SpaceX 의 AI 컴퓨트를 32개월 동안 사기로 했다는 2차 보도가 있다. 그러나 컴퓨트 구매는 Google 이 SpaceX 컴퓨트를 쓰는 것이지 Google 제품의 핵심에 SpaceX 제품을 넣어 바꾸기 어렵게 한 주력 편입이 아니고(Google 은 자체 TPU 컴퓨트를 다른 회사에도 판다), Google 이 다른 공급자를 쓰지 못하게 하는 조항이나 조건부 추가 출자 약정은 확정 근거에 없다. NVIDIA 는 SpaceX 와 합병하기 직전 xAI 의 투자 라운드에 참여했지만 묶임 증거가 확정 근거에 없고, 상장 전 라운드의 다른 투자자도 같다. 그래서 받은 투자로 지분 동맹에 더한 투자자는 없고, 묶임이 없으므로 헤지는 따지지 않는다. EchoStar 는 주파수 대가로 SpaceX 주식을 받을 매도인이고 그 거래가 아직 종결되지 않아(종결 예정 2027-11-30 가정) 투자자가 아니다.",
+  "경쟁사 편입은 0 이다. 모델 경쟁사 Anthropic 이 Colossus 컴퓨트를 쓰지만 오가는 것이 컴퓨트 대금뿐인 단순 매매다. Anthropic 은 궤도 AI 컴퓨트를 함께 개발하는 데 관심을 밝혔을 뿐이라 공동개발 관계가 확인되지 않고, 계약은 최초 3개월 뒤 90일 통지로 해지할 수 있다. Google 도 컴퓨트 대금만 내는 고객이고 자체 TPU 를 출하해 떠날 수 있다.",
+  "Amazon Bedrock·Microsoft Foundry·Oracle OCI 가 Grok 모델을 자기 카탈로그로 되팔지만, 세 회사는 수많은 모델을 함께 싣고 Microsoft 는 자체 모델도 내놓아 언제든 떠날 수 있어 세지 않는다. 2026-10-22 내놓은 파트너 네트워크는 Grok 으로 제품·서비스를 만드는 회사의 프로그램이고 초기 단계에 130곳 넘는 회사가 참여했지만, 참여사가 떠날 수 없다는 근거가 없어 세지 않는다. Grok Bot 이 Anthropic Claude 를 쓰는 것과 Oracle OCI 용량을 사는 것은 조달이다.",
+  "Tesla 와의 Megapack 구매·Terafab·Cybercab 의 Grok 탑재는 같은 지배주주 아래 관계사 거래이고, 이사 Antonio Gracias 가 이끄는 Valor 와의 매각후리스는 자금 조달이며, Cursor 는 인수한 자회사라 세지 않는다. Tesla 와의 결합 협의는 가격과 조건에 합의하지 못해 끝났고 두 회사의 특별위원회는 해산했다(2026-12-07 공시). 맺어진 관계가 아니라서 동맹으로도 적대로도 세지 않으며 Tesla 쪽에서도 같은 성격으로 읽는다.",
+  "S-1/A 는 Starlink Mobile 매출 일부를 이동통신사 파트너와의 수익 분배로 번다고 적지만, 상대 통신사가 SpaceX 를 떠날 수 없다는 근거가 확정 근거에 없어 상업 동맹으로 세지 않는다.",
+  "비용형 전선은 여덟이다. EU 의 X DSA 벌금 €120M 이의 제기, 영국 Ofcom 의 X·Grok 딥페이크 조사, 네덜란드 SDBN·SOMI 집단소송과 미국의 다섯 건이다. 미국에서는 Grok 안전장치 사건, NAACP 청정대기법 소송, Vidstream 특허 평결 항소, 켄터키·로드아일랜드·뉴멕시코·뉴햄프셔의 고위험 모델 개발 금지 소송, OpenAI 의 반소가 진행 중이다. Grok 안전장치 사건에는 이미지 기능 집단소송, 볼티모어시 소송, 소송을 검토 중이라는 버지니아 법무장관의 위반 통지, 도박 권유와 자살 관련 답변을 다투는 텍사스 연방법원 소송(2026-12-17 제기)을 함께 넣었다. 모두 규제기관이나 소송 상대가 낸 것이라 져도 통신·클라우드·광고 수요가 남는다.",
+  "네 주의 소송은 SpaceX 를 OpenAI·Anthropic·Google·Meta·Alibaba 등과 함께 피고로 삼아 고위험 모델의 개발을 막아 달라며 신속 예비 금지명령을 청구했다. 특정 개발 행위를 겨냥하고 법원 판단이 없어 비용형이고 구제 조치는 없으며, 피고인 다른 회사에도 같은 성격으로 넣는다. 금지명령이 나오면 구제 조치 진행으로 바뀐다. OpenAI 의 반소는 Musk 와 X.AI 가 낸 소송(Musk v. Altman)에서 X.AI 가 피고가 된 청구라 전선으로 세고, Apple 이 OpenAI 에게서 받은 반소와 같은 잣대를 댄다. 최종 판결이 없고, 반소의 청구 내용은 사건 기록 목록으로만 확인했다(미확인).",
+  "구제 조치가 진행 중이다. EU 집행위원회는 2025-12-05 X 의 디지털서비스법 위반을 결정하며 €120M 벌금과 함께 파란 체크 표시, 광고 저장소, 연구자 데이터 접근을 고치라고 요구했다. 집행위원회는 2026-07-16 광고 투명성과 연구자 데이터 접근에 관한 X 의 조치 계획을 받아들였고, X 는 여섯 달 안에 이행한 뒤 감사 결과를 내야 한다. 이행 기한이 아직 남아 있어 구제 조치가 진행 중이다. 파란 체크 표시 조치의 이행 상태는 그 발표에 없다(미확인). 당사자들은 2026-02-16 벌금 결정에 일반법원 이의를 냈다. Alphabet 의 EU 디지털시장법 시정 명령, Apple 의 EU 중지 명령, 이행을 마치고 결정을 다투는 Tesla 의 캘리포니아 DMV 명령도 같은 잣대로 진행 중인 구제 조치로 읽는다. 영국에서는 X 가 Ofcom 에 신고 게시물 검토 기한을 스스로 약속해 분기 보고로 이행을 점검받고 SpaceXAI 가 영국 사용자의 Grok 앱 이미지 기능을 제한했지만, 둘 다 회사가 스스로 한 조치이고 Ofcom 은 X 가 법적 의무를 지켰는지를 이제 판단하는 단계라 규제기관의 판매 금지·구제 명령은 없다. 규칙의 구제 조치(매각·판매 금지·승인 거부·구제 명령)는 상대가 회사에 사업 방식을 바꾸게 하는 조치라 영국 전선은 구제 조치 없음으로 적었다. 미국 소송들의 금지명령·가처분은 청구 단계다.",
+  "Google 은 SpaceX 의 AI 컴퓨트를 사는 고객이면서, Google Cloud 로 AI 인프라를 팔고 자체 TPU 컴퓨트를 다른 회사에 약정해 주는 경쟁자다. 계약이 월 약 $920M, 32개월로 2026-10 시작됐다는 2차 보도가 있고 로이터도 Google 을 SpaceX 의 컴퓨트 고객으로 들지만, SpaceX 10-Q 는 2026년 3분기 매출의 34.5% 를 낸 SI 세그먼트 고객 B 와 세 부문에 걸친 고객 A(16.6%)의 이름을 공시하지 않아, Google 이 '주요 고객'인지는 공개 제출본이나 회사 1차 발표로 확정하지 못했다(미확인). 주요 고객이 곧 경쟁자인지가 미확인이라 구조형인지 미확인인 전선으로 센다. Anthropic 도 Colossus 컴퓨트를 사는 고객이고 모델에서 겨루지만, 컴퓨트를 만들어 팔지 않아 SpaceX 컴퓨트의 대체품을 내지 않으므로 이 전선에 넣지 않는다. Grok 이미지 사건은 특정 기능을 겨냥해 사업의 정당성 자체를 겨냥한 적대가 아니다. 최대 파트너와의 긴장은 확정 근거로 가르지 못했고(미확인), 구조형 전선이 둘 이상일 때만 점수에 닿아 지금은 닿지 않는다. Google 임원 Donald Harrison 이 2026-11-04 SpaceX 이사에서 사임했지만 회사는 의견 충돌 때문이 아니라고 공시해 긴장의 근거로 읽지 않는다.",
+  "X·SpaceXAI 가 OpenAI 를 상대로 이어 가는 반독점 소송은 SpaceX 가 원고라 적대 전선으로 세지 않는다. OpenAI 는 2026-12-02 맺은 새 계약으로 코딩 도구 Grok Build(옛 Cursor)에 모델을 계속 공급한다. SpaceX 가 모델을 사 오는 조달이고, 공급자가 곧 경쟁자인 위험은 ⑧ 공급 축에서만 센다.",
+  "Amazon LEO·Blue Origin 과의 위성·발사 경쟁은 경쟁이지 적대가 아니다. 금액(계약·벌금·배상)은 점수에 쓰지 않는다."
+ ],
+ "up": null,
+ "down": [
+  "EU 집행위원회는 2025-12-05 DSA 위반으로 X·x.AI·머스크 등에 €120M 벌금을 물렸고 당사자들은 일반법원에 이의를 제기했다. [EV-spacex-xai-037]",
+  "EU 집행위원회는 X 에 파란 체크 표시 위반을 끝낼 조치를 60 근무일 안에 알리고 광고 저장소·연구자 데이터 접근 실행 계획을 90 근무일 안에 내라고 요구했으며, 따르지 않으면 이행강제금을 물릴 수 있다고 밝혔다. [EV-spacex-xai-139]",
+  "EU 집행위원회는 2026-07-16 X 의 조치 계획을 받아들였고 X 는 여섯 달 안에 이행한 뒤 감사 결과를 내야 한다. [EV-spacex-xai-151]",
+  "영국 Ofcom 은 2026년 1월 시작한 X 의 Grok 딥페이크 조사를 결정 단계로 넘기고, X 가 약속한 신고 게시물 검토 기한의 이행을 분기 보고로 점검한다(2차 보도). [EV-spacex-xai-087]",
+  "네덜란드 암스테르담 지방법원에서 SDBN 과 SOMI 의 X 상대 집단소송이 진행 중이다. [EV-spacex-xai-088]",
+  "2026년 1월부터 회사와 자회사가 Grok 이미지 기능 소송 여러 건의 피고가 됐고 원고들은 손해배상과 금지명령을 청구한다. [EV-spacex-xai-089]",
+  "버지니아주 법무장관실은 2026-10-19 SpaceX·SpaceXAI·X Corp 에 Grok 의 성적 이미지 생성 경향과 안전장치의 한계를 잘못 알렸다는 혐의로 소송을 검토 중이라는 위반 통지를 보냈다. [EV-spacex-xai-119]",
+  "xAI·SpaceX·머스크는 2026-12 Grok 이 도박을 권하고 자살 관련 답변을 했다는 이유로 텍사스 연방법원에 제소됐다. [EV-spacex-xai-152]",
+  "NAACP 는 Colossus II 의 이동식 가스터빈이 청정대기법 위반이라며 소송을 내고 가동 중지 가처분을 신청했다. [EV-spacex-xai-090]",
+  "Vidstream 특허 소송의 배심 평결 $105M 과 판결 전 이자 $67M 에 대한 양측 항소가 계류 중이다. [EV-spacex-xai-091]",
+  "켄터키·로드아일랜드·뉴멕시코·뉴햄프셔는 2026-12 SpaceX 를 포함한 AI 회사들에 고위험 모델 개발을 막아 달라고 제소하고 신속 예비 금지명령을 청구했다. [EV-alphabet-166]",
+  "Musk·X.AI 는 2026-08-10 OpenAI 의 반소에 답변했고, 법원은 2026-07-01 반소를 비롯해 최종 판결 전의 모든 청구에 조정인을 임명했다. [EV-openai-178, EV-openai-177]",
+  "Google 은 2026-10 부터 32개월 동안 SpaceX 의 AI 컴퓨트를 월 약 $920M 에 사기로 했다는 보도가 있다(2차 보도, SpaceX 공시에는 이 고객의 이름이 없다). [EV-spacex-xai-001, EV-spacex-xai-009]",
+  "로이터는 SpaceX 가 Anthropic·Google·Reflection AI 같은 개발자에게 데이터센터 용량을 빌려준다고 전한다(2차 보도). [EV-spacex-xai-124]",
+  "Google Cloud 매출은 2026년 2분기 기업용 AI 인프라가 이끌어 82% 늘었고, Google 은 Broadcom 과 함께 Anthropic 에 차세대 TPU 용량 5GW 를 약정해 자체 칩 컴퓨트를 판다. [EV-alphabet-011, EV-anthropic-084]",
+  "Tesla 는 SpaceX 보통주 $2.00B(1% 미만)를 갖고, CEO 가 SpaceX CEO 를 겸해 그 지분에 유의적 영향력이 있다고 본다. [EV-spacex-xai-128, EV-tesla-091]"
+ ],
+ "cite": [
+  "EV-spacex-xai-144",
+  "EV-spacex-xai-145",
+  "EV-spacex-xai-151",
+  "EV-spacex-xai-152",
+  "EV-alphabet-166",
+  "EV-openai-177",
+  "EV-openai-178",
+  "EV-openai-190",
+  "EV-palantir-100"
+ ],
+ "reconfirm": [
+  "EV-spacex-xai-035",
+  "EV-spacex-xai-040",
+  "EV-anthropic-085",
+  "EV-amazon-024",
+  "EV-microsoft-055",
+  "EV-oracle-061",
+  "EV-spacex-xai-125",
+  "EV-alphabet-017",
+  "EV-nvidia-043",
+  "EV-spacex-xai-037",
+  "EV-spacex-xai-139",
+  "EV-spacex-xai-151",
+  "EV-spacex-xai-087",
+  "EV-spacex-xai-088",
+  "EV-spacex-xai-089",
+  "EV-spacex-xai-119",
+  "EV-spacex-xai-152",
+  "EV-spacex-xai-090",
+  "EV-spacex-xai-091",
+  "EV-alphabet-166",
+  "EV-openai-178",
+  "EV-openai-177",
+  "EV-spacex-xai-001",
+  "EV-spacex-xai-009",
+  "EV-spacex-xai-124",
+  "EV-alphabet-011",
+  "EV-anthropic-084",
+  "EV-spacex-xai-128",
+  "EV-tesla-091",
+  "EV-spacex-xai-142",
+  "EV-spacex-xai-144",
+  "EV-spacex-xai-145",
+  "EV-openai-190",
+  "EV-palantir-100"
+ ],
+ "reason": "네 주의 소송과 OpenAI 반소를 전선으로 더하고 Tesla 결합 협의 종료, 새 OpenAI 공급 계약, EU 조치 계획 승인을 반영한다"
+}

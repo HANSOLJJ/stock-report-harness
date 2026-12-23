@@ -1,0 +1,29 @@
+{
+ "company": "amazon",
+ "factor": "F4",
+ "changes": {
+  "non_ai_margin_evidence": [
+   "EV-amazon-149",
+   "EV-amazon-081",
+   "EV-amazon-120"
+  ]
+ },
+ "judgment": null,
+ "up": null,
+ "down": {
+  "replace": [
+   [
+    "North America·International 두 세그먼트의",
+    "North America·International 두 세그먼트의 2026-09-30 까지 1년 영업이익은 $37,585M·$5,761M 으로, 매출 $460,255M·$175,818M 의 6.81% 에 그친다(계산). [EV-amazon-149]"
+   ]
+  ]
+ },
+ "cite": [
+  "EV-amazon-149"
+ ],
+ "reconfirm": [
+  "EV-amazon-149",
+  "EV-amazon-120"
+ ],
+ "reason": "AI 무관 부문 이익률에 세그먼트 표 근거를 달고 내릴 근거를 2026-09-30 값으로 고친다"
+}

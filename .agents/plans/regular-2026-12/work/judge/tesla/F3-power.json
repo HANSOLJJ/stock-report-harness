@@ -1,0 +1,35 @@
+{
+ "company": "tesla",
+ "factor": "F3",
+ "layer": "power",
+ "changes": {},
+ "judgment": {
+  "replace": [
+   [
+    "가속도는 자료 없음이다",
+    "가속도는 자료 없음이다. 에너지 매출과 저장 배치는 AI 데이터센터와 무관한 수요가 대부분이라 AI 귀속 지표가 아니다. AI 데이터센터에 판 몫은 관계사 xAI·SpaceX 한 곳과의 거래(Tesla 매출 2025년 $430M, 2026년 1~9월 $626M. SpaceX 의 유형자산 기록은 2026년 1~9월 $480M)만 공시돼 시장 단위의 시계열이 없다."
+   ]
+  ]
+ },
+ "up": {
+  "replace": [
+   [
+    "Tesla 는 2026년 9개월",
+    "Tesla 는 Megapack 매출을 SpaceX 에서 2026년 3분기 $221M, 1~9월 $626M 인식했고, SpaceX 는 Tesla 에서 산 Megapack 을 같은 기간 $151M, $480M 유형자산으로 기록했다. [EV-tesla-113, EV-tesla-136]"
+   ]
+  ]
+ },
+ "down": null,
+ "cite": [
+  "EV-tesla-136"
+ ],
+ "reconfirm": [
+  "EV-tesla-076",
+  "EV-tesla-088",
+  "EV-tesla-089",
+  "EV-tesla-111",
+  "EV-tesla-113",
+  "EV-tesla-136"
+ ],
+ "reason": "AI 데이터센터에 판 저장 장치의 시장 단위 시계열이 없어 자료 없음을 유지한다. SpaceX 와의 거래를 같은 기간의 두 회사 금액으로 맞춘다"
+}

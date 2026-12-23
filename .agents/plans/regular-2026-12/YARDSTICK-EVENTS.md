@@ -147,7 +147,7 @@ oracle 에 규칙 전선만 더하고 xAI 를 두면 적대는 −8.32, 점수�
 | Anthropic 과 Google | 최소 $121.3B, 연 약 $16.5B | anthropic-252 |
 | Anthropic 과 AWS | 최소 $110.0B, 2026-05~2036-04, 연 약 $11B | anthropic-254 |
 | Anthropic 과 Azure | 최소 $47.2B, 연 약 $7.1B | anthropic-251 |
-| Anthropic 과 SpaceXAI | 최대 $120.5B, 월 약 $3.1B, 90일 통지 해지. spacex-xai 고객 축에는 넣고(연환산 116%) anthropic 약정 배수에는 넣지 않는다. 갈리는 이유는 고객 축이 의존을, 약정 축이 해지할 수 없는 의무를 재기 때문이다 | anthropic-255, spacex-xai-141 |
+| Anthropic 과 SpaceXAI | 최대 $120.5B, 월 약 $3.1B. 처음에는 해지할 수 없는 기간(2027년 1월·3월까지)이 있고 그 뒤에 90일 통지로 해지한다(투자설명서 180쪽). spacex-xai 고객 축에는 넣고(연환산 116%) anthropic 약정 배수에는 넣지 않는다. 갈리는 이유는 고객 축이 의존을, 약정 축이 해지할 수 없는 의무를 재기 때문이다 | anthropic-255, spacex-xai-141 |
 | OpenAI 와 AWS | $38.0B 와 8년 $100.0B | amazon-111 |
 | OpenAI 와 Oracle | "5년 $3,000억을 넘는 협력"은 지급 의무 금액이 아니다. 두 회사 모두 ⑧ 배수에서 빼고 oracle ⑦ 가로축을 넓히는 데만 쓴다 | openai-082 |
 

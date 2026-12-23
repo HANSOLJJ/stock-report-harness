@@ -1,0 +1,16 @@
+{
+  "company": "palantir",
+  "factor": "F7",
+  "changes": {},
+  "judgment": null,
+  "up": null,
+  "down": null,
+  "cite": [],
+  "reconfirm": [
+    "EV-palantir-020",
+    "EV-palantir-051",
+    "EV-palantir-080",
+    "EV-palantir-085"
+  ],
+  "reason": "조달 의존 고객이 확인되지 않고 투자 대상 상업 계약의 매출이 공시돼 두 축을 그대로 둔다"
+}

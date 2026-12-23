@@ -1,0 +1,72 @@
+{
+ "company": "openai",
+ "factor": "F8",
+ "changes": {},
+ "judgment": {
+  "replace": [
+   [
+    "CoreWeave 의 두 금액이",
+    "CoreWeave 의 두 금액이 같은 용량인지는 문서에 없어 둘 다 넣었고, 빼도 약 12.2배다(계산). 분모는 비상장사라 연환산 매출이고, 2026-11 말에도 약 $500억이라는 보도가 있어 배수가 그대로다. 이 연환산 매출은 일부 파트너 판매를 자기 몫만 잡는 순액 기준이며, 총액 기준으로 맞춘 연환산 $700억으로 나누면 약 8.9배라 구간이 같다(계산). Anthropic 은 상장해 최근 1년 매출로 나누므로 두 회사의 배수는 분모의 종류가 다르다."
+   ],
+   [
+    "고객 축은 탐색 미완",
+    "고객 축은 탐색 미완으로 적는다. 공개 제출본에 공시된 10% 이상 고객이 없는 것은 EDGAR 에 OpenAI 운영 법인 제출본이 없기 때문이고(2026-10-12 회사명·전문 검색), 회사 1차 발표는 사용자·구독자·기업 매출 몫만 적고 최대 고객 비중은 없으며 고객 집중 수치는 보도에서도 찾지 못했다. 회사가 공시하지 않는다고 밝힌 것은 아니라 비공개로 올리지 않고, 계산에서는 정책 기본값 −1 로 들어간다. Anthropic 은 공개 제출본에서 2026년 1~9월 매출 10% 를 넘은 단일 고객이 없다고 공시했고 고객별 계약액만 공시하지 않아 비공개로 적는다. 두 회사의 상태가 갈리는 이유는 제출본의 유무다."
+   ],
+   [
+    "이 실행의 확정 근거에는",
+    "기준일 2026-12-23 까지 금액이 공시된 새 컴퓨트 약정은 확정 근거에 없다. Amazon 은 2026년 3분기 실적 발표에서 OpenAI 와 새 AWS 계약을 맺었다고 적었지만 금액을 밝히지 않아 합계에 넣지 않았다(미확인). Broadcom 이 OpenAI 의 자체 설계 칩 Jalapeño 배치 금융 대부분을 보증하기로 했다는 보도는 공급자가 지는 우발 의무에 관한 것이고 공시로 확인되지 않아 OpenAI 의 약정에 넣지 않는다. Jalapeño 는 실제 배치가 확인되지 않아 공급 축의 칸을 바꾸지 않는다."
+   ],
+   [
+    "근거 등급:",
+    "근거 등급: 약정 금액은 Amazon 10-Q·CoreWeave 10-K·SB Energy S-1/A·Cerebras 10-Q 공시와 두 회사 공동 발표이고, 분모 연환산 매출 약 $500억은 회사가 투자자에게 알린 값을 전한 2차 보도다. Anthropic 의 분모는 공개 제출본의 매출이라 등급이 더 높다. Stargate Abilene 칩 소유는 2차 자료다."
+   ]
+  ]
+ },
+ "up": null,
+ "down": {
+  "drop": [
+   "Broadcom 은 OpenAI 맞춤 칩"
+  ],
+  "add": [
+   "Oracle 이 짓는 OpenAI 용 Project Jupiter 데이터센터의 가스관 가동 목표가 2027-05-17 로 두 번째 밀려, 남에게 빌리는 용량이 늦어질 수 있다. [EV-oracle-109]"
+  ]
+ },
+ "cite": [
+  "EV-openai-192",
+  "EV-oracle-109",
+  "EV-amazon-122"
+ ],
+ "reconfirm": [
+  "EV-openai-065",
+  "EV-openai-192",
+  "EV-openai-106",
+  "EV-openai-107",
+  "EV-openai-111",
+  "EV-openai-112",
+  "EV-openai-113",
+  "EV-openai-114",
+  "EV-openai-117",
+  "EV-openai-118",
+  "EV-openai-119",
+  "EV-openai-120",
+  "EV-openai-123",
+  "EV-openai-129",
+  "EV-openai-131",
+  "EV-openai-133",
+  "EV-openai-134",
+  "EV-openai-026",
+  "EV-openai-035",
+  "EV-openai-038",
+  "EV-openai-082",
+  "EV-amazon-017",
+  "EV-amazon-111",
+  "EV-amazon-122",
+  "EV-amazon-061",
+  "EV-microsoft-010",
+  "EV-microsoft-045",
+  "EV-nvidia-139",
+  "EV-oracle-109",
+  "EV-anthropic-260"
+ ],
+ "reason": "고객 축과 분모의 Anthropic 비교 문장을 공개 제출본에 맞게 고치고 기준일까지의 약정 상황을 다시 적었다. 네 축의 칸과 배수는 그대로다."
+}

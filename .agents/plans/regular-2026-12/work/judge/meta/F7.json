@@ -1,0 +1,27 @@
+{
+ "company": "meta",
+ "factor": "F7",
+ "changes": {},
+ "judgment": {
+  "add": [
+   "NVIDIA 가 Meta 에 GPU 대금을 90일 안에 내게 했다는 지급 유예 보도는 Meta 가 사는 쪽의 대금 조건이다. Meta 의 매출을 내는 고객의 자금이 아니어서 두 축 어디에도 넣지 않고, Meta 가 조달에 기대는 고객이라는 근거로도 쓰지 않는다. Meta 는 최근 1년 영업이익 $79.4B 로 대금을 내는 회사다."
+  ]
+ },
+ "up": null,
+ "down": null,
+ "cite": [
+  "EV-nvidia-162"
+ ],
+ "reconfirm": [
+  "EV-meta-031",
+  "EV-meta-032",
+  "EV-meta-053",
+  "EV-meta-071",
+  "EV-meta-072",
+  "EV-meta-105",
+  "EV-meta-112",
+  "EV-meta-137",
+  "EV-nvidia-162"
+ ],
+ "reason": "두 칸을 재확인하고 NVIDIA 지급 유예를 넣지 않는 이유를 적는다"
+}

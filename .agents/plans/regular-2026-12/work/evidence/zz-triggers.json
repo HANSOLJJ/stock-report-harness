@@ -1,0 +1,290 @@
+{
+ "sources": [],
+ "evidence": [
+  {
+   "evidence_id": "EV-palantir-108",
+   "company_id": "palantir",
+   "factors": [
+    "F9"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-000132165526000048",
+   "published_at_utc": "2026-11-03T00:00:00Z",
+   "title": "Palantir 의 2026년 1~9월 영업활동 현금흐름은 $3,319.9M, 설비투자는 $30.0M 이다(1년 전 $1,357.2M, $20.6M)",
+   "excerpt": "Nine Months Ended September 30, 2026 2025 … Net cash provided by operating activities 3,319,902 1,357,178 … Purchases of property and equipment ( 29,969 ) ( 20,610 )",
+   "locator": "10-Q Condensed Consolidated Statements of Cash Flows(천 달러), 9개월 누계 두 열",
+   "relevance": "사실: 2026년 1~9월 영업활동 현금흐름은 $3,319,902천, 유형자산 취득은 $29,969천이고 1년 전 같은 기간은 $1,357,178천, $20,610천이다. 추론: 영업활동 현금흐름에서 설비투자를 뺀 값은 $3,289.9M 과 $1,336.6M 으로 늘었다(계산).",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: ⑨ 잉여현금흐름의 부호와 추세를 본다.",
+   "horizon": "short — 다음 분기 보고서에서 다시 확인된다",
+   "counter_evidence": [],
+   "unverified": [],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  }
+ ],
+ "triggers": [
+  {
+   "trigger_id": "TRG-016",
+   "status": "fired",
+   "finding": "TSMC 는 2026-12-17 6-K 로 텍사스 Brazos County 에 2나노 공장을 짓고 운영하는 투자 계획(총 자본 지출 약 US$22.6십억)을 발표했고 토지 매입과 장비 발주를 시작했다(근거 EV-tsmc-155). 2026-12-16 6-K 는 TSMC Arizona 이사 선임 결의이며 텍사스와 관계없다.",
+   "observation": "TSMC 는 2026-11-25 텍사스 회계감사관실에 Brazos County US$22.6십억 2나노 공장의 JETI 세금 감면을 신청했고 애리조나를 대안 후보지로 적었으며, 2026-12-10 College Station 교육구 이사회가 협약을 승인했다. 2026-12-04 TSMC 는 미국 투자 계획이 US$265십억 그대로이고 텍사스는 검토 중이라고 밝혔다. 2026-11-10 이사회 결의에는 텍사스 공장이 없다. TSMC ⑤ 적대는 미국 관할 비용형 전선(첨단 칩 관세·301조 조사, 후면 전력 공급 칩용 설계 소프트웨어·공정 기술 허가 요건)이고 Marlin 의 ITC 조사는 2026-08-06 에 끝났다. ⑧ 은 대만 생산 집중을 담은 지정학 축이 칸을 정한다."
+  },
+  {
+   "trigger_id": "TRG-408",
+   "status": "watching",
+   "finding": "Morgan Lewis(2026-12-15)는 후면 전력 공급 설계 도구·공정 기술의 세계 대상 허가 요건이 2026-12-15 발효했다고 확인했다(근거 EV-tsmc-162). A16 일정·고객 영향을 밝힌 TSMC 공시나 대만 대상 허가 거부의 1차 자료는 찾지 못했다.",
+   "observation": "미국 상무부 산업안보국이 2026-12-15 부터 후면 전력 공급(BSPDN) 칩의 EDA 소프트웨어(ECCN 3D007)와 공정 기술(3E005)에 세계 대상 허가 요건을 적용한다. 대만은 전략무역허가 예외 대상이 아니라 Cadence·Synopsys 가 대만에 공급하려면 허가가 필요하다는 분석이 나왔고, TSMC A16(Super Power Rail)의 고객 설계 도구 접근에 영향을 줄 수 있다. 로펌 Morgan Lewis 는 이 허가 요건의 2026-12-15 발효를 확인했고, 산업안보국 공고 원문과 TSMC 의 영향 공시는 확인하지 못했다. TSMC ⑤ 는 이 요건을 구제 조치가 없는 미국 비용형 전선으로 센다.",
+   "recheck": {
+    "factors": [
+     "F5",
+     "F8"
+    ],
+    "what": "A16 일정·고객 영향이나 허가 거부가 확인되면 ⑤ 의 이 전선을 구제 조치 진행으로 볼지 다시 판정한다. 같은 규정이 닿는 다른 회사(Apple·NVIDIA·Alphabet 의 자체 설계 칩 제조 의존)에도 같은 성격으로 읽는다. 실제 공급 차질이 공시되면 ⑧ 공급 축을 본다."
+   }
+  },
+  {
+   "trigger_id": "TRG-409",
+   "status": "watching",
+   "finding": "Anthropic 은 TSMC Partners, Ltd. 가 포함된 Class N 사모를 종결했다고 발표했고(근거 EV-tsmc-160) 424B4 는 TSMC Partners 의 금액을 약 $500M 로 적었다(근거 EV-tsmc-154). OpenAI 지분 취득의 집행은 확인하지 못했다.",
+   "observation": "TSMC 이사회는 2026-11-10 Anthropic PBC 를 공모가로 보통주 취득(US$500백만 이하)하고 OpenAI Group PBC 우선주를 취득(US$500백만 이하)하는 투자와, 반도체 생태계 전략 투자용 투자 회사 설립(US$500백만 이하)을 승인했다. 세 건의 금액은 상한이다. Anthropic 지분은 상장과 함께 종결된 사모에서 TSMC Partners 가 Class N 보통주를 약 US$500백만에 샀고, OpenAI 우선주 취득과 투자 회사 설립의 집행은 확인되지 않는다. TSMC ⑤ 는 Anthropic 출자를 지분 동맹으로 세고 OpenAI 출자는 세지 않는다.",
+   "recheck": {
+    "factors": [
+     "F5"
+    ],
+    "what": "OpenAI 지분 취득의 집행이 확인되면 ⑤ 지분 동맹 근거에 더한다. 투자를 받는 쪽의 ⑤ 는 투자자가 묶였다는 증거가 있는지로 같은 잣대를 댄다."
+   },
+   "deadline": "2027-06-30",
+   "condition": "TSMC 공시나 OpenAI 발표가 TSMC 의 OpenAI 우선주 취득이 종결됐다고 밝힐 때."
+  },
+  {
+   "trigger_id": "TRG-140",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사 제목과 웹 검색에서 Sony 합작법인의 설립 종결이나 TSMC 출자 실행 발표는 찾지 못했다.",
+   "observation": "TSMC 와 Sony 는 2026-08-11 Sony 가 지배할 이미지 센서 합작법인(Advanced Vision Semiconductor Manufacturing) 설립 본계약을 맺었고 TSMC 는 약 2,820억 엔을 현금으로 단계적으로 출자할 계획이다. 합작법인 설립은 규제 승인 등 종결 조건에 달려 있다. TSMC ⑤ 는 종결 전인 이 출자를 지분 동맹에 넣지 않고, ⑦ 세로축은 돌아오지 않음이다."
+  },
+  {
+   "trigger_id": "TRG-104",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 기사와 검색에서 EU 법원의 집행정지 판단, 명령 이행 개시, 영국 경쟁항소심판소의 Play 스토어 수수료 판결에 관한 새 발표를 찾지 못했다.",
+   "observation": "Google 은 EU 의 검색 데이터 공유·Android AI 상호운용 명령에 이의를 제기했다. 영국 경쟁항소심판소에서는 Play 스토어의 최대 30% 수수료가 경쟁법을 어겼다며 약 2천만 명을 대신해 12억 파운드를 청구한 소비자 집단소송 재판이 2026-10-06 시작됐고, Google 은 위반을 부인한다. Alphabet ⑤ 는 두 사건을 비용형 전선으로 세고, 적대에는 구제 조치 진행과 관할 셋 이상 조건이 함께 걸려 있다."
+  },
+  {
+   "trigger_id": "TRG-116",
+   "status": "watching",
+   "finding": "ChatGPT 광고는 연환산 약 $30억, 광고주 10만 곳 넘게로 늘었으나 Meta 광고 매출과 견줄 규모는 아니고, 이용 시간 이동을 수치로 낸 독립 집계는 찾지 못했다(근거 EV-meta-150).",
+   "observation": "ChatGPT 광고는 출시 200일 안에 연환산 매출 $10억을 넘었고 광고주가 수만 곳이다. Meta 의 광고 노출과 광고당 가격은 2026년 1·2·3분기에도 1년 전보다 늘었다(3분기 노출 10%, 가격 14%). Meta ① 광고 사업은 대체재가 있는데도 광고주가 남는다는 근거(유지율 수치 없음)가 있고, 대체 공급은 대체재가 출하되지만 격차를 재지 않은 것으로 판정한다."
+  },
+  {
+   "trigger_id": "TRG-030",
+   "status": "watching",
+   "finding": "2026-10-23~12-23 수집 기사 제목과 웹 검색에서 Optimus 생산 대수, 외부 고객 인도, 배치 대수를 밝힌 새 공시나 1차 발표를 찾지 못했다.",
+   "recheck": {
+    "factors": [
+     "F2",
+     "F4"
+    ],
+    "what": "Tesla ④ 기기 칸(판매, 차량으로 AI 사슬 조건을 채움)의 근거에 Optimus 생산·배치 실측을 더할지, 외부 고객 인도로 매출이 생기면 기기 층 매출 줄 구성을 다시 볼지. 함께 ② 기기 층 패러다임 적응의 채택 지표(활성 FSD 구독)에 Optimus 배치 지표를 더할지."
+   }
+  },
+  {
+   "trigger_id": "TRG-062",
+   "status": "watching",
+   "finding": "NYT 사건은 약식판결 서면이 2026-11-20 끝났고 판결·합의가 없다. (근거 EV-openai-198)",
+   "observation": "OpenAI 는 NYT 등이 낸 MDL No. 3143 저작권 병합 소송과 USA TODAY Co. 소송을 치르고 있고 두 소장은 모델·학습 데이터셋 폐기를 청구한다. OpenAI ⑤ 는 이 소송들을 비용형 전선으로 세고, Cursor 와 Musk 의 영리 전환 청구는 구조형인지 미확인인 전선으로 따로 센다. ⑨ 는 비상장 경로로 판정한다."
+  },
+  {
+   "trigger_id": "TRG-070",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사와 웹 검색에서 Cursor 가 Claude 비중을 줄였다는 사실을 찾지 못했다. Jellyfish 자료는 Grok Build 안에서 Grok 비중이 줄고 개발자가 주로 Claude 를 골랐다고 전한다. Anthropic 매출에서 Cursor 의 비중은 공개되지 않았다. (근거 EV-anthropic-286)",
+   "observation": "Anthropic API 의 큰 고객 Cursor 는 2026-08-14 SpaceX 소유가 됐고, Anthropic 은 Cursor 의 Claude 지원 컴퓨트를 늘리겠다고 밝혔다. OpenAI 는 2026-12-02 SpaceX 와 새 계약을 맺어 Grok Build(옛 Cursor)에 모델 공급을 이어 간다. 공개 제출본은 2026년 1~9월에 매출 10% 를 넘은 단일 고객이 없다고 적어, Anthropic ⑤ 는 Cursor 를 구조형 전선으로 세지 않는다. ⑧ 고객 축은 공개 제출본 값(최대 고객 10% 이하, 상위 5개 약 25%, 2026년 상반기 고객 C 11%)으로 재며 Cursor 의 비중은 공시되지 않는다.",
+   "condition": "Cursor 가 기본 모델을 Grok 으로 바꾸거나 Claude 사용 비중을 크게 줄였다는 사실이 1차 자료나 신뢰할 매체로 확인되면 Cursor 를 이름 있는 고객으로 놓고 ⑤ 구조형 적대와 ⑧ 고객 축을 다시 본다. 집중도만으로 점수를 정하지 않고 대체 가능성(다른 고객으로 메울 수 있는가)과 매출 비중을 함께 본다."
+  },
+  {
+   "trigger_id": "TRG-385",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사와 웹 검색에서 10% 이상 고객의 이름을 밝히는 공시나 발표를 찾지 못했다. SEC 제출 목록(CIK 0002130357)의 2026-12-01 까지 새 제출에 고객 정보를 담는 양식은 없다.",
+   "observation": "공개 제출본이 익명으로만 공시한 10% 이상 고객(고객 A~D)이 Cursor·GitHub Copilot 인지는 확인되지 않는다. 2026년 1~9월에는 매출 10% 를 넘은 단일 고객이 없어 Anthropic ⑤ 는 Cursor·GitHub Copilot 을 구조형 전선으로 세지 않는다. 2차 보도는 두 고객이 합쳐 매출의 4분의 1 가까이라고 전한다.",
+   "condition": "수정 S-1·회사 1차 발표·공시가 10% 이상 고객의 이름을 밝히거나 1차 자료가 Cursor·GitHub Copilot 의 매출 비중을 확인하면, 10% 이상인 고객을 ⑤ 구조형 적대로 볼지 판정하고 ⑧ 고객 축에 이름 있는 고객으로 반영한다. 소유 회사가 자체 모델을 출하해 대체하는지를 함께 본다."
+  },
+  {
+   "trigger_id": "TRG-079",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 기사에서 증류를 다루는 판결·가처분·제재 결정을 찾지 못했다. 네 개 주 법무장관의 AI 개발사 제소(EV-alphabet-166)는 알리바바를 피고에 넣으나 증류 사건이 아니다.",
+   "recheck": {
+    "factors": [
+     "F2",
+     "F5"
+    ],
+    "what": "증류를 다루는 소송이나 정부 절차에서 인과를 인정하는 구속력 있는 판단(판결·가처분·제재 결정)이 나오면 알리바바 ⑤ 에 새 전선을 더하고 사업 구조를 건드리는지(판매 금지·시장 차단이면 구제 조치 진행)를 본다. ② 는 클라우드·사용자 플랫폼 층만 매기므로 모델 성능 근거를 쓰지 않고, 모델 층에 매출 줄이 붙을 때 그 모델의 성능 근거에서 뺄지를 본다."
+   },
+   "note": "증류에 관한 주장과 보도만으로는 ⑤ 와 ② 를 바꾸지 않는다."
+  },
+  {
+   "trigger_id": "TRG-084",
+   "status": "watching",
+   "finding": "iOS 27.3 부터 AI 서버 기능의 하루 한도가 시행됐고 유료 iCloud+ 요금제로 한도를 올릴 수 있다(근거 EV-apple-131, EV-apple-132). 유료 가입·매출은 12월 분기 실적 발표 전이라 공개되지 않았다.",
+   "condition": "Apple 실적 발표·공시가 서버 모델 사용 한도를 늘리는 유료 iCloud+ 요금제나 다른 AI 유료 상품의 가입자 수·매출을 밝힐 때.",
+   "recheck": {
+    "factors": [
+     "F1",
+     "F4"
+    ],
+    "what": "① iPhone·iPad·Services 묶음의 AI 수익화를 다시 본다. 상품 출시만으로는 수익화가 아니고 가입·매출이 따라와야 한다. AI 유료 매출이 따로 나뉜 줄로 공시되면 ④ 모델 층의 매출 몫도 본다."
+   }
+  },
+  {
+   "trigger_id": "TRG-020",
+   "status": "watching",
+   "finding": "12월 분기 실적은 2027년 1월 말 예정이라 2026-12-23 까지 iPhone·iPad·Mac 매출의 새 값은 없다.",
+   "recheck": {
+    "factors": [
+     "F1"
+    ],
+    "what": "① B 가격 실측을 다시 본다. iPhone·iPad·Services 묶음은 인상 뒤 매출이 계속 늘면 지속, 줄면 올린 뒤 매출 감소로 읽는다. Mac·웨어러블·홈·액세서리는 2026-06-25 인상 뒤 첫 두 분기 매출로 각각 칸을 다시 정한다."
+   }
+  },
+  {
+   "trigger_id": "TRG-108",
+   "status": "watching",
+   "finding": "투자자 자료를 옮긴 보도로 2026년 3분기 실매출 약 $100억(2분기 약 $67억)이 알려졌다. (근거 EV-openai-191)",
+   "deadline": "2027-03-31",
+   "observation": "OpenAI 의 2026년 3분기(7~9월) 실매출은 투자자 자료를 옮긴 보도로 약 $100억이다. ⑥ 의 최근 1년 보정 매출은 2025-10-01~2026-09-30 창이며 2025년 4분기 성분은 회사 발표 런레이트로 범위만 정했다. ③ 후발 가속도는 2026년 1·2·3분기 매출로 매겼다.",
+   "condition": "OpenAI 2026년 4분기(10~12월) 실매출이 회사 발표나 신뢰할 매체의 투자자 자료 보도로 나오면 ⑥ 의 최근 1년 창을 2026-01-01~2026-12-31 로 옮겨 배수를 다시 계산하고 ③ 가속도를 다시 본다. 연환산 매출은 분모로 쓰지 않는다.",
+   "recheck": {
+    "factors": [
+     "F3",
+     "F6"
+    ],
+    "what": "OpenAI 2026년 4분기 실매출과 그것으로 옮긴 최근 1년 보정 매출"
+   }
+  },
+  {
+   "trigger_id": "TRG-039",
+   "status": "watching",
+   "finding": "라운드는 마감되지 않았다. 목표는 약 $200억·기업가치 $1.25T 로 낮아졌고 2026-11 초 $110억이 먼저 닫혔으며 나머지는 모으는 중이다. 연환산 매출은 11월 말 약 $500억이다. (근거 EV-openai-192, EV-openai-193)",
+   "condition": "조달 라운드가 확정 밸류로 마감되면 ⑥(가격)의 분자(기업가치)와 분모(최근 1년 보정 매출)를 함께 다시 계산하고, ⑨(적자 깊이)의 완충(현금과 확정 미인출 여신)에 새 조달 현금이 들어오는지 다시 본다. 예상 증자는 완충에 넣지 않으므로 마감 전에는 반영하지 않는다."
+  },
+  {
+   "trigger_id": "TRG-095",
+   "status": "fired",
+   "finding": "OpenAI 는 GPT-6.3 Astra 를 냈고 Artificial Analysis 와 ARC Prize 가 독립 측정했다. 종합 지수 61 로 2위(1위 Claude Opus 5.6 65), 코딩 지수 55 로 3위, AA-Briefcase 1748 로 3위, ARC-AGI-2 95.8% 로 1위다. (근거 EV-anthropic-277, EV-anthropic-278, EV-anthropic-279, EV-anthropic-280)",
+   "observation": "OpenAI 의 상위 모델 GPT-6.3 Astra 는 2026-12-23 에 읽은 Artificial Analysis 종합 지수에서 61 로 Claude Opus 5.6(65) 다음 2위이고 ARC-AGI-2 에서는 1위다. OpenAI ② 모델 층 성능 도약은 '2위권'이다."
+  },
+  {
+   "trigger_id": "TRG-111",
+   "status": "watching",
+   "finding": "2026-12-23 까지 Grain 800MHz 인수의 FCC 승인·종결이나 Starlink Mobile 상용 서비스 개시 발표를 찾지 못했다.",
+   "recheck": {
+    "factors": [
+     "F4",
+     "F1"
+    ],
+    "what": "Starlink Mobile 매출이 Enterprise & Government 줄을 넘어 따로 공시되는지와 ④ AI 무관 매출 몫(주파수 자체는 통신 사업이라 층별 보유표에 넣지 않는다), SpaceX ① 의 Starlink 기업·정부 통신 사업과 소비자 통신 사업에서 Starlink Mobile 이 고객 유형이 다른 별도 사업이 되는지 본다."
+   }
+  },
+  {
+   "trigger_id": "TRG-089",
+   "status": "fired",
+   "finding": "2026-11-30 10-Q 는 공급사와 $157억 담보부 지연인출 여신(연 5.50%, 인출분마다 5년 만기, 장비 담보, 인출 없음)을 맺었다고 공시했고(EV-oracle-102), CFO 는 리스나 다른 구조화 금융 계약을 맺지 않았다고 밝혔다(EV-oracle-103). Apollo·Goldman Sachs 별도 회사 구조의 공시는 없다.",
+   "observation": "WSJ 를 인용한 보도(2026-10-07)에 따르면 Oracle 은 Apollo·Goldman Sachs 와, 투자자가 자금을 댄 별도 회사가 칩을 사고 Oracle 이 임차하는 차입 구조를 협의 중이다. 이 구조에 관한 회사 공시는 없다. 2026-11-30 10-Q 는 공급사와 맺은 $157억 담보부 지연인출 여신(인출 없음)을 공시했고, 이 여신은 지정 장비를 사는 데만 쓰는 담보부라 ⑨ 의 완충에 넣지 않는다. ⑨ 가 확정 미인출 여신으로 세는 것은 회전 신용 한도 $100억이다."
+  },
+  {
+   "trigger_id": "TRG-303",
+   "status": "watching",
+   "finding": "로스앤젤레스 상급법원이 2026-12-18 Tesla 의 DMV 결정 취소 청구를 물리치는 잠정 판결을 냈으나 확정 판결은 아니다. 호주 집단소송의 2026-11-12 기일 결과는 찾지 못했다(근거 EV-tesla-145).",
+   "observation": "캘리포니아 DMV 는 2025-12-16 Autopilot 표기를 허위 광고로 결정하고 표기 변경을 명령했고, Tesla 는 따른 뒤 2026-02 결정 취소 소송을 냈다. 로스앤젤레스 상급법원은 2026-12-18 이 청구를 물리치는 잠정 판결을 냈으나 확정 판결은 아니다. 호주 연방법원의 FSD·주행거리·유령 제동 집단소송은 2026-09-01 심리에서 판사가 독립 전문가 지정을 검토했고 재판 전 단계다.",
+   "recheck": {
+    "factors": [
+     "F5"
+    ],
+    "what": "⑤ 적대의 구제 조치 진행(캘리포니아 DMV 결정과 그 불복 전선을 진행 중으로 센다)과 관할 수(미국·EU·호주). 캘리포니아 판결이 확정되거나 명령이 효력을 잃으면 구제 조치 진행이 남는지 다시 보고, 호주 사건이 판결·합의로 끝나면 관할 수를 다시 센다."
+   }
+  },
+  {
+   "trigger_id": "TRG-371",
+   "status": "watching",
+   "finding": "NHTSA 의 Cybercab 인증 조사 결과는 공표되지 않았고, 2026-12-15 Cybercab 사고를 두고 당국이 정보를 요청하고 있으나 정식 조사는 열지 않았다. Cybercab 고객 인도는 2026-12-21 현재 임박했다는 보도까지 확인했다(근거 EV-tesla-146).",
+   "recheck": {
+    "factors": [
+     "F5",
+     "F4"
+    ],
+    "what": "⑤ 의 비용형 전선인 NHTSA 의 Cybercab 인증 조사가 판매 금지·운행 중단 같은 결과에 이르면 구제 조치 진행이나 구조형으로 읽을지 본다. ④ 응용 칸은 Cybercab 판매가 시작되고 매출이 공시되면 다시 본다."
+   }
+  },
+  {
+   "trigger_id": "TRG-205",
+   "status": "watching",
+   "finding": "Rivian 지분 보유를 새로 밝힌 공시는 2026-12-23 까지 없다. 2026-10-29 뒤 Amazon 의 8-K 는 2026-12-04 사채 발행 1건이고, FY2026 10-K 는 아직 제출 전이다.",
+   "observation": "2025-12-31 10-K 는 Amazon 의 상장사 지분 투자에 Rivian 이 들어 있다고 적지만 2026년 1·2·3분기 10-Q 는 Rivian 이름을 적지 않아 기준일 보유가 확인되지 않는다. Amazon ⑤ 는 Rivian 을 지분 동맹으로 세지 않았다."
+  },
+  {
+   "trigger_id": "TRG-280",
+   "status": "watching",
+   "finding": "2027 회계연도 2분기 10-Q 와 실적 통화는 xAI(SpaceX)의 매출·RPO 비중을 밝히지 않았고, OCI 에서 물량을 옮긴다는 SpaceX 발표도 찾지 못했다. Google 은 OCI 에서 GPU 클러스터를 빌리고 TPU 클러스터를 두기로 협력을 넓혔다(EV-oracle-105).",
+   "observation": "Oracle 은 OCI 최대 고객 가운데 하나로 xAI 를 들었고, SpaceX 는 2026년 2분기부터 클라우드 서비스를 팔아 Oracle 에게서 사는 GPU 연산의 대체품을 낸다. 10-K 는 2024~2026 회계연도에 매출 10% 이상 고객이 없다고 밝혔고 2026-11-30 분기 10-Q 에는 10% 고객 문장이 없다. Oracle ⑤ 는 xAI 를 전선으로 세지 않는다.",
+   "condition": "Oracle 의 다음 연차·분기 보고서가 매출 10% 이상 고객을 적을 때.",
+   "recheck": {
+    "factors": [
+     "F5",
+     "F8"
+    ],
+    "what": "xAI(SpaceX)가 10% 이상 고객으로 적히면 ⑤ 에 구조형 전선으로 넣고 ⑧ 고객 축을 그 비중으로 다시 잰다. 다른 회사가 적히면 그 회사가 대체품을 내는지 같은 잣대로 본다."
+   }
+  },
+  {
+   "trigger_id": "TRG-281",
+   "status": "watching",
+   "finding": "2027 회계연도 2분기 통화는 NetSuite AI 사용 고객 3만 1천 곳 초과와 Fusion 토큰 소비를 밝혔으나 AI 데이터베이스 기능이나 Fusion 에이전트의 사용 고객 수를 1년 전 값과 함께 밝히지 않았다.",
+   "observation": "Oracle AI Database 26ai 의 AI 기능, Fusion AI 에이전트·Claw 기반 에이전트 응용 25개, NetSuite QuickStart 를 출시했다. 데이터 플랫폼 층은 AI 기능의 사용 고객 수·사용량 같은 채택 지표가 없어 ② 패러다임 적응이 미확인이고, 응용 층은 채택 지표는 있으나 같은 정의의 1년 전 값이 없어 배수가 미확인이다.",
+   "recheck": {
+    "factors": [
+     "F2"
+    ],
+    "what": "데이터 플랫폼·응용 층의 패러다임 적응을 채택 지표의 1년 배수로 다시 매긴다."
+   }
+  },
+  {
+   "trigger_id": "TRG-400",
+   "status": "fired",
+   "finding": "10-Q 는 RPO 감액 사유를 지정 지역 고객 제한 규칙에 따른 계약 취소·중단 예상으로 적고(EV-oracle-098), 12개월 인식 비중 15%(EV-oracle-097)와 미개시 리스 약정 $2,630억(EV-oracle-100)을 밝혔다. 빠진 계약의 고객과 금액은 밝히지 않았다.",
+   "observation": "Oracle 은 RPO 가 2026-11-30 에 $638B 로 직전 분기 $664B 보다 $26B 줄었고 CFO 가 일부 계약 제거를 인정했지만 제거된 계약의 고객과 금액을 밝히지 않았다. Oracle ⑧ 은 약정 축이 칸을 정하고 고객 축은 비공개 기본값이며, ⑨ 게이트 4 의 약정 커버리지는 약 1.96배다."
+  },
+  {
+   "trigger_id": "TRG-390",
+   "status": "watching",
+   "finding": "2026년 연간 보고서(10-K)는 2026-12-23 까지 제출되지 않았고, Anthropic 동시 사모 참여를 이름으로 밝힌 Alphabet 8-K 를 찾지 못했다.",
+   "recheck": {
+    "factors": [
+     "F5",
+     "F7"
+    ],
+    "what": "Alphabet ⑤ 의 Anthropic 관계(지분과 경쟁사 편입) 근거를 회사 공시의 이름 있는 문장으로 바꿀 수 있는지, ⑦ 내 돈이 돌아옴 칸"
+   }
+  }
+ ],
+ "new_triggers": [
+  {
+   "company_id": "nvidia",
+   "factors": [
+    "F4"
+   ],
+   "observation": "NVIDIA CEO 는 해외 지역 클라우드에 공급하는 시스템의 소유권을 팔지 않고 보유하겠다는 계획을 밝혔다(2026-12-13 보도). 임대 요율과 시작 규모, 임대 매출은 공시되지 않았다.",
+   "condition": "NVIDIA 공시나 회사 1차 발표에 시스템 임대 매출이 금액이나 따로 나뉜 매출 줄로 나오거나, 임대를 시작해 매출을 인식한다고 밝힐 때.",
+   "deadline": "2027-06-30",
+   "evidence_ids": [
+    "EV-nvidia-171"
+   ],
+   "source_ids": [],
+   "status": "watching",
+   "recheck": {
+    "factors": [
+     "F4"
+    ],
+    "what": "④ 보유표의 클라우드 칸과 임대 매출이 붙는 매출 줄의 층"
+   }
+  }
+ ],
+ "notes": []
+}

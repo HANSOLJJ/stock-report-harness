@@ -1,0 +1,16 @@
+{
+ "company": "tesla",
+ "factor": "F3",
+ "layer": "outside",
+ "changes": {},
+ "judgment": null,
+ "up": null,
+ "down": null,
+ "cite": [],
+ "reconfirm": [
+  "EV-tesla-080",
+  "EV-tesla-111",
+  "EV-tesla-123"
+ ],
+ "reason": "규제 크레딧 판매에 공짜·헐값 전략과 AI 귀속 지표가 없다는 판정을 10-Q 발췌로 다시 확인했다"
+}

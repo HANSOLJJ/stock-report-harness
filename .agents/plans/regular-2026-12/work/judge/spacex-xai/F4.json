@@ -1,0 +1,205 @@
+{
+ "company": "spacex-xai",
+ "factor": "F4",
+ "changes": {
+  "cells": {
+   "power": {
+    "cell": "none",
+    "evidence_ids": [
+     "EV-spacex-xai-115",
+     "EV-spacex-xai-094",
+     "EV-spacex-xai-090"
+    ],
+    "note": "데이터센터 전력은 Tesla 에서 산 Megapack 과 이동식 가스터빈으로 만들어 자기만 쓰고 남에게 팔지 않는다"
+   },
+   "foundry": {
+    "cell": "none",
+    "evidence_ids": [
+     "EV-spacex-xai-122",
+     "EV-spacex-xai-075",
+     "EV-spacex-xai-029"
+    ],
+    "trigger": "TRG-374",
+    "note": "Terafab 은 시험 칩 2027-05~06·양산 2028년 3분기가 내부 목표이고 착공·장비 반입·자금 집행이 제출본에 없다"
+   },
+   "chip_design": {
+    "cell": "none",
+    "evidence_ids": [
+     "EV-spacex-xai-074",
+     "EV-spacex-xai-047",
+     "EV-spacex-xai-136",
+     "EV-spacex-xai-143"
+    ],
+    "note": "자체 설계 칩이 없다. GPU 를 구매 주문으로 사 오고, 2026-12-01 부터는 금융리스로도 빌려 온다"
+   },
+   "systems": {
+    "cell": "none",
+    "evidence_ids": [
+     "EV-spacex-xai-047",
+     "EV-spacex-xai-116"
+    ],
+    "note": "AI 서버·네트워크 장비를 제3자 공급자에게서 산다. 광 트랜시버 회사 Mesh Optical 을 인수했으나 매출이 중요하지 않고 외부 판매·자체 사용 물량이 공시되지 않았다"
+   },
+   "cloud": {
+    "cell": "sold",
+    "evidence_ids": [
+     "EV-spacex-xai-109",
+     "EV-spacex-xai-110",
+     "EV-spacex-xai-117",
+     "EV-spacex-xai-042"
+    ]
+   },
+   "dev_platform": {
+    "cell": "none",
+    "evidence_ids": [
+     "EV-spacex-xai-069"
+    ],
+    "note": "개발자에게 파는 것은 Grok 모델 API 이고 모델 칸에서 센다"
+   },
+   "data_platform": {
+    "cell": "none",
+    "evidence_ids": [
+     "EV-spacex-xai-095"
+    ],
+    "note": "데이터 라이선스는 X 플랫폼 콘텐츠 접근권 판매이고 기업 데이터를 다루는 플랫폼이 아니다"
+   },
+   "model": {
+    "cell": "sold",
+    "evidence_ids": [
+     "EV-spacex-xai-069",
+     "EV-spacex-xai-123"
+    ]
+   },
+   "application": {
+    "cell": "sold",
+    "trigger": "TRG-150",
+    "evidence_ids": [
+     "EV-spacex-xai-108",
+     "EV-spacex-xai-123",
+     "EV-spacex-xai-013",
+     "EV-spacex-xai-086"
+    ],
+    "note": "Cursor 인수 종결(2026-08-14) 뒤 Cursor 매출 $608M 이 10-Q 주석에 금액으로 나오고 Grok Bot 유료 주간 사용자가 2026년 10월 초 80만 명이다. 유형별 매출 표에 따로 나뉜 줄이 없어 무게 0"
+   },
+   "user_platform": {
+    "cell": "sold",
+    "ai_chain": "yes",
+    "evidence_ids": [
+     "EV-spacex-xai-077",
+     "EV-spacex-xai-069"
+    ]
+   },
+   "device": {
+    "cell": "none",
+    "evidence_ids": [
+     "EV-spacex-xai-085"
+    ],
+    "note": "Starlink Kit 은 통신 단말이고 AI 가 돌아가는 기기가 아니다"
+   }
+  }
+ },
+ "judgment": {
+  "replace": [
+   [
+    "SpaceX ④ 는 수직계열화",
+    "SpaceX ④ 는 수직계열화 4, 다각화 6.85, 그 분야의 힘 2.04 를 더한 12.89 를 정수로 반올림해 13 이다. AI 사슬 조건을 채운 칸은 클라우드·모델·응용·사용자 플랫폼 넷이고 칸 값 합 4 를 8 로 나눠 8 을 곱했다. AI 무관 매출 몫 68.5% 는 만점 문턱 80% 에 못 미쳐 다각화가 68.5 ÷ 80 × 8 = 6.85 다. 그 분야의 힘은 AI 무관 부문 영업이익률 23.8% 의 이익률 점수 23.8 ÷ 40 × 4 = 2.38 에 몫 배수 68.5 ÷ 80 = 0.856 을 곱한 2.04 다. 로켓 발사의 그 분야 순위는 시장 정의표가 없어 재지 못했고(미확인), 순위와 이익률 가운데 높은 쪽을 쓰는 자리라 이익률만 쓴 2.04 는 낮은 쪽일 수 있다. 주 층은 판매 층 가운데 층 매출 몫이 가장 큰 클라우드(36.2%)다."
+   ],
+   [
+    "매출 줄은 S-1/A 의",
+    "매출 줄은 S-1/A 의 2025년 연간 유형별 매출 표와 2026-09-30 10-Q 의 유형별 매출 표로 구한 최근 4개 분기(2025-10-01~2026-09-30) 합이다. 2025년 연간 값에 2026년 1~9월 값을 더하고 2025년 1~9월 값을 뺐다. Launch Services 2,576 + 2,108 − 2,056 = $2,628M, Launch & Development 1,510 + 1,240 − 1,221 = $1,529M, Consumer 7,208 + 7,754 − 5,198 = $9,764M, Enterprise & Government 4,179 + 5,042 − 2,961 = $6,260M, Advertising 1,844 + 1,248 − 1,323 = $1,769M, SI(초지능, Super Intelligence) Solutions & Infrastructure 1,357 + 9,691 − 955 = $10,093M 이고, 줄 합 $32,043M 은 같은 방식으로 구한 총매출 18,674 + 27,083 − 13,714 = $32,043M 과 같다."
+   ],
+   [
+    "회사는 세그먼트 이름을",
+    "10-Q 의 SI 세그먼트와 SI Solutions & Infrastructure 줄은 S-1/A 에서 AI 세그먼트와 AI Solutions & Infrastructure 로 적던 것이고, 줄의 수와 구성은 같다."
+   ],
+   [
+    "응용은 판매다",
+    "응용은 판매다. SpaceX 는 2026-08-14 코딩 에이전트 Cursor(지금 이름 Grok Build) 인수를 끝냈고, 10-Q 는 인수 종결부터 2026-09-30 까지 Cursor 매출 $608M 이 연결 매출에 들었다고 적는다. 에이전트 제품 Grok Bot 은 2026년 10월 초 유료 주간 사용자가 80만 명이다(실적 설명회 발언). 2026-10-12 부터 Grok·Grok Bot·Cursor·X Premium 을 한 요금제로 판다. Cursor 매출은 인수 주석의 금액이고 유형별 매출 표에는 따로 나뉜 줄이 없어 SI Solutions & Infrastructure 줄 안에 있으므로, 매출 줄을 가장 잘게 나눈 공시 표에 붙이는 규칙대로 응용 층은 무게 0 이다. 판매 칸을 회사 1차 판매 사실로 적는 기준은 Anthropic 의 응용·개발 플랫폼 칸을 회사 가격표와 회사 발표로 판매로 적은 것과 같다."
+   ],
+   [
+    "반도체 제조는 없음이다",
+    "반도체 제조는 없음이다. 회사는 실적 설명회에서 Austin 연구용 팹의 첫 시험 칩을 2027년 5~6월, Givens Creek 의 Terafab(Tesla 와 함께 추진하는 칩 공장) 양산을 2028년 3분기쯤으로 잡은 내부 목표를 밝혔지만 목표 시점이고, 착공·장비 반입·자금 집행은 제출본에 없다. Tesla 와는 미래 개발의 일반 틀만 합의했고, TSMC 와의 Terafab 역할 협의는 운영 주체에 대한 입장이 갈려 계약이 없다. AI 칩 설계는 없음이다. 자체 설계 칩 없이 GPU 를 구매 주문으로 사 오고, 2026-12-01 에는 Apollo 계열 임대인이 사는 GPU 를 최대 $51.3B 어치 약 5년씩 빌리는 금융리스를 맺었다. 빌린 GPU 도 남이 설계한 칩이라 칸이 바뀌지 않는다."
+   ],
+   [
+    "전력은 없음이다",
+    "전력은 없음이다. Colossus 의 전력을 Tesla 에서 산 Megapack(대형 저장 장치)과 이동식 가스터빈으로 만들어 자기만 쓰며 남에게 팔지 않는다. SpaceX 는 이 Megapack 을 2026년 3분기 $151M, 1~9월 $480M 유형자산으로 기록했고, Tesla 는 같은 기간 $221M, $626M 을 매출로 인식했다. 두 금액이 다른 이유는 두 회사 공시에 적혀 있지 않다. 같은 거래를 Tesla 쪽에서는 Megapack 판매로 센다. 개발 플랫폼은 없음이다. 개발자에게 파는 것은 Grok 모델 API 이고 모델 칸에서 센다. 2026-10-22 내놓은 파트너 네트워크는 Grok 으로 제품을 만드는 회사의 프로그램이고 개발 도구 판매가 아니다. 데이터 플랫폼은 없음이다. 데이터 라이선스는 X 플랫폼 콘텐츠의 접근권을 파는 것이다. 기기는 없음이다. Starlink Kit 은 통신 단말이고, Cybercab 의 Grok 탑재는 Tesla 의 기기다."
+   ],
+   [
+    "근거 등급:",
+    "근거 등급: 층 칸과 매출 줄, 세그먼트 영업손익, Cursor 매출, Mesh Optical 인수, Megapack 구매, Anthropic 클라우드 계약, GPU 금융리스는 S-1/A·10-Q·8-K 공시이고, Grok Bot 사용자와 Terafab 목표 시점은 실적 설명회 발언, The X Subscription 은 회사 1차 발표, TSMC 협의와 Cursor 의 새 이름은 언론·2차 보도다. 칩·클라우드 가운데 칩이 없음이라 ⑧ 공급 축을 0 으로 적을 수 없다."
+   ]
+  ]
+ },
+ "up": {
+  "replace": [
+   [
+    "Connectivity 세그먼트 영업이익은",
+    "Connectivity 세그먼트 영업이익은 2025년 $4,423M, 2026년 1~9월 $5,211M 이다. [EV-spacex-xai-081, EV-spacex-xai-118]"
+   ],
+   [
+    "AI 세그먼트는 구독",
+    "SI 세그먼트는 구독·데이터 라이선스·Grok 모델 API 접근과 클라우드 서비스를 판다. [EV-spacex-xai-069]"
+   ],
+   [
+    "SpaceX 는 2026-05 Anthropic",
+    "SpaceX 는 2026-05 Anthropic 에 Colossus·Colossus II 의 컴퓨트를 빌려주고 2029-05 까지 월 $1.25B 를 받는 클라우드 서비스 계약을 맺었다. [EV-spacex-xai-042]"
+   ],
+   [
+    "SpaceX 는 데이터센터 광 트랜시버",
+    "SpaceX 는 2026-07-06 데이터센터용 광 트랜시버를 설계·제조하는 Mesh Optical 을 주식 $249M 에 인수했다. [EV-spacex-xai-116]"
+   ]
+  ],
+  "drop": [
+   "Anthropic 의 SpaceX 컴퓨트 임차 계약은"
+  ]
+ },
+ "down": {
+  "replace": [
+   [
+    "Space 세그먼트는",
+    "Space 세그먼트는 2025년 영업손실 $657M, 2026년 1~9월 영업손실 $1,211M 을 냈다. [EV-spacex-xai-081, EV-spacex-xai-118]"
+   ],
+   [
+    "SpaceX 는 GPU 를 모두",
+    "SpaceX 는 2026-06 제출본에 GPU 를 모두 구매 주문으로 조달하고 직접 칩 공급자와 장기 계약이 없다고 적었다. [EV-spacex-xai-074]"
+   ],
+   [
+    "SpaceX 는 2026년 3분기 $151M",
+    "SpaceX 는 Tesla 에서 산 Megapack 을 2026년 3분기 $151M, 1~9월 $480M 유형자산으로 기록했고, Tesla 는 같은 기간 $221M, $626M 을 매출로 인식했다. [EV-spacex-xai-115, EV-spacex-xai-127]"
+   ]
+  ],
+  "add": [
+   "SpaceX 는 2026-12-01 Apollo 계열 임대인이 사는 GPU 를 최대 $51.3B 어치 빌리는 마스터 금융리스를 맺었다. [EV-spacex-xai-143]"
+  ]
+ },
+ "cite": [
+  "EV-spacex-xai-127",
+  "EV-spacex-xai-142",
+  "EV-spacex-xai-143"
+ ],
+ "reconfirm": [
+  "EV-spacex-xai-013",
+  "EV-spacex-xai-042",
+  "EV-spacex-xai-047",
+  "EV-spacex-xai-069",
+  "EV-spacex-xai-074",
+  "EV-spacex-xai-075",
+  "EV-spacex-xai-077",
+  "EV-spacex-xai-080",
+  "EV-spacex-xai-081",
+  "EV-spacex-xai-086",
+  "EV-spacex-xai-102",
+  "EV-spacex-xai-108",
+  "EV-spacex-xai-109",
+  "EV-spacex-xai-115",
+  "EV-spacex-xai-116",
+  "EV-spacex-xai-117",
+  "EV-spacex-xai-118",
+  "EV-spacex-xai-122",
+  "EV-spacex-xai-123",
+  "EV-spacex-xai-127",
+  "EV-spacex-xai-142",
+  "EV-spacex-xai-143"
+ ],
+ "reason": "보유표 칸과 매출 줄은 그대로다. 그 분야의 힘에 몫 배수를 적용한 값으로 문장을 맞추고, 12월 GPU 금융리스를 칩 조달 설명에 더하고, Tesla 와의 Megapack 거래를 같은 기간의 두 회사 금액으로 적는다"
+}

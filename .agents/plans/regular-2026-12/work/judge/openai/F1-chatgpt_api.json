@@ -1,0 +1,71 @@
+{
+ "company": "openai",
+ "factor": "F1",
+ "changes": {},
+ "judgment": {
+  "replace": [
+   [
+    "ChatGPT·API ① 은",
+    "ChatGPT·API ① 은 A 2 + B 0 + C 0 + D 1.45 + E 2.2 = 5.65 다. 매출 줄이 하나라 사업도 하나다. 소비자 구독·기업 좌석·종량 API·광고의 금액이 나뉘어 공개되지 않아(기업 매출이 '40% 넘음'·'소비자보다 큼' 같은 비율 표현뿐) 사업을 금액으로 나눌 수 없다. 고객 유형은 업무로 적었다. 2026년 3분기 매출은 기업과 소비자가 절반씩이라는 보도와 기업 매출이 소비자 매출을 넘었다는 CFO 발언 보도가 있고(2차 보도), 기업 쪽 비중이 커지고 있다."
+   ],
+   [
+    "대체 공급은 0",
+    "대체 공급은 0(격차 좁음)이다. 2026-12-23 독립 측정에서 OpenAI 는 종합 지수 2위(GPT-6.3 Astra 61, 1위 Claude Opus 5.6 은 65), 코딩 지수 3위(55, 1위 60), 에이전트 지식 업무 지수 AA-Briefcase 3위(1748, 1위 1804)이고 ARC-AGI-2 에서만 95.8% 로 1위라 동급 이상의 대체재가 출하되고 있다. Anthropic ① 과 같은 날짜, 같은 지수로 쟀다."
+   ]
+  ]
+ },
+ "up": {
+  "add": [
+   "유료 구독은 1억 건을 넘었고 주간 이용자는 12억 명이라고 CFO 가 밝혔다(2차 보도). [EV-openai-195]",
+   "2026-12-23 ARC Prize 순위표에서 GPT-6.3 Astra 는 ARC-AGI-2 95.8% 로 Claude Opus 5.6 의 95.4% 보다 높다. [EV-anthropic-280]"
+  ]
+ },
+ "down": {
+  "replace": [
+   [
+    "2026-10-08 종합 지수 1위는",
+    "2026-12-23 종합 지수 1위는 Claude Opus 5.6(max) 65 이고 GPT-6.3 Astra(max) 는 61 이다. [EV-anthropic-277]"
+   ],
+   [
+    "Coding Agent Index 에서",
+    "2026-12-23 Coding Agent Index 에서 Codex–GPT-6.3 Astra 는 55 로 Claude Code 60, Antigravity CLI 59 보다 낮다. [EV-anthropic-278]"
+   ]
+  ]
+ },
+ "cite": [
+  "EV-anthropic-277",
+  "EV-anthropic-278",
+  "EV-anthropic-279",
+  "EV-anthropic-280",
+  "EV-openai-195"
+ ],
+ "reconfirm": [
+  "EV-anthropic-277",
+  "EV-anthropic-278",
+  "EV-anthropic-279",
+  "EV-anthropic-280",
+  "EV-microsoft-010",
+  "EV-openai-195",
+  "EV-openai-017",
+  "EV-openai-053",
+  "EV-openai-062",
+  "EV-openai-063",
+  "EV-openai-094",
+  "EV-openai-097",
+  "EV-openai-102",
+  "EV-openai-136",
+  "EV-openai-139",
+  "EV-openai-140",
+  "EV-openai-141",
+  "EV-openai-144",
+  "EV-openai-147",
+  "EV-openai-149",
+  "EV-openai-154",
+  "EV-openai-156",
+  "EV-openai-172",
+  "EV-openai-173",
+  "EV-openai-174"
+ ],
+ "reason": "순위를 2026-12-23 측정으로 바꾸고 유료 구독 수를 더했다. 격차가 좁다는 판정과 나머지 입력은 그대로다.",
+ "business": "chatgpt_api"
+}

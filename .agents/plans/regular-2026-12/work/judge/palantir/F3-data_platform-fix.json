@@ -1,0 +1,36 @@
+{
+ "company": "palantir",
+ "factor": "F3",
+ "layer": "data_platform",
+ "changes": {
+  "imitators": 3
+ },
+ "judgment": {
+  "replace": [
+   [
+    "전략은 Foundry",
+    "전략은 Foundry·Gotham·AIP 플랫폼을 구독으로 파는 것이고, 상대는 회사가 경쟁자로 꼽은 대형 기업 소프트웨어 회사·정부 계약업체·시스템 통합 업체다. 이들은 지금 그 시장에서 소프트웨어와 구축 용역으로 돈을 번다. 데이터·AI 플랫폼 회사 Databricks 도 업무 맥락을 담는 온톨로지(회사 데이터와 업무 개념을 잇는 구조) 제품을 내놓고 연환산 매출 $80억을 넘겼다. Palantir 는 상대와 같은 곳(소프트웨어 구독)에서 같은 방식으로 벌어 별도 수익모델은 0 이다."
+   ]
+  ],
+  "add": [
+   "모방 불가능성은 0(이미 따라 했음)이다. 나 말고 기업에 데이터 플랫폼 소프트웨어를 계약으로 팔아 돈을 버는 같은 방식을 이미 쓰는 회사는 확정 근거로 확인되는 곳만 세어 Databricks·Oracle·Microsoft 세 곳이다. Palantir 10-K 는 경쟁사를 이름 없이 대형 기업 소프트웨어 회사로만 적어, 같은 층에서 데이터 플랫폼을 파는 것이 확인된 회사로 셌다. Oracle·Microsoft 의 같은 층 판단도 같은 제품을 파는 회사 수를 세어 0 이다. IBM·SAP·Amazon 을 더해도 두 곳 이상이라 칸은 같다."
+  ]
+ },
+ "up": null,
+ "down": {
+  "add": [
+   "Oracle 과 Microsoft 는 기업용 소프트웨어를 여러 해 계약으로 팔며 서로 직접 겨룬다. [EV-oracle-024, EV-microsoft-085]"
+  ]
+ },
+ "cite": [
+  "EV-oracle-024",
+  "EV-microsoft-085"
+ ],
+ "reconfirm": [
+  "EV-palantir-054",
+  "EV-palantir-096",
+  "EV-oracle-024",
+  "EV-microsoft-085"
+ ],
+ "reason": "같은 방식을 이미 쓰는 회사 수를 같은 층의 Oracle·Microsoft 와 같은 방법으로 채운다"
+}

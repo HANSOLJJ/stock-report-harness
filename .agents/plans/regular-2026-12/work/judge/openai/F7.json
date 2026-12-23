@@ -1,0 +1,60 @@
+{
+ "company": "openai",
+ "factor": "F7",
+ "changes": {},
+ "judgment": {
+  "replace": [
+   [
+    "조달 의존 고객인 Cursor",
+    "조달 의존 고객인 Cursor(2026-12 이름을 Grok Build 로 바꿨다)는 2026-08-14 SpaceX 에 인수돼 SpaceX 의 자금으로 대금을 낸다. SpaceX 는 2026년 3분기에 영업이익 $2,791M 을 냈지만 최근 1년(2025-10~2026-09) 전체로는 영업손실 약 $0.7B 이고(계산) 2026년 1~9월 설비투자 $48,069M 이 영업현금흐름 $13,097M 을 크게 넘어, Anthropic ⑦ 과 같이 자기 영업이익으로 대금을 내는 고객으로 읽지 않는다. OpenAI 는 2026-08 모델 공급을 2026-11-12 에 끝내겠다고 통지했다가 2026-12-02 SpaceX 와 새 계약을 맺어 공급을 이어 가기로 해, 기준일에 Grok Build 는 OpenAI 의 고객이다."
+   ],
+   [
+    "Cursor CEO 가 밝힌 5%",
+    "Cursor CEO 가 밝힌 5% 는 Cursor 트래픽에서 OpenAI 모델이 맡는 몫이지 OpenAI 매출에서 Cursor 가 차지하는 몫이 아니고, 그 몫을 공시나 회사 1차 발표로 좁힐 실측이 없다. 작음은 감점을 덜어 주는 판정이라 실측이 있어야 하므로(규칙 2.1) 가로축은 큼이다. 같은 고객 Cursor 를 둔 Anthropic ⑦ 은 공개 제출본이 단일 고객 10% 이하를 공시해 작음이고, OpenAI 는 그런 공시가 없어 큼이다. 읽기가 갈리는 이유는 잣대가 아니라 공시의 유무이고, 미확인은 감점 쪽으로 둔다. 2026년 3분기 매출이 기업과 소비자 절반씩이라는 보도와 기업 매출이 소비자 매출을 넘었다는 보도가 있으나, 조달 의존 고객의 몫을 좁히는 수치는 아니다."
+   ],
+   [
+    "Microsoft·Amazon·NVIDIA·SoftBank 가",
+    "Microsoft·Amazon·NVIDIA·SoftBank 가 OpenAI 에 투자하고 OpenAI 가 그 회사들의 클라우드와 칩을 사는 구조는 투자자 쪽 ⑦ 과 OpenAI 의 ⑧ 에서 다루고 여기서는 세지 않는다. 공급자가 OpenAI 를 위해 서는 보증도 OpenAI 가 받는 쪽이라 이 항목의 입력이 아니다."
+   ]
+  ]
+ },
+ "up": {
+  "replace": [
+   [
+    "ChatGPT 는 2026-03-31",
+    "ChatGPT 는 주간 이용자 12억 명과 유료 구독 1억 건 이상을 두어 매출이 많은 이용자에게 퍼져 있다(CFO 발언, 2차 보도). [EV-openai-195]"
+   ]
+  ]
+ },
+ "down": {
+  "replace": [
+   [
+    "스페이스X 는 2025년",
+    "SpaceX 는 2026년 1~9월 설비투자 $48,069M 이 영업현금흐름 $13,097M 을 크게 넘고, 2025년에 영업손실 $2,589M 을 냈다. [EV-spacex-xai-112, EV-spacex-xai-059]"
+   ]
+  ]
+ },
+ "cite": [
+  "EV-openai-195",
+  "EV-spacex-xai-111",
+  "EV-spacex-xai-112"
+ ],
+ "reconfirm": [
+  "EV-openai-195",
+  "EV-openai-039",
+  "EV-openai-157",
+  "EV-openai-154",
+  "EV-openai-158",
+  "EV-openai-159",
+  "EV-openai-190",
+  "EV-openai-070",
+  "EV-openai-119",
+  "EV-openai-165",
+  "EV-spacex-xai-013",
+  "EV-spacex-xai-049",
+  "EV-spacex-xai-059",
+  "EV-spacex-xai-111",
+  "EV-spacex-xai-112"
+ ],
+ "reason": "SpaceX 손익을 2026년 3분기까지로, 이용자 수를 최신 발언으로 바꿨다. Grok Build 는 새 계약으로 고객에 남고 몫이 미공시라 가로축은 큼 그대로다."
+}

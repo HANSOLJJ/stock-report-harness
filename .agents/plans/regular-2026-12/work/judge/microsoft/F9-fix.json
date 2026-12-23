@@ -1,0 +1,25 @@
+{
+ "company": "microsoft",
+ "factor": "F9",
+ "changes": {},
+ "judgment": null,
+ "up": {
+  "add": [
+   "2026년 7~9월 영업활동 현금흐름은 $58.0B 로 1년 전 $45.1B 보다 많다. [EV-microsoft-145]"
+  ]
+ },
+ "down": {
+  "add": [
+   "2026년 7~9월 설비투자는 $39.4B 로 1년 전 $19.4B 의 두 배이고, 분기 잉여현금흐름은 $25.7B 에서 $18.6B 로 줄었다(계산). [EV-microsoft-145]"
+  ]
+ },
+ "cite": [
+  "EV-microsoft-145"
+ ],
+ "reconfirm": [
+  "EV-microsoft-145",
+  "EV-microsoft-020",
+  "EV-microsoft-023"
+ ],
+ "reason": "분기 현금흐름 숫자에 10-Q 현금흐름표 근거를 단다"
+}

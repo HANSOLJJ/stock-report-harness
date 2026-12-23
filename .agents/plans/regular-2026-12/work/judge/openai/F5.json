@@ -1,0 +1,333 @@
+{
+ "company": "openai",
+ "factor": "F5",
+ "changes": {
+  "fronts": [
+   {
+    "name": "플로리다 법무장관 소송과 개발·마케팅 제한 임시 금지명령 청구",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-openai-059"
+    ]
+   },
+   {
+    "name": "캘리포니아 법무장관의 AI 에이전트 침해 조사와 소환장",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-openai-060"
+    ]
+   },
+   {
+    "name": "미국 FTC 제품 안전 조사",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-anthropic-006",
+     "EV-anthropic-032"
+    ]
+   },
+   {
+    "name": "미국 8개 주 법무장관의 소비자 보호법 소송",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-openai-170"
+    ]
+   },
+   {
+    "name": "뉴멕시코 법무장관의 AI 에이전트 조사",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-openai-169"
+    ]
+   },
+   {
+    "name": "LASST 의 Hugging Face 해킹 소송(캘리포니아 주법원)",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-openai-168"
+    ]
+   },
+   {
+    "name": "언론사 저작권 병합 소송(MDL No. 3143)",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-openai-044",
+     "EV-openai-045",
+     "EV-openai-046",
+     "EV-openai-162",
+     "EV-openai-198"
+    ]
+   },
+   {
+    "name": "USA TODAY Co. 저작권 소송",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-openai-160",
+     "EV-openai-068"
+    ]
+   },
+   {
+    "name": "X Corp·SpaceXAI 반독점 소송(OpenAI 피고)",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-openai-043"
+    ]
+   },
+   {
+    "name": "Apple 영업비밀 소송과 OpenAI 맞소송",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-openai-042",
+     "EV-openai-196",
+     "EV-openai-197"
+    ]
+   },
+   {
+    "name": "'Astra' 상표권 소송",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-openai-009"
+    ]
+   },
+   {
+    "name": "EU AI Office 의 AI 에이전트 사고 조사",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "EU",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-anthropic-146"
+    ]
+   },
+   {
+    "name": "캐나다 프라이버시 규제기관의 ChatGPT 조사 결과 이행 감시",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "Canada",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-openai-171"
+    ]
+   },
+   {
+    "name": "Musk·X.AI 의 반독점 청구(Musk v. Altman 남은 청구)",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-openai-176",
+     "EV-openai-177",
+     "EV-openai-178"
+    ]
+   },
+   {
+    "name": "X.AI 영업비밀 소송 항소(제9순회 26-4486)",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-openai-180",
+     "EV-openai-181"
+    ]
+   },
+   {
+    "name": "켄터키·로드아일랜드·뉴멕시코·뉴햄프셔의 고위험 모델 개발 금지 소송",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-alphabet-166"
+    ]
+   },
+   {
+    "name": "Cursor(SpaceX 소유, 현재 이름 Grok Build) — 경쟁사가 소유한 고객",
+    "nature": "structural_unknown",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "evidence_ids": [
+     "EV-spacex-xai-013",
+     "EV-openai-070",
+     "EV-spacex-xai-049",
+     "EV-openai-158",
+     "EV-openai-190"
+    ],
+    "note": "SpaceX 가 2026-08-14 인수했고 자체 Grok·Cursor 모델을 낸다. OpenAI 매출에서 Cursor 가 차지하는 몫은 공개 제출본·회사 1차 발표에 없어 '주요 고객'인지 미확인. OpenAI 는 2026-12-02 SpaceX 와 맺은 새 계약으로 모델 공급을 유지한다"
+   },
+   {
+    "name": "Musk·X.AI 의 영리 전환 청구(Musk v. Altman)",
+    "nature": "structural_unknown",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "evidence_ids": [
+     "EV-openai-175",
+     "EV-openai-178",
+     "EV-openai-179",
+     "EV-openai-177"
+    ],
+    "note": "재판 청구는 2026-05-18 자문 배심 평결(시효 도과)과 2026-05-20 채택으로 원고에게 불리하게 판단됐으나 남은 청구·반소 때문에 최종 판결이 없고 Musk 는 항소를 공언했다. 영리 전환이 자선을 훔친 것이라는 청구가 사업의 정당성 자체를 겨냥하는지, 전환 행위와 지배구조를 다툰 개별 소송인지 가를 수 없어 구조형 여부 미확인"
+   }
+  ]
+ },
+ "judgment": {
+  "replace": [
+   [
+    "OpenAI ⑤ 는 중립점",
+    "OpenAI ⑤ 는 중립점 12 + 동맹 2 + 적대 −8.8 = 5.2 를 정수로 반올림해 5 이다. 동맹은 지분 동맹 한 곳(SoftBank 계열과 세운 합작법인 SB OAI Japan)이라 2 다. 적대는 비용형 전선 열여섯(관할 미국·EU·캐나다 셋)에 기본 −2 와 관할 3곳 이상 −2 를 더한 −4 위에, 구조형인지 미확인인 전선 둘(Cursor, Musk 의 영리 전환 청구)이 있다. 두 전선을 구조형으로 세면 구조형 전선 둘에 최대 파트너 Microsoft 와의 긴장이 있어 다발형 −12 이고, 두 전선을 빼면 −4 라, 나쁜 쪽 −12 에서 좋은 쪽 −4 로 40% 간 −8.8 이다."
+   ],
+   [
+    "Microsoft(지분은",
+    "Microsoft(지분은 Microsoft 10-Q(2026-09-30)의 전환 기준 약 24%, 2025-10 두 회사 발표의 완전 희석 기준 약 27%)는 묶임 증거가 없어 세지 않는다. 주력 편입의 '바꾸기 어려움'이 확인되지 않는다. Microsoft 10-K 는 OpenAI 의 모델·인프라 지식재산 권리를 제품 통합용으로 갖는다고 적고, Microsoft Copilot 을 돌리는 자체 칩 Maia 200 은 OpenAI 모델을 돌린다. 그러나 Maia 200 은 같은 작업에서 Microsoft 자체 MAI 모델과 오픈소스 모델도 돌리고, Microsoft CEO 는 자사 제품에 쓰는 모델 시스템을 모든 모델을 서로 바꿔 쓸 수 있게 짰다고 밝히며 GitHub Copilot 의 자체 모델 MAI-Code-1-Flash 를 예로 들었다. Copilot 제품군은 OpenAI·Anthropic·자체 모델을 나란히 올리는 구조라 OpenAI 모델을 바꾸기 어렵다는 근거가 없다. Anthropic ⑤ 가 같은 Copilot 제품군의 Claude 계속 제공을 나란히 올린 것이라 주력 편입이 아니라고 읽은 것과 같은 잣대이고, 아래 상업 동맹 문장에서 Microsoft 가 떠날 수 있다고 본 것과 한 읽기다."
+   ],
+   [
+    "Microsoft 와의 독점",
+    "Microsoft 와의 독점·우선 조항은 Microsoft 를 묶지 않는다. 2026-04 개정 합의에서 Microsoft 는 주 클라우드 파트너로 남고 OpenAI 제품은 Azure 에 먼저 나오지만, 이 조항은 OpenAI 가 Microsoft 클라우드를 쓰게 하는 쪽이고, 같은 합의로 Microsoft 의 OpenAI 지식재산 라이선스는 비독점이 됐다. Microsoft 가 다른 회사 모델을 쓰지 못하게 하는 조항은 확정 근거에 없다. Microsoft 는 OpenAI 출자 약정 $130억 가운데 2026-09-30 까지 $120억을 넣었고(10-Q) 남은 몫의 조건을 적지 않아, 이정표 조건부 추가 출자 약정인지는 미확인이다. 규칙은 묶임이 확인될 때만 세므로 이 미확인을 지분 동맹 쪽으로 풀지 않았다."
+   ],
+   [
+    "Amazon 은 묶임",
+    "Amazon 은 묶임 증거가 없어 세지 않는다. Amazon 은 OpenAI 시리즈 C 우선주에 $150억을 넣고 $350억 추가 매입을 약정했는데, 2026년 3분기까지 합계 $500억을 모두 넣어 기준일에 남은 조건부 추가 출자 약정이 없고, 10-Q 는 그 약정에 이정표 조건을 적지 않는다. AWS 가 OpenAI Frontier 의 독점 제3자 클라우드 유통사가 된 조항은 OpenAI 가 다른 클라우드로 Frontier 를 유통하지 못하게 하는 쪽이라 Amazon 을 묶지 않는다. Amazon 은 OpenAI 모델을 쓰는 서비스를 자기와 AWS 에 내는 공동 협력 계약을 맺고 OpenAI 와 Bedrock Managed Agents 를 냈지만(제한 미리보기), Bedrock 은 자체 Nova 를 비롯한 여러 회사 모델을 코드 수정 없이 바꿔 쓰게 해 바꾸기 어려운 주력 편입이 확인되지 않는다."
+   ],
+   [
+    "NVIDIA 는 세지",
+    "NVIDIA 는 세지 않는다. NVIDIA 는 2026-03 라운드를 이끈 투자자이고 OpenAI 에 $300억을 넣었다고 보도됐다(2차 보도). 시스템을 배치할 때마다 최대 $1,000억을 넣겠다는 2025-09 발표는 의향서였고, NVIDIA 10-K 는 OpenAI 와 투자·파트너십 계약을 맺는다는 보장이 없다고 적는다. NVIDIA 10-Q(2026-10-25)는 frontier lab 한 곳을 포함한 비상장 회사들에 조건부 지분 투자 약정이 있다고 적지만 상대의 이름을 밝히지 않아, OpenAI 에 대한 이정표 조건부 추가 출자 약정으로 확인되지 않는다(미확인). PORTS-Pike 부지가 NVIDIA 보증의 대가로 NVIDIA 인프라만 들이는 조항은 OpenAI 가 그 부지에서 다른 칩을 쓰지 못하게 하는 쪽이라 NVIDIA 를 묶지 않는다. NVIDIA 제품의 핵심에 OpenAI 모델을 넣었다는 근거도 확정 근거에 없다."
+   ],
+   [
+    "비용형 전선은 열다섯",
+    "비용형 전선은 열여섯이고 관할은 미국·EU·캐나다 셋이다. 미국에는 플로리다·캘리포니아·뉴멕시코 법무장관과 8개 주의 소송·조사, 켄터키·로드아일랜드·뉴멕시코·뉴햄프셔가 AI 회사 아홉 곳을 함께 피고로 삼은 고위험 모델 개발 금지 소송, FTC 조사, 언론사 저작권 병합 소송과 USA TODAY 소송, X·SpaceXAI 반독점 소송, Musk·X.AI 가 Musk v. Altman 에서 낸 반독점 청구, X.AI 의 영업비밀 소송 항소, Apple 영업비밀 소송(OpenAI 가 2026-11-27 맞소송을 냈고 Apple 은 반소 12건의 기각을 신청했다), 상표 소송, LASST 의 Hugging Face 해킹 소송이 있다. X.AI 의 영업비밀 소송은 2026-06-15 판결로 1심이 끝났지만 X.AI 가 2026-07-13 제9순회에 항소해(26-4486) 서면 단계라 끝난 사건이 아니다. EU 에서는 AI Office 가 AI 에이전트 사고로 자료를 요구했고, 캐나다에서는 프라이버시 규제기관 넷이 ChatGPT 초기 학습의 위반을 판단한 뒤 OpenAI 가 약속한 조치의 이행을 감시해 끝나지 않은 사건이다. 모두 규제기관·소송 상대가 낸 것이라 져도 ChatGPT 와 API 수요가 남는다."
+   ],
+   [
+    "구제 조치가 진행 중인",
+    "구제 조치가 진행 중인 전선은 없다. 플로리다의 개발·마케팅 제한 임시 금지명령, 8개 주의 청소년용 제품 변경·자기개선 모델 개발 중단, 켄터키 등 네 주가 청구한 독립 검증 없는 고위험 모델 개발·출시의 예비 금지명령, LASST 의 무단 접속 금지명령, 두 저작권 소송의 모델·학습 데이터셋 폐기는 모두 판결 전 청구다. NYT 저작권 소송은 약식판결 서면이 2026-11-20 끝났고 판결이 없다. 캐나다의 조치는 OpenAI 가 스스로 약속하고 이행을 점검받는 것이라 규제기관의 구제 명령이 아니다(SpaceX 의 영국 Ofcom 자발적 약속과 같은 잣대)."
+   ],
+   [
+    "8개 주와 플로리다",
+    "8개 주와 플로리다 청구는 안전장치와 청소년 보호를 요구한 규제기관 소송이고, 켄터키 등 네 주의 소송은 금전 제재 없이 독립 검증을 거치지 않은 고위험 개발만 겨냥하며, 저작권 소송은 권리자가 자기 저작물이 들어간 모델로 한정해 다투며, 반독점·영업비밀 소송은 경쟁사가 특정 거래와 행위를 다툰다. 그래서 이 전선들은 사업의 정당성 자체를 겨냥한 적대가 아니다. FTC 와 EU AI Office 조사, 켄터키 등 네 주의 소송은 Anthropic 에도 함께 걸려 두 회사에 같은 비용형으로 적었다."
+   ]
+  ],
+  "add": [
+   "미출시 모델 GPT-Ada 의 접근을 일부 파트너에게 유료로 파는 Voyager 는 단순 판매이고 상대를 묶는 약정이 확인되지 않아 동맹으로 세지 않는다."
+  ]
+ },
+ "up": null,
+ "down": {
+  "replace": [
+   [
+    "NYT 등 언론사 저작권 소송은",
+    "NYT 등 언론사 저작권 소송은 MDL No. 3143 으로 병합됐고 NYT 소장은 GPT 모델과 학습 데이터셋의 폐기를 청구하며, 약식판결 서면은 2026-11-20 끝났고 판결은 없다. [EV-openai-044, EV-openai-045, EV-openai-162, EV-openai-198]"
+   ],
+   [
+    "Apple 은 2026-07-10",
+    "Apple 은 2026-07-10 OpenAI 를 영업비밀 침해로 제소했고, OpenAI 가 2026-11-27 낸 맞소송의 반소 12건을 기각해 달라고 신청했다. [EV-openai-042, EV-openai-196, EV-openai-197]"
+   ],
+   [
+    "Amazon 은 OpenAI 추가 매입",
+    "Amazon 은 OpenAI 추가 매입 약정 $350억 가운데 남은 $213억을 2026년 3분기에 넣어 시리즈 C 투자 $500억을 모두 집행했고 남은 추가 출자 약정이 없다. [EV-amazon-019, EV-amazon-114]"
+   ]
+  ],
+  "add": [
+   "켄터키·로드아일랜드·뉴멕시코·뉴햄프셔는 2026-12 OpenAI 를 포함한 AI 회사들을 상대로 독립 검증 없는 고위험 모델 개발·출시를 멈추라는 연방 소송을 내고 예비 금지명령을 청구했다. [EV-alphabet-166]"
+  ]
+ },
+ "cite": [
+  "EV-alphabet-166",
+  "EV-amazon-114",
+  "EV-openai-190",
+  "EV-openai-196",
+  "EV-openai-197",
+  "EV-openai-198"
+ ],
+ "reconfirm": [
+  "EV-alphabet-166",
+  "EV-anthropic-006",
+  "EV-anthropic-032",
+  "EV-anthropic-146",
+  "EV-amazon-019",
+  "EV-amazon-114",
+  "EV-amazon-091",
+  "EV-amazon-102",
+  "EV-amazon-061",
+  "EV-microsoft-003",
+  "EV-microsoft-010",
+  "EV-microsoft-014",
+  "EV-microsoft-015",
+  "EV-microsoft-071",
+  "EV-microsoft-109",
+  "EV-spacex-xai-013",
+  "EV-spacex-xai-049",
+  "EV-openai-190",
+  "EV-openai-196",
+  "EV-openai-197",
+  "EV-openai-198",
+  "EV-openai-199",
+  "EV-openai-165",
+  "EV-openai-059",
+  "EV-openai-060",
+  "EV-openai-170",
+  "EV-openai-169",
+  "EV-openai-168",
+  "EV-openai-044",
+  "EV-openai-045",
+  "EV-openai-046",
+  "EV-openai-162",
+  "EV-openai-160",
+  "EV-openai-068",
+  "EV-openai-043",
+  "EV-openai-042",
+  "EV-openai-009",
+  "EV-openai-171",
+  "EV-openai-176",
+  "EV-openai-177",
+  "EV-openai-178",
+  "EV-openai-180",
+  "EV-openai-181",
+  "EV-openai-070",
+  "EV-openai-158",
+  "EV-openai-175",
+  "EV-openai-179",
+  "EV-openai-122",
+  "EV-openai-185",
+  "EV-openai-124",
+  "EV-openai-167",
+  "EV-openai-069",
+  "EV-openai-120",
+  "EV-openai-041",
+  "EV-openai-189",
+  "EV-openai-166",
+  "EV-openai-130"
+ ],
+ "reason": "네 주의 고위험 모델 개발 금지 소송을 비용형 전선으로 더하고, Cursor 공급이 새 계약으로 유지되는 사실과 Apple 맞소송·NYT 서면 종결을 반영했다."
+}

@@ -1,0 +1,16 @@
+{
+ "company": "anthropic",
+ "factor": "F7",
+ "changes": {},
+ "judgment": null,
+ "up": null,
+ "down": null,
+ "cite": [
+  "EV-anthropic-293"
+ ],
+ "reconfirm": [
+  "EV-anthropic-293",
+  "EV-anthropic-260"
+ ],
+ "reason": "분기 영업손익에 투자설명서 분기 손익표 근거를 단다"
+}

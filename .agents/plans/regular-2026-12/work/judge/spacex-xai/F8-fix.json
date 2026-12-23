@@ -1,0 +1,46 @@
+{
+ "company": "spacex-xai",
+ "factor": "F8",
+ "changes": {},
+ "judgment": {
+  "replace": [
+   [
+    "같은 계약을 Anthropic 쪽에서는 해지할 수 있는 계약이라 약정 축에 넣지 않는다.",
+    "같은 계약을 Anthropic 쪽에서는 처음 해지할 수 없는 기간(2027년 1월·3월까지)의 대금만 약정에 드는 것으로 읽고, 그 뒤의 대금은 90일 통지로 해지할 수 있어 넣지 않는다. 그 기간의 금액은 공시되지 않아 Anthropic 의 약정 배수에는 더하지 못했다(미확인). 공급자에게는 짧은 해지 통지가 매출 의존을 키우고 고객에게는 떠날 길을 열어 주므로, 관계의 종류(공급자인가 고객인가)에 따라 읽는 축이 다를 뿐 계약의 성격은 같게 읽는다. Google 이 SpaceX 컴퓨트에 월 $9.2억을 낸다는 것과 로이터가 Anthropic·Google·Reflection AI 를 컴퓨트 고객으로 든 것은 2차 보도라 고객 축 수치로 쓰지 않는다. CFO 가 밝힌 연 $13.3B 규모의 네 번째 대형 AI 용량 계약도 2차 보도이고 고객 이름이 없어 넣지 않는다."
+   ]
+  ]
+ },
+ "up": null,
+ "down": null,
+ "cite": [
+  "EV-anthropic-255"
+ ],
+ "reconfirm": [
+  "EV-spacex-xai-065",
+  "EV-spacex-xai-121",
+  "EV-spacex-xai-078",
+  "EV-spacex-xai-142",
+  "EV-spacex-xai-103",
+  "EV-spacex-xai-141",
+  "EV-spacex-xai-140",
+  "EV-spacex-xai-110",
+  "EV-spacex-xai-059",
+  "EV-spacex-xai-111",
+  "EV-spacex-xai-105",
+  "EV-spacex-xai-076",
+  "EV-spacex-xai-143",
+  "EV-spacex-xai-072",
+  "EV-spacex-xai-074",
+  "EV-spacex-xai-047",
+  "EV-spacex-xai-136",
+  "EV-spacex-xai-048",
+  "EV-anthropic-286",
+  "EV-spacex-xai-108",
+  "EV-anthropic-062",
+  "EV-spacex-xai-101",
+  "EV-spacex-xai-144",
+  "EV-spacex-xai-146",
+  "EV-anthropic-255"
+ ],
+ "reason": "같은 SpaceXAI 계약의 해지 조건을 Anthropic ⑧ 과 같은 문언으로 적는다. 칸과 점수는 바뀌지 않는다."
+}

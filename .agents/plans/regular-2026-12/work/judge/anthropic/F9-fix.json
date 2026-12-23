@@ -1,0 +1,34 @@
+{
+ "company": "anthropic",
+ "factor": "F9",
+ "changes": {},
+ "judgment": null,
+ "up": {
+  "replace": [
+   [
+    "2026년 2분기 영업이익은",
+    "2026년 2분기 영업이익은 +$974M 이다. [EV-anthropic-293]"
+   ]
+  ]
+ },
+ "down": {
+  "replace": [
+   [
+    "영업손익은 2025년 4분기",
+    "영업손익은 2025년 4분기 −$2,836M, 2026년 1분기 −$1,667M 이다. [EV-anthropic-293]"
+   ],
+   [
+    "2026년 3분기 영업손익은",
+    "2026년 3분기 영업손익은 2분기 흑자에서 −$567M 으로 돌아섰다. [EV-anthropic-293]"
+   ]
+  ]
+ },
+ "cite": [
+  "EV-anthropic-293"
+ ],
+ "reconfirm": [
+  "EV-anthropic-293",
+  "EV-anthropic-232"
+ ],
+ "reason": "분기 영업손익 줄의 근거를 투자설명서 분기 손익표로 맞춘다"
+}

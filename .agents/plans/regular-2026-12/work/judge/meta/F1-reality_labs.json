@@ -1,0 +1,41 @@
+{
+ "company": "meta",
+ "factor": "F1",
+ "business": "reality_labs",
+ "changes": {
+  "substitutes": "ships_unmeasured"
+ },
+ "judgment": {
+  "replace": [
+   [
+    "Reality Labs ① 은",
+    "Reality Labs ① 은 A 미확인 2.4 + B 미확인 1.6 + C 0.4 + D·E 미확인 3.2 = 7.6 이다. 고객은 기기를 사는 소비자다. 이 사업은 맞는 시장 정의표가 없어 시장을 잇지 않았고(AI 안경·XR 기기 조사기관 자료 사이에 점유율 방향이 갈린다) D·E 는 각 1.6(미확인)이다."
+   ],
+   [
+    "대체 공급은 미확인",
+    "대체 공급은 '출하되지만 격차 미측정'이다. Samsung 이 Google 과 만든 AI 안경이 2026-12-10 한국에서 판매를 시작했고 Samsung 의 헤드셋 Galaxy XR 도 미국·한국에서 팔리며, RayNeo·Alibaba·XREAL·Xiaomi 도 AI 안경·XR 기기를 출하한다. 격차를 잰 독립 측정은 확정 근거에 없고, 출하 점유율은 D·E 가 세는 속성이라 격차의 근거로 쓰지 않는다."
+   ]
+  ]
+ },
+ "up": null,
+ "down": {
+  "add": [
+   "Samsung 이 Google 과 만든 AI 안경은 2026-12-10 한국에서 판매를 시작했고 같은 날 미국 판매가 예고됐다. [EV-meta-152]",
+   "Samsung 의 헤드셋 Galaxy XR 은 미국·한국에서 $1,800 에 팔린다. [EV-meta-153]"
+  ]
+ },
+ "cite": [
+  "EV-meta-152",
+  "EV-meta-153"
+ ],
+ "reconfirm": [
+  "EV-meta-085",
+  "EV-meta-099",
+  "EV-meta-101",
+  "EV-meta-106",
+  "EV-meta-126",
+  "EV-meta-152",
+  "EV-meta-153"
+ ],
+ "reason": "경쟁 AI 안경과 헤드셋의 판매를 확인해 대체 공급 칸을 옮긴다"
+}

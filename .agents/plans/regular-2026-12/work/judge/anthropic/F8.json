@@ -1,0 +1,52 @@
+{
+ "company": "anthropic",
+ "factor": "F8",
+ "changes": {},
+ "judgment": {
+  "replace": [
+   [
+    "항목별로는 Microsoft",
+    "항목별로는 Microsoft 최소 $47.2B(최대 $49.2B, 2026-11~2033-06), Google 최소 약 $121.3B(2026-04~2033-07), Amazon 최소 $110.0B(2026-05~2036-04)가 실제 사용량과 무관하게 내야 하는 해지 불가 약정이고, Broadcom 5년 장비 임대가 이자를 빼고 약 $161.2B 다. 미개시 리스는 대체로 2026~2028 에 개시되고 가중 평균 기간이 약 10년이라 같은 배수라도 한 해 부담은 그보다 작다. 2026-12-15 보도된 Macquarie 시드니 데이터센터 15년 단독 임차는 임차료 총액이 공시되지 않아 합계에 넣지 않았다(미확인)."
+   ]
+  ],
+  "add": [
+   "Nscale 의 웨스트버지니아 데이터센터는 건물 일부가 무너지고 금융이 무산돼 공사가 멈췄고, Anthropic 이 2월까지 $31B 를 넘는 금융을 정리할 시간을 주되 마련되지 않으면 빠질 수 있다는 보도가 있다(2차 보도). 계약이 해지됐다는 공시가 없어 약정 칸에서 빼지 않는다. 보도된 약 $31B 를 모두 빼도 약 $743B 로 최근 1년 매출의 약 21.1배라 같은 칸이다(계산). 이 일은 용량이 예정대로 들어오지 않을 위험이기도 하지만 공급자 한 곳의 한 부지라 공급 축의 칸은 바뀌지 않는다."
+  ]
+ },
+ "up": null,
+ "down": {
+  "add": [
+   "Nscale 의 웨스트버지니아 데이터센터는 건물 일부가 무너지고 금융이 무산돼 Anthropic 이 받기로 한 용량이 늦어지거나 사라질 수 있다는 보도가 있다(2차 보도). [EV-anthropic-283]",
+   "Anthropic 은 Macquarie Technology 의 시드니 데이터센터를 15년 동안 단독 임차하기로 했다(2차 보도). [EV-anthropic-282]"
+  ]
+ },
+ "cite": [
+  "EV-anthropic-282",
+  "EV-anthropic-283"
+ ],
+ "reconfirm": [
+  "EV-anthropic-282",
+  "EV-anthropic-283",
+  "EV-anthropic-248",
+  "EV-anthropic-249",
+  "EV-anthropic-250",
+  "EV-anthropic-251",
+  "EV-anthropic-252",
+  "EV-anthropic-253",
+  "EV-anthropic-254",
+  "EV-anthropic-255",
+  "EV-anthropic-256",
+  "EV-anthropic-232",
+  "EV-anthropic-260",
+  "EV-anthropic-223",
+  "EV-anthropic-202",
+  "EV-anthropic-185",
+  "EV-anthropic-186",
+  "EV-anthropic-221",
+  "EV-anthropic-230",
+  "EV-anthropic-224",
+  "EV-anthropic-213",
+  "EV-anthropic-231"
+ ],
+ "reason": "Nscale 공사 중단과 시드니 임차 보도를 판정과 내릴 근거에 더했다. 약정 배수와 네 축의 칸은 그대로다."
+}

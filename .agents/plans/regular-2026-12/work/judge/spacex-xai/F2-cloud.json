@@ -1,0 +1,32 @@
+{
+ "company": "spacex-xai",
+ "factor": "F2",
+ "layer": "cloud",
+ "changes": {},
+ "judgment": {
+  "replace": [
+   [
+    "패러다임 적응은",
+    "패러다임 적응은 '새 판용 제품을 냈고 채택 지표가 1년 사이 두 배 이상'이다. AI 컴퓨트를 고정 월 요금으로 빌려주는 클라우드 서비스를 2026년 2분기에 팔기 시작했고, 이 서비스가 든 SI(초지능, Super Intelligence) Solutions & Infrastructure 매출이 2025년 3분기 $359M 에서 2026년 3분기 $7,022M 으로 19.56배가 됐다(계산). 이 줄에는 X·Grok 구독, 데이터 라이선스, 2026-08-14 인수한 Cursor 의 매출 $608M 도 섞여 있고, Cursor 를 빼도 $6,414M 으로 17.87배라 만점 문턱 4배를 넘는다(계산). 회사는 증가를 주로 클라우드 서비스의 분기 전체 제공과 신규 계약으로 설명한다."
+   ],
+   [
+    "표준 선점은 0",
+    "표준 선점은 0 이다. 클라우드 층에서 최근 2년 안에 새로 퍼진 SpaceX 규격은 2026-12-23 까지 확정한 근거에서 찾지 못했다."
+   ]
+  ]
+ },
+ "up": null,
+ "down": null,
+ "cite": [],
+ "reconfirm": [
+  "EV-spacex-xai-066",
+  "EV-spacex-xai-102",
+  "EV-spacex-xai-108",
+  "EV-spacex-xai-109",
+  "EV-spacex-xai-110",
+  "EV-spacex-xai-117",
+  "EV-spacex-xai-121",
+  "EV-spacex-xai-124"
+ ],
+ "reason": "매출 배수 19.56 을 10-Q 표에서 다시 확인했다. 칸은 그대로 두고 SI 의 뜻과 확인 시점을 적는다"
+}
