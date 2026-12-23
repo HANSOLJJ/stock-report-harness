@@ -50509,435 +50509,6 @@
       "note": "공급자 지원 비중의 둘째 성분을 2026-10-25 관측과 같은 정의로 직전 분기 말에도 적는다. 이 값이 있어야 직전 분기 비중과 견줄 수 있다."
     },
     {
-      "observation_id": "alphabet.price.2026-12-21",
-      "company_id": "alphabet",
-      "metric": "price",
-      "value": 290.1600036621094,
-      "unit": "USD/share",
-      "as_of": "2026-12-21",
-      "kind": "actual",
-      "source_id": "SRC-YF-2026-12-22",
-      "status": "verified",
-      "basis": {
-        "currency": "USD",
-        "share_basis": "common",
-        "adr_ratio": null
-      }
-    },
-    {
-      "observation_id": "alphabet.market_cap.2026-12-21",
-      "company_id": "alphabet",
-      "metric": "market_cap",
-      "value": 3567227085021.9727,
-      "unit": "USD",
-      "as_of": "2026-12-21",
-      "kind": "actual",
-      "source_id": "SRC-YF-2026-12-22",
-      "status": "verified",
-      "basis": {
-        "method": "price_x_shares",
-        "shares_outstanding": 12294000000,
-        "shares_as_of": "2026-12-23",
-        "shares_timing": "current_at_fetch"
-      }
-    },
-    {
-      "observation_id": "apple.price.2026-12-21",
-      "company_id": "apple",
-      "metric": "price",
-      "value": 342.010009765625,
-      "unit": "USD/share",
-      "as_of": "2026-12-21",
-      "kind": "actual",
-      "source_id": "SRC-YF-2026-12-22",
-      "status": "verified",
-      "basis": {
-        "currency": "USD",
-        "share_basis": "common",
-        "adr_ratio": null
-      }
-    },
-    {
-      "observation_id": "apple.market_cap.2026-12-21",
-      "company_id": "apple",
-      "metric": "market_cap",
-      "value": 4970151707735.84,
-      "unit": "USD",
-      "as_of": "2026-12-21",
-      "kind": "actual",
-      "source_id": "SRC-YF-2026-12-22",
-      "status": "verified",
-      "basis": {
-        "method": "price_x_shares",
-        "shares_outstanding": 14532182000,
-        "shares_as_of": "2026-12-23",
-        "shares_timing": "current_at_fetch"
-      }
-    },
-    {
-      "observation_id": "tsmc.price.2026-12-21",
-      "company_id": "tsmc",
-      "metric": "price",
-      "value": 358.0400085449219,
-      "unit": "USD/share",
-      "as_of": "2026-12-21",
-      "kind": "actual",
-      "source_id": "SRC-YF-2026-12-22",
-      "status": "verified",
-      "basis": {
-        "currency": "USD",
-        "share_basis": "adr",
-        "adr_ratio": 5
-      }
-    },
-    {
-      "observation_id": "tsmc.market_cap.2026-12-21",
-      "company_id": "tsmc",
-      "metric": "market_cap",
-      "value": null,
-      "unit": "USD",
-      "as_of": "2026-12-21",
-      "kind": "actual",
-      "source_id": "SRC-YF-2026-12-22",
-      "status": "collection_failed",
-      "basis": {
-        "method": "vendor_market_cap",
-        "shares_outstanding": 5186472994,
-        "fetched_at": "2026-12-23"
-      },
-      "note": "ADR 시총은 종가일(2026-12-21)과 하루 이내에 조회한 vendor_market_cap 만 쓴다 — 조회일 2026-12-23, 벤더 시총 있음"
-    },
-    {
-      "observation_id": "spacex-xai.price.2026-12-21",
-      "company_id": "spacex-xai",
-      "metric": "price",
-      "value": 151.77000427246094,
-      "unit": "USD/share",
-      "as_of": "2026-12-21",
-      "kind": "actual",
-      "source_id": "SRC-YF-2026-12-22",
-      "status": "verified",
-      "basis": {
-        "currency": "USD",
-        "share_basis": "common",
-        "adr_ratio": null
-      }
-    },
-    {
-      "observation_id": "spacex-xai.market_cap.2026-12-21",
-      "company_id": "spacex-xai",
-      "metric": "market_cap",
-      "value": 2061198097139.4941,
-      "unit": "USD",
-      "as_of": "2026-12-21",
-      "kind": "actual",
-      "source_id": "SRC-YF-2026-12-22",
-      "status": "verified",
-      "basis": {
-        "method": "price_x_shares",
-        "shares_outstanding": 13581063709,
-        "shares_as_of": "2026-12-23",
-        "shares_timing": "current_at_fetch"
-      }
-    },
-    {
-      "observation_id": "anthropic.price.2026-12-21",
-      "company_id": "anthropic",
-      "metric": "price",
-      "value": 148.5,
-      "unit": "USD/share",
-      "as_of": "2026-12-21",
-      "kind": "actual",
-      "source_id": "SRC-YF-2026-12-22",
-      "status": "verified",
-      "basis": {
-        "currency": "USD",
-        "share_basis": "common",
-        "adr_ratio": null
-      }
-    },
-    {
-      "observation_id": "anthropic.market_cap.2026-12-21",
-      "company_id": "anthropic",
-      "metric": "market_cap",
-      "value": 1984946377689.0,
-      "unit": "USD",
-      "as_of": "2026-12-21",
-      "kind": "actual",
-      "source_id": "SRC-YF-2026-12-22",
-      "status": "verified",
-      "basis": {
-        "method": "price_x_shares",
-        "shares_outstanding": 13366642274,
-        "shares_as_of": "2026-12-23",
-        "shares_timing": "current_at_fetch"
-      }
-    },
-    {
-      "observation_id": "amazon.price.2026-12-21",
-      "company_id": "amazon",
-      "metric": "price",
-      "value": 269.6199951171875,
-      "unit": "USD/share",
-      "as_of": "2026-12-21",
-      "kind": "actual",
-      "source_id": "SRC-YF-2026-12-22",
-      "status": "verified",
-      "basis": {
-        "currency": "USD",
-        "share_basis": "common",
-        "adr_ratio": null
-      }
-    },
-    {
-      "observation_id": "amazon.market_cap.2026-12-21",
-      "company_id": "amazon",
-      "metric": "market_cap",
-      "value": 2915438297265.1934,
-      "unit": "USD",
-      "as_of": "2026-12-21",
-      "kind": "actual",
-      "source_id": "SRC-YF-2026-12-22",
-      "status": "verified",
-      "basis": {
-        "method": "price_x_shares",
-        "shares_outstanding": 10813138306,
-        "shares_as_of": "2026-12-23",
-        "shares_timing": "current_at_fetch"
-      }
-    },
-    {
-      "observation_id": "microsoft.price.2026-12-21",
-      "company_id": "microsoft",
-      "metric": "price",
-      "value": 458.760009765625,
-      "unit": "USD/share",
-      "as_of": "2026-12-21",
-      "kind": "actual",
-      "source_id": "SRC-YF-2026-12-22",
-      "status": "verified",
-      "basis": {
-        "currency": "USD",
-        "share_basis": "common",
-        "adr_ratio": null
-      }
-    },
-    {
-      "observation_id": "microsoft.market_cap.2026-12-21",
-      "company_id": "microsoft",
-      "metric": "market_cap",
-      "value": 3406841085196.951,
-      "unit": "USD",
-      "as_of": "2026-12-21",
-      "kind": "actual",
-      "source_id": "SRC-YF-2026-12-22",
-      "status": "verified",
-      "basis": {
-        "method": "price_x_shares",
-        "shares_outstanding": 7426194552,
-        "shares_as_of": "2026-12-23",
-        "shares_timing": "current_at_fetch"
-      }
-    },
-    {
-      "observation_id": "meta.price.2026-12-21",
-      "company_id": "meta",
-      "metric": "price",
-      "value": 722.489990234375,
-      "unit": "USD/share",
-      "as_of": "2026-12-21",
-      "kind": "actual",
-      "source_id": "SRC-YF-2026-12-22",
-      "status": "verified",
-      "basis": {
-        "currency": "USD",
-        "share_basis": "common",
-        "adr_ratio": null
-      }
-    },
-    {
-      "observation_id": "meta.market_cap.2026-12-21",
-      "company_id": "meta",
-      "metric": "market_cap",
-      "value": 1846858717916.6765,
-      "unit": "USD",
-      "as_of": "2026-12-21",
-      "kind": "actual",
-      "source_id": "SRC-YF-2026-12-22",
-      "status": "verified",
-      "basis": {
-        "method": "price_x_shares",
-        "shares_outstanding": 2556241253,
-        "shares_as_of": "2026-12-23",
-        "shares_timing": "current_at_fetch"
-      }
-    },
-    {
-      "observation_id": "nvidia.price.2026-12-21",
-      "company_id": "nvidia",
-      "metric": "price",
-      "value": 141.44000244140625,
-      "unit": "USD/share",
-      "as_of": "2026-12-21",
-      "kind": "actual",
-      "source_id": "SRC-YF-2026-12-22",
-      "status": "verified",
-      "basis": {
-        "currency": "USD",
-        "share_basis": "common",
-        "adr_ratio": null
-      }
-    },
-    {
-      "observation_id": "nvidia.market_cap.2026-12-21",
-      "company_id": "nvidia",
-      "metric": "market_cap",
-      "value": 3394560058593.75,
-      "unit": "USD",
-      "as_of": "2026-12-21",
-      "kind": "actual",
-      "source_id": "SRC-YF-2026-12-22",
-      "status": "verified",
-      "basis": {
-        "method": "price_x_shares",
-        "shares_outstanding": 24000000000,
-        "shares_as_of": "2026-12-23",
-        "shares_timing": "current_at_fetch"
-      }
-    },
-    {
-      "observation_id": "oracle.price.2026-12-21",
-      "company_id": "oracle",
-      "metric": "price",
-      "value": 120.9800033569336,
-      "unit": "USD/share",
-      "as_of": "2026-12-21",
-      "kind": "actual",
-      "source_id": "SRC-YF-2026-12-22",
-      "status": "verified",
-      "basis": {
-        "currency": "USD",
-        "share_basis": "common",
-        "adr_ratio": null
-      }
-    },
-    {
-      "observation_id": "oracle.market_cap.2026-12-21",
-      "company_id": "oracle",
-      "metric": "market_cap",
-      "value": 379810308598.9151,
-      "unit": "USD",
-      "as_of": "2026-12-21",
-      "kind": "actual",
-      "source_id": "SRC-YF-2026-12-22",
-      "status": "verified",
-      "basis": {
-        "method": "price_x_shares",
-        "shares_outstanding": 3139447000,
-        "shares_as_of": "2026-12-23",
-        "shares_timing": "current_at_fetch"
-      }
-    },
-    {
-      "observation_id": "tesla.price.2026-12-21",
-      "company_id": "tesla",
-      "metric": "price",
-      "value": 391.5400085449219,
-      "unit": "USD/share",
-      "as_of": "2026-12-21",
-      "kind": "actual",
-      "source_id": "SRC-YF-2026-12-22",
-      "status": "verified",
-      "basis": {
-        "currency": "USD",
-        "share_basis": "common",
-        "adr_ratio": null
-      }
-    },
-    {
-      "observation_id": "tesla.market_cap.2026-12-21",
-      "company_id": "tesla",
-      "metric": "market_cap",
-      "value": 1547662879952.848,
-      "unit": "USD",
-      "as_of": "2026-12-21",
-      "kind": "actual",
-      "source_id": "SRC-YF-2026-12-22",
-      "status": "verified",
-      "basis": {
-        "method": "price_x_shares",
-        "shares_outstanding": 3952757946,
-        "shares_as_of": "2026-12-23",
-        "shares_timing": "current_at_fetch"
-      }
-    },
-    {
-      "observation_id": "palantir.price.2026-12-21",
-      "company_id": "palantir",
-      "metric": "price",
-      "value": 207.0399932861328,
-      "unit": "USD/share",
-      "as_of": "2026-12-21",
-      "kind": "actual",
-      "source_id": "SRC-YF-2026-12-22",
-      "status": "verified",
-      "basis": {
-        "currency": "USD",
-        "share_basis": "common",
-        "adr_ratio": null
-      }
-    },
-    {
-      "observation_id": "palantir.market_cap.2026-12-21",
-      "company_id": "palantir",
-      "metric": "market_cap",
-      "value": 498862340839.91394,
-      "unit": "USD",
-      "as_of": "2026-12-21",
-      "kind": "actual",
-      "source_id": "SRC-YF-2026-12-22",
-      "status": "verified",
-      "basis": {
-        "method": "price_x_shares",
-        "shares_outstanding": 2409497474,
-        "shares_as_of": "2026-12-23",
-        "shares_timing": "current_at_fetch"
-      }
-    },
-    {
-      "observation_id": "alibaba.price.2026-12-21",
-      "company_id": "alibaba",
-      "metric": "price",
-      "value": 84.72000122070312,
-      "unit": "USD/share",
-      "as_of": "2026-12-21",
-      "kind": "actual",
-      "source_id": "SRC-YF-2026-12-22",
-      "status": "verified",
-      "basis": {
-        "currency": "USD",
-        "share_basis": "ads",
-        "adr_ratio": 8
-      }
-    },
-    {
-      "observation_id": "alibaba.market_cap.2026-12-21",
-      "company_id": "alibaba",
-      "metric": "market_cap",
-      "value": null,
-      "unit": "USD",
-      "as_of": "2026-12-21",
-      "kind": "actual",
-      "source_id": "SRC-YF-2026-12-22",
-      "status": "collection_failed",
-      "basis": {
-        "method": "vendor_market_cap",
-        "shares_outstanding": 2489520139,
-        "fetched_at": "2026-12-23"
-      },
-      "note": "ADR 시총은 종가일(2026-12-21)과 하루 이내에 조회한 vendor_market_cap 만 쓴다 — 조회일 2026-12-23, 벤더 시총 있음"
-    },
-    {
       "observation_id": "oracle.ocf_ttm.sec20261130",
       "company_id": "oracle",
       "metric": "ocf_ttm",
@@ -53644,6 +53215,422 @@
       },
       "raw": "OpenAI’s third-quarter revenue rose about 50% from the previous quarter to roughly $10 billion",
       "note": "근거 등급: 분기 매출과 밸류는 2차 보도, 2025년 4분기 범위는 회사 1차 발표. 밸류와 매출의 시점을 함께 옮겼다."
+    },
+    {
+      "observation_id": "alphabet.price.2026-12-22",
+      "company_id": "alphabet",
+      "metric": "price",
+      "value": 289.9200134277344,
+      "unit": "USD/share",
+      "as_of": "2026-12-22",
+      "kind": "actual",
+      "source_id": "SRC-YF-2026-12-22",
+      "status": "verified",
+      "basis": {
+        "currency": "USD",
+        "share_basis": "common",
+        "adr_ratio": null
+      }
+    },
+    {
+      "observation_id": "alphabet.market_cap.2026-12-22",
+      "company_id": "alphabet",
+      "metric": "market_cap",
+      "value": 3564276480000.0,
+      "unit": "USD",
+      "as_of": "2026-12-22",
+      "kind": "actual",
+      "source_id": "SRC-YF-2026-12-22",
+      "status": "verified",
+      "basis": {
+        "method": "vendor_market_cap",
+        "shares_outstanding": 12294000000,
+        "fetched_at": "2026-12-23"
+      }
+    },
+    {
+      "observation_id": "apple.price.2026-12-22",
+      "company_id": "apple",
+      "metric": "price",
+      "value": 341.5400085449219,
+      "unit": "USD/share",
+      "as_of": "2026-12-22",
+      "kind": "actual",
+      "source_id": "SRC-YF-2026-12-22",
+      "status": "verified",
+      "basis": {
+        "currency": "USD",
+        "share_basis": "common",
+        "adr_ratio": null
+      }
+    },
+    {
+      "observation_id": "apple.market_cap.2026-12-22",
+      "company_id": "apple",
+      "metric": "market_cap",
+      "value": 4963321440280.0,
+      "unit": "USD",
+      "as_of": "2026-12-22",
+      "kind": "actual",
+      "source_id": "SRC-YF-2026-12-22",
+      "status": "verified",
+      "basis": {
+        "method": "vendor_market_cap",
+        "shares_outstanding": 14532182000,
+        "fetched_at": "2026-12-23"
+      }
+    },
+    {
+      "observation_id": "tsmc.price.2026-12-22",
+      "company_id": "tsmc",
+      "metric": "price",
+      "value": 347.0899963378906,
+      "unit": "USD/share",
+      "as_of": "2026-12-22",
+      "kind": "actual",
+      "source_id": "SRC-YF-2026-12-22",
+      "status": "verified",
+      "basis": {
+        "currency": "USD",
+        "share_basis": "adr",
+        "adr_ratio": 5
+      }
+    },
+    {
+      "observation_id": "tsmc.market_cap.2026-12-22",
+      "company_id": "tsmc",
+      "metric": "market_cap",
+      "value": 1800172911487.46,
+      "unit": "USD",
+      "as_of": "2026-12-22",
+      "kind": "actual",
+      "source_id": "SRC-YF-2026-12-22",
+      "status": "verified",
+      "basis": {
+        "method": "vendor_market_cap",
+        "shares_outstanding": 5186472994,
+        "fetched_at": "2026-12-23"
+      }
+    },
+    {
+      "observation_id": "spacex-xai.price.2026-12-22",
+      "company_id": "spacex-xai",
+      "metric": "price",
+      "value": 150.35000610351562,
+      "unit": "USD/share",
+      "as_of": "2026-12-22",
+      "kind": "actual",
+      "source_id": "SRC-YF-2026-12-22",
+      "status": "verified",
+      "basis": {
+        "currency": "USD",
+        "share_basis": "common",
+        "adr_ratio": null
+      }
+    },
+    {
+      "observation_id": "spacex-xai.market_cap.2026-12-22",
+      "company_id": "spacex-xai",
+      "metric": "market_cap",
+      "value": 2041912928648.15,
+      "unit": "USD",
+      "as_of": "2026-12-22",
+      "kind": "actual",
+      "source_id": "SRC-YF-2026-12-22",
+      "status": "verified",
+      "basis": {
+        "method": "vendor_market_cap",
+        "shares_outstanding": 13581063709,
+        "fetched_at": "2026-12-23"
+      }
+    },
+    {
+      "observation_id": "anthropic.price.2026-12-22",
+      "company_id": "anthropic",
+      "metric": "price",
+      "value": 137.85000610351562,
+      "unit": "USD/share",
+      "as_of": "2026-12-22",
+      "kind": "actual",
+      "source_id": "SRC-YF-2026-12-22",
+      "status": "verified",
+      "basis": {
+        "currency": "USD",
+        "share_basis": "common",
+        "adr_ratio": null
+      }
+    },
+    {
+      "observation_id": "anthropic.market_cap.2026-12-22",
+      "company_id": "anthropic",
+      "metric": "market_cap",
+      "value": 1842591637470.9,
+      "unit": "USD",
+      "as_of": "2026-12-22",
+      "kind": "actual",
+      "source_id": "SRC-YF-2026-12-22",
+      "status": "verified",
+      "basis": {
+        "method": "vendor_market_cap",
+        "shares_outstanding": 13366642274,
+        "fetched_at": "2026-12-23"
+      }
+    },
+    {
+      "observation_id": "amazon.price.2026-12-22",
+      "company_id": "amazon",
+      "metric": "price",
+      "value": 272.8299865722656,
+      "unit": "USD/share",
+      "as_of": "2026-12-22",
+      "kind": "actual",
+      "source_id": "SRC-YF-2026-12-22",
+      "status": "verified",
+      "basis": {
+        "currency": "USD",
+        "share_basis": "common",
+        "adr_ratio": null
+      }
+    },
+    {
+      "observation_id": "amazon.market_cap.2026-12-22",
+      "company_id": "amazon",
+      "metric": "market_cap",
+      "value": 2950148524025.98,
+      "unit": "USD",
+      "as_of": "2026-12-22",
+      "kind": "actual",
+      "source_id": "SRC-YF-2026-12-22",
+      "status": "verified",
+      "basis": {
+        "method": "vendor_market_cap",
+        "shares_outstanding": 10813138306,
+        "fetched_at": "2026-12-23"
+      }
+    },
+    {
+      "observation_id": "microsoft.price.2026-12-22",
+      "company_id": "microsoft",
+      "metric": "price",
+      "value": 458.9100036621094,
+      "unit": "USD/share",
+      "as_of": "2026-12-22",
+      "kind": "actual",
+      "source_id": "SRC-YF-2026-12-22",
+      "status": "verified",
+      "basis": {
+        "currency": "USD",
+        "share_basis": "common",
+        "adr_ratio": null
+      }
+    },
+    {
+      "observation_id": "microsoft.market_cap.2026-12-22",
+      "company_id": "microsoft",
+      "metric": "market_cap",
+      "value": 3407954941858.3203,
+      "unit": "USD",
+      "as_of": "2026-12-22",
+      "kind": "actual",
+      "source_id": "SRC-YF-2026-12-22",
+      "status": "verified",
+      "basis": {
+        "method": "vendor_market_cap",
+        "shares_outstanding": 7426194552,
+        "fetched_at": "2026-12-23"
+      }
+    },
+    {
+      "observation_id": "meta.price.2026-12-22",
+      "company_id": "meta",
+      "metric": "price",
+      "value": 732.0399780273438,
+      "unit": "USD/share",
+      "as_of": "2026-12-22",
+      "kind": "actual",
+      "source_id": "SRC-YF-2026-12-22",
+      "status": "verified",
+      "basis": {
+        "currency": "USD",
+        "share_basis": "common",
+        "adr_ratio": null
+      }
+    },
+    {
+      "observation_id": "meta.market_cap.2026-12-22",
+      "company_id": "meta",
+      "metric": "market_cap",
+      "value": 1871270846846.1199,
+      "unit": "USD",
+      "as_of": "2026-12-22",
+      "kind": "actual",
+      "source_id": "SRC-YF-2026-12-22",
+      "status": "verified",
+      "basis": {
+        "method": "vendor_market_cap",
+        "shares_outstanding": 2556241253,
+        "fetched_at": "2026-12-23"
+      }
+    },
+    {
+      "observation_id": "nvidia.price.2026-12-22",
+      "company_id": "nvidia",
+      "metric": "price",
+      "value": 134.92999267578125,
+      "unit": "USD/share",
+      "as_of": "2026-12-22",
+      "kind": "actual",
+      "source_id": "SRC-YF-2026-12-22",
+      "status": "verified",
+      "basis": {
+        "currency": "USD",
+        "share_basis": "common",
+        "adr_ratio": null
+      }
+    },
+    {
+      "observation_id": "nvidia.market_cap.2026-12-22",
+      "company_id": "nvidia",
+      "metric": "market_cap",
+      "value": 3238320000000.0,
+      "unit": "USD",
+      "as_of": "2026-12-22",
+      "kind": "actual",
+      "source_id": "SRC-YF-2026-12-22",
+      "status": "verified",
+      "basis": {
+        "method": "vendor_market_cap",
+        "shares_outstanding": 24000000000,
+        "fetched_at": "2026-12-23"
+      }
+    },
+    {
+      "observation_id": "oracle.price.2026-12-22",
+      "company_id": "oracle",
+      "metric": "price",
+      "value": 118.05999755859375,
+      "unit": "USD/share",
+      "as_of": "2026-12-22",
+      "kind": "actual",
+      "source_id": "SRC-YF-2026-12-22",
+      "status": "verified",
+      "basis": {
+        "currency": "USD",
+        "share_basis": "common",
+        "adr_ratio": null
+      }
+    },
+    {
+      "observation_id": "oracle.market_cap.2026-12-22",
+      "company_id": "oracle",
+      "metric": "market_cap",
+      "value": 370643112820.0,
+      "unit": "USD",
+      "as_of": "2026-12-22",
+      "kind": "actual",
+      "source_id": "SRC-YF-2026-12-22",
+      "status": "verified",
+      "basis": {
+        "method": "vendor_market_cap",
+        "shares_outstanding": 3139447000,
+        "fetched_at": "2026-12-23"
+      }
+    },
+    {
+      "observation_id": "tesla.price.2026-12-22",
+      "company_id": "tesla",
+      "metric": "price",
+      "value": 392.1600036621094,
+      "unit": "USD/share",
+      "as_of": "2026-12-22",
+      "kind": "actual",
+      "source_id": "SRC-YF-2026-12-22",
+      "status": "verified",
+      "basis": {
+        "currency": "USD",
+        "share_basis": "common",
+        "adr_ratio": null
+      }
+    },
+    {
+      "observation_id": "tesla.market_cap.2026-12-22",
+      "company_id": "tesla",
+      "metric": "market_cap",
+      "value": 1550113556103.36,
+      "unit": "USD",
+      "as_of": "2026-12-22",
+      "kind": "actual",
+      "source_id": "SRC-YF-2026-12-22",
+      "status": "verified",
+      "basis": {
+        "method": "vendor_market_cap",
+        "shares_outstanding": 3952757946,
+        "fetched_at": "2026-12-23"
+      }
+    },
+    {
+      "observation_id": "palantir.price.2026-12-22",
+      "company_id": "palantir",
+      "metric": "price",
+      "value": 205.75,
+      "unit": "USD/share",
+      "as_of": "2026-12-22",
+      "kind": "actual",
+      "source_id": "SRC-YF-2026-12-22",
+      "status": "verified",
+      "basis": {
+        "currency": "USD",
+        "share_basis": "common",
+        "adr_ratio": null
+      }
+    },
+    {
+      "observation_id": "palantir.market_cap.2026-12-22",
+      "company_id": "palantir",
+      "metric": "market_cap",
+      "value": 495754105275.5,
+      "unit": "USD",
+      "as_of": "2026-12-22",
+      "kind": "actual",
+      "source_id": "SRC-YF-2026-12-22",
+      "status": "verified",
+      "basis": {
+        "method": "vendor_market_cap",
+        "shares_outstanding": 2409497474,
+        "fetched_at": "2026-12-23"
+      }
+    },
+    {
+      "observation_id": "alibaba.price.2026-12-22",
+      "company_id": "alibaba",
+      "metric": "price",
+      "value": 84.6500015258789,
+      "unit": "USD/share",
+      "as_of": "2026-12-22",
+      "kind": "actual",
+      "source_id": "SRC-YF-2026-12-22",
+      "status": "verified",
+      "basis": {
+        "currency": "USD",
+        "share_basis": "ads",
+        "adr_ratio": 8
+      }
+    },
+    {
+      "observation_id": "alibaba.market_cap.2026-12-22",
+      "company_id": "alibaba",
+      "metric": "market_cap",
+      "value": 210737879766.35,
+      "unit": "USD",
+      "as_of": "2026-12-22",
+      "kind": "actual",
+      "source_id": "SRC-YF-2026-12-22",
+      "status": "verified",
+      "basis": {
+        "method": "vendor_market_cap",
+        "shares_outstanding": 2489520139,
+        "fetched_at": "2026-12-23"
+      }
     }
   ]
 }
