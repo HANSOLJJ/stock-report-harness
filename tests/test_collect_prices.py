@@ -164,7 +164,8 @@ class SourceEntryTest(unittest.TestCase):
 
 
 class FetchQuoteTest(unittest.TestCase):
-    def _install_stub(self, rows: list[tuple[str, float]]):
+    def _install_stub(self, rows: list[tuple[str, float]], alone: dict[str, float] | None = None):
+        """alone 은 하루만 조회할 때(start 날짜) 돌려줄 종가다."""
         import pandas as pd
 
         class FastInfo:
@@ -177,8 +178,9 @@ class FetchQuoteTest(unittest.TestCase):
                 self.ticker = ticker
 
             def history(self, **kw: object) -> object:
-                idx = pd.to_datetime([d for d, _ in rows])
-                return pd.DataFrame({"Close": [c for _, c in rows]}, index=idx)
+                got = [(kw["start"], alone[kw["start"]])] if alone and kw["start"] in alone else rows
+                idx = pd.to_datetime([d for d, _ in got])
+                return pd.DataFrame({"Close": [c for _, c in got]}, index=idx)
 
             @property
             def fast_info(self) -> FastInfo:
@@ -213,6 +215,13 @@ class FetchQuoteTest(unittest.TestCase):
         obs = price_observations({"company_id": "nvidia", "listed": True, "share_basis": "common", "adr_ratio": None},
                                  quote, source_id="SRC-YF-2026-09-30")
         self.assertEqual((obs[0]["as_of"], obs[0]["value"]), ("2026-09-29", 181.5))
+
+    def test_nonfinite_latest_close_is_read_alone(self):
+        """2026-12-23 실측: 여러 날 구간에서 NaN 인 마지막 거래일이 하루 구간에서는 확정 종가로 온다."""
+        self._install_stub([("2026-12-21", 358.04), ("2026-12-22", float("nan"))], alone={"2026-12-22": 347.09})
+        quote = fetch_quote("TSM", "2026-12-22")
+        self.assertEqual((quote["close_date"], quote["close"]), ("2026-12-22", 347.09))
+        self.assertNotIn("skipped_nonfinite_close", quote)
 
     def test_finite_quote_has_no_skip_key_and_all_nan_raises(self):
         self._install_stub([("2026-09-29", 181.5)])

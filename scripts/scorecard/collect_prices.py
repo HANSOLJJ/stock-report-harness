@@ -22,6 +22,11 @@ def fetch_quote(ticker: str, price_as_of: str) -> dict[str, Any]:
         day = idx.date() if hasattr(idx, "date") else date.fromisoformat(str(idx)[:10])
         if day <= as_of:
             value = float(row["Close"])
+            if not math.isfinite(value):
+                # 2026-12-23: 여러 날을 함께 부르면 NaN 인 마지막 거래일도 그 하루만 부르면 확정 종가가 온다(12-22 TSM 347.09).
+                alone = stock.history(start=day.isoformat(), end=(day + timedelta(days=1)).isoformat(), auto_adjust=False)
+                same = [float(r["Close"]) for i, r in alone.iterrows() if str(i)[:10] == day.isoformat()]
+                value = same[-1] if same else value
             if math.isfinite(value):
                 closes.append((day.isoformat(), value))
             else:
