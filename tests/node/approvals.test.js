@@ -574,6 +574,28 @@ test('GET: 승인할 수 없는 상태면 승인 폼 대신 막힌 이유와 다
   }
 });
 
+// 2026-12-23 규칙 v3.2: 게이트 2 는 FCF ÷ 매출 비율로 매기고 추세(fcf_trend)는 점수에 쓰지 않는다. 고치는 사람이 도움말에서 알 수 있어야 한다.
+test('GET ?factor=F9: FCF 추세 도움말과 게이트 2 풀이가 v3.2 이상에서 점수에 쓰지 않는다고 적는다', async () => {
+  const fixture = JSON.parse(require('fs').readFileSync(require('path').join(__dirname, 'fixtures', 'summary.sample.json'), 'utf8'));
+  const base = fixture.judgments.find((j) => j.edit_kind === 'criteria');
+  fixture.judgments.push({ ...base, factor: 'F9', kind: 'gate_inputs', edit_kind: 'gate_inputs', inputs: [{ key: 'fcf_trend', value: 'stable' }] });
+  const server = await startServer({
+    enabled: true,
+    code: '123456',
+    runCli: (args, cb) => cb(null, { exitCode: 0, stdout: JSON.stringify(fixture), stderr: '' }),
+  });
+  try {
+    const res = await makeRequest(server, { path: `/approve/ai-scorecard-2026-11-x?factor=F9&company=${base.company_id}` });
+    const field = res.body.split('_in_fcf_trend">')[1].split('<select')[0];
+    assert.match(field, /규칙 v3\.2 이상은 점수에 쓰지 않는다/);
+    const other = res.body.split('_in_bep_retreat">')[1].split('<select')[0];
+    assert.doesNotMatch(other, /v3\.2/, '점수에 쓰는 다른 입력에는 그 말이 없다');
+    assert.match(res.body.split('id="ref-G2"')[1].split('</dd>')[0], /규칙 v3\.2 이상은 FCF ÷ 매출 비율로 매기고/);
+  } finally {
+    server.close();
+  }
+});
+
 test('POST /proposal: 반영·거부 인자, 메모는 --note=, 형식이 아니면 400', async () => {
   const calls = [];
   const server = await startServer({
