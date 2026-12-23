@@ -712,7 +712,7 @@ def _raw_tables(ctx: Any, results: dict[str, Any]) -> list[str]:
                 flag = "⚠️" if rc.f6_boundary_flag(f6.get("calc") or {}) else "—"
             val_rows.append([name, fmt_usd(obs.number(cid, "price")[0], 2), fmt_usd(obs.number(cid, "market_cap")[0], 2) + rc.vendor_mark(obs, cid, "market_cap"),
                              fmt_num(per) + rc.vendor_mark(obs, cid, "ntm_per"), method or "—", fmt_score(f6["score"]), flag, _num_or_raw(obs, cid, "ttm_per"),
-                             _pct_or_raw(obs, cid, "nonop_share"), fmt_num(obs.number(cid, "ps_ratio")[0])])
+                             _pct_or_raw(obs, cid, "nonop_share"), fmt_num(rc.listed_ps(ctx, obs, cid))])
         else:
             calc = c["factors"]["F6"].get("calc") or {}
             v_arr, arr_raised = rc.private_multiples(calc)
@@ -721,7 +721,7 @@ def _raw_tables(ctx: Any, results: dict[str, Any]) -> list[str]:
         rating = obs.get(cid, "credit_rating")
         fin_rows.append([name, _usd_or_raw(obs, cid, "cash"), fmt_usd(fcf) if fcf is not None else ((fcf_obs or {}).get("raw") or "—"), _runway_text(c, obs),
                          fmt_usd(obs.number(cid, "net_cash")[0]) + rc.vendor_mark(obs, cid, "net_cash"), fmt_num(obs.number(cid, "debt_ebitda")[0], 2),
-                         (rating or {}).get("value") or "—", rc.offbalance_cell(obs, cid), fmt_score(c["factors"]["F9"]["score"])])
+                         (rating or {}).get("value") or "—", rc.offbalance_cell(obs, cid, ctx.rules), fmt_score(c["factors"]["F9"]["score"])])
         nb, nb_obs = obs.number(cid, "net_borrowing_ttm")
         if nb_obs is not None:
             borr_rows.append([name, fmt_usd(nb) if nb is not None else (nb_obs.get("raw") or "—"), fmt_usd(obs.number(cid, "capex_ttm")[0])])
@@ -735,7 +735,7 @@ def _raw_tables(ctx: Any, results: dict[str, Any]) -> list[str]:
     lines += ([f"- {vendor}"] if vendor else []) + [""]
     if priv_rows:
         lines += ["### 비상장 — ⑥ 배수", "", table(["기업", "post-money", "ARR", "밸류÷ARR", "누적 조달", "ARR÷조달", "⑥"], priv_rows), "", f"- {rc.private_notice(ctx)}", ""]
-    lines += ["### 재무 — ⑨ 원자료", "", table(["기업", "현금", "TTM FCF", "런웨이(년)", "순현금/순부채", "D/EBITDA", "신용", rc.OFFBALANCE_HEADER, "⑨"], fin_rows), "",
+    lines += ["### 재무 — ⑨ 원자료", "", table(["기업", "현금", "TTM FCF", "런웨이(년)", "순현금/순부채", "D/EBITDA", "신용", rc.offbalance_header(ctx.rules), "⑨"], fin_rows), "",
               "- 열별 관측 상태: " + rc.status_summary(obs, cids, rc.FIN_STATUS_COLUMNS),
               f"- {rc.cash_definition_note(ctx)}"]
     lines += [f"- {x}" for x in rc.credit_lines(ctx, results)]
@@ -867,7 +867,7 @@ def render_preview(ctx: Any, results: dict[str, Any], baseline: dict[str, Any] |
         rounding = (f" {rc.CAUSE_ROUNDING} 칸은 이전 점수를 이번 규칙의 항목 점수 자릿수로 반올림하면 이번 점수와 같아지는 칸이다."
                     if rc.CAUSE_ROUNDING in causes else "")
         lines += ["## 변동 원인 분류", "", f"- 이전 실행 대비 바뀐 factor 의 원인: {summary}. 원인은 이전 실행의 판정 재료·규칙 자릿수·자동 산출 factor 로 "
-                  f"추정한 분류다.{rounding}", ""]
+                  f"추정한 분류다.{rounding}{rc.rule_change_note(ctx, prev_results, causes)}", ""]
     elif prior:
         # 2026-10-19: 이전 실행을 이어받아 바뀐 점수가 없는데도 '기준선 이관 재계산' 문장이 실렸다.
         lines += ["## 변동 원인 분류", "", "- 이전 실행 대비 바뀐 점수가 없다.", ""]

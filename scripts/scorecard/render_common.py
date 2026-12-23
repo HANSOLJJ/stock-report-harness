@@ -1451,6 +1451,24 @@ def status_summary(obs: Any, cids: list[str], columns: list[tuple[str, str]]) ->
 PRICE_STATUS_COLUMNS = [("주가", "price"), ("시총", "market_cap"), ("NTM PER", "ntm_per"), ("TTM PER", "ttm_per"), ("영업외 비중", "nonop_share"), ("P/S", "ps_ratio")]
 FIN_STATUS_COLUMNS = [("현금", "cash"), ("TTM FCF", "fcf_ttm"), ("순현금/순부채", "net_cash"), ("D/EBITDA", "debt_ebitda"), ("신용", "credit_rating")]
 OFFBALANCE_HEADER = "부외 약정(B종 실측 · 없으면 원본 표기)"   # 2026-10-06: 판 이름(v1.5)을 화면에 싣지 않는다
+
+
+def current_values_only(rules: Any) -> bool:
+    """원자료 표에 지금 계산과 맞는 값만 싣는 규칙인지. 2026-12-23 출력 리뷰: 규칙 v3.2(미확인 폭을 선언한 규칙)부터 그렇게 한다.
+    그 앞 규칙은 확인된 초안이 바뀌지 않게 원본 표기를 그대로 둔다."""
+    return "unknown_range" in ((getattr(rules, "payload", None) or {}).get("scoring") or {})
+
+
+def offbalance_header(rules: Any) -> str:
+    return "부외 약정(B종 실측)" if current_values_only(rules) else OFFBALANCE_HEADER
+
+
+def listed_ps(ctx: Any, obs: Any, cid: str) -> float | None:
+    """상장사 가격 표의 P/S. 상장 전 투자 가격(post-money)으로 낸 배수는 같은 줄의 시가총액과 맞지 않아 싣지 않는다."""
+    value, o = obs.number(cid, "ps_ratio")
+    if current_values_only(ctx.rules) and "post_money" in str(((o or {}).get("basis") or {}).get("formula") or ""):
+        return None
+    return value
 CREDIT_NOTE = "신용등급·CDS 는 점수 입력이 아니라 교차검증 지표다(채점 규칙 2.8)."
 
 
@@ -1597,7 +1615,7 @@ def c04_line(ctx: Any) -> str:
                "그 여신이 점수에 닿지 않는다." if has_credit else ""))
 
 
-def offbalance_cell(obs: Any, cid: str) -> str:
+def offbalance_cell(obs: Any, cid: str, rules: Any = None) -> str:
     """2026-09-15 FIX-53 3단계: 엔진이 G4 에 쓰는 verified offbalance_B 가 있으면 그 값을 찍는다.
 
     legacy `offbalance_note` 는 v1.5 원문 문구라 amazon 이 `미개시 리스 $106B` 로 나왔는데 엔진은 267,279M 을 썼다.
@@ -1608,7 +1626,8 @@ def offbalance_cell(obs: Any, cid: str) -> str:
     if b is not None and b["status"] == "verified" and b.get("value") is not None:
         # 2026-10-06 사용자 지시: 대체된 원문 문구를 취소선으로 함께 싣지 않는다. 현재 값만 싣는다.
         return f"{fmt_usd(b['value'])} B종(verified)"
-    return legacy
+    # 2026-12-23 출력 리뷰: 원본 표기(2026-09-02)가 지금 ⑧ 판단의 약정 금액과 달라 현재 값으로 읽혔다.
+    return "—" if current_values_only(rules) else legacy
 
 
 # ------------------------------------------------------------------ 방법·한계
@@ -2662,6 +2681,13 @@ def score_change_causes(ctx: Any, results: dict[str, Any], prev_results: dict[st
                  for h in (j.get("revision_history") or [])):
             revised.add((j["company_id"], j["factor"]))
     prev = {c["company_id"]: c for c in prev_results.get("companies") or []}
+    # 2026-12-23 출력 리뷰: ⑥·⑨ 를 무조건 관측 때문으로 적어, 산식이 바뀐 칸도 가격·재무가 움직인 것처럼 읽혔다. 규칙 버전이
+    # 다르면 이번 자료를 이전 규칙으로 다시 계산해 가른다. 확인된 실행의 화면이 바뀌지 않게 규칙 v3.2 부터 한다.
+    old_rules = None
+    if current_values_only(ctx.rules) and prev_results.get("rule_version") not in (None, ctx.rules.version):
+        old_rules = engine.load_rules(prev_results["rule_version"])
+        obs, lookup = engine.ObsLookup(ctx.observations), engine.JudgmentLookup(ctx.judgments)
+        compute = {"F6": engine.compute_f6, "F9": engine.compute_f9}
     causes: dict[tuple[str, str], str] = {}
     for c in results["companies"]:
         p = prev.get(c["company_id"])
@@ -2677,6 +2703,9 @@ def score_change_causes(ctx: Any, results: dict[str, Any], prev_results: dict[st
                 cause = "✍️ 판단 수정"
             elif old is not None and new is not None and ctx.rules.round_score(old) == new:
                 cause = CAUSE_ROUNDING
+            elif old_rules is not None and f in compute:
+                same_rule = compute[f](ctx.companies[c["company_id"]], obs, lookup, old_rules, ctx.run)["score"]
+                cause = ("📐 규칙" if same_rule == old else "📊 관측(가격·재무)" if same_rule == new else "📐 규칙·📊 관측")
             elif f == "F6" and old_track and new_track and old_track != new_track:
                 cause = f"📐 규칙(트랙 {old_track}→{new_track})·📊 관측"
             elif f in ("F6", "F9"):
@@ -2685,6 +2714,14 @@ def score_change_causes(ctx: Any, results: dict[str, Any], prev_results: dict[st
                 cause = "📐 규칙"
             causes[(c["company_id"], f)] = cause
     return causes
+
+
+def rule_change_note(ctx: Any, prev_results: dict[str, Any], causes: Any) -> str:
+    """규칙이 바뀌어 움직인 칸을 회사의 변화로 읽지 않게 하는 한 문장. 앞에 빈칸을 붙여 이어 쓴다."""
+    old = prev_results.get("rule_version")
+    if not (current_values_only(ctx.rules) and old and old != ctx.rules.version and any("📐" in c for c in causes)):
+        return ""
+    return f" 이전 실행은 규칙 {old}, 이번 실행은 규칙 {ctx.rules.version} 으로 계산했다. 원인이 규칙인 칸은 산식이 바뀐 결과이고 회사가 달라진 것이 아니다."
 
 
 def _curve_note(curve: dict[str, Any] | None) -> str:

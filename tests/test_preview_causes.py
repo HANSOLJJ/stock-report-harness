@@ -13,6 +13,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from scorecard import engine  # noqa: E402
+from scorecard import render_common as rc  # noqa: E402
+from scorecard.render_common import score_change_causes  # noqa: E402
 from scorecard.render_md import render_preview  # noqa: E402
 
 FACTORS = [f"F{i}" for i in range(1, 10)]
@@ -96,6 +98,66 @@ class PreviewCauseTest(unittest.TestCase):
         changed = [{"company_id": "baba", "factor": "F9", "inputs": {"fcf_trend": "unknown"}, "score": None}]
         text = self.render([company("baba", {"F9": -3}, 7, 10)], [company("baba", {"F9": -4}, 6, 11)], [j], prev_judgments=changed)
         self.assertIn("✍️ 판단 수정", text)
+
+
+class RuleChangeCauseTest(unittest.TestCase):
+    """규칙이 바뀐 실행에서 ⑥·⑨ 의 원인을 이번 자료를 이전 규칙으로 다시 계산한 값으로 가른다."""
+
+    def causes(self, *, old: int, new: int, under_old_rule: int, layered_v32: bool = True) -> dict:
+        scoring = {"unknown_range": {"shares": [0, 1]}} if layered_v32 else {}
+        ctx = SimpleNamespace(judgments=[], observations=[], companies={"goog": {"company_id": "goog"}}, run={},
+                              rules=SimpleNamespace(version="v3.2", payload={"scoring": scoring}, round_score=lambda v: v))
+        with mock.patch.object(engine, "load_rules", return_value="이전 규칙"), \
+                mock.patch.object(engine, "compute_f9", return_value={"score": under_old_rule}) as compute:
+            out = score_change_causes(ctx, {"companies": [company("goog", {"F9": new}, 46, 1)]},
+                                      {"rule_version": "v3.1", "companies": [company("goog", {"F9": old}, 44, 1)]})
+        self.assertEqual(compute.called, layered_v32)
+        return out
+
+    def test_same_score_under_old_rule_is_rule_change(self):
+        self.assertEqual(self.causes(old=-4, new=-2, under_old_rule=-4), {("goog", "F9"): "📐 규칙"})
+
+    def test_new_score_under_old_rule_is_observation(self):
+        self.assertEqual(self.causes(old=-4, new=-2, under_old_rule=-2), {("goog", "F9"): "📊 관측(가격·재무)"})
+
+    def test_neither_is_both(self):
+        self.assertEqual(self.causes(old=-4, new=-2, under_old_rule=-3), {("goog", "F9"): "📐 규칙·📊 관측"})
+
+    def test_note_names_both_rules_only_when_a_rule_moved_a_score(self):
+        ctx = SimpleNamespace(rules=SimpleNamespace(version="v3.2", payload={"scoring": {"unknown_range": {}}}))
+        self.assertIn("이전 실행은 규칙 v3.1, 이번 실행은 규칙 v3.2", rc.rule_change_note(ctx, {"rule_version": "v3.1"}, ["📐 규칙"]))
+        self.assertEqual(rc.rule_change_note(ctx, {"rule_version": "v3.1"}, ["📊 관측(가격·재무)"]), "")
+        self.assertEqual(rc.rule_change_note(ctx, {"rule_version": "v3.2"}, ["📐 규칙"]), "")
+
+    def test_older_rules_keep_their_wording(self):
+        self.assertEqual(self.causes(old=-4, new=-2, under_old_rule=-4, layered_v32=False), {("goog", "F9"): "📊 관측(가격·재무)"})
+
+
+class CurrentValuesOnlyTest(unittest.TestCase):
+    """원자료 표에 지금 계산과 맞지 않는 값(2026-09-02 원본 표기, 상장 전 투자 가격 배수)을 싣지 않는다."""
+
+    NOTE = {"value": "총 약정 $707B"}
+    PS = {"value": 27.47, "basis": {"formula": "post_money_valuation ÷ 최근 1년 매출"}}
+
+    def obs(self, **items):
+        return SimpleNamespace(get=lambda _cid, metric: items.get(metric),
+                               number=lambda _cid, metric: ((items.get(metric) or {}).get("value"), items.get(metric)))
+
+    def rules(self, on: bool):
+        return SimpleNamespace(payload={"scoring": {"unknown_range": {}} if on else {}})
+
+    def test_old_offbalance_note_is_dropped(self):
+        obs = self.obs(offbalance_note=self.NOTE)
+        self.assertEqual(rc.offbalance_cell(obs, "goog", self.rules(True)), "—")
+        self.assertEqual(rc.offbalance_cell(obs, "goog", self.rules(False)), "총 약정 $707B")
+        self.assertEqual(rc.offbalance_cell(obs, "goog"), "총 약정 $707B")
+
+    def test_private_price_multiple_is_dropped_for_listed(self):
+        obs = self.obs(ps_ratio=self.PS)
+        self.assertIsNone(rc.listed_ps(SimpleNamespace(rules=self.rules(True)), obs, "ant"))
+        self.assertEqual(rc.listed_ps(SimpleNamespace(rules=self.rules(False)), obs, "ant"), 27.47)
+        plain = self.obs(ps_ratio={"value": 9.3, "basis": None})
+        self.assertEqual(rc.listed_ps(SimpleNamespace(rules=self.rules(True)), plain, "goog"), 9.3)
 
 
 if __name__ == "__main__":
