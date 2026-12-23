@@ -35,6 +35,9 @@ def require_user_agent() -> str:
 # 2026-10-02 리뷰어가 공시 본문을 대조하려고 SEC 요청을 직접 만들다 User-Agent 에 SEC_UA 대신 다른 값을 넣었다.
 # 에이전트는 값을 몰라도 되게, SEC 주소 하나를 받아 SEC_UA 로 요청하고 data/_sec/docs/ 에 저장하는 길을 하나 둔다.
 SEC_HOSTS = {"www.sec.gov", "sec.gov", "data.sec.gov", "efts.sec.gov"}
+# 2026-12-23: 공시가 아닌 원문(기사·회사 발표)의 본문을 두는 곳. 본문이 없으면 발췌를 코드로 대조할 수 없다(source_check).
+WEB_DIR = "_web"
+PAGE_USER_AGENT = "page-archiver/0.1"   # 연락처·프로젝트 이름을 넣지 않고, 브라우저인 척하지도 않는다
 
 
 def sec_get(url: str, *, fetch: Callable[..., bytes] = fetch_bytes, now: str | None = None,
@@ -47,18 +50,45 @@ def sec_get(url: str, *, fetch: Callable[..., bytes] = fetch_bytes, now: str | N
     host = (urlparse(url).hostname or "").lower()
     if urlparse(url).scheme != "https" or host not in SEC_HOSTS:
         raise ValueError(f"SEC 주소(https, {sorted(SEC_HOSTS)})만 받는다: {url}")
-    docs = evidence_lib.DATA_ROOT / "_sec" / "docs"
+    def get() -> bytes:
+        user_agent = require_user_agent()
+        time.sleep(evidence_lib.SEC_SLEEP_S)   # SEC 는 초당 10회까지 허용한다. 명령을 연달아 불러도 초당 1회로 둔다
+        return fetch(url, user_agent=user_agent)
+
+    return _cached_doc(url, evidence_lib.DATA_ROOT / "_sec" / "docs", get, now=now, refresh=refresh)
+
+
+def page_get(url: str, *, from_file: str | Path | None = None, fetch: Callable[..., bytes] = fetch_bytes, now: str | None = None,
+             refresh: bool = False) -> dict[str, Any]:
+    """공시가 아닌 원문 하나의 본문을 data/_web/docs/ 에 저장한다. 브라우저로 읽은 글은 `from_file` 로 넣는다(주소는 원문 주소)."""
+    from .collect_news import GOOGLE_RELAY_RE, browser_first
+
+    parsed = urlparse(url)
+    if parsed.scheme not in ("http", "https") or not parsed.hostname:
+        raise ValueError(f"http(s) 주소만 받는다: {url}")
+    if parsed.hostname.lower() in SEC_HOSTS:
+        raise ValueError(f"SEC 문서는 sec-get 으로 받는다: {url}")
+    if GOOGLE_RELAY_RE.match(url):
+        raise ValueError(f"Google News 중계 주소다. resolve-urls --url 로 원문 주소를 먼저 얻는다: {url}")
+    if from_file is None and browser_first(url):
+        raise ValueError(f"스크립트를 막는 매체다. 앱 안 브라우저로 열어 본문을 파일로 저장한 뒤 --from-file 로 넣는다: {url}")
+    get = (lambda: Path(from_file).read_bytes()) if from_file is not None else (lambda: fetch(url, user_agent=PAGE_USER_AGENT))
+    return _cached_doc(url.split("#")[0], evidence_lib.DATA_ROOT / WEB_DIR / "docs", get, now=now, refresh=refresh)
+
+
+def _cached_doc(url: str, docs: Path, get: Callable[[], bytes], *, now: str | None, refresh: bool) -> dict[str, Any]:
+    """주소 하나의 본문을 `docs` 에 저장하고 index.json 에 적는다. 이미 있으면 다시 받지 않는다."""
     index_path = docs / "index.json"
     index = json.loads(index_path.read_text(encoding="utf-8")) if index_path.is_file() else {}
     hit = index.get(url)
     if hit and (docs / hit["file"]).is_file() and not refresh:
         return {"url": url, "path": str(docs / hit["file"]), "sha256": hit["sha256"], "bytes": hit["bytes"],
                 "fetched_at": hit["fetched_at"], "cached": True}
-    user_agent = require_user_agent()
-    time.sleep(evidence_lib.SEC_SLEEP_S)   # SEC 는 초당 10회까지 허용한다. 명령을 연달아 불러도 초당 1회로 둔다
-    body = fetch(url, user_agent=user_agent)
+    body = get()
+    if not body:
+        raise ValueError(f"빈 본문: {url}")
     fetched_at = now or utc_now_iso()
-    name = Path(urlparse(url).path).name or "index.html"
+    name = re.sub(r"[^A-Za-z0-9._-]", "_", Path(urlparse(url).path).name)[-80:] or "index.html"
     stamp = f"-{re.sub(r'[^0-9]', '', fetched_at)[:14]}" if hit else ""
     file = f"{hashlib.sha256(url.encode('utf-8')).hexdigest()[:16]}{stamp}-{name}"
     docs.mkdir(parents=True, exist_ok=True)

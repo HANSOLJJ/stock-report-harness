@@ -637,6 +637,16 @@ def cmd_trigger_candidates(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_brief(args: argparse.Namespace) -> int:
+    """2026-12-23: 회사(와 항목)의 현재 내용만 추려 낸다. 읽기만 한다. JSON 파일을 직접 뒤지는 대신 이 출력을 읽는다."""
+    from scorecard.brief import render
+
+    factors = [f.strip().upper() for f in args.factor.split(",") if f.strip()] if args.factor else None
+    print(render(args.slug, [c.strip() for c in args.company.split(",") if c.strip()], factors=factors, with_rules=args.rules,
+                 excerpts=args.excerpts), end="")
+    return 0
+
+
 def cmd_sec_get(args: argparse.Namespace) -> int:
     """SEC 문서 하나를 .env 의 SEC_UA 로 받아 data/_sec/docs/ 에 저장한다. 에이전트는 User-Agent 를 직접 만들지 않는다."""
     from scorecard.collect_filings import sec_get
@@ -651,6 +661,34 @@ def cmd_sec_get(args: argparse.Namespace) -> int:
         return 0
     state = "캐시" if out["cached"] else "새로 받음"
     print(f"{state}: {out['path']} ({out['bytes']} bytes, sha256 {out['sha256'][:16]}…, {out['fetched_at']})")
+    return 0
+
+
+def cmd_page_get(args: argparse.Namespace) -> int:
+    """2026-12-23: 기사·회사 발표의 본문을 data/_web/docs/ 에 저장한다. 저장해 두면 check 가 발췌를 원문과 대조한다."""
+    from scorecard.collect_filings import page_get
+
+    if args.from_file and len(args.url) != 1:
+        raise SchemaError("--from-file 은 주소 하나와 함께 쓴다")
+    bad = 0
+    for url in args.url:   # 목록 파일 하나를 고치므로 차례로 받는다. 하나가 실패해도 나머지를 받는다
+        try:
+            out = page_get(url, from_file=args.from_file, refresh=args.refresh)
+        except (ValueError, RuntimeError, OSError) as exc:
+            bad += 1
+            print(f"[FAIL] {url} — {exc}", file=sys.stderr)
+            continue
+        print(f"{'캐시' if out['cached'] else '새로 저장'}: {url} → {out['path']} ({out['bytes']} bytes, sha256 {out['sha256']})")
+    return 1 if bad else 0
+
+
+def cmd_check(args: argparse.Namespace) -> int:
+    """2026-12-23: 발췌와 원문, 관측값과 산식 재료를 코드로 대조해 리뷰어가 볼 것만 낸다. 읽기만 하고 막지 않는다(종료 코드 0)."""
+    from scorecard.source_check import check, render_text
+
+    data = check(args.slug, company_ids=[c.strip() for c in args.company.split(",") if c.strip()] if args.company else None,
+                 everything=args.all)
+    print(json.dumps(data, ensure_ascii=False, indent=1) if args.json else render_text(data), end="")
     return 0
 
 
@@ -924,10 +962,31 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--limit", type=int, default=5, help="트리거당 상위 N건(기본 5)")
     p.set_defaults(func=cmd_trigger_candidates)
 
+    p = sub.add_parser("brief", help="회사(와 항목)의 현재 판단·점수·관측·근거 발췌·트리거만 추려 낸다(읽기만). JSON 을 직접 뒤지는 대신 쓴다")
+    p.add_argument("slug")
+    p.add_argument("--company", required=True, help="회사 id. 쉼표로 여럿을 주면 같은 항목을 나란히 싣는다")
+    p.add_argument("--factor", help="F1..F9. 쉼표로 여럿. 없으면 전부와 나머지 관측")
+    p.add_argument("--rules", action="store_true", help="rules.md 의 그 항목 절을 앞에 붙인다")
+    p.add_argument("--excerpts", action="store_true", help="이번 실행 전에 확정한 근거의 발췌·위치·주소도 싣는다")
+    p.set_defaults(func=cmd_brief)
+
     p = sub.add_parser("sec-get", help="SEC 문서 하나를 SEC_UA 로 받아 data/_sec/docs/ 에 저장(같은 주소는 캐시)")
     p.add_argument("url")
     p.add_argument("--json", action="store_true")
     p.set_defaults(func=cmd_sec_get)
+
+    p = sub.add_parser("page-get", help="기사·회사 발표의 본문을 data/_web/docs/ 에 저장(같은 주소는 캐시). SEC 는 sec-get")
+    p.add_argument("url", nargs="+", help="원문 주소. 여럿을 한 번에 준다(명령을 동시에 여러 번 부르지 않는다)")
+    p.add_argument("--from-file", help="브라우저로 읽은 본문을 저장한 파일. 네트워크 대신 이 파일을 넣는다")
+    p.add_argument("--refresh", action="store_true", help="이미 있어도 다시 저장한다")
+    p.set_defaults(func=cmd_page_get)
+
+    p = sub.add_parser("check", help="발췌와 저장된 원문, 관측값과 산식 재료를 코드로 대조해 볼 것만 낸다(읽기만, 막지 않음)")
+    p.add_argument("slug")
+    p.add_argument("--company", help="회사 id. 쉼표로 여럿")
+    p.add_argument("--all", action="store_true", help="이어받은 근거·관측까지 본다(기본은 이번 실행에서 더한 것)")
+    p.add_argument("--json", action="store_true")
+    p.set_defaults(func=cmd_check)
 
     p = sub.add_parser("resolve-cik", help="티커 → SEC CIK 확인. --apply 는 resolved 인 것만 companies.json 에 쓴다")
     p.add_argument("--company")

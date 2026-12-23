@@ -51,14 +51,14 @@ flowchart TD
 | 2-2 공시 수집 | 코드 | — | SEC EDGAR (`SEC_UA`), 8-K·10-Q·10-K·20-F·6-K | `candidates.json` | 됨 |
 | 2-3 가격 수집 | 코드 | — | yfinance, price·market_cap | `observations.json` (⑥) | 됨 |
 | 2-4 재무 수집 | 코드 | — | SEC companyfacts, OCF·설비투자·법인세 최근 1년 | `observations.json` | 됨 |
-| 3-1 근거 선별·확정 | 에이전트 | Sonnet (`fact-checker`) | `resolve-urls`, 브라우저, `sec-get`, `confirm` | `evidence.json`, `sources.json` | 됨 |
+| 3-1 근거 선별·확정 | 에이전트 | Sonnet (`fact-checker`) | `resolve-urls`, 브라우저, `sec-get`, `page-get`, `confirm` | `evidence.json`, `sources.json` | 됨 |
 | 3-2 관측 보충 | 에이전트 | — | 10-Q·10-K·20-F 원문에서 매출·영업이익·현금 등을 손으로 입력 | `observations.json` | 됨 |
 | 3-3 트리거 처리 | 에이전트 | — | `trigger-candidates`, 이전 트리거마다 carry 기록 | `triggers.json` | 됨 |
 | 4 판단 세션 | 에이전트 | Opus · high | `propose` → `proposal`, 사람 지시는 `judge`. ④ → ②③ → ① → ⑤ 순서, ⑦⑧ 재확인 | `judgments.json` | 정기 실행은 14개사 전부. 실적 반영 실행은 갱신 범위만(`scope`) |
 | 5 research 검사 | 코드 | — | 스키마, 교차 참조, 재판단 누락, 트리거 빠짐·기한, 제목만 근거 | `research.md` | — |
 | 6 계산 | 코드 | — | 규칙 JSON, `calc_*.py` | `results.json`, `preview.md` | — |
 | 7 초안 | 코드 | — | `results.json` | `draft.md` | — |
-| 8-1 사실·출처 리뷰 | 에이전트 | Sonnet | `fact-checker`, `evidence-editor`. 근거 표지마다 원문 대조 | `review-parts/` | 실적 반영 실행은 갱신 범위의 새 근거만 |
+| 8-1 사실·출처 리뷰 | 에이전트 | Sonnet | `check` 가 글자를 먼저 대조, `fact-checker`, `evidence-editor` | `review-parts/` | 실적 반영 실행은 갱신 범위의 새 근거만 |
 | 8-2 재무 계산 리뷰 | 에이전트 | Sonnet | 환율·TTM·FCF·런웨이·단위·부호 | `review-parts/` | 실적 반영 실행은 갱신 회사 재무 + 모든 회사 새 가격의 기준일·통화·주식 기준 |
 | 8-3 규칙 일관성 리뷰 | 에이전트 | Opus · high | 사건 교차표, 미확인 방향표, 근거 등급표, Q01~Q25 | `review-parts/` | 실적 반영 실행은 갱신 판단 + 같은 층 경쟁사와 잣대 비교 |
 | 8-4 출력·가독성 리뷰 | 에이전트 | Sonnet | `report-designer`. 초안·HTML 숫자 일치, 모바일 표시 | `review-parts/` | 실적 반영 실행은 갱신 회사 카드·⑥과 순위 변화·반영 기준일 |
@@ -115,6 +115,14 @@ sequenceDiagram
 | 9 | 판단 변경 제안 | `scripts/scorecard_cli.py propose <run_id> --company <id> --factor F5 --set … --evidence "…" --reason "…"`<br/>규칙 v3.0 의 층·사업 판단은 `--layer <층 id>`·`--business <사업 id>` 를 붙이고 판정 재료는 `--json` 으로 줍니다. 그 판단이 없으면 반영할 때 새로 만듭니다 | `proposals.json` |
 | 10 | 확인 | 사람이 확인 페이지에서 "확인"을 누른다(5절). 누르면 11 의 빌드가 곧바로 돈다 | `approval.json` |
 | 11 | 빌드 | 확인 페이지가 `scripts/scorecard_cli.py build <run_id>` 로 곧바로 부른다. 손으로는 `scripts/build_report.py <run_id>` | `report.html`, `audit.md`, `scorecard/history.csv` 에 행 추가 |
+
+큰 JSON 을 직접 열지 않고 내용을 볼 때는 읽기 전용 명령 셋을 씁니다(2026-12-23, 에이전트가 읽는 양을 줄이려고 만들었습니다).
+
+| 명령 | 하는 일 |
+| --- | --- |
+| `scorecard_cli.py brief <run_id> --company a[,b] [--factor F4,F5] [--rules] [--excerpts]` | 회사의 현재 판단·점수·계산에 쓴 관측·근거·트리거만 추려 냅니다. 회사를 여럿 주면 같은 항목을 나란히 싣고, `--rules` 는 `rules.md` 의 그 항목 절을 앞에 붙입니다 |
+| `scorecard_cli.py page-get <주소> [<주소> …] [--from-file 파일]` | 기사·회사 발표의 본문을 `data/_web/docs/` 에 저장합니다. 브라우저로 읽은 글은 파일로 넣습니다. SEC 문서는 `sec-get` 이 받습니다 |
+| `scorecard_cli.py check <run_id> [--company a] [--all]` | 발췌가 저장된 원문에 있는지, 산식 재료의 합·환율 환산·잉여현금흐름이 적힌 값과 맞는지 대조해 어긋난 것과 못 본 것만 냅니다. 아무것도 막지 않습니다 |
 
 상태 확인은 `scripts/scorecard_cli.py status <run_id>` 로, 확인 전 계약 검사는 `scripts/validate_report_contract.py <run_id>` 로 합니다. 인자는 각 명령의 `--help` 로 확인합니다.
 
