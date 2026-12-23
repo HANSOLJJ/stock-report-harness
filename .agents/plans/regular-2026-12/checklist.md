@@ -13,8 +13,10 @@
 - [x] 회사 요약 14건 → `draft` → `check`
 - [x] 리뷰 4영역 → 수정 한 묶음 → 확인 리뷰(`blocked`, C-1 이 남음)
 - [x] C-1 의 읽기를 사람이 정한다(마지막 공개 값 사용)
-- [ ] C-1~C-3 을 한 번에 고치고 `research → calculate → 회사 요약 → draft → check → review-template --force`, 바뀐 곳만 확인
-- [ ] 계약 검증, 커밋, 원본 폴더에 합치기, 확인 대기 보고
+- [x] C-1~C-3 을 한 번에 고치고 `research → calculate → 회사 요약 → draft → check → review-template --force`, 바뀐 곳만 확인
+- [x] 같은 잣대를 Oracle·Meta·Amazon 에 대고 다시 계산, 확인 리뷰(`confirm-3`, `confirm-4`) 통과, `review.md` `status: pass`
+- [x] 계약 검증, 커밋, 원본 폴더에 합치기, 확인 대기 보고
+- [ ] (사람) 확인 페이지에서 확인. 확인하면 곧바로 빌드된다
 
 ## 판단이 끝난 뒤 한 번에 고칠 것
 
