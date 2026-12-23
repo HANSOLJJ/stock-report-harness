@@ -1,6 +1,6 @@
 ---
 name: score-update
-description: 실적이 나온 회사만 다시 매기는 실적 반영 실행(규칙 v3.1)을 만들고 갱신 범위를 확정한다. /score-update <새 slug> --from-run <이전 slug> --update-companies a,b --update-reason "…" 처럼 사용한다.
+description: 실적이 나온 회사만 다시 매기는 실적 반영 실행(규칙 v3.1 이상)을 만들고 갱신 범위를 확정한다. /score-update <새 slug> --from-run <이전 slug> --update-companies a,b --update-reason "…" 처럼 사용한다.
 ---
 
 # 실적 반영 실행 스킬
@@ -14,8 +14,9 @@ description: 실적이 나온 회사만 다시 매기는 실적 반영 실행(�
 1. 이전 실행(`--from-run`)과 갱신 회사(`--update-companies`)를 정한다. 갱신 회사는 이전 실행 기준일 뒤 실적 공시(10-Q·10-K·20-F, 8-K Item 2.02)를 낸 회사다. 모르면 먼저 2단계까지 돌려 `scope` 가 알려 주는 대로 다시 만든다.
 2. 실행을 만든다. 기준일은 이전 실행보다 뒤여야 하고, 가격 기준일·정보 컷오프는 새 기준일을 따른다.
    ```
-   uv run --frozen python -X utf8 scripts/scorecard_cli.py init <새 slug> --from-run <이전 slug> --rule v3.1 --as-of <YYYY-MM-DD> --title "…" --request "…" --update-companies a,b --update-reason "<어떤 실적인지>"
+   uv run --frozen python -X utf8 scripts/scorecard_cli.py init <새 slug> --from-run <이전 slug> --as-of <YYYY-MM-DD> --title "…" --request "…" --update-companies a,b --update-reason "<어떤 실적인지>"
    ```
+   규칙 버전은 `--rule` 을 주지 않으면 이전 실행의 것을 이어받고, v3.1 이상이어야 한다. 이 실행에서 계산이 다른 규칙으로 바꾸지 않는다. 범위 밖 회사의 점수도 움직여 `diff` 가 위반으로 잡는다.
    가격 기준일은 직전 거래일이다. 넣기 전에 요일을 계산해 확인한다(2026-10-24·2026-12-12 두 번 토요일을 넣어 그 전날 종가가 잡혔다).
    `--add-companies`·`--companies` 와 함께 쓰지 않는다. 이전 실행에 유효한 확인이 있으면 `--force` 로 덮어쓰지 않고 새 slug 로 만든다.
 3. 공시 목록과 가격은 **모든 회사**를, 뉴스와 재무 사실은 갱신 회사만 모은다.

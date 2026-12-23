@@ -46,7 +46,7 @@ flowchart TD
 
 | 단계 | 주체 | 모델 | 자료·도구 | 산출 | 회사만 골라 돌리기 |
 | --- | --- | --- | --- | --- | --- |
-| 1 실행 생성 | 코드 | — | 이전 실행, `rules/v3.0.json`, `companies.json` | `run.json`, `plan.md`, 이어받은 입력 | — |
+| 1 실행 생성 | 코드 | — | 이전 실행, `rules/<현행 버전>.json`, `companies.json` | `run.json`, `plan.md`, 이어받은 입력 | — |
 | 2-1 뉴스 수집 | 코드 | — | Google News, `news_queries`, 기준일 −180일 ~ 컷오프 | `candidates.json` | 됨 (`--company`) |
 | 2-2 공시 수집 | 코드 | — | SEC EDGAR (`SEC_UA`), 8-K·10-Q·10-K·20-F·6-K | `candidates.json` | 됨 |
 | 2-3 가격 수집 | 코드 | — | yfinance, price·market_cap | `observations.json` (⑥) | 됨 |
@@ -103,7 +103,7 @@ sequenceDiagram
 
 | 순서 | 단계 | 명령 | 결과 (`output/<run_id>/`) |
 | --- | --- | --- | --- |
-| 1 | 실행 생성 | 새로: `scripts/scorecard_cli.py init <run_id> --rule <현행 버전> --as-of YYYY-MM-DD --title "…" --request "…"`<br/>이어받기: `scripts/scorecard_cli.py init <run_id> --from-run <이전 run_id> --as-of … --price-as-of … --info-cutoff …`<br/>현행 버전은 `rules.md` 머리말에 있습니다. 이어받기는 `--rule`·날짜를 주지 않으면 이전 실행 값을 그대로 씁니다.<br/>확인 전 실행에 기준일 뒤 사건을 넣을 때: `scripts/scorecard_cli.py set-as-of <run_id> --as-of YYYY-MM-DD --reason "…"`. 기준일은 뒤로만 옮기고, 정보 컷오프가 기준일과 같았으면 함께 옮기며, 가격 기준일은 그대로 둡니다.<br/>실적 반영: `scripts/scorecard_cli.py init <run_id> --from-run <이전 run_id> --rule v3.1 --as-of … --update-companies a,b --update-reason "…"`. 가격 기준일·정보 컷오프는 새 기준일을 따르고 `change_type` 은 `earnings-update` 입니다. | `plan.md`, `run.json`, `observations.json`, `judgments.json`, `sources.json` |
+| 1 | 실행 생성 | 새로: `scripts/scorecard_cli.py init <run_id> --rule <현행 버전> --as-of YYYY-MM-DD --title "…" --request "…"`<br/>이어받기: `scripts/scorecard_cli.py init <run_id> --from-run <이전 run_id> --as-of … --price-as-of … --info-cutoff …`<br/>현행 버전은 `rules.md` 머리말에 있습니다. 이어받기는 `--rule`·날짜를 주지 않으면 이전 실행 값을 그대로 씁니다.<br/>확인 전 실행에 기준일 뒤 사건을 넣을 때: `scripts/scorecard_cli.py set-as-of <run_id> --as-of YYYY-MM-DD --reason "…"`. 기준일은 뒤로만 옮기고, 정보 컷오프가 기준일과 같았으면 함께 옮기며, 가격 기준일은 그대로 둡니다.<br/>실적 반영: `scripts/scorecard_cli.py init <run_id> --from-run <이전 run_id> --as-of … --update-companies a,b --update-reason "…"`. 가격 기준일·정보 컷오프는 새 기준일을 따르고 `change_type` 은 `earnings-update` 입니다. 규칙은 이전 실행의 것(v3.1 이상)을 이어받습니다. | `plan.md`, `run.json`, `observations.json`, `judgments.json`, `sources.json` |
 | 1-2 | 갱신 범위 (실적 반영 실행만) | `scripts/scorecard_cli.py scope <run_id>` 로 범위·다시 매기지 않은 판단·막힘 사유를 봅니다. 리뷰가 경쟁사 항목을 넣을 때 `scope <run_id> --add 회사:F5 --reason "…"`. | `run.json` 의 `update_scope.extra` |
 | 2 | 수집 | `scripts/scorecard_cli.py collect <run_id> --kind all`<br/>`all` 에는 국면 탭 시장 지표(`--kind market`: 금리·회사채 스프레드·GPU 임대료·토큰 단가, 점수 밖)도 들어갑니다. 리포트는 시장 지표 절이 화면에 보이면 finance 서버가 쌓은 시계열(`/reports/market-series.json`)을 저절로 받아("다시 받기" 버튼은 새로 받을 때) 지금 값과 기준일 값을 견주고, 1년·3년·10년 추이 차트를 그립니다. 받은 값은 화면에만 보입니다. | `evidence/candidates.json`, ⑥ 가격 관측, `_market` 시장 지표 관측 |
 | 3 | 트리거 후보 보기 | `scripts/scorecard_cli.py trigger-candidates <run_id>` | 화면 출력만 (파일 변경 없음) |
@@ -134,12 +134,12 @@ sequenceDiagram
 | --- | --- | --- |
 | 정기 재채점 | `init --from-run <직전 실행>` | 직전 실행의 관찰 중 트리거 + 직전 실행이 처리하지 않고 넘긴 더 이전 트리거 |
 | 기업 추가만 | `/score-extend` (`init --from-run … --add-companies a,b`) | 위와 같음. 기존 기업이 움직이지 않았음은 `diff` 가 증명 |
-| 실적 반영 (2026-10-22) | `/score-update` (`init --from-run … --rule v3.1 --as-of <새 기준일> --update-companies a,b --update-reason "…"`) | 갱신 회사의 트리거만. 나머지 회사의 트리거는 그 회사가 갱신될 때 확인 |
+| 실적 반영 (2026-10-22) | `/score-update` (`init --from-run … --as-of <새 기준일> --update-companies a,b --update-reason "…"`) | 갱신 회사의 트리거만. 나머지 회사의 트리거는 그 회사가 갱신될 때 확인 |
 | 기준선에서 새로 | `init --rule <현행 버전> …` | 기준선 트리거 전부 (TRIG-001~039) |
 
 정기 재채점은 이어받아도 정성 판단 일곱 항목(①②③④⑤⑦⑧)을 모든 기업에 대해 그 실행의 근거로 다시 매깁니다. 점수가 같으면 새 판단으로 두고 다시 읽은 근거를 `reconfirmed` 에 남기며, 이전 판단을 그대로 가져오는 승계는 기업 추가 실행의 기존 기업과 실적 반영 실행의 갱신 범위 밖에만 씁니다(`rules.md` 2.9).
 
-실적 반영 실행은 실적이 나온 회사와 그 사건이 닿는 곳만 다시 매깁니다(규칙 v3.1, `rules.md` 2.9). 갱신 범위는 세 가지를 합친 것입니다. 갱신 회사(`--update-companies`)의 정성 판단 전부, 이번 실행에서 새로 확정한 근거·발동한 트리거가 가리키는 (회사, 항목)의 판단 전부, 리뷰가 `scope <run_id> --add 회사:항목 --reason "…"` 으로 선언한 항목입니다. 가격은 모든 회사를 새로 받습니다. `scope <run_id>` 가 범위와 다시 매기지 않은 판단을 보여 주고, 가격 기준일까지 실적 공시(10-Q·10-K·20-F, 8-K Item 2.02)를 낸 회사나 마지막 전체 갱신일에서 120일이 지난 회사가 갱신 회사에 빠져 있으면 `research` 가 막습니다. 6-K 만 내는 회사(TSMC·Alibaba)는 기계로 가를 수 없어 `research.md` 의 "리뷰가 확인할 공시" 목록을 리뷰가 봅니다. 범위 밖이 움직이지 않았음은 `diff <run_id> --against <이어받은 실행>` 이 증명하고, 리포트의 회사 카드에는 회사별 "반영 기준" 날짜가 붙습니다.
+실적 반영 실행은 실적이 나온 회사와 그 사건이 닿는 곳만 다시 매깁니다(규칙 v3.1 이상, `rules.md` 2.9). 이 실행에서 계산이 다른 규칙으로 바꾸면 범위 밖 회사의 점수도 움직여 `diff` 가 위반으로 잡습니다. 갱신 범위는 세 가지를 합친 것입니다. 갱신 회사(`--update-companies`)의 정성 판단 전부, 이번 실행에서 새로 확정한 근거·발동한 트리거가 가리키는 (회사, 항목)의 판단 전부, 리뷰가 `scope <run_id> --add 회사:항목 --reason "…"` 으로 선언한 항목입니다. 가격은 모든 회사를 새로 받습니다. `scope <run_id>` 가 범위와 다시 매기지 않은 판단을 보여 주고, 가격 기준일까지 실적 공시(10-Q·10-K·20-F, 8-K Item 2.02)를 낸 회사나 마지막 전체 갱신일에서 120일이 지난 회사가 갱신 회사에 빠져 있으면 `research` 가 막습니다. 6-K 만 내는 회사(TSMC·Alibaba)는 기계로 가를 수 없어 `research.md` 의 "리뷰가 확인할 공시" 목록을 리뷰가 봅니다. 범위 밖이 움직이지 않았음은 `diff <run_id> --against <이어받은 실행>` 이 증명하고, 리포트의 회사 카드에는 회사별 "반영 기준" 날짜가 붙습니다.
 
 규칙 v3.0 으로 이어받으면 `init` 이 회사 단위 ①②③ 판단을 옮기지 않습니다(층·사업마다 새로 매깁니다). 판단은 ④ 보유표와 매출 줄 → ②③ 층 → ① 사업 순서로 매깁니다. ①②③ 의 무게와 ① 사업의 매출 몫이 ④ 매출 줄에서 나오기 때문입니다(`score-research` 스킬). `diff` 는 층·사업 판단도 견줍니다(2026-10-22). 다만 판단 단위가 바뀐 실행(v2.x → v3.0)은 모든 기업을 다시 매기므로 축약 리뷰를 쓰지 않습니다.
 
@@ -309,7 +309,7 @@ stateDiagram-v2
 | 지표끼리 결론이 갈림 | 전년 대비 가속, 직전 분기 대비 감속 | 각 칸으로. 판정 칸에 어느 지표로 판정했는지 |
 | 사실은 있는데 품질이 약함 | 보도 제목 값, 예상 미달 | 방향 칸에 두고 약점은 같은 줄 단서로 |
 | 계획·발표(규칙상 점수 미반영) | 2027년 배치 계획 | 방향 칸에 두고 "계획이라 점수에 넣지 않는다"를 같은 줄에 |
-| 아직 판정 못 한 것 | FCF 추세 '모름' | 판정 칸에 "미확인"과 이유. 방향 칸에 넣지 않는다(모름 ≠ 0) |
+| 아직 판정 못 한 것 | 채택 지표의 1년 배수 '모름' | 판정 칸에 "미확인"과 이유. 방향 칸에 넣지 않는다(모름 ≠ 0) |
 
 - 점수 방향은 숫자 기준입니다. 함정 항목(⑥~⑨, 음수)에서 올릴 근거는 함정이 얕다는 사실, 내릴 근거는 함정이 깊다는 사실입니다.
 - 한 칸이 비면 빈 목록으로 두고, 화면에는 "없음"으로 나옵니다. 두 방향 칸이 모두 비면 안 됩니다. 판정 칸은 비울 수 없습니다.
@@ -362,6 +362,7 @@ stateDiagram-v2
 3. **규칙이 결론을 만들고 있지 않은가.** 규칙을 바꾸고 싶어질 때, 그 이유가 회사에 관한 사실인지 채점자의 직관인지 먼저 묻습니다. 결과가 이상해 보인다는 이유로 한 회사에만 예외를 두는 것이 대표적인 실패입니다.
 4. **분기마다 한 번 전체를 읽습니다.** 검사기는 형식과 산수를 잡지만, 문장 사이의 의미 모순은 사람이 처음부터 끝까지 읽어야 보입니다.
 5. **"지금 상태"를 적은 줄이 최신인지 봅니다.** 세션이 첫 전제로 읽는 상태 줄(README 의 최신 실행 등)이 낡으면, 다음 세션들이 며칠 동안 틀린 전제로 시작합니다.
+6. **순위 차이가 뜻이 있는 차이인지 봅니다.** 리포트의 순위표 아래에 「순위 묶음과 미확인 폭」 표가 있습니다(규칙 v3.2 이상). 묶음 번호가 같은 회사끼리는 순위가 달라도 판단 한 칸으로 뒤집힐 수 있는 차이입니다. 미확인 폭은 확인하지 못한 부분을 모두 가장 낮은 점수와 모두 가장 높은 점수로 두었을 때의 조정총점이고, 폭이 넓은 회사는 자료를 더 찾으면 총점이 크게 움직일 수 있습니다(`rules.md` 5절).
 
 ## 7. 폴더와 파일
 
