@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from scorecard import engine, stages  # noqa: E402
-from scorecard.schema import SchemaError, load_json_strict  # noqa: E402
+from scorecard.schema import SchemaError, judgment_body, load_json_strict  # noqa: E402
 from tests.test_collect_stage import SLUG, Sandbox  # noqa: E402
 from tests.test_evidence_three_way import DOWN, UP  # noqa: E402
 from tests.test_v20_judge import DAY, V20Base  # noqa: E402
@@ -183,7 +183,7 @@ class FromRunTest(unittest.TestCase):
             for f in ("F4", "F5"):
                 self.assertEqual(new[(cid, f)]["status"], "carried", f"{cid} {f} 는 v3.0 판정 재료가 아니라 승계로 넘어온다")
             for f in ("F7", "F8", "F9"):
-                self.assertEqual(new[(cid, f)], prior[(cid, f)], f"{cid} {f} 는 한 글자도 바뀌지 않는다")
+                self.assertEqual(new[(cid, f)], judgment_body(prior[(cid, f)]), f"{cid} {f} 는 수정 이력을 빼고 한 글자도 바뀌지 않는다")
         engine.load_context("ai-scorecard-2026-10-v30t")   # 이어받은 입력이 v3.0 검증을 통과한다
         confirmed = {e["evidence_id"] for e in load_json_strict(engine.run_dir(V21) / "evidence" / "evidence.json")["items"]
                      if e["status"] == "confirmed"}

@@ -256,7 +256,10 @@ class ContinueWithEvidenceTest(FlowBase):
                                     "finding": "채택 공시 없음, 계속 관찰"}
         write_json(new / "triggers.json", trg)
         nv = next(j for j in load_json_strict(new / "judgments.json")["items"] if (j["company_id"], j["factor"]) == ("nvidia", "F1"))
-        self.assertEqual((nv["score"], nv["evidence_ids"], len(nv["revision_history"])), (1, ["EV-nvidia-001"], 1))
+        self.assertEqual((nv["score"], nv["evidence_ids"]), (1, ["EV-nvidia-001"]))
+        # 2026-12-23: 수정 이력은 옮기지 않는다. 이전 실행의 파일에 그대로 남는다.
+        old = next(j for j in load_json_strict(self.box.run_dir / "judgments.json")["items"] if (j["company_id"], j["factor"]) == ("nvidia", "F1"))
+        self.assertEqual((len(old["revision_history"]), "revision_history" in nv), (1, False))
         stages.research(self.NEW)
         results = stages.calculate(self.NEW)[2]
         f1 = next(c for c in results["companies"] if c["company_id"] == "nvidia")["factors"]["F1"]

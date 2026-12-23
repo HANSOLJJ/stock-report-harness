@@ -13,7 +13,7 @@ from __future__ import annotations
 from typing import Any, Callable
 
 from .engine import load_context, load_results, run_dir
-from .schema import FACTOR_IDS, MARKET_COMPANY_ID, MARKET_SNAPSHOT_METRICS, SchemaError, load_json_strict, sha256_obj, validate_approval
+from .schema import FACTOR_IDS, MARKET_COMPANY_ID, MARKET_SNAPSHOT_METRICS, SchemaError, judgment_body, load_json_strict, sha256_obj, validate_approval
 from .stages import approval_mismatches, current_hashes
 
 # 1층에서 견주는 입력 장부. `sources` 항목에는 `company_id` 가 없다 — 귀속을 따질 수 없으므로
@@ -79,8 +79,10 @@ def compare_inputs(slug: str, prior_slug: str, new_companies: set[str],
         return bool(allow(name, x)) if allow else False
     out: dict[str, Any] = {"violations": [], "by_file": {}}
     for name in INPUT_FILES:
-        prior = {sha256_obj(x): x for x in _items(prior_slug, name)}
-        new = {sha256_obj(x): x for x in _items(slug, name)}
+        # 2026-12-23: 판단은 수정 이력을 빼고 견준다. 새 실행이 이력을 옮기지 않아, 넣고 견주면 손대지 않은 판단이 모두 '고쳐짐'이 된다.
+        body = judgment_body if name == "judgments" else (lambda x: x)
+        prior = {sha256_obj(body(x)): x for x in _items(prior_slug, name)}
+        new = {sha256_obj(body(x)): x for x in _items(slug, name)}
         gone = [prior[h] for h in prior.keys() - new.keys()]
         added = [new[h] for h in new.keys() - prior.keys()]
         # 같은 식별자가 양쪽에 있으면 지워진 것이 아니라 **내용이 고쳐진** 것이다. 둘은 사유가 다르다.

@@ -13,6 +13,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from scorecard import engine, stages  # noqa: E402
 from scorecard.compare import compare_runs  # noqa: E402
 from scorecard.schema import SchemaError, load_json_strict, sha256_obj, write_json  # noqa: E402
+from scorecard.validate import rejudge_findings  # noqa: E402
 from tests.test_collect_stage import Sandbox  # noqa: E402
 
 V30FULL = "ai-scorecard-2026-10-v30full"
@@ -71,6 +72,22 @@ class UpdateRunDiffTest(DiffBase):
         self.assertEqual((out["mode"], out["updated_companies"]), ("update", UPDATED))
         self.assertTrue(out["ok"], out["inputs"]["violations"] + out["scores"]["violations"])
         self.assertIn("실적 반영 실행이다", out["note"])
+
+    def test_history_stays_in_the_prior_run_and_checks_still_bite(self):
+        # 2026-12-23: 새 실행은 이전 실행의 수정 이력을 옮기지 않는다. 이력이 없다는 이유로 '고쳐짐'이나 '다시 매김'이 되면 안 된다.
+        items = {j["judgment_id"]: j for j in load_json_strict(engine.run_dir(NEW) / "judgments.json")["items"]}
+        prior = {j["judgment_id"]: j for j in load_json_strict(engine.run_dir(V30FULL) / "judgments.json")["items"]}
+        self.assertTrue(any(j.get("revision_history") for j in prior.values()))
+        self.assertFalse([jid for jid, j in items.items() if "revision_history" in j])
+        self.assertEqual({k: v for k, v in prior["alphabet.F4"].items() if k != "revision_history"}, items["alphabet.F4"])
+        # 검토일만 오늘로 바꾸지 않은 판단은 이력이 없어도 '이전 실행과 같다'로 걸린다.
+        why = dict(rejudge_findings(engine.load_context(NEW)))
+        self.assertIn("의 판단과 같다", why["alphabet.F4"])
+        # 내용이 같아도 이번 실행에서 고친 이력이 있으면 '같다'가 아니다. 날짜 검사만 남는다.
+        entry = {"revised_at": AS_OF, "revised_by": "갑", "reason": "다시 읽음", "previous": prior["alphabet.F4"]["revision_history"][0]["previous"]}
+        self.edit(NEW, "judgments.json",
+                  lambda js: next(j for j in js if j["judgment_id"] == "alphabet.F4").update(revision_history=[entry]))
+        self.assertNotIn("의 판단과 같다", dict(rejudge_findings(engine.load_context(NEW))).get("alphabet.F4", ""))
 
     def test_must_compare_with_the_run_it_continued(self):
         stages.init_run("ai-scorecard-2026-10-other", from_run=V30FULL, as_of="2026-10-14", title="다른")

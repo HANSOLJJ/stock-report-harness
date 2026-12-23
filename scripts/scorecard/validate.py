@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 import re
+from collections import Counter
 from pathlib import Path
 from typing import Any, Mapping
 
@@ -20,7 +21,7 @@ from .engine import HISTORY_CSV, compute, input_hashes, load_context, load_resul
 from .paths import RunPaths, run_paths
 from .render_md import REVIEW_AREAS
 from .rules import load_rules
-from .schema import SchemaError, load_json_strict, sha256_file, sha256_obj, validate_approval
+from .schema import SchemaError, judgment_body, load_json_strict, sha256_file, sha256_obj, validate_approval
 
 REQUIRED_DRAFT_SECTIONS_SCORECARD = ["개요", "종합 순위표", "기업별 상세", "지표 원자료", "방법과 규칙", "References"]
 HTML_GENERATOR = "stock-report-harness scorecard-builder"
@@ -320,12 +321,11 @@ def rejudge_findings(ctx: Any) -> list[tuple[str, str]]:
         from .update_scope import compute
         scope = compute(ctx)
     prior_as_of = cont.get("as_of")
-    prior_revisions = _prior_revision_counts(cont.get("run_id"))
     # 2026-10-22 규칙 v3.1: 판단은 실행 기준일 뒤에 매기므로(v30full 은 기준일 10-14, 판단 10-15~10-20) "검토일 > 이전 기준일"은
     # 고치지 않고 이어받은 판단도 통과시킨다. v3.1 이상은 이전 실행의 같은 판단과 내용이 다르고 검토일·재확인일이 이번 실행
     # 생성일 이후여야 다시 매긴 것으로 본다. v3.0 이하(확인된 기존 실행)는 그때 계약대로 둔다.
     strict = update_runs_policy(ctx.rules.payload) is not None
-    prior_judgments = _prior_judgments(cont.get("run_id")) if strict else None
+    prior_judgments = _prior_judgments(cont.get("run_id"))
     created = ctx.run.get("created_at") or ""
     out: list[tuple[str, str]] = []
     for j in ctx.judgments:
@@ -348,7 +348,7 @@ def rejudge_findings(ctx: Any) -> list[tuple[str, str]]:
             reconfirmed = (j.get("reconfirmed") or [{}])[-1].get("at")
             last = max(d for d in (j["reviewed_at"], reconfirmed) if d)
             before = (prior_judgments or {}).get(j["judgment_id"])
-            same = before is not None and sha256_obj(before) == sha256_obj(j)
+            same = before is not None and sha256_obj(judgment_body(before)) == sha256_obj(judgment_body(j)) and not _revised_since(before, j)
             if prior_judgments is not None and before is None:
                 continue   # 이번 실행에서 새로 만든 판단
             if same or last < created:
@@ -363,10 +363,10 @@ def rejudge_findings(ctx: Any) -> list[tuple[str, str]]:
             # 2026-10-12 규칙 v2.1 첫 실행: 이전 실행과 기준일이 같은 실행(사실은 같고 규칙만 바꾼 실행)은 날짜로 가를 수 없다.
             # 이 실행에서 판단을 고쳤으면(제안 반영·직접 수정은 revision_history 에 한 줄을 더한다) 다시 매긴 것으로 본다.
             history = j.get("revision_history") or []
-            if prior_revisions is None:
+            if prior_judgments is None:
                 revised_here = False
-            elif j["judgment_id"] in prior_revisions:
-                revised_here = len(history) > prior_revisions[j["judgment_id"]]
+            elif j["judgment_id"] in prior_judgments:
+                revised_here = _revised_since(prior_judgments[j["judgment_id"]], j)
             else:
                 # 2026-10-19: 이전 실행에 없던 판단(다른 실행에서 옮겨 온 판단)은 옛 수정 이력까지 '이번 실행에서 고침'으로 세었다
                 # (14개사 확장에서 v21 의 ⑦⑧). 이 실행이 만들어진 날 이후의 수정만 센다.
@@ -390,14 +390,11 @@ def _prior_judgments(prior_slug: str | None) -> dict[str, dict[str, Any]] | None
     return {j["judgment_id"]: j for j in json.loads(path.read_text(encoding="utf-8"))["items"]}
 
 
-def _prior_revision_counts(prior_slug: str | None) -> dict[str, int] | None:
-    """이전 실행의 판단별 수정 이력 길이. 이전 실행 파일이 없으면 None(날짜 검사만 한다)."""
-    if not prior_slug:
-        return None
-    path = run_paths(prior_slug).run_dir / "judgments.json"
-    if not path.is_file():
-        return None
-    return {j["judgment_id"]: len(j.get("revision_history") or []) for j in json.loads(path.read_text(encoding="utf-8"))["items"]}
+def _revised_since(before: Mapping[str, Any], j: Mapping[str, Any]) -> bool:
+    """이전 실행의 판단에 없는 수정 이력이 있는가. 이력을 이어받은 옛 실행과, 이력 없이 시작하는 새 실행(2026-12-23)에 같이 맞는다."""
+    def entries(item: Mapping[str, Any]) -> Counter:
+        return Counter(sha256_obj(h) for h in item.get("revision_history") or [])
+    return bool(entries(j) - entries(before))
 
 
 def rejudge_violations(ctx: Any) -> list[str]:

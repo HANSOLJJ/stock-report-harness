@@ -26,7 +26,7 @@ from .paths import run_paths
 from .render_md import REVIEW_AREAS, render_draft, render_plan, render_preview, render_research, render_review_template
 from .rules import load_rules
 from .schema import (APPROVAL_REQUIRED_HASHES, APPROVAL_VIA, FACTOR_IDS, JUDGMENT_CLI_ONLY_INPUTS, JUDGMENT_CLI_ONLY_TYPES, JUDGMENT_DIRECTION_FIELDS,
-                     JUDGMENT_INPUT_CHOICES, JUDGMENT_REVISION_FIELDS, MARKET_COMPANY_ID, PROPOSAL_DIRECTION_AFTER, judgment_rule_conflict, v3_shape_conflict, RECONFIRM_KEY, SUMMARY_FACTOR, SchemaError, approval_file_present, approval_id_for, factor_unit, judgment_edit_kind, judgment_evidence_ids, judgment_key, load_json_strict, reconfirm_evidence_ids,
+                     JUDGMENT_INPUT_CHOICES, JUDGMENT_REVISION_FIELDS, MARKET_COMPANY_ID, PROPOSAL_DIRECTION_AFTER, judgment_rule_conflict, v3_shape_conflict, RECONFIRM_KEY, SUMMARY_FACTOR, SchemaError, approval_file_present, approval_id_for, factor_unit, judgment_body, judgment_edit_kind, judgment_evidence_ids, judgment_key, load_json_strict, reconfirm_evidence_ids,
                      sha256_file, sha256_obj, validate_approval, validate_cross_refs, validate_evidence, validate_judgments,
                      validate_observations, validate_proposals, validate_run, validate_sources, validate_triggers, write_json)
 
@@ -184,8 +184,10 @@ def _inputs_from_run(prior_slug: str, prior_run: dict[str, Any], *, slug: str, s
     judgments = {
         "schema": "scorecard.judgments/1",
         "run_id": slug,
-        "note": f"이전 실행 {prior_slug} 판단 이어받기 — 항목은 한 글자도 바꾸지 않았다. 신규 기업 판단만 추가한다",
-        "items": [j for j in prior_jud["items"] if j["company_id"] in selected],
+        "note": f"이전 실행 {prior_slug} 판단 이어받기 — 판단 내용은 한 글자도 바꾸지 않았다. 신규 기업 판단만 추가한다. "
+                "수정 이력은 옮기지 않았고 이전 실행의 judgments.json 에 있다",
+        # 2026-12-23: 이력은 실행마다 사본이 쌓여 12-q3 판단 파일(8.2MB)의 80%였다. 새 실행에는 그 실행에서 고친 이력만 남긴다.
+        "items": [judgment_body(j) for j in prior_jud["items"] if j["company_id"] in selected],
     }
     unit_note = _drop_company_level_unit_judgments(judgments, rules)
     shape_note = _drop_v3_shape_conflicts(judgments, rules)

@@ -1840,6 +1840,11 @@ def judgment_key(item: dict[str, Any]) -> tuple[str, str, str | None, str | None
     return (item["company_id"], item["factor"], item.get("layer"), item.get("business"))
 
 
+def judgment_body(item: dict[str, Any]) -> dict[str, Any]:
+    """수정 이력을 뺀 판단 내용. 2026-12-23 부터 새 실행은 이전 실행의 이력을 옮기지 않으므로, 두 실행의 판단을 견줄 때는 이것을 쓴다."""
+    return {k: v for k, v in item.items() if k != "revision_history"}
+
+
 def factor_unit(rules: dict[str, Any], factor: str) -> str:
     """항목을 매기는 단위(rules.md 1절 표). 규칙이 선언하지 않으면(v2.1 이하) 회사다."""
     return rules["factors"][factor].get("unit") or "company"
