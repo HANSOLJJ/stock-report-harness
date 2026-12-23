@@ -1,0 +1,19 @@
+{
+ "company": "tsmc",
+ "factor": "F5",
+ "up": {
+  "replace": [
+   [
+    "VIS 는 TSMC 가 대만 경제부 등과 세운 전문 파운드리이고 SSMC 는 TSMC 가 Philips·EDB 와 세운 싱가포르 파운드리 합작법인이며, GUC 는 SoC 설계 서비스 회사, Xintec 은 웨이퍼 레벨 패키징 회사다. [EV-tsmc-131]",
+    "VIS 는 TSMC 가 대만 경제부 등과 1994년 DRAM 제조사로 세워 2004년 전문 파운드리가 된 회사이고, SSMC 는 TSMC 가 Philips·EDB 와 세운 싱가포르 파운드리 합작법인이며, GUC 는 SoC 설계 서비스 회사, Xintec 은 웨이퍼 레벨 패키징 회사다. [EV-tsmc-131]"
+   ]
+  ]
+ },
+ "reconfirm": [
+  "EV-tsmc-131"
+ ],
+ "cite": [
+  "EV-tsmc-131"
+ ],
+ "reason": "VIS 의 설립 때 업종을 바로 적는다"
+}

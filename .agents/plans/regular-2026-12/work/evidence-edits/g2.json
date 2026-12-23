@@ -1,0 +1,160 @@
+[
+ {
+  "evidence_id": "EV-microsoft-109",
+  "add": [
+   "Azure $ 33,165 $ 22,384 Microsoft 365 cloud 27,778 23,694 Productivity and server licensing 8,407 8,678 Search and advertising 6,554 5,942 XBOX 5,379 5,508 Industry solutions 5,337 4,894 Windows OEM and devices 3,551 4,551 Frontier and support services 2,108 2,022 Total $ 92,279 $ 77,673"
+  ],
+  "title": "Microsoft 10-Q — OpenAI 관련자 거래(분기 매출 $10.0B)와 제품·서비스군별 분기 매출(합계 $92,279M)",
+  "locator": "10-Q Note 1 — Related party (printed p.9); 부문 주석의 significant product and service offerings 매출 표(열: 2026·2025 7~9월)"
+ },
+ {
+  "evidence_id": "EV-microsoft-141",
+  "add": [
+   "the CMA investigated (personal computer operating systems, productivity software suites, security software, server operating systems and relational database management systems)"
+  ]
+ },
+ {
+  "evidence_id": "EV-microsoft-133",
+  "add": [
+   "Oracle confirmed on Monday during its quarterly earnings conference call that Microsoft had wound down a large contract to use Oracle’s cloud."
+  ]
+ },
+ {
+  "evidence_id": "EV-amazon-127",
+  "add": [
+   "Online stores (1) $ 67,407 $ 68,470 $ 186,299 $ 203,156 Physical stores (2) 5,578 5,710 16,706 17,289 Third-party seller services (3) 42,486 46,492 119,346 134,850",
+   "Consolidated $ 180,169 $ 201,944 $ 503,538 $ 584,069"
+  ]
+ },
+ {
+  "evidence_id": "EV-amazon-110",
+  "replace": [
+   [
+    "those commitments not yet recognized",
+    "with original terms that exceed one year, those commitments not yet recognized"
+   ]
+  ]
+ },
+ {
+  "evidence_id": "EV-amazon-137",
+  "add": [
+   "GMV 119,145 92,013"
+  ]
+ },
+ {
+  "evidence_id": "EV-amazon-117",
+  "add": [
+   "In October 2026, we replaced the 2025 Short-Term Credit Agreement with a new $ 5.0 billion unsecured 364-day revolving credit facility"
+  ]
+ },
+ {
+  "evidence_id": "EV-oracle-024",
+  "replace": [
+   [
+    "Microsoft Corporation … In addition, due to the low barriers to entry in many of our market segments, new technologies and new and growing competitors frequently emerge to challenge our offerings.",
+    "Microsoft Corporation, Salesforce, Inc. and SAP SE, as well as other companies like Hewlett-Packard Enterprise and Workday, Inc."
+   ]
+  ]
+ },
+ {
+  "evidence_id": "EV-oracle-099",
+  "replace": [
+   [
+    "No prepayments from customers that included a significant financing component were received during the first half of fiscal 2026 . ",
+    "… "
+   ],
+   [
+    "$ 6.8 billion",
+    "$ 6.8 billion are included in other current liabilities and other non-current liabilities"
+   ]
+  ]
+ },
+ {
+  "evidence_id": "EV-oracle-101",
+  "add": [
+   "Total $ 62,196"
+  ]
+ },
+ {
+  "evidence_id": "EV-oracle-095",
+  "add": [
+   "Lawrence Ellison, Executive Chair of the Board and Chief Technology Officer, Oracle Corporation, told the House Veterans' Affairs Committee on Dec. 10 that he saw no connection between his $45 million donation to a group backing President Donald Trump's campaign and a nearly $17 billion increase in Oracle's Department of Veterans Affairs (VA) contract."
+  ]
+ },
+ {
+  "evidence_id": "EV-oracle-071",
+  "replace": [
+   [
+    "Built to grow with startups, QuickStart works with the AI tools founders already use and provides a natural path",
+    "provides a natural path"
+   ],
+   [
+    ", subject to the QuickStart Terms of Use and Service*.",
+    "."
+   ]
+  ],
+  "add": [
+   "Embedded AI and teams of AI agents help founders build their business by automating accounting, banking, accounts receivable, accounts payable, and subscription management"
+  ],
+  "unsaved": "netsuite.com 이 스크립트 요청에 403 을 내 앱 안 브라우저로 본문을 읽고 대조했다"
+ },
+ {
+  "evidence_id": "EV-tsmc-130",
+  "replace": [
+   [
+    "Manufacturing and sales of integrated circuits and other semiconductor devices Singapore",
+    "… Singapore"
+   ],
+   [
+    "Wafer level chip size packaging and wafer level post passivation interconnection service Taoyuan, Taiwan",
+    "… Taoyuan, Taiwan"
+   ],
+   [
+    "Researching, developing, manufacturing, testing and marketing of integrated circuits Hsinchu, Taiwan",
+    "… Hsinchu, Taiwan"
+   ],
+   [
+    "… In ",
+    "… In May 2026, the Company disposed of 152,000 thousand common shares of VIS, resulting in a decrease in the Company’s shareholding to 19% and the loss of significant influence over VIS."
+   ]
+  ]
+ },
+ {
+  "evidence_id": "EV-tsmc-131",
+  "replace": [
+   [
+    " … As of February 28, 2026, we owned approximately 38.8% of the equity interest in SSMC.",
+    ""
+   ],
+   [
+    "SSMC, and build a fab in Singapore.",
+    "SSMC, and build … a fab in Singapore."
+   ]
+  ],
+  "add": [
+   "GUC, a SoC design service company that provides large scale SoC implementation services.",
+   "Xintec, a supplier of wafer level packaging service"
+  ]
+ },
+ {
+  "evidence_id": "EV-tsmc-146",
+  "replace": [
+   [
+    "Notable guests of the event included U.S. President Donald J. Trump, U.S. Secretary of Commerce Howard Lutnick, Phoenix City Mayor Kate Gallego, customers AMD Chair and CEO Dr. Lisa Su, Apple Executive Chair Tim Cook, Broadcom President and CEO Hock Tan and Qualcomm Incorporated President and CEO Cristiano Amon.",
+    "TSMC will manufacture the world’s most advanced nodes—including 4nm, 3nm, 2nm, and upcoming A14 technologies, supported by on-site advanced packaging in the United States."
+   ]
+  ]
+ },
+ {
+  "evidence_id": "EV-alibaba-036",
+  "add": [
+   "The United States has issued a notice affirming its restrictions on shipments of semiconductors to subsidiaries of Chinese companies located outside China"
+  ]
+ },
+ {
+  "evidence_id": "EV-alibaba-160",
+  "add": [
+   "A new US bill passed by the Senate on Sunday seeks to tighten restrictions on China’s access to advanced American artificial intelligence chips"
+  ]
+ }
+]

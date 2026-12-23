@@ -1,0 +1,152 @@
+[
+ {
+  "evidence_id": "EV-alphabet-144",
+  "replace": [
+   [
+    "29 million Class A shares at a price of $355.1982 per share and 29 million Class C shares at a price of $351.8018 per share. All shares have a par value of $0.001 per share.",
+    "… "
+   ],
+   [
+    "(the “private placement”).",
+    "(the “private placement”). … The net proceeds received by the company were $20.5 billion from the public offering and $10.0 billion from the private placement … Mandatory Convertible Preferred Stock"
+   ]
+  ],
+  "locator": "10-Q Note 11 Stockholders' Equity — Common Stock Issuance 셋째 문단까지, Mandatory Convertible Preferred Stock 둘째 문단"
+ },
+ {
+  "evidence_id": "EV-alphabet-156",
+  "replace": [
+   [
+    ", NVIDIA Corporation (“NVIDIA”) will purchase 120,481,927 shares of our Class N common stock for approximately $10.0 billion , Advanced Micro Devices, Inc. (“AMD”) will purchase 30,120,481 shares of our Class N common stock for approximately $2.5 billion , Broadcom Inc. (“Broadcom”) will purchase 12,048,192 shares of our Class N common stock for approximately $1.0 billion , Micron Technology, Inc. (“Micron”) will purchase 12,048,192 shares of our",
+    " … The exercise of the option will reduce the remaining amount available for issuance under the Google 2026 NPA from $20.0 billion to $10.0 billion upon the closing of the concurrent private placement."
+   ]
+  ],
+  "locator": "Anthropic 424B4 (2026-11-19) Prospectus Summary — The Offering, p.20, MD&A Liquidity — Convertible Notes(Google), p.176"
+ },
+ {
+  "evidence_id": "EV-anthropic-240",
+  "replace": [
+   [
+    ", before deducting underwriting discounts and commissions and other offering expenses.",
+    "."
+   ],
+   [
+    "… the Company completed the private placement",
+    "… On November 20, 2026, immediately subsequent to the closing of the IPO, the Company completed the private placement"
+   ]
+  ],
+  "locator": "Anthropic 8-K (2026-11-25) Item 3.02, Item 8.01"
+ },
+ {
+  "evidence_id": "EV-alphabet-165",
+  "add": [
+   "Google will pay a record $1 billion to settle Federal Trade Commission charges"
+  ],
+  "locator": "보도자료 첫 문단, 명령 내용 문단과 표결·제소 문단"
+ },
+ {
+  "evidence_id": "EV-alphabet-181",
+  "add": [
+   "imposed fines of 42.9 billion won on Google"
+  ]
+ },
+ {
+  "evidence_id": "EV-alphabet-182",
+  "add": [
+   "said it will faithfully comply with the Korea Communications and Media Commission's corrective order"
+  ]
+ },
+ {
+  "evidence_id": "EV-anthropic-253",
+  "replace": [
+   [
+    "and the associated payment obligations are determined by the capacity made available, the delivery method, and the pricing and financing mechanics. We estimate the aggregate",
+    "… We estimate the aggregate future payments for such additional compute to be approximately $125.0 billion to $150.0 billion"
+   ]
+  ]
+ },
+ {
+  "evidence_id": "EV-anthropic-191",
+  "add": [
+   "Financing activities 2,320 7,248 19,960 4,749 110,774"
+  ]
+ },
+ {
+  "evidence_id": "EV-anthropic-232",
+  "replace": [
+   [
+    "Personnel (1) 218 320 489 812 1,295 1,857 1,711 Bartz settlement — — 1,500 — — — — Sales, marketing, and partnerships 24 96 202 246 1,033 2,135 2,361 Other operating and administrative 125 181 233 873 683 1,031",
+    "… Operating income (loss) (935) (1,200) (3,089) (2,836) (1,667) 974 (567)"
+   ]
+  ]
+ },
+ {
+  "evidence_id": "EV-alphabet-172",
+  "add": [
+   "Gemini 4 Carbon scores 59 on Intelligence Index v5",
+   "Gemini 4 Carbon is the new #1 on the Artificial Analysis Intelligence Index v5"
+  ]
+ },
+ {
+  "evidence_id": "EV-alphabet-164",
+  "add": [
+   "tightly integrated with Google services including Gmail, Google Calendar, Google Photos"
+  ]
+ },
+ {
+  "evidence_id": "EV-alphabet-169",
+  "add": [
+   "Price (/1M tokens (USD)"
+  ],
+  "locator": "요금 페이지 Gemma 표(열 머리글의 100만 토큰당 USD)"
+ },
+ {
+  "evidence_id": "EV-alphabet-121",
+  "add": [
+   "Gemini 3.8 Flash ✅ ✅ ✅ ✅"
+  ]
+ },
+ {
+  "evidence_id": "EV-meta-111",
+  "replace": [
+   [
+    "consisting of data centers, energy-related infrastructure, colocations, and certain network infrastructure … ",
+    "… which will commence during the remainder of 2026 through 2036 … "
+   ]
+  ]
+ },
+ {
+  "evidence_id": "EV-meta-112",
+  "replace": [
+   [
+    "In July 2026, we entered into a new venture to co-develop a data center campus in Texas … Following the closing, we hold a 20% membership interest in the Texas Venture. … ",
+    "include two ventures to co-develop data center campuses in Louisiana, entered into in October 2025 (the \"Louisiana Venture\"), and in Texas, entered into in July 2026 (collectively, the \"Ventures\"), in each of which we hold a 20% membership interest. … The following table summarizes our maximum exposure to loss in the unconsolidated data center ventures … "
+   ],
+   [
+    "Lease commitments | 18,476 | 12,311; Maximum residual value guarantees | 41,493 | 28,091 (September 30, 2026 | December 31, 2025, in millions)",
+    "September 30, 2026 December 31, 2025 … Lease commitments 18,476 12,311 … Maximum residual value guarantees 41,493 28,091"
+   ]
+  ],
+  "title": "Meta 10-Q (2026-09-30) Note 5 — 루이지애나·텍사스 데이터센터 합작 두 곳의 임대 약정 $18.48B 와 잔존가치 보증 최대 $41.49B"
+ },
+ {
+  "evidence_id": "EV-meta-101",
+  "add": [
+   "Global shipments of XR headsets and glasses rose 35.3% year over year in the second quarter of 2026"
+  ],
+  "locator": "블로그 첫 문단, 'Who’s winning right now: Q2 2026 market share' 표 다음 문단"
+ },
+ {
+  "evidence_id": "EV-tsmc-033",
+  "replace": [
+   [
+    "It’s manufactured on",
+    "The TPU v7, codenamed Ironwood, was announced at Cloud Next in April 2025 … It’s manufactured on"
+   ]
+  ]
+ },
+ {
+  "evidence_id": "EV-meta-154",
+  "title": "Google RCS for Business 는 Klaviyo 에서 11개국에 보내는 브랜드에 일반 출시됐다"
+ }
+]

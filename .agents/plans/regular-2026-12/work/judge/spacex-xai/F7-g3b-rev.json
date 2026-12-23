@@ -1,0 +1,34 @@
+{
+ "company": "spacex-xai",
+ "factor": "F7",
+ "judgment": {
+  "replace": [
+   [
+    "SpaceX 의 비율은",
+    "SpaceX 의 비율은 Anthropic 공모 설명서(424B4, 2026-11-19)가 적은 SpaceXAI 계약으로 잰다. 모든 용량이 인도된 뒤(2026년 12월 예상) 월 약 $3.1B, 2029년까지 최대 $120.5B 이고, 월 대금을 12개월로 편 연 약 $37.2B 는 SpaceX 최근 1년 매출 $32,043M 의 약 116% 다(계산). 조달 의존 고객 한 곳의 약정이 매출 전체를 넘어 가로축은 큼이다. SpaceX S-1/A(2026-06-03)가 적은 2026-05 계약의 월 $1.25B 로 재도 46.8% 라 판정은 같다. Reflection 이 Colossus 2 의 GB300 을 월 $150M 에 빌린다는 2차 보도 약정을 더하면 비율은 더 커진다."
+   ]
+  ]
+ },
+ "up": {
+  "replace": [
+   [
+    "Anthropic 도 SpaceXAI",
+    "Anthropic 은 2027년 1월과 3월에 끝나는 최초 해지 불가 기간 뒤에는 SpaceXAI 와의 각 계약을 어느 쪽이든 90일 서면 통지로 해지할 수 있다고 공시한다. [EV-spacex-xai-141, EV-spacex-xai-140]"
+   ]
+  ]
+ },
+ "down": {
+  "replace": [
+   [
+    "Anthropic 은 SpaceXAI 와의 계약들로",
+    "Anthropic 은 SpaceXAI 와의 계약들로 2029년까지 최대 $120.5B 를 쓰기로 했고, 모든 용량이 인도된 뒤(2026년 12월 예상)에는 월 약 $3.1B 를 낸다고 공시한다. [EV-spacex-xai-141]"
+   ]
+  ]
+ },
+ "cite": [],
+ "reconfirm": [
+  "EV-spacex-xai-141",
+  "EV-spacex-xai-140"
+ ],
+ "reason": "해지 불가 기간을 적고 인도 시점을 예상으로 적는다"
+}

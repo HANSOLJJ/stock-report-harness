@@ -1,0 +1,26 @@
+{
+ "company": "palantir",
+ "factor": "F3",
+ "layer": "data_platform",
+ "judgment": {
+  "replace": [
+   [
+    "모방 불가능성은 0",
+    "모방 불가능성은 0(이미 따라 했음)이다. 나 말고 기업에 데이터 플랫폼 소프트웨어를 계약으로 팔아 돈을 버는 같은 방식을 이미 쓰는 회사는 확정 근거로 확인되는 곳만 세어 Databricks·Oracle·Microsoft 세 곳이다. Palantir 10-K 는 경쟁사를 이름 없이 대형 기업 소프트웨어 회사로만 적어, 같은 층에서 데이터 플랫폼을 파는 것이 확인된 회사로 셌다. Oracle·Microsoft 의 같은 층 판단도 같은 제품을 파는 회사 수를 세어 0 이다. IBM·SAP·Amazon 을 더해도 두 곳 이상이라 칸은 같다. Oracle 은 자기 클라우드·소프트웨어 제품이 Microsoft 등 대형 회사와 직접 겨룬다고 적고 Microsoft 는 여러 해 볼륨 라이선스 계약을 두지만, 두 공시는 Palantir 를 적지 않아 모방 회사를 세는 데에만 읽는다."
+   ]
+  ]
+ },
+ "up": null,
+ "down": {
+  "drop": [
+   "Oracle 과 Microsoft 는"
+  ]
+ },
+ "cite": [],
+ "reconfirm": [
+  "EV-oracle-024",
+  "EV-microsoft-085",
+  "EV-palantir-096"
+ ],
+ "reason": "Palantir 를 적지 않는 공시는 내릴 근거에서 빼고 판정 칸에 둔다"
+}

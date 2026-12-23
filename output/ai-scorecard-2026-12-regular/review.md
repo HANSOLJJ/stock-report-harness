@@ -6,8 +6,8 @@ created_at: 2026-12-23
 plan_source: output/ai-scorecard-2026-12-regular/plan.md
 research_source: output/ai-scorecard-2026-12-regular/research.md
 draft_source: output/ai-scorecard-2026-12-regular/draft.md
-results_hash: 49320a916cc8f5ef734a95be3424b46823c998b8f32e9dc5245a0f5cc2b40864
-draft_hash: e4cce7ef611afa3be5e9293365b7af9a1d38a548b8446118a7b18742a1a139a7
+results_hash: 1182ccf2bbca5599b462d29b38f21114aa26bd0526b25289078156433ec730c7
+draft_hash: 94493fec9588cfd6c76fbc2dc09183157be59d529e4fa5a6ee654b4be26bc770
 review_type: separate-session-4way
 review_execution: separate_subagent_sessions
 reviewers:
@@ -70,5 +70,5 @@ reviewers:
 
 ## 판정
 
-- results_hash `49320a916cc8f5ef…` · draft_hash `e4cce7ef611afa3b…` 기준 검토. 자료·규칙·판단·초안이 바뀌면 이 리뷰는 무효다(D-10).
+- results_hash `1182ccf2bbca5599…` · draft_hash `94493fec9588cfd6…` 기준 검토. 자료·규칙·판단·초안이 바뀌면 이 리뷰는 무효다(D-10).
 - **두 해시의 뜻이 다르다.** `results_hash` 는 `results.json` 에서 `results_hash` 키를 뺀 내용의 정렬 JSON 해시이고(`engine.sha256_obj`) **파일 바이트 sha256 과 다르다.** `draft_hash` 는 초안 **파일 바이트 sha256** 이다. 대조할 때 섞지 않는다.

@@ -1,0 +1,28 @@
+{
+ "company": "spacex-xai",
+ "factor": "F1",
+ "business": "ai_solutions_infrastructure",
+ "judgment": null,
+ "up": {
+  "replace": [
+   [
+    "Anthropic 424B4 는",
+    "Anthropic 424B4 는 SpaceXAI 와의 계약들로 2029년까지 최대 $120.5B 를 쓰고 모든 용량이 인도된 뒤(2026년 12월 예상) 월 약 $3.1B 를 낸다고 적는다. [EV-spacex-xai-141]"
+   ]
+  ]
+ },
+ "down": {
+  "replace": [
+   [
+    "Anthropic 과 SpaceXAI 의 각 컴퓨트",
+    "Anthropic 과 SpaceXAI 의 각 컴퓨트 계약은 2027년 1월과 3월에 끝나는 최초 해지 불가 기간 뒤에는 어느 쪽이든 90일 서면 통지로 해지할 수 있다. [EV-spacex-xai-141, EV-spacex-xai-140]"
+   ]
+  ]
+ },
+ "cite": [],
+ "reconfirm": [
+  "EV-spacex-xai-141",
+  "EV-spacex-xai-140"
+ ],
+ "reason": "해지 불가 기간을 적고 인도 시점을 예상으로 적는다"
+}

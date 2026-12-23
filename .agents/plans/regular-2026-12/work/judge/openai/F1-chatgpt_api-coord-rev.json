@@ -1,0 +1,31 @@
+{
+ "company": "openai",
+ "factor": "F1",
+ "business": "chatgpt_api",
+ "changes": {},
+ "judgment": {
+  "replace": [
+   [
+    "가격 실측은 0(가격 인하)이다",
+    "가격 실측은 0(가격 인하)이다. 주력 업무 모델 GPT-6 Sol·Luna 의 API 가격을 GPT-5.6 판촉가의 절반으로 내렸고, ChatGPT Business 연간 좌석 요금을 $25 에서 $20 으로 내렸으며, 2026년 10월에는 Pro 100 과 Pro 500 의 포함 사용량을 같은 값에 두 배로 늘렸다. CFO 도 모델 전반의 최근 가격 인하를 언급했다. 상위 모델 GPT-6 Astra 를 더 높은 가격($10/$50)에 낸 것은 올리는 쪽이지만, 주력 모델과 좌석의 인하가 판정을 정한다(Anthropic 주력 모델 정가 인하로 0 을 준 것과 같은 잣대)."
+   ]
+  ]
+ },
+ "up": {
+  "drop": [
+   "Pro 200 은 월 $200 을 유지하고"
+  ]
+ },
+ "down": {
+  "add": [
+   "2026년 10월에 Pro 100 과 Pro 500 의 Work·Codex 포함 사용량을 같은 값에 두 배로 늘렸고, 9월 29일에 알린 Pro 200 사용량 축소를 취소했다. [EV-openai-053]"
+  ]
+ },
+ "cite": [],
+ "reconfirm": [
+  "EV-openai-053",
+  "EV-openai-144",
+  "EV-openai-139"
+ ],
+ "reason": "Pro 200 사용량 축소가 10월에 취소돼 올릴 근거에서 빼고 사용량 확대를 내릴 근거에 넣는다"
+}

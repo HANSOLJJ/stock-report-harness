@@ -1,0 +1,25 @@
+{
+ "company": "alphabet",
+ "factor": "F1",
+ "business": "consumer_subscriptions",
+ "judgment": {
+  "replace": [
+   [
+    "AI 수익화는 부분이다. Google One 이 가장 강력한 Gemini 모델 접근을 구독으로 팔아 일부 고객이 AI 에 따로 돈을 내지만, 그 고객 수나 매출 몫은 공시되지 않는다(회사는 소비자 AI 요금제의 사상 최고 분기라고만 밝혔다). Antigravity 의 유료 이용도 Google AI Pro·Ultra 요금제로 팔리고, Google 은 2026-10-02 02:21 UTC 와 2026-10-03 07:01 UTC 사이에 Antigravity 모델 문서 표에 Anthropic 의 Claude Opus 5.5·Sonnet 5.5 를 그 요금제의 추론 모델로 올렸다(웹 아카이브 사본 비교). 이 요금제가 Google One 으로 이 매출 줄에 든다는 것은 사업 설명에서 읽은 것이고, Antigravity 매출과 이용자 수는 공시되지 않아 A~C 판정 재료에 닿지 않는다(미확인).",
+    "AI 수익화는 부분이다. Google One 이 가장 강력한 Gemini 모델 접근을 구독으로 팔아 일부 고객이 AI 에 따로 돈을 내지만, 그 고객 수나 매출 몫은 확인하지 못했다(미확인, 회사는 소비자 AI 요금제의 사상 최고 분기라고만 밝혔다). Antigravity 의 유료 이용도 Google AI Pro·Ultra 요금제로 팔리고, Google 은 2026-10-02 02:21 UTC 와 2026-10-03 07:01 UTC 사이에 Antigravity 모델 문서 표에 Anthropic 의 Claude Opus 5.5·Sonnet 5.5 를 그 요금제의 추론 모델로 올렸다(웹 아카이브 사본 비교). 이 요금제가 Google One 으로 이 매출 줄에 든다는 것은 사업 설명에서 읽은 것이고, Antigravity 매출과 이용자 수는 공시되지 않아 A~C 판정 재료에 닿지 않는다(미확인)."
+   ]
+  ],
+  "add": [
+   "소비자 AI 요금제의 가입자 수·매출은 확인하지 못했다(미확인)."
+  ]
+ },
+ "down": {
+  "drop": [
+   "회사는 소비자 AI 요금제의 가입자 수나 매출을 따로 내지 않는다. [EV-alphabet-089]"
+  ]
+ },
+ "reconfirm": [
+  "EV-alphabet-089"
+ ],
+ "reason": "확인하지 못한 값은 방향 칸이 아니라 판정 칸에 미확인으로 둔다"
+}

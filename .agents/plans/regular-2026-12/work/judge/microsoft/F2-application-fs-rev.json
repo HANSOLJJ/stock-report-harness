@@ -1,0 +1,48 @@
+{
+ "company": "microsoft",
+ "factor": "F2",
+ "layer": "application",
+ "changes": {
+  "adoption_multiple": 10.0
+ },
+ "judgment": {
+  "replace": [
+   [
+    "패러다임 적응은",
+    "패러다임 적응은 '새 판용 제품을 냈고 채택 지표가 1년 사이 두 배 이상'이고, 1년 배수가 4배를 넘어 만점 5 다. 지표는 업무용 AI 비서 Microsoft 365 Copilot 의 일간 활성 사용자다. 2025년 10~12월 분기에 1년 전의 10배로 늘었다고 회사가 밝혔고, 같은 통화에서 소비자 Copilot 앱의 일간 사용자는 '3배 가까이'로 따로 밝혀 두 값이 섞이지 않는다. 사용자 수 자체와 이보다 최근의 업무용만의 1년 배수는 공시되지 않았다(미확인)."
+   ]
+  ],
+  "add": [
+   "2026-10-29 발표의 Copilot 일간 사용자 5배 초과는 업무용과 소비자용을 하나로 합친 값이라 이 층의 배수로 쓰지 않는다. Microsoft 365 Copilot 유료 좌석은 2025-12-31 1,500만 개에서 2026-06-30 3,000만 개 초과로 늘었지만 반년 사이의 값이고 1년 전 좌석 수가 공시되지 않아 1년 배수가 서지 않는다.",
+   "GitHub Copilot 유료 구독자는 2025년 12월 말 470만 명으로 1년 사이 75% 늘어(1.75배) Microsoft 365 Copilot 보다 느리다. 이 층의 AI 수익화와 가속도를 재는 제품이 Microsoft 365 Copilot 이라 채택도 같은 제품으로 잰다.",
+   "조사기관 Similarweb 은 미국 스마트폰의 Microsoft 365 Copilot 단독 앱 월간 사용자가 2025년 6월에서 2026년 5월 사이 31% 줄었다고 추정해(2차 보도) 회사 발표와 방향이 반대다. 이 집계는 PC 와 다른 앱 안의 Copilot, 미국 밖 이용을 세지 않아 배수로 쓰지 않고 불일치로 남긴다."
+  ]
+ },
+ "up": {
+  "replace": [
+   [
+    "Copilot 일간 사용자는",
+    "업무용과 소비자용을 합친 Copilot 일간 사용자는 직전 분기보다 50% 가까이, 1년 전보다 5배 넘게 늘었고 질의의 90% 가 모델을 고르는 Auto mode 를 쓴다. [EV-microsoft-119]"
+   ]
+  ],
+  "first": [
+   "Microsoft 365 Copilot 의 일간 활성 사용자는 2025년 10~12월 분기에 1년 전의 10배로 늘었다(회사 발표). [EV-microsoft-097]"
+  ]
+ },
+ "down": {
+  "add": [
+   "GitHub Copilot 유료 구독자는 1년 사이 75% 늘어 두 배에 못 미쳤다(회사 발표). [EV-microsoft-097]"
+  ]
+ },
+ "cite": [
+  "EV-microsoft-097"
+ ],
+ "reconfirm": [
+  "EV-microsoft-097",
+  "EV-microsoft-119",
+  "EV-microsoft-031",
+  "EV-microsoft-005",
+  "EV-microsoft-093"
+ ],
+ "reason": "5배는 소비자용이 섞인 값이라 뺀다. 업무용 Microsoft 365 Copilot 만의 일간 활성 사용자 1년 배수 10배를 회사가 실적 통화에서 밝혀 그 값을 쓴다"
+}

@@ -1,0 +1,18 @@
+{
+ "company": "meta",
+ "factor": "F8",
+ "down": {
+  "replace": [
+   [
+    "Google TPU 는 TSMC N3P 공정으로 만들고 Broadcom 위탁 웨이퍼의 약 95% 를 TSMC 가 만든다. [EV-tsmc-033, EV-anthropic-126]",
+    "Google TPU v7(Ironwood)은 TSMC N3P 공정으로 만들고 Broadcom 위탁 웨이퍼의 약 95% 를 TSMC 가 만든다. [EV-tsmc-033, EV-anthropic-126]"
+   ]
+  ]
+ },
+ "reconfirm": [
+  "EV-tsmc-033",
+  "EV-anthropic-126",
+  "EV-meta-111"
+ ],
+ "reason": "N3P 공정 근거가 말하는 세대를 밝힌다"
+}

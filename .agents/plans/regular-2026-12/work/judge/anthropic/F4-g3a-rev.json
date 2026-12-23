@@ -1,0 +1,28 @@
+{
+ "company": "anthropic",
+ "factor": "F4",
+ "judgment": {
+  "replace": [
+   [
+    "AI 칩 설계는 없음이다",
+    "AI 칩 설계는 없음이다. 공개 제출본(S-1·424B4)은 맞춤 가속기 플랫폼의 설계·제조·지원을 제3자 칩 설계·서비스 회사에 의존한다고 적고, 사내 칩 설계 팀을 꾸렸다는 확인은 설계·출하한 칩이 아니며 준비 중의 요건(확정 계약·건설 착수·인수 종결)에 들지 않는다. Anthropic 이 출하한 칩은 확인하지 못했다(미확인). 반도체 제조도 없음이다. S-1 은 학습·서빙에 AWS Trainium·Google TPU·NVIDIA GPU·AMD GPU 네 칩 계열을 CSP 와 다른 클라우드 공급자에게서 조달한다고 적는다."
+   ]
+  ]
+ },
+ "up": null,
+ "down": {
+  "replace": [
+   [
+    "Anthropic 은 Claude 용 칩을 설계할",
+    "Anthropic 의 자체 칩은 Claude 용 맞춤 칩을 설계할 사내 팀을 꾸리는 단계라고 회사 대변인이 확인했다. [EV-anthropic-024, EV-anthropic-077]"
+   ]
+  ]
+ },
+ "cite": [],
+ "reconfirm": [
+  "EV-anthropic-024",
+  "EV-anthropic-077",
+  "EV-anthropic-186"
+ ],
+ "reason": "확인 근거에 없는 '출하한 칩이 없다'를 판정 칸의 미확인으로 옮긴다"
+}

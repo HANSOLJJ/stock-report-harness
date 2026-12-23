@@ -1,0 +1,22 @@
+{
+ "company": "anthropic",
+ "factor": "F5",
+ "up": {
+  "replace": [
+   [
+    "Google 2026 NPA 는 2030-12-31 까지 최대 $300억 발행 한도이고 2026-05 Google 이 Series H 에 $100억을 넣어 남은 한도가 $200억이다. [EV-anthropic-210]",
+    "Google 2026 NPA 는 2030-12-31 까지 최대 $300억 발행 한도이고 2026-05 Google 이 Series H 에 $100억을 넣고 2026-11-20 동시 사모로 약 $100억을 더 사 남은 한도가 $100억이다. [EV-anthropic-210, EV-alphabet-156, EV-anthropic-240]"
+   ]
+  ]
+ },
+ "cite": [
+  "EV-alphabet-156",
+  "EV-anthropic-240"
+ ],
+ "reconfirm": [
+  "EV-anthropic-210",
+  "EV-alphabet-156",
+  "EV-anthropic-240"
+ ],
+ "reason": "동시 사모 뒤의 남은 출자 한도를 적는다"
+}

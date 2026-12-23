@@ -1,0 +1,66 @@
+{
+ "sources": [
+  {
+   "source_id": "SRC-EDGAR-000104581026000088-EX992",
+   "title": "NVIDIA 8-K 2026-11-17 Ex 99.2 CFO Commentary",
+   "publisher": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "b12a042b9e5bffaffcd9c77417c87c8c3eb6187898e7863a646fd76f01106eca",
+   "conflict_of_interest": null,
+   "note": "sec-get 으로 받아 본문을 읽었다",
+   "kind": "filing",
+   "company_id": "nvidia",
+   "published_at_utc": "2026-11-17T00:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "evidence_id": "EV-nvidia-174",
+   "company_id": "nvidia",
+   "factors": [
+    "F7"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-000104581026000088-EX992",
+   "published_at_utc": "2026-11-17T00:00:00Z",
+   "title": "NVIDIA 의 2027 회계연도 3분기 매출채권 회수일수는 64일로 직전 분기 60일보다 늘었다",
+   "excerpt": "Accounts receivable was $81.0 billion with 64 days sales outstanding (DSO), up from 60 days sequentially, driven by shipment linearity from our Rubin launch and extended payment terms on large, multi-quarter agreements with certain investment-grade customers.",
+   "locator": "8-K Ex 99.2 CFO 해설 Balance Sheet and Cash Flow 절 매출채권 문단",
+   "relevance": "사실: 매출채권 $81.0B, 회수일수 64일(직전 분기 60일)이고 회사는 Rubin 출시에 따른 출하 시점과 일부 투자등급 고객의 연장 지급 조건을 이유로 든다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: ⑦ 의 지급 조건 연장 판단 재료를 다시 본다.",
+   "horizon": "short — 분기마다 갱신되는 값",
+   "counter_evidence": [],
+   "unverified": [],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-nvidia-175",
+   "company_id": "nvidia",
+   "factors": [
+    "F1",
+    "F7",
+    "F8"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-000104581026000101",
+   "published_at_utc": "2026-12-09T00:00:00Z",
+   "title": "NVIDIA 의 1년 초과 계약 잔여 수행의무는 2026-10-25 현재 $3.9B 이고 약 40% 가 12개월 안에 인식된다",
+   "excerpt": "As of October 25, 2026, revenue related to remaining performance obligations from contracts greater than one year in length was $3.9 billion, which included $3.6 billion from deferred revenue and $246 million that has not yet been billed. Approximately 40% of revenue from contracts greater than one year in length will be recognized over the next 12 months.",
+   "locator": "10-Q (2026-10-25) Part I Item 1 주석의 Deferred Revenue 문단 끝 두 문장",
+   "relevance": "사실: 원계약 1년 초과 계약만의 잔여 수행의무이며 1년 이하 계약은 들어가지 않는다. 추론: 매출 대부분은 이 잔액에 잡히지 않는 주문에서 난다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: ① 전환비용, ⑦ 가로축, ⑧ 고객 축의 주문 지속성 서술을 다시 본다.",
+   "horizon": "short — 분기마다 갱신되는 값",
+   "counter_evidence": [],
+   "unverified": [],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  }
+ ],
+ "triggers": [],
+ "new_triggers": [],
+ "notes": []
+}

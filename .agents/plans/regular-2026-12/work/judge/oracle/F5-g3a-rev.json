@@ -1,0 +1,19 @@
+{
+ "company": "oracle",
+ "factor": "F5",
+ "judgment": null,
+ "up": {
+  "replace": [
+   [
+    "Stargate 부지 대부분의 하드웨어는",
+    "Epoch AI 는 2025년 발표를 바탕으로 Stargate 부지 대부분의 하드웨어를 Oracle 이 소유하게 된다고 정리했다(2차 자료). [EV-openai-078]"
+   ]
+  ]
+ },
+ "down": null,
+ "cite": [],
+ "reconfirm": [
+  "EV-openai-078"
+ ],
+ "reason": "Stargate 하드웨어 소유를 2025년 발표에 따른 계획으로 적는다"
+}

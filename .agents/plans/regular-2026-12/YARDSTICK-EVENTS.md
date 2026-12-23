@@ -9,21 +9,21 @@
 | 회사 | 바꿀 것 |
 |---|---|
 | alphabet | ⑤ 전선 셋을 더한다(4개 주 소송, 이탈리아 Gemini 조사, 한국 앱 장터 시정명령). FTC Gemini 아동 건도 비용형·미국·구제 no 로 더한다. ① 다섯 사업. ⑨ 문장을 최근 1년 FCF÷매출 4.19%, −2 로 쓴다. |
-| apple | ⑤ 전선 둘을 더한다(한국 시정명령, OpenAI 반소). "OpenAI 반소는 확정 근거에 없다"를 지운다. ① 세 사업을 바꾸면 14에서 13이 된다. |
-| tsmc | ⑤ `relations` 에 Anthropic 지분을 더한다. ① 네 사업. smartphone 의 `gap_remains` 는 독립 분해 분석(tsmc-091)을 근거로 달아야 유지된다. |
+| apple | ① `mac` 의 가격 칸은 3 이다(5.3). ⑤ 전선 둘을 더한다(한국 시정명령, OpenAI 반소). "OpenAI 반소는 확정 근거에 없다"를 지운다. ① 세 사업을 바꾸면 14에서 13이 되고, `mac` 가격 칸까지 넣으면 14다. |
+| tsmc | ⑤ `relations` 에 Anthropic 지분을 더한다. ① 네 사업. smartphone 도 `ships_unmeasured` 다(5.3). |
 | spacex-xai | ⑤ 전선 둘을 더한다(4개 주 소송, OpenAI 반소). Tesla 결합을 검토 중이라는 문장과 "OpenAI 가 공급 종료를 통지했다"를 고친다. ⑧ 지정학 칸을 −1 에서 −2 로, 약정에 새 금융리스를 넣는다. ① 세 사업. |
 | anthropic | ⑤ 에 4개 주 소송을 더한다. ⑧ 에 Nscale 공사 중단을 적되 약정 칸은 둔다. ⑦⑨ 의 FCF·매출을 투자설명서 분기표 하나로 맞춘다. |
-| amazon | ⑤ 에서 Oracle 전선을 빼면 10에서 11이 된다. NLRB 고발을 더한다. ① 여섯 사업을 바꾸면 10에서 9가 된다(`other` 도 바꾼다). |
+| amazon | ⑤ 에서 Oracle 전선을 빼고 Rivian 지분을 지분 동맹으로 세면 10에서 12가 된다. NLRB 고발을 더한다. ① 여섯 사업을 바꾸면 10에서 9가 된다(`other` 도 바꾼다). |
 | microsoft | ⑤ 전선 하나를 더하고(영국 CMA 지정안), 이탈리아 전선에 Game Pass 조사를 더한다. ① 일곱 사업. `productivity_server_licensing` 과 `windows_devices` 의 전환비용은 `stay_unmeasured` 로 한다. |
 | meta | ⑤ 전선 셋을 더한다(4개 주 소송, 영국 CMA 잠정 조치, Muse 개인정보 소송). ① 세 사업. ⑨ 문장은 FCF÷매출 11.9%, 0 이다. |
 | nvidia | ⑤ `relations` 에 Anthropic 지분을 더한다. 뉴욕주 소환장은 기존 미국 당국 조사 전선에 합친다. ① `edge_computing`. |
 | oracle | ⑤ 에 첨단 연산 서비스 규칙 전선을 더하고 xAI 전선을 빼면 7에서 9가 된다. "10-Q 가 제출되지 않았다"를 모두 지우고 ⑧⑨ 를 2026-11-30 값으로 바꾼다. ① 세 사업. |
-| tesla | ⑤⑦ 의 SpaceX 결합 검토 문장을 끝난 일로 고친다. EU 전선은 집행위 공표 전까지 둔다. ① 네 사업. ⑨ 문장은 FCF÷매출 3.19%, −3 이다. |
+| tesla | ⑤⑦ 의 SpaceX 결합 검토 문장을 끝난 일로 고친다. EU 전선은 집행위 공표 전까지 둔다. ① 네 사업. `services_other` 의 가격 칸은 미확인이다(5.3). ⑨ 문장은 FCF÷매출 3.19%, −3 이다. |
 | palantir | ① `commercial` 을 바꾸면 12에서 11이 된다. `government` 도 바꾼다. ⑧ 고객 축은 `not_disclosed` 로 한다. |
 | alibaba | ⑤ 에 4개 주 소송을 더한다. ① 일곱 사업을 바꾸면 9에서 8이 된다. |
 | openai | ⑤ 에 4개 주 소송을 더한다. ⑨ `buffer_erosion` 을 `no` 에서 `unknown` 으로 바꾼다. ⑦⑧ 에 Broadcom 보증 보도를 넣지 않는다. |
 
-모두 반영하면 움직이는 점수는 여섯이다. ① 은 apple 13, amazon 9, palantir 11, alibaba 8 이고 ⑤ 는 amazon 11, oracle 9 다.
+모두 반영한 ①⑤ 점수는 다음과 같다. ① 은 apple 14(바꾸기 전과 같음), amazon 9, palantir 11, alibaba 8 이고 ⑤ 는 amazon 12, oracle 9 다.
 
 ## 2. 사건 교차표
 
@@ -34,6 +34,7 @@
 - 경쟁사가 자기 플랫폼에서 한 상업적 차단은 막힌 쪽의 ⑤ 전선이 아니다. 규제기관이 막은 쪽에 건 조치만 전선이다.
 - 효력이 생길 때 세고 효력이 생길 때 뺀다. 의회 통과·위원회 가결만으로는 더하지도 빼지도 않는다.
 - 출자는 맺은 쪽에서 그 자체로 지분 동맹이다. 받은 쪽은 묶임 증거(독점, 주력 편입, 이정표에 걸린 추가 출자)가 있을 때만 센다. 이 차이는 관계의 방향 때문이다.
+- 맺은 출자는 가장 최근 연차 보고서나 그 뒤의 자료가 보유나 매입을 적고 처분했다는 근거가 없으면 센다. Amazon 의 Rivian 은 2025-12-31 10-K(amazon-105)가 적고 2026-09-30 13F 신고서도 보유를 적어 센다. Microsoft 의 G42(2024-04 발표)와 Palantir 의 MSP Recovery(2025-04 신고)는 가장 최근 10-K 와 그 뒤 자료가 적지 않아 세지 않는다. 이 잣대로 점수가 달라지는 회사는 Amazon 뿐이다.
 
 ### 2.2 규제와 소송
 
@@ -100,7 +101,7 @@
 | amazon | Oracle | Amazon 최근 1년 매출의 10%(약 $79.7B)가 Oracle 의 최근 1년 매출 $77.8B 보다 크다. 최근 1년으로 재면 Oracle 이 매출을 다 써도 닿지 않는다. 최근 분기만 보면 Oracle 매출 $22.1B 가 Amazon 매출의 10%($20.2B)를 넘지만 분기 영업비용은 $14.7B 로 못 미친다 | **전선에서 뺀다** |
 | spacex-xai | Google | 고객 A·B 가 익명이다 | 구조형 미확인 유지 |
 | nvidia | Alphabet·Amazon·Microsoft·Meta·OpenAI | 직접 고객 셋이 14%·11%·11% 이나 익명이다(nvidia-137) | 다섯 모두 구조형 미확인 유지 |
-| openai | SpaceX(Cursor) | 고객 비중 미공시 | 구조형 미확인 유지 |
+| openai | SpaceX(Cursor) | 고객 비중 미공시. Anthropic 은 10% 넘는 고객이 없음이 투자설명서로 확인됐고 OpenAI 는 미확인이라, 구조형으로 센 나쁜 쪽부터 40% 로 계산한다 | 구조형 미확인 유지 |
 
 분모를 회사 전체 매출로 잡은 것은 10% 고객 공시가 그 기준이기 때문이다. AWS 매출만 분모로 잡으면 Oracle 의 몫을 공시로 좁힐 수 없다.
 
@@ -115,7 +116,7 @@
 | tsmc | 5 | −2 | 15 | 15 | 미국 한 관할, 구제 no |
 | spacex-xai | 0 | −7.2 | 5 | 5 | 비용형 −6 과 Google 전선 |
 | anthropic | 3 | −4 | 11 | 11 | 관할이 미국·EU 둘이다. 셋이 되면 9 다 |
-| amazon | 5 | −7.2 에서 −6 | 10 | 11 | Oracle 전선 제거 |
+| amazon | 5 에서 6 | −7.2 에서 −6 | 10 | 12 | Oracle 전선 제거, 지분 동맹 두 곳(OpenAI·Anthropic 중 하나와 Rivian) |
 | microsoft | 5 | −6 | 11 | 11 | 영국이 더해져 관할이 넷이다 |
 | meta | 4 | −6 | 10 | 10 | 이미 차 있다 |
 | nvidia | 4 | −9.12 | 7 | 7 | 구조형 미확인 다섯 |
@@ -186,7 +187,7 @@ oracle 에 규칙 전선만 더하고 xAI 를 두면 적대는 −8.32, 점수�
 
 - `narrow` 는 독립 측정에서 차이가 작거나, **같은 물건을 다른 회사도 파는 것**이 확인될 때다. 같은 NVIDIA GPU 와 같은 모델을 파는 클라우드 여섯(google_cloud, aws, server_cloud, oci, alibaba cloud, ai_solutions_infrastructure)이 뒤쪽이고, claude 와 chatgpt_api 가 앞쪽이다.
 - `gap_remains` 는 독립 측정에 차이가 남거나, 경쟁 제품이 기존 코드·응용을 그대로 돌리지 못하는 것이 확인될 때다. nvidia data_center 와 oracle software, tsmc hpc 가 여기에 든다.
-- `ships_unmeasured` 는 경쟁 제품이 팔리고 있다는 근거가 있고 차이를 잰 자료가 없을 때다. 출하 점유율은 시장 순위 칸의 재료라 차이를 잰 자료로 쓰지 않는다.
+- `ships_unmeasured` 는 경쟁 제품이 팔리고 있다는 근거가 있고 차이를 잰 자료가 없을 때다. 다른 용도의 제품을 잰 자료와 고객의 선택은 차이를 잰 자료로 쓰지 않는다. tsmc smartphone 이 여기에 든다. 출하 점유율은 시장 순위 칸의 재료라 차이를 잰 자료로 쓰지 않는다.
 - `unknown` 은 팔리고 있는지조차 확인하지 못했을 때만 쓴다. 48개를 모두 옮긴다.
 
 ### 5.2 `unknown` 이던 48개 사업
@@ -250,10 +251,13 @@ oracle 에 규칙 전선만 더하고 xAI 를 두면 적대는 −8.32, 점수�
 
 | 사업 | 정할 칸 | 이유 |
 |---|---|---|
-| tsmc smartphone | `gap_remains` 유지 | 지금 문장은 고객의 선택만 적어 차이를 잰 자료가 없다. hpc 와 같은 첨단 공정이므로 tsmc-091 의 밀도 분석을 함께 단다. 달지 않으면 `ships_unmeasured` 이고, 그래도 tsmc ① 은 14 다 |
+| tsmc smartphone | `ships_unmeasured` | Samsung SF2 가 Exynos 2600 으로 출하된다(tsmc-105). tsmc-091 은 PC 용 Intel 18A 분석이고 tsmc-092 는 고객의 선택이라, 스마트폰 칩 대체재의 차이를 잰 자료가 없다. tsmc ① 은 14 그대로다 |
+| apple mac | 가격 3 | 6월 분기(가격 유지)와 9월 분기(6월 25일 인상 뒤) 매출이 29%, 24% 늘었다(apple-055·104·090). 가격과 구성을 가른 설명이 없어 4 는 아니다. microsoft m365_commercial 과 같은 잣대다 |
+| tesla services_other | 가격 미확인 | 매출은 두 분기 늘었으나 가격을 올리거나 유지했다는 근거가 없다(tesla-082·111). meta 의 기타 매출·Reality Labs 와 같은 잣대다 |
 | nvidia data_center | `gap_remains`, 전환비용 `stay_unmeasured` 유지 | 같은 코드에서는 Blackwell 이 앞섰다(nvidia-168). AI 가 짠 코드로 AMD 비용이 낮아진 시험과 Helios 도입(nvidia-167, AMD 발표)은 내릴 근거로 적는다 |
 | openai chatgpt_api, anthropic claude | `narrow` 유지 | 문장의 순위를 2026-12-23 측정(anthropic-277, anthropic-278)으로 맞춘다. 두 회사가 같은 날짜, 같은 지수를 쓴다 |
 | microsoft productivity_server_licensing, windows_devices | 전환비용 `stay_unmeasured` | CMA 가 PC 운영체제, 생산성, 보안, 서버 운영체제, 관계형 데이터베이스에서 전환 장벽을 확인했다고 밝혔다(microsoft-141). dynamics 는 조사 범위 밖이라 그대로 둔다. 점수 불변 |
+| amazon aws, 다른 클라우드 사업 | aws 가격 `declined_or_cut`, azure·google_cloud·oci·spacex AI 인프라는 미확인, alibaba 클라우드는 3 유지 | 회사가 공시의 최근 두 분기 매출 설명에서 가격 변화가 매출 증가를 깎았다고 적으면 장기 계약 할인이어도 인하로 읽는다(amazon-104·110). 규칙이 인하의 이유를 가리지 않기 때문이다. 가격을 말하지 않으면 미확인이다. 줄의 일부만 내렸고 그 몫이 공시되지 않으면 줄 전체의 칸을 정하지 않는다 |
 | microsoft 의 Copilot Credits 인상, tsmc 의 성숙 공정 인상 | 가격 칸 불변 | 2027년에 시행할 계획이거나 보도다(microsoft-143, tsmc-157). 시행 뒤 두 분기 매출로 잰다 |
 | apple wearables_home_accessories | 가격 `declined_or_cut` 유지 | HomePod·Apple TV 인상 뒤 이 줄 매출이 8% 줄었다. Watch 시작가 유지(apple-137)는 줄 전체의 칸을 바꾸지 않는다. 문장에 함께 적는다 |
 

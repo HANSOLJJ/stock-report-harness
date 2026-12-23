@@ -1,0 +1,22 @@
+{
+ "company": "tsmc",
+ "factor": "F3",
+ "layer": "foundry",
+ "down": {
+  "replace": [
+   [
+    "AI 가속기 매출은 2025년 총매출의 10% 후반대로 HPC 매출 비중(58%)보다 훨씬 작다(회사 발언). [EV-tsmc-078]",
+    "AI 가속기 매출은 2025년 총매출의 10% 후반대로 HPC 매출 비중(58%, 계산)보다 훨씬 작다(회사 발언). [EV-tsmc-078, EV-tsmc-076]"
+   ]
+  ]
+ },
+ "reconfirm": [
+  "EV-tsmc-078",
+  "EV-tsmc-076"
+ ],
+ "cite": [
+  "EV-tsmc-078",
+  "EV-tsmc-076"
+ ],
+ "reason": "HPC 비중의 근거 표지와 계산 표시를 단다"
+}

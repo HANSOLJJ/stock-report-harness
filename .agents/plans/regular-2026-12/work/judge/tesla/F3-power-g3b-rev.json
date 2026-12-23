@@ -1,0 +1,23 @@
+{
+ "company": "tesla",
+ "factor": "F3",
+ "layer": "power",
+ "judgment": null,
+ "up": null,
+ "down": {
+  "replace": [
+   [
+    "xAI 의 2025년 Megapack",
+    "xAI 의 2025년 Megapack 구매는 $430M 으로 그해 에너지 매출 $12,771M(판매 $12,270M + 리스 $501M)의 약 3.4% 다(계산). [EV-tesla-089, EV-tesla-077]"
+   ]
+  ]
+ },
+ "cite": [
+  "EV-tesla-077"
+ ],
+ "reconfirm": [
+  "EV-tesla-089",
+  "EV-tesla-077"
+ ],
+ "reason": "비율의 분모를 받치는 근거를 단다"
+}

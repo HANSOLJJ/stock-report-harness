@@ -1,0 +1,16 @@
+[
+ {
+  "evidence_id": "EV-alibaba-156",
+  "add": [
+   "In November last year, the Tongyi App was renamed to Qianwen.",
+   "Based on year-on-year data, Qianwen's monthly active users were about 3.05 million in September last year. By March this year, Qianwen's monthly active users had reached 166 million"
+  ],
+  "locator": "기사 첫 문단(9월 값과 증가율), 둘째 문단(앱 이름 변경), 셋째 문단(1년 전 값과 3월 값)"
+ },
+ {
+  "evidence_id": "EV-microsoft-097",
+  "add": [
+   "Microsoft 365 Copilot also is becoming a true daily habit, with daily active users increasing 10X year-over-year."
+  ]
+ }
+]

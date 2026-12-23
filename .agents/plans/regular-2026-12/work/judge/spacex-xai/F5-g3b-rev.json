@@ -1,0 +1,18 @@
+{
+ "company": "spacex-xai",
+ "factor": "F5",
+ "judgment": {
+  "add": [
+   "2026-11 시행된 미국의 첨단 연산 서비스 제한 규칙이 SpaceX 의 컴퓨트 계약에 닿았는지는 미확인이다. 2026-09-30 분기의 SpaceX 10-Q 는 규칙이 나오기 전인 2026-10-22 에 제출됐다. 통제로 판매나 계약이 멈췄다고 공시한 NVIDIA·Oracle 과 자료의 상태가 달라 전선으로 세지 않고, 다음 보고서에서 다시 본다."
+  ]
+ },
+ "up": null,
+ "down": null,
+ "cite": [],
+ "reconfirm": [
+  "EV-spacex-xai-087",
+  "EV-spacex-xai-152",
+  "EV-alphabet-166"
+ ],
+ "reason": "첨단 연산 규칙이 계약에 닿았는지 미확인임을 판정 칸에 적는다"
+}

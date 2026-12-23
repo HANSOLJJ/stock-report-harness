@@ -1,0 +1,102 @@
+{
+ "company": "amazon",
+ "factor": "F5",
+ "changes": {
+  "relations": [
+   {
+    "counterparty": "Anthropic",
+    "qualifies": [
+     "equity",
+     "competitor_onboard"
+    ],
+    "evidence_ids": [
+     "EV-amazon-039",
+     "EV-amazon-018",
+     "EV-amazon-087",
+     "EV-amazon-108",
+     "EV-amazon-109",
+     "EV-anthropic-208",
+     "EV-anthropic-211",
+     "EV-amazon-040",
+     "EV-amazon-036",
+     "EV-amazon-024",
+     "EV-amazon-061",
+     "EV-anthropic-084",
+     "EV-anthropic-077",
+     "EV-anthropic-187",
+     "EV-anthropic-185",
+     "EV-anthropic-213",
+     "EV-anthropic-214",
+     "EV-amazon-112",
+     "EV-amazon-113",
+     "EV-amazon-135",
+     "EV-amazon-111",
+     "EV-amazon-129",
+     "EV-anthropic-254",
+     "EV-anthropic-268"
+    ],
+    "note": "Amazon 이 우선주·전환사채를 건 모델 경쟁사(상장 뒤 지분 14.6%)가 2026-05~2036-04 AWS 최소 $110.0B 를 해지 불가로 약정했고(Anthropic 투자설명서) AWS·Trainium 을 주 클라우드·훈련 기반으로 쓰며 Bedrock 과 AWS AI Factories 에서 Claude 가 팔린다. 자기 칩을 출하하지 않아 떠날 수 없음"
+   },
+   {
+    "counterparty": "OpenAI",
+    "qualifies": [
+     "equity",
+     "competitor_onboard"
+    ],
+    "evidence_ids": [
+     "EV-amazon-019",
+     "EV-amazon-020",
+     "EV-amazon-091",
+     "EV-amazon-017",
+     "EV-amazon-035",
+     "EV-amazon-037",
+     "EV-amazon-102",
+     "EV-openai-025",
+     "EV-openai-074",
+     "EV-amazon-114",
+     "EV-amazon-111",
+     "EV-amazon-130",
+     "EV-amazon-122"
+    ],
+    "note": "Amazon 이 시리즈 C 우선주 $50.0B 를 모두 넣은 모델 경쟁사가 AWS 를 8년 $1,000억 늘려 약정하고 공동 협력 계약으로 Bedrock·AWS AI Factories 에 모델·에이전트를 낸다. 자체 칩 Jalapeño 는 출하됐으나 배치 전이고 묶인 약정이 있어 떠날 수 없음"
+   },
+   {
+    "counterparty": "Rivian",
+    "qualifies": [
+     "equity"
+    ],
+    "evidence_ids": [
+     "EV-amazon-105"
+    ],
+    "note": "Amazon 이 맺은 출자다. 2025-12-31 10-K 가 상장사 지분 투자에 Rivian 이 들어 있다고 적고, 그 뒤 처분했다는 근거가 없다"
+   }
+  ]
+ },
+ "judgment": {
+  "replace": [
+   [
+    "Amazon ⑤ 는",
+    "Amazon ⑤ 는 중립점 12 + 동맹 6 + 적대 −6 = 12 다. 동맹은 경쟁사 편입 3 과 지분 동맹 3(두 곳)이다. Anthropic·OpenAI 두 관계가 모두 지분 동맹과 경쟁사 편입을 채우고 한 관계는 한 부분에서만 세므로, 점수가 가장 높아지게 한 곳을 경쟁사 편입에, 다른 한 곳을 Rivian 과 함께 지분 동맹에 넣는다. 적대는 비용형 전선에 기본 −2, 구제 조치 진행 −2, 관할 셋(미국·EU·영국) −2 를 더한 −6 이고 구조형 전선은 없다."
+   ],
+   [
+    "Rivian 지분은",
+    "Rivian 은 지분 동맹으로 센다. 맺은 출자는 가장 최근 연차 보고서나 그 뒤의 자료가 보유나 매입을 적고 처분했다는 근거가 없으면 센다. 2025-12-31 10-K 는 상장사 지분 투자에 Rivian 이 들어 있다고 적는다. 2026년 1~3분기 10-Q 는 같은 문단에서 이름을 적지 않지만 처분도 적지 않고, Amazon 이 2026-11-03 낸 기관투자자 보유 신고서(13F)는 2026-09-30 Rivian Class A 보통주 158,363,834주를 적는다. Rivian 은 Amazon 에 배송 밴을 파는 상장사이고 Amazon 이 연결하지 않는다. 지분율과 금액은 점수에 쓰지 않는다."
+   ]
+  ]
+ },
+ "up": {
+  "add": [
+   "Amazon 의 상장사 지분 투자에는 Rivian 지분이 들어 있다(2025-12-31 10-K). [EV-amazon-105]"
+  ]
+ },
+ "down": null,
+ "cite": [
+  "EV-amazon-105"
+ ],
+ "reconfirm": [
+  "EV-amazon-105",
+  "EV-amazon-113",
+  "EV-amazon-114"
+ ],
+ "reason": "가장 최근 연차 보고서가 보유를 적고 처분 근거가 없는 맺은 출자는 센다는 잣대를 댄다. 2026-09-30 13F 신고서도 보유를 확인한다"
+}

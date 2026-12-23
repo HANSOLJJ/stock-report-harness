@@ -18175,6 +18175,45 @@
         "https://finance.yahoo.com/quote/PLTR",
         "https://finance.yahoo.com/quote/BABA"
       ]
+    },
+    {
+      "source_id": "SRC-EDGAR-000104581026000088-EX992",
+      "title": "NVIDIA 8-K 2026-11-17 Ex 99.2 CFO Commentary",
+      "publisher": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm",
+      "accessed_at": "2026-12-23T05:00:00Z",
+      "sha256": "b12a042b9e5bffaffcd9c77417c87c8c3eb6187898e7863a646fd76f01106eca",
+      "conflict_of_interest": null,
+      "note": "sec-get 으로 받아 본문을 읽었다",
+      "kind": "filing",
+      "company_id": "nvidia",
+      "published_at_utc": "2026-11-17T00:00:00Z"
+    },
+    {
+      "source_id": "SRC-SEC-amazon-000110465926122014-13F",
+      "title": "Amazon 13F-HR (2026-09-30) Information Table",
+      "publisher": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926122014/xslForm13F_X02/infotable.xml",
+      "accessed_at": "2026-12-23T05:47:00Z",
+      "sha256": "2e36fc223486f8409280a58fc89b49f617f764e8dbfdad5d2aabf50a021f9cb0",
+      "conflict_of_interest": null,
+      "note": "sec-get 으로 받아 본문을 읽었다",
+      "kind": "filing",
+      "company_id": "amazon",
+      "published_at_utc": "2026-11-03T00:00:00Z"
+    },
+    {
+      "source_id": "SRC-WEB-meta-20260731-similarweb-apps",
+      "title": "AI search is fragmenting, ageing and filling with ads",
+      "publisher": "The Next Web",
+      "url": "https://thenextweb.com/news/similarweb-2026-generative-ai-landscape-ai-search-fragmentation",
+      "accessed_at": "2026-12-23T05:30:00Z",
+      "sha256": "0a17f934f33e9515bf815a87d0ccca429035fe89f4bec778d8e42b28a236778b",
+      "conflict_of_interest": null,
+      "note": "page-get 으로 원문을 받아 읽었다. Similarweb 원 보고서 PDF(https://www.similarweb.com/corp/wp-content/uploads/2026/07/attachment-2026-generative-ai-landscape-evolution-ai-search.pdf) 8쪽 표도 함께 읽었다",
+      "kind": "news",
+      "company_id": "meta",
+      "published_at_utc": "2026-07-31T00:00:00Z"
     }
   ]
 }

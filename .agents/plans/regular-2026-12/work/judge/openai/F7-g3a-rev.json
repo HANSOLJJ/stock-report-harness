@@ -1,0 +1,19 @@
+{
+ "company": "openai",
+ "factor": "F7",
+ "judgment": null,
+ "up": {
+  "replace": [
+   [
+    "ChatGPT 는 주간 이용자",
+    "ChatGPT 는 주간 이용자 12억 명과 유료 구독 1억 건 이상을 둔다(CFO 발언, 2차 보도). [EV-openai-195]"
+   ]
+  ]
+ },
+ "down": null,
+ "cite": [],
+ "reconfirm": [
+  "EV-openai-195"
+ ],
+ "reason": "CFO 발언에 없는 해석을 내릴 근거 밖으로 뺀다"
+}

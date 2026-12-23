@@ -1,0 +1,18 @@
+{
+ "company": "spacex-xai",
+ "factor": "F1",
+ "business": "ai_solutions_infrastructure",
+ "judgment": {
+  "replace": [
+   [
+    "가격 실측은 미확인이다.",
+    "가격 실측은 미확인이다. 이 줄에서 가장 큰 몫인 클라우드 서비스는 2026년 2분기에 처음 팔려 1년 전과 견줄 단가가 없고, 2026년 3분기 10-Q 는 이 줄의 매출 증가를 클라우드 서비스의 분기 전체 제공과 신규 계약, Cursor 매출, Grok·X 구독 증가로 설명하며 가격 변화를 말하지 않는다. 2026-10-12 내놓은 The X Subscription 은 따로 사면 $90/월이던 SuperGrok·Cursor Pro·X Premium+ 혜택을 $30/월에 담아 구독 가격을 실질적으로 내렸지만, 구독은 이 줄의 일부이고 그 몫이 공시되지 않아 줄 전체의 칸을 인하로 정하지 않는다."
+   ]
+  ]
+ },
+ "reconfirm": [
+  "EV-spacex-xai-109",
+  "EV-spacex-xai-086"
+ ],
+ "reason": "가격 실측이 미확인인 이유를 클라우드 서비스의 단가와 10-Q 매출 설명으로 다시 적는다."
+}

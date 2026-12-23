@@ -1,0 +1,25 @@
+{
+ "company": "alibaba",
+ "factor": "F8",
+ "up": {
+  "replace": [
+   [
+    "2026-09-30 자본약정 RMB620.91억과 2026-03-31 기타 약정 RMB2,000.62억을 더한 값은 최근 1년 매출의 약 0.25배다(계산). [EV-alibaba-127, EV-alibaba-050]",
+    "2026-09-30 자본약정 RMB620.91억과 2026-03-31 기타 약정 RMB2,000.62억을 더한 값은 최근 1년 매출의 약 0.25배다(계산). [EV-alibaba-127, EV-alibaba-050, EV-alibaba-039, EV-alibaba-134]"
+   ]
+  ]
+ },
+ "reconfirm": [
+  "EV-alibaba-127",
+  "EV-alibaba-050",
+  "EV-alibaba-039",
+  "EV-alibaba-134"
+ ],
+ "cite": [
+  "EV-alibaba-127",
+  "EV-alibaba-050",
+  "EV-alibaba-039",
+  "EV-alibaba-134"
+ ],
+ "reason": "최근 1년 매출 분모의 근거 표지를 단다"
+}

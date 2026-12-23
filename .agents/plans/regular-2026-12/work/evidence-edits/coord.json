@@ -1,0 +1,23 @@
+[
+ {
+  "evidence_id": "EV-openai-053",
+  "replace": [
+   [
+    "Choose from three monthly Pro plans: Plan Monthly price (USD) Ultrafast Pro 100 $100 Not included Pro 200 $200 Not included Pro 500 $500 Included … New subscriptions that aren’t eligible for grandfathering include a lower usage allowance than previously offered with Pro 200  to reflect our increasingly efficient models. The monthly price remains $200. … After that date, your subscription will move to the lower included usage allowance. Your subscription price stays at $200/month.",
+    "New and existing Pro 200 subscribers get the same included allowance. … In October, the allowance for Work and Codex doubled on Pro 100 and Pro 500. On Pro 200, we canceled the reduction announced in the September 29 email. If you had the lower allowance, it doubled to match the higher one. … Pro 200 stayed at $200 a month, and Plus usage was unchanged."
+   ]
+  ],
+  "locator": "'Can I subscribe to Pro 200 again?' 와 'How did the October allowance increase affect my Pro plan?' 답변",
+  "relevance": "사실: OpenAI 도움말은 2026년 10월에 Pro 100 과 Pro 500 의 Work·Codex 포함 사용량을 두 배로 늘렸고, 9월 29일 메일로 알린 Pro 200 사용량 축소를 취소했으며, Pro 200 가격은 월 $200 그대로라고 적는다. 추론: 같은 값에 사용량을 늘렸으므로 소비자 구독의 단위 가격이 내려갔다. ① 가격 실측에서 인하 쪽 사실이다."
+ },
+ {
+  "evidence_id": "EV-openai-047",
+  "replace": [
+   [
+    "The chart above stacks OpenAI's widely cited $14 billion non-GAAP loss against the $62 billion 2026 GAAP figure I now forecast (p10 $42B, p90 $90B), nearly double July's $33 billion estimate.",
+    "The chart above stacks OpenAI's widely cited $14 billion non-GAAP loss against the $65 billion 2026 GAAP figure I now forecast (p10 $53.3B, p90 $90.7B), up from $63 billion in October."
+   ]
+  ],
+  "relevance": "OpenAI 의 2026년 손실 전망이 널리 인용되는 비GAAP $14B 와 외부 예측(2026-11-26 갱신)의 GAAP $65B(10월 추정 $63B) 사이에서 갈린다."
+ }
+]

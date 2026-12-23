@@ -1,0 +1,43 @@
+{
+ "company": "alphabet",
+ "factor": "F5",
+ "judgment": {
+  "replace": [
+   [
+    "Anthropic 은 지분 동맹과 경쟁사 편입을 함께 채운다. 경쟁사 편입의 세 조건을 모두 본다. 첫째, Anthropic 은 모델 시장에서 Gemini 와 겨루는 경쟁사이고, Anthropic 상장 서류도 Google 이 자기 클라우드에서 경쟁 AI 모델을 개발·배포한다고 적는다. 둘째, 단순 매매가 아니다. Alphabet 은 Anthropic 에 지분을 투자했고, Anthropic 상장 서류에 따르면 Google 은 2026-03 맺은 한도 $30.0B 의 출자 약정 아래 2026-05 Series H 우선주에 $10.0B 를 넣었으며, 2026-11-20 Anthropic 상장과 동시에 열린 사모에서 Class N 보통주를 약 $10.0B 에 사 출자 약정에 붙은 상장 때 매입 옵션을 전부 행사했다. 424B4 는 이 매입이 출자 약정의 남은 한도를 줄인다고 적고, 남은 한도는 $20.0B − $10.0B = $10.0B 로 계산된다(계산, 424B4 는 남은 금액을 숫자로 적지 않는다). 상장 뒤 Google 은 Anthropic 발행주식의 13.4% 를 가진다. Anthropic 은 CSP 와 공동 영업을 하며 각 CSP 에 수수료를 내고, Google 은 Gemini agent 에서 Claude 모델을 함께 돌리며(Google 1차 발표), 2026-10-02 02:21 UTC 와 2026-10-03 07:01 UTC 사이에 AI 개발 도구 Antigravity 모델 문서 표에 Claude Opus 5.5·Sonnet 5.5 를 유료 요금제(Google AI Pro 체험판 제외·Google AI Ultra)의 추론 모델로 올렸다(웹 아카이브 사본 비교). 셋째, Anthropic 은 떠날 수 없다. Anthropic 424B4 에 따르면 Anthropic 은 2026-04~2033-07 Google 에 최소 약 $121.3B 를 실제 사용량과 무관하게 쓰기로 약정했고, 이 약정은 Google 의 미시정 중대 위반 말고는 해지할 수 없다. 2028~2031 에는 Google 호스팅·Google 직접 구매·제3자 TPU 공급자 가운데 한 방식으로 추가 TPU 컴퓨트를 사기로 약정했다. 규칙은 묶인 것 없이 자기 대체품을 출하하고 있으면 떠날 수 있다고 본다. Anthropic 은 Claude 용 칩을 설계할 사내 팀을 꾸리고 있다고 확인했을 뿐 출하한 칩은 확정 근거에 없고, 상장 서류가 적은 Anthropic Direct 는 맞춤 가속기의 설계·제조를 제3자 칩 설계 회사에 기대며 가속기를 직접 조달해 위탁 운영 데이터센터에 두는 방식이라 자기 대체품의 출하가 아니다. Anthropic 이 Amazon(주 클라우드)·Microsoft·SpaceXAI 의 용량도 약정한 것은 남의 컴퓨트를 함께 사는 것이다. Antigravity 쪽만 보면 Anthropic 은 자기 코딩 도구 Claude Code 를 출하하고 있어 떠날 수 있으므로, 이 관계는 Google 컴퓨트 약정으로 경쟁사 편입에 들고 Antigravity 는 같은 관계의 근거로만 더한다. 한 관계는 한 부분에서만 세므로 점수는 늘지 않는다. 투자·약정 금액은 점수에 쓰지 않는다.",
+    "Anthropic 은 지분 동맹과 경쟁사 편입을 함께 채운다. 경쟁사 편입의 세 조건을 모두 본다. 첫째, Anthropic 은 모델 시장에서 Gemini 와 겨루는 경쟁사이고, Anthropic 상장 서류도 Google 이 자기 클라우드에서 경쟁 AI 모델을 개발·배포한다고 적는다. 둘째, 단순 매매가 아니다. Alphabet 은 Anthropic 에 지분을 투자했고, Anthropic 상장 서류에 따르면 Google 은 2026-03 맺은 한도 $30.0B 의 출자 약정 아래 2026-05 Series H 우선주에 $10.0B 를 넣었으며, 2026-11-20 Anthropic 상장과 동시에 열린 사모에서 Class N 보통주를 약 $10.0B 에 사 출자 약정에 붙은 상장 때 매입 옵션을 전부 행사했다. 424B4 는 이 매입이 동시 사모가 종결되면 출자 약정의 남은 한도를 $20.0B 에서 $10.0B 로 줄인다고 적는다. 상장 뒤 Google 은 Anthropic 발행주식의 13.4% 를 가진다. Anthropic 은 CSP 와 공동 영업을 하며 각 CSP 에 수수료를 내고, Google 은 Gemini agent 에서 Claude 모델을 함께 돌리며(Google 1차 발표), 2026-10-02 02:21 UTC 와 2026-10-03 07:01 UTC 사이에 AI 개발 도구 Antigravity 모델 문서 표에 Claude Opus 5.5·Sonnet 5.5 를 유료 요금제(Google AI Pro 체험판 제외·Google AI Ultra)의 추론 모델로 올렸다(웹 아카이브 사본 비교). 셋째, Anthropic 은 떠날 수 없다. Anthropic 424B4 에 따르면 Anthropic 은 2026-04~2033-07 Google 에 최소 약 $121.3B 를 실제 사용량과 무관하게 쓰기로 약정했고, 이 약정은 Google 의 미시정 중대 위반 말고는 해지할 수 없다. 2028~2031 에는 Google 호스팅·Google 직접 구매·제3자 TPU 공급자 가운데 한 방식으로 추가 TPU 컴퓨트를 사기로 약정했다. 규칙은 묶인 것 없이 자기 대체품을 출하하고 있으면 떠날 수 있다고 본다. Anthropic 은 Claude 용 칩을 설계할 사내 팀을 꾸리고 있다고 확인했을 뿐 출하한 칩은 확정 근거에 없고, 상장 서류가 적은 Anthropic Direct 는 맞춤 가속기의 설계·제조를 제3자 칩 설계 회사에 기대며 가속기를 직접 조달해 위탁 운영 데이터센터에 두는 방식이라 자기 대체품의 출하가 아니다. Anthropic 이 Amazon(주 클라우드)·Microsoft·SpaceXAI 의 용량도 약정한 것은 남의 컴퓨트를 함께 사는 것이다. Antigravity 쪽만 보면 Anthropic 은 자기 코딩 도구 Claude Code 를 출하하고 있어 떠날 수 있으므로, 이 관계는 Google 컴퓨트 약정으로 경쟁사 편입에 들고 Antigravity 는 같은 관계의 근거로만 더한다. 한 관계는 한 부분에서만 세므로 점수는 늘지 않는다. 투자·약정 금액은 점수에 쓰지 않는다."
+   ]
+  ]
+ },
+ "up": {
+  "replace": [
+   [
+    "Google 은 2026-03 맺은 Anthropic 출자 약정(한도 $30.0B, 2030-12-31 까지) 아래 2026-05 Series H 우선주에 $10.0B 를 넣어 잔액이 $20.0B 다(Anthropic S-1). [EV-alphabet-127]",
+    "Google 은 2026-03 맺은 Anthropic 출자 약정(한도 $30.0B, 2030-12-31 까지) 아래 2026-05 Series H 우선주에 $10.0B 를 넣었고, 2026-11-20 동시 사모 $10.0B 뒤 남은 출자 한도는 $10.0B 다. [EV-alphabet-127, EV-alphabet-156, EV-anthropic-240]"
+   ],
+   [
+    "Google 은 2026-11-20 Anthropic 상장과 동시에 열린 사모에서 Class N 보통주 120,481,927 주를 약 $10.0B 에 사 출자 약정의 옵션을 전부 행사했고, 이 매입은 출자 약정의 남은 한도를 줄인다. [EV-alphabet-156, EV-anthropic-246]",
+    "Google 은 2026-11-20 Anthropic 상장과 동시에 열린 사모에서 Class N 보통주 120,481,927 주를 약 $10.0B 에 사 출자 약정의 옵션을 전부 행사했고, 이 매입은 출자 약정의 남은 한도를 줄인다. [EV-alphabet-156, EV-anthropic-246, EV-anthropic-240]"
+   ]
+  ]
+ },
+ "down": {
+  "replace": [
+   [
+    "FTC 는 Google 이 Gemini 를 13세 미만에게 기본으로 켠 건에 $1B 벌금과 행위 명령안을 연방법원에 냈다. [EV-alphabet-165]",
+    "FTC 는 Google 이 Gemini 를 13세 미만에게 기본으로 켠 건에 Google 이 $1B 벌금을 내는 합의(행위 명령안 포함)를 연방법원에 냈다(법원 승인 전). [EV-alphabet-165]"
+   ]
+  ]
+ },
+ "cite": [
+  "EV-anthropic-240"
+ ],
+ "reconfirm": [
+  "EV-alphabet-127",
+  "EV-alphabet-156",
+  "EV-anthropic-246",
+  "EV-anthropic-240",
+  "EV-alphabet-165"
+ ],
+ "reason": "남은 출자 한도를 424B4 문언대로 적고 FTC 건이 승인 전 합의임을 밝힌다"
+}

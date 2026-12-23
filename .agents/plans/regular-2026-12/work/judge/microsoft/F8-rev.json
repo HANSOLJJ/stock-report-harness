@@ -1,0 +1,19 @@
+{
+ "company": "microsoft",
+ "factor": "F8",
+ "up": {
+  "replace": [
+   [
+    "Microsoft 는 Oracle 의 대형 GPU 클러스터 계약을 갱신하지 않았다. [EV-microsoft-133]",
+    "Microsoft 는 Oracle 의 대형 GPU 클러스터 계약을 갱신하지 않았다(보도). [EV-microsoft-133]"
+   ]
+  ]
+ },
+ "reconfirm": [
+  "EV-microsoft-133"
+ ],
+ "cite": [
+  "EV-microsoft-133"
+ ],
+ "reason": "보도임을 밝힌다"
+}

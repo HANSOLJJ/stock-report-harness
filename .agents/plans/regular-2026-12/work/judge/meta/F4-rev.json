@@ -1,0 +1,24 @@
+{
+ "company": "meta",
+ "factor": "F4",
+ "judgment": {
+  "replace": [
+   [
+    "AI 사슬 조건 층 둘은 AI 를 나른다. 사용자 플랫폼은 Muse Spark 로 다시 만든 Meta AI 를 WhatsApp·Instagram·Facebook·Messenger·Threads 에 출시했고 Meta AI 월간 사용자가 2025-10-29 10억 명을 넘었으며(회사 발표), 2026-10 실적 콜에서는 Muse 에이전트를 미국·캐나다에서 약 6주 동안 1천만 명 넘게 설정했다고 밝혔다(실적 콜 보도). 기기는 Muse Spark 를 싣고 출하하는 Meta Glasses 와 Ray-Ban Meta·Oakley Meta 안경을 팔고, 2025-09-30 미국에서 판매를 시작한 Meta Ray-Ban Display 에 딸린 Meta Neural Band 는 근전도 신호를 기기 안의 기계학습으로 처리해 명령만 안경에 보낸다(회사 1차 발표). 안경의 Muse Spark 응답이 기기 안에서 도는지 서버에서 도는지는 확정 근거에 없다(미확인). 기기 칸의 AI 사슬은 기기 안에서 도는 Neural Band 의 기계학습으로 받친다.",
+    "AI 사슬 조건 층 둘은 AI 를 나른다. 사용자 플랫폼은 Muse Spark 로 다시 만든 Meta AI 를 WhatsApp·Instagram·Facebook·Messenger·Threads 에 출시했고 Meta AI 월간 사용자가 2025-10-29 10억 명을 넘었으며(회사 발표), 2026-10 실적 콜에서는 Muse 에이전트를 미국·캐나다에서 약 6주 동안 1천만 명 넘게 설정했다고 밝혔다(실적 콜 보도). 기기는 Muse Spark 를 싣고 출하하는 Meta Glasses 와 Ray-Ban Meta·Oakley Meta 안경을 팔고, 미국에 출시한 Meta Ray-Ban Display 에 딸린 Meta Neural Band 는 근전도 신호를 기기 안의 기계학습으로 처리해 명령만 안경에 보낸다(회사 1차 발표). 안경의 Muse Spark 응답이 기기 안에서 도는지 서버에서 도는지는 확정 근거에 없다(미확인). 기기 칸의 AI 사슬은 기기 안에서 도는 Neural Band 의 기계학습으로 받친다."
+   ]
+  ]
+ },
+ "up": {
+  "replace": [
+   [
+    "2025-09-30 미국에서 판매를 시작한 Meta Ray-Ban Display 의 Meta Neural Band 는 근전도 신호를 기기 안의 기계학습으로 처리하고 명령만 안경에 보낸다(회사 1차 발표). [EV-meta-104]",
+    "미국에 출시한 Meta Ray-Ban Display 의 Meta Neural Band 는 근전도 신호를 기기 안의 기계학습으로 처리하고 명령만 안경에 보낸다(회사 1차 발표). [EV-meta-104]"
+   ]
+  ]
+ },
+ "reconfirm": [
+  "EV-meta-104"
+ ],
+ "reason": "판매 시작일을 빼고 저장한 원문에 있는 말로 적는다"
+}

@@ -1,0 +1,10 @@
+[
+ {"evidence_id": "EV-openai-164", "add": ["VP Hardware for Jalapeño"]},
+ {"evidence_id": "EV-alphabet-166", "add": ["Stop the development and release of high-risk systems unless an unconflicted third-party verifies they are safe", "The suit, filed in federal court in Rhode Island"]},
+ {"evidence_id": "EV-oracle-109", "add": ["Oracle and OpenAI’s Project Jupiter", "its second delay"]},
+ {"evidence_id": "EV-anthropic-283", "add": ["Nscale was forced to shut down the construction due to financing problems"]},
+ {"evidence_id": "EV-anthropic-186", "add": ["AWS Trainium, Google TPUs, NVIDIA GPUs, and AMD GPUs"]},
+ {"evidence_id": "EV-anthropic-240", "add": ["the Company completed the private placement of an aggregate of 313,253,007 shares of its Class N common stock", "to Advanced Micro Devices, Inc., Broadcom Inc., Google LLC, Micron Technology, Inc., Microsoft Corporation, NVIDIA Corporation, and TSMC Partners, Ltd. (collectively, the “Purchasers”)"]},
+ {"evidence_id": "EV-anthropic-249", "add": ["our non-cancelable purchase commitments with a remaining term in excess of one year"]},
+ {"evidence_id": "EV-alphabet-172", "add": ["Gemini 4 Carbon scores 59 on Intelligence Index v5"]}
+]

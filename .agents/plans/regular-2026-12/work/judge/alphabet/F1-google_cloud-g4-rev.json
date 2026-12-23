@@ -1,0 +1,17 @@
+{
+ "company": "alphabet",
+ "factor": "F1",
+ "business": "google_cloud",
+ "judgment": {
+  "replace": [
+   [
+    "가격 실측은 미확인이다.",
+    "가격 실측은 미확인이다. Workspace 는 Gemini 를 넣으며 Business Standard 요금을 Gemini 없을 때보다 사용자당 월 $2 올렸지만, 그 뒤 Workspace 매출은 Google Cloud 줄 안에서 따로 공시되지 않고 Google Cloud Platform 의 단가 변화도 확인되지 않는다. 2026년 3분기 10-Q 는 Google Cloud 매출 증가를 인프라·플랫폼 서비스와 TPU 시스템 판매의 성장으로 설명하고 가격 변화를 말하지 않는다."
+   ]
+  ]
+ },
+ "reconfirm": [
+  "EV-alphabet-154"
+ ],
+ "reason": "2026년 3분기 10-Q 의 매출 설명에 가격 변화가 없음을 적는다."
+}

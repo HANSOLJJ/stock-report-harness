@@ -1,90 +1,128 @@
-대조 범위: 전부 (근거 2236건, 다시 센 숫자 239건)
-발췌: 일치 1296 · 저장된 원문 없음 919 · 일부만 일치 15 · 불일치 6
+대조 범위: 전부 (근거 2240건, 다시 센 숫자 239건)
+발췌: 일치 1758 · 저장된 원문 없음 368 · 글자를 뽑지 못하는 형식 55 · 불일치 33 · 일부만 일치 26
 숫자: 맞음 238 · 확인 필요 1 · 코드가 다시 셀 재료가 없음 1148
 
 ## 어긋난 것
+- EV-alphabet-005 불일치: 못 찾은 조각 「Google has appealed two European Union decisions requiring it to share certain data tied to its sear」 | 기사 첫 문단 첫 문장(원문 주소 https://www.marketscreener.com/quote/stock/ALPHABET-INC-24203373/news/Google-challenges-European-requirements-on-sharing-search-data-54377898/) | https://www.marketscreener.com/quote/stock/ALPHABET-INC-24203373/news/Google-challenges-European-requirements-on-sharing-search-data-54377898/
+- EV-alphabet-040 불일치: 못 찾은 조각 「Mehta imposed some changes to the way Google negotiates exclusivity contracts with smartphone makers」 | 기사 본문 끝에서 두세 번째 문단('Mehta imposed…', 'A group of 38 states…') | https://www.silicon.co.uk/e-regulation/legal/doj-states-google-appeal-628612
 - EV-meta-020 일부만 일치: 못 찾은 조각 「Three Months Ended June 30, 2026」 | 8-K Exhibit 99.1 Segment Results 표 — Revenue: Advertising·Other revenue·Total revenue 행 | https://www.sec.gov/Archives/edgar/data/1326801/000162828026050596/meta-06302026xexhibit991.htm
 - EV-meta-038 일부만 일치: 못 찾은 조각 「Three Months Ended June 30, 2026」 | 8-K Exhibit 99.1 Reconciliation of GAAP to Non-GAAP Results — Free cash flow 표 | https://www.sec.gov/Archives/edgar/data/1326801/000162828026050596/meta-06302026xexhibit991.htm
 - EV-nvidia-054 일부만 일치: 못 찾은 조각 「Future commitments by fiscal year as of July 26, 2026: Remainder of 2027」 | 10-Q (2026-07-26) Part I Item 1 Note 10 Commitments and Contingencies — Commitments 표 | https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm
+- EV-nvidia-066 불일치: 못 찾은 조각 「According to SemiAnalysis’s analysis, for clusters backed by NVIDIA’s AA/Aa2-rated support, lenders 」 | 본문 'debt service coverage' 가 나오는 문단 | https://news.futunn.com/en/post/75685722/semianalysis-insight-nvidia-guarantees-gpu-financing-marking-the-dawn-of
+- EV-openai-015 불일치: 못 찾은 조각 「➤ Hallucinates half as much as GPT-5.6 Sol: GPT-6 Astra sees a large jump in AA-Omniscience, our kno」 | 게시물 본문 Intelligence Index key takeaways 3번째 항목 | https://x.com/ArtificialAnlys/status/2095595489031000350
+- EV-openai-016 불일치: 못 찾은 조각 「➤ Rivals top models: In Codex, GPT-6 Astra scores 67 in the Index - approximately equal to Claude Op」 | 게시물 본문 Coding Agent Index key takeaways 1번째 항목, Intelligence Index key takeaways 1번째 항목 | https://x.com/ArtificialAnlys/status/2095595489031000350
+- EV-openai-017 불일치: 못 찾은 조각 「Pricing is 2.5x GPT-5.6 Sol’s current prices across the board, up from $4/$20 to $10/$50 per million」 | 게시물 본문 2번째 문단, Intelligence Index key takeaways 2번째·5번째 항목 | https://x.com/ArtificialAnlys/status/2095595489031000350
+- EV-openai-022 불일치: 못 찾은 조각 「Growth flattened in early 2026: Report 1 and Report 6 both noted the run-rate held near $25B from Fe」 | Revenue 절 'Growth flattened in early 2026' 문단 | https://www.useluminix.com/reports/company-overviews/openai-financial-fact-sheet-june-2026
+- EV-openai-026 일부만 일치: 못 찾은 조각 「OpenAI Stargate Abilene is an operational AI data center with AI chips owned by Oracle and used by O」 | 디렉터리 항목 첫 문단(2026-10-05 갱신) | https://epoch.ai/data/ai-data-centers/directory/openai-stargate-abilene
+- EV-openai-035 불일치: 못 찾은 조각 「We expect to end this year above $20 billion in annualized revenue run rate and grow to hundreds of 」 | 게시물 본문 'questions behind the question' 첫째 답 | https://x.com/sama/status/1986514377470845007
+- EV-openai-040 일부만 일치: 못 찾은 조각 「- 2026 internal net-loss projection: ~$14B (Report 2)」 | Cost structure 절 'Burn (disclosed vs. estimated)' 목록 3·4번째 항목 | https://www.useluminix.com/reports/company-overviews/openai-financial-fact-sheet-june-2026
+- EV-palantir-021 불일치: 못 찾은 조각 「Five police forces are ending a two-year pilot of Palantir’s data analysis technology after Home Off」 | 기사 1~2번째 문단 | https://policeprofessional.com/news/five-police-forces-drop-palantir-pilot-as-funding-ends/
 - EV-spacex-xai-055 불일치: 못 찾은 조각 「Backlog totaled $47,461 million as of June 30, 2026, of which $14,286 million was recognized as defe」 | 10-Q (2026-06-30) Note 3 Revenue — Backlog 문단 (p.13 끝~p.14 첫 줄) | https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm
+- EV-tesla-032 불일치: 못 찾은 조각 「He wrote that “a single AI5 has ~5 times the useful compute of a dual SoC AI4,” and in follow-up rep」 | 기사 9번째 문단 둘째 문장 | https://tech-insider.org/tesla-ai5-chip-tape-out-optimus-2026/
+- EV-tesla-033 불일치: 못 찾은 조각 「“AI4 is enough to achieve much better than human safety for FSD,” Musk wrote in a reply on X. He add」 | 기사 11번째 문단 둘째·셋째 문장 | https://tech-insider.org/tesla-ai5-chip-tape-out-optimus-2026/
+- EV-tesla-034 불일치: 못 찾은 조각 「NotATeslaApp had actually flagged the split months earlier, reporting in November 2025 that Tesla wa」 | 기사 8번째 문단 넷째 문장 | https://tech-insider.org/tesla-ai5-chip-tape-out-optimus-2026/
 - EV-tsmc-065 일부만 일치: 못 찾은 조각 「Our net revenue in 2025 increased by 31.6% from 2024, which was mainly attributed to an increase in 」 | 20-F (FY2025) Item 5 Results of Operations — Year-to-Year Comparisons, Net Revenue and Gross Margin 표 아래 Net Revenue 문단과 Gross Margin 둘째 문단 | https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm
 - EV-anthropic-049 불일치: 못 찾은 조각 「Artificial Analysis Intelligence Index · Higher is better: Claude Opus 5.5 (max with fallback) 58, C」 | 홈페이지 Intelligence 절 'Artificial Analysis Intelligence Index · Higher is better' 차트, 지수 구성 설명 문장, Changelog 목록 | https://artificialanalysis.ai/
 - EV-anthropic-051 일부만 일치: 못 찾은 조각 「1684」 | GDPval-AA v2.1 평가 페이지 순위 표 머리 설명('Anchored to …')과 순위 표(Rank·Creator·Name·Elo·CI·Release Date) 1·8·13·14·21·28·36·41위 행(2026-10-08 11:07 UTC 다시 열람) | https://artificialanalysis.ai/evaluations/gdpval-aa
 - EV-anthropic-052 불일치: 못 찾은 조각 「Composite index of 3 benchmarks: DeepSWE v1.1 Software engineering tasks, 113 tasks」 | Coding Agent Benchmarks 페이지 머리 설명(벤치마크 세 개와 채점 방식), 'Coding Agent Index' 차트 | https://artificialanalysis.ai/agents/coding-agents
 - EV-anthropic-053 일부만 일치: 못 찾은 조각 「GPT-6.1 Sol (Max)」 | Leaderboard 표(AI System·Release Date·ARC-AGI-1·ARC-AGI-2·ARC-AGI-3) GPT-6.1 Sol (Max)·Claude Opus 5.5 (High)·GPT-6 Astra (Max)·Claude Opus 5 (High) 행·Qwen3.8-27B (XHigh) 행 | https://arcprize.org/leaderboard
+- EV-openai-062 일부만 일치: 못 찾은 조각 「Javascript) along with the REST API, by updating three lines of code and using your Gemini API key. 」 | Gemini API 문서 'OpenAI compatibility' 페이지 제목 바로 아래 첫 문단 | https://ai.google.dev/gemini-api/docs/openai
+- EV-openai-063 일부만 일치: 못 찾은 조각 「Anthropic provides a compatibility layer that enables you to use the OpenAI SDK to test the Claude A」 | Claude Platform Docs 'OpenAI SDK compatibility' 페이지 첫 문단과 그 아래 Note 상자 첫 문장 | https://platform.claude.com/docs/en/cli-sdks-libraries/libraries/openai-sdk
+- EV-alibaba-090 불일치: 못 찾은 조각 「因全球AI需求爆发、供应链涨价，行业核心硬件采购成本显著上涨。经审慎评估，我们决定将于2026年4月18日起对AI算力、CPFS（智算版）等服务价格进行调整。 详细列表见：GPU、CPFS 如果您在2」 | 공지 본문 '调整范围' 첫 단락과 이연 적용 단락(알리바바 클라우드 공지 118086) | https://www.aliyun.com/notice/118086
+- EV-anthropic-091 불일치: 못 찾은 조각 「This section covers partner-operated cloud platforms, where the cloud provider invoices you. For Ant」 | 가격 문서 'Cloud platform pricing' 절 첫 문단과 'Claude Platform on AWS pricing' 첫 문단 | https://platform.claude.com/docs/en/about-claude/pricing
+- EV-anthropic-094 일부만 일치: 못 찾은 조각 「Session runtime $0.08 per session-hour running status duration」 | 가격 문서 'Claude Managed Agents pricing' 절 첫 문장, 'Session runtime' 표, 'Code execution tool' 절, 'Web search tool' 절 | https://platform.claude.com/docs/en/about-claude/pricing
+- EV-anthropic-097 불일치: 못 찾은 조각 「Software from our Claude-powered partners listed above. Eligible customers can put a portion of thei」 | 페이지 FAQ 'What are agents and products on Claude Marketplace?' 와 'Can I use my Anthropic commitment?' 답변 | https://claude.com/marketplace/agents-products
+- EV-anthropic-101 일부만 일치: 못 찾은 조각 「Max For people who work with Claude all day From $100 Per month」 | 요금 페이지 'Individual' 탭 Free·Pro·Max 카드 | https://claude.com/pricing
+- EV-anthropic-102 일부만 일치: 못 찾은 조각 「Seat price + usage at API rates US$20/seat/month, billed annually, 20 seat minimum. Usage cost scale」 | 요금 페이지 'Team & Enterprise' 탭 Team 카드(Standard·Premium 좌석)와 Enterprise 카드 | https://claude.com/pricing
+- EV-anthropic-104 일부만 일치: 못 찾은 조각 「Claude Cowork is now just Claude. Rolling out to Pro and Max, with more plans to follow.」 | 요금 페이지 상단 배너와 'Features and capabilities' 비교표 머리·Claude Code·Claude in Chrome·Claude for Microsoft 365 행 | https://claude.com/pricing
+- EV-openai-086 불일치: 못 찾은 조각 「We are also looking at ways to more directly sell compute capacity to other companies (and people)」 | 게시물 본문 ‘questions behind the question’ 첫째 답 다음 문단 | https://x.com/sama/status/1986514377470845007
+- EV-openai-098 불일치: 못 찾은 조각 「Standard seat Monthly plan: $25 per user per month Annual plan: $20 per user per month, billed annua」 | ‘Overview’ 절 좌석 가격표 | https://help.openai.com/en/articles/8792828-chatgpt-business-overview
+- EV-openai-099 불일치: 못 찾은 조각 「This rate card covers model and feature pricing across Chat, Work, and Codex.」 | 도입 문단과 ‘ChatGPT Work and Codex models’ 절 표 아래 문단 | https://help.openai.com/en/articles/20001415-chatgpt-rate-card-enterprise-token-based-pricing
+- EV-openai-131 불일치: 못 찾은 조각 「U.S.-headquartered AI companies specified in the table to paragraph (c) of this supplement, as well 」 | 최종 규칙 부속서 8 to Part 740 문단 (c) 서문과 표의 OpenAI Group PBC 행 | https://www.federalregister.gov/documents/2026/07/14/2026-14132/enhanced-favorable-treatment-for-the-united-arab-emirates-under-the-export-administration
+- EV-anthropic-132 일부만 일치: 못 찾은 조각 「We’re halving the price of Claude Sonnet 5.5’s cache reads, which means Sonnet 5.5 now runs around 2」 | 발표문 둘째·셋째 문단과 각주 2 | https://www.anthropic.com/claude-haiku-5-5
+- EV-anthropic-139 일부만 일치: 못 찾은 조각 「Anthropic is an AI safety and research company. We build reliable, interpretable, and steerable AI s」 | 회사 소개 페이지 머리 문장과 'Product' 항목 | https://www.anthropic.com/company
+- EV-openai-145 불일치: 못 찾은 조각 「Model Input Cached input Cache writes Output Input Cached input Cache writes Output gpt-6-astra $10.」 | 가격 페이지 'Flagship models' Standard 표(짧은 문맥·긴 문맥)와 그 아래 각주, 'Cyber models' 표 | https://developers.openai.com/api/docs/pricing
+- EV-openai-146 불일치: 못 찾은 조각 「This rate card applies to eligible token-based Enterprise agreements. For a workspace moving from cr」 | 도움말 머리 'Note' 문단, 'Chat models' 표와 그 아래 문단 | https://help.openai.com/en/articles/20001415-chatgpt-rate-card-enterprise-token-based-pricing
+- EV-apple-086 일부만 일치: 못 찾은 조각 「ML Kit's GenAI APIs harness the power of Gemini Nano to help your apps perform tasks.」 | Google for Developers 'Overview of the ML Kit GenAI APIs' 첫 문단 첫 문장과 'Benefits of GenAI APIs' 절의 목록 셋째 항목과 그 다음 문단 | https://developers.google.com/ml-kit/genai
 - EV-tsmc-102 일부만 일치: 못 찾은 조각 「By way of such investment, Toyota also took a minority stake in JASM. As of February 28, 2026, we ow」 | 20-F (FY2025) Item 4 Information on the Company — Our Subsidiaries and Affiliates 의 JASM 문단(p.26~27, Toyota 문장은 p.26 끝에서 p.27 로 이어진다)과 ESMC 문단(p.27) | https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm
+- EV-alphabet-115 일부만 일치: 못 찾은 조각 「Claude Sonnet 5.5 (thinking)** ❌ ✅** ✅ ✅ Claude Opus 5.5 (thinking)** ❌ ✅** ✅ ✅ Claude Sonnet 4.6 (t」 | Antigravity 문서 Get Started › Models, 'Reasoning model' 절 첫 문장과 요금제별 표의 머리 행·Claude Sonnet 5.5·Opus 5.5·Sonnet 4.6·Opus 4.6·GPT-OSS-120b 행, 표 아래 각주 두 줄(* · **). 표 칸은 왼쪽부터 Free & Google AI Plus · Google AI Pro · Google AI Ultra · Enterprise 다. 원 주소 https://antigravity.google/docs/models , 기준일 안 사본 https://web.archive.org/web/20261014220936/https://antigravity.google/docs/models/ (2026-10-14 22:09:36 UTC). 문서에 게시일이 없어 published_at_utc 는 이 사본의 시각이다 | https://antigravity.google/docs/models
+- EV-anthropic-153 불일치: 못 찾은 조각 「Model Free & Google AI Plus Google AI Pro Google AI Ultra Enterprise Gemini 4 Argon*** ❌ ❌ ✅ ✅ Gemin」 | Reasoning model 절 요금제별 표의 머리 행, Gemini 4 Argon·Gemini 3.8 Flash 행, Claude Sonnet 5.5·Opus 5.5 행, Claude Sonnet 4.6·Opus 4.6 행과 표 아래 각주 세 줄(* · ** · ***). 표 칸은 왼쪽부터 Free & Google AI Plus · Google AI Pro · Google AI Ultra · Enterprise 다. 원 주소 https://antigravity.google/docs/models , 기준일 안 사본 https://web.archive.org/web/20261014220936/https://antigravity.google/docs/models/ (2026-10-14 22:09:36 UTC). 문서에 게시일이 없어 published_at_utc 는 이 사본의 시각이다 | https://antigravity.google/docs/models
+- EV-alibaba-106 불일치: 못 찾은 조각 「The Beijing branch of the State Administration for Market Regulation said Alibaba unit Hangzhou Taom」 | 기사 셋째·다섯째 문단('The Beijing branch of the State Administration for Market Regulation…') | https://www.dealstreetasia.com/stories/china-investigates-meituan-alibaba-units-495661/
+- EV-meta-104 불일치: 못 찾은 조각 「The wait is over. Meta Ray-Ban Display hits shelves in the US today!」 | Meta Quest 블로그 글 머리 'Update September 30, 2025' 첫 문장, 'Originally published September 17, 2025' 아래 Meta Neural Band 소개 문단 첫 문장, EMG 절 'All processing of raw EMG data happens on-device' 문단(앱 안 브라우저로 렌더된 본문에서 확인) | https://www.meta.com/blog/meta-ray-ban-display-ai-glasses-connect-2025/
 - EV-meta-109 일부만 일치: 못 찾은 조각 「December 31, 2025 (in millions): Cash and cash equivalents」 | 10-Q (2026-09-30) Part I Item 1 연결재무상태표(현금·시장성 증권·장기 차입 행), Note 8 Liabilities 표, Note 9 Long-term Debt 표와 둘째 문단 | https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm
-- EV-meta-112 일부만 일치: 못 찾은 조각 「28,091 (September 30, 2026」 | 10-Q (2026-09-30) Part I Item 1 Note 5 Non-Marketable Equity Investments — Data Center Ventures 첫째·둘째 문단, 넷째 문단(RVG), 최대 손실 노출 표 행 | https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm
 - EV-tsmc-108 불일치: 못 찾은 조각 「HSINCHU, Taiwan, R.O.C., Oct. 15, 2026 -- TSMC (TWSE: 2330, NYSE: TSM) today announced consolidated 」 | 6-K 2026-10-15 첨부 99.1(보도자료) 첫 단락, 셋째 단락, 넷째 단락 발췌(본문 순서) | https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/a3q26e_withguidancexfinal.htm
 - EV-tsmc-111 불일치: 못 찾은 조각 「3Q26 Revenue by Platform: HPC 68%, Smartphone 21%, IoT 4%, Automotive 4%, DCE 1%, Others 2%. Growth 」 | 6-K 2026-10-15 첨부 99.2 슬라이드 5 "3Q26 Revenue by Platform"(이미지, 원 그림과 막대 그래프) | https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/a3q26presentatione.htm
 - EV-tsmc-113 불일치: 못 찾은 조각 「Selected Items from Balance Sheets 3Q26 2Q26 3Q25 (In NT$ billions) Amount % Amount % Amount % Cash 」 | 6-K 2026-10-15 첨부 99.2 슬라이드 6 "Balance Sheets & Key Indices" 표 | https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/a3q26presentatione.htm
 - EV-tsmc-117 일부만 일치: 못 찾은 조각 「2024 Net cash generated by operating activities」 | 6-K 2025-11-14 첨부 2025 3분기 연결재무제표 CONSOLIDATED STATEMENTS OF CASH FLOWS 영업활동 합계 행과 투자활동 PP&E 취득 행(두 행 발췌) | https://www.sec.gov/Archives/edgar/data/1046179/000104617925000128/a2025q3consolidatedreport-.htm
-- EV-tsmc-131 일부만 일치: 못 찾은 조각 「In March 1999, we entered into an agreement with Koninklijke Philips NV (“Philips”) and EDB Investme」 | 20-F (FY2025) Item 4 Information on the Company — Our Subsidiaries and Affiliates 의 VIS 문단(p.25), SSMC 문단(p.25 끝에서 p.26 으로 이어진다), GUC·Xintec 문단(p.26). 원문은 쪽 번호 '25' 가 SSMC 문장 가운데 끼어 있고 'approximatel y 34.8 % o f' 처럼 글자 사이가 띄어져 있어 발췌에서 붙였다 (발췌는 그 자리의 앞부분) | https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm
+- EV-tsmc-125 불일치: 못 찾은 조각 「Taiwan Semiconductor Manufacturing Co (TSMC, 台積電) is exploring alternatives to rare earth components」 | Taipei Times 기사 첫 단락과 "The discussions remain in the early stages…" 단락(중간 단락 생략) | https://www.taipeitimes.com/News/biz/archives/2026/10/23/2003866444
+- EV-tsmc-126 불일치: 못 찾은 조각 「A new report from Seoul Economic Daily lends further weight to this strategy, revealing that NVIDIA 」 | TrendForce 기사 둘째 단락 첫 문장과 "Samsung Keeps Its Own Foundry in Play for NVHBM Base Dies" 절 첫 두 문장 | https://www.trendforce.com/news/2026/10/19/news-nvidia-reportedly-pushes-tsmc-3nm-nvhbm-base-dies-for-samsung-sk-hynix-micron-in-unlikely-foundry-tie-up/
+- EV-spacex-xai-139 불일치: 못 찾은 조각 「X now has 60 working days to inform the Commission of the specific measures it intends to take to br」 | 보도자료 IP/25/2934 'Next Steps' 절 첫째·둘째·넷째 문단 | https://ec.europa.eu/commission/presscorner/detail/en/ip_25_2934
 - EV-tsmc-141 일부만 일치: 못 찾은 조각 「For the nine months ended September 30, 2026 and 2025, the Company received a total of NT$167,586,58」 | 6-K 2026-11-13 첨부 99.1 주석 28 GOVERNMENT GRANTS 첫 두 문단(p.40) | https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm
+- EV-tsmc-148 일부만 일치: 못 찾은 조각 「expanded its share of the global foundry market to a record 74 percent in the third quarter, further」 | 기사 1~4번째 문단과 마지막에서 둘째 문단(TrendForce 보고서 인용, Taipei Times 2026-12-14 page9) | https://www.taipeitimes.com/News/biz/archives/2026/12/14/2003869401
 - EV-anthropic-275 일부만 일치: 못 찾은 조각 「1860」 | GDPval-AA v2.1 페이지 순위 표 1~3행(2026-12-15 브라우저로 읽음) | https://artificialanalysis.ai/evaluations/gdpval-aa
 - EV-anthropic-276 일부만 일치: 못 찾은 조각 「Antigravity CLI - Gemini 4 Neon (xhigh) Claude Code - Claude Fable 5.2 (xhigh) Codex - GPT-6.3 Astra」 | Coding Agent Index 페이지 'Coding Agent Index v2.1' 막대 차트(2026-12-15 브라우저로 읽음) | https://artificialanalysis.ai/agents/coding-agents
 - EV-alphabet-159 일부만 일치: 못 찾은 조각 「Antigravity CLI - Gemini 4 Neon (xhigh) Claude Code - Claude Fable 5.2 (xhigh) Codex - GPT-6.3 Astra」 | Coding Agent Index 페이지 'Coding Agent Index v2.1' 막대 차트(2026-12-15 브라우저로 읽음) | https://artificialanalysis.ai/agents/coding-agents
 - alibaba.ocf_ttm.2026-06-30.v21 산식 재료의 합: 재료 합 78,486 · 적힌 값 1.13781e+10
 
 ## 원문이 없어 대조하지 못한 것 (앞의 명령으로 저장한 뒤 다시 돌린다)
-- page-get https://247wallst.com/investing/2026/10/22/taiwan-semiconductor-wants-in-on-spacexs-terafab-but-only-if-it-runs-the-fab/ | EV-tsmc-122, EV-spacex-xai-136
-- page-get https://9to5google.com/2026/04/21/xbox-game-pass-ultimate-price-cut/ | EV-microsoft-103
-- page-get https://9to5mac.com/2026/06/04/app-store-ecosystem-generated-1-4-trillion-in-2025-90-commission-free/ | EV-apple-007
-- page-get https://9to5mac.com/2026/09/14/x-and-spacexai-move-to-drop-apple-from-antitrust-lawsuit-keep-claims-against-openai/ | EV-apple-034
-- page-get https://9to5mac.com/2026/10/07/grok-bot-just-got-a-lot-smarter-thanks-to-anthropics-claude/ | EV-anthropic-062
 - page-get https://9to5mac.com/2026/10/08/idc-mac-shipments-drop-11-in-q3-as-global-pc-market-slides-20/ | EV-apple-043
-- page-get https://abcnews.com/Business/meta-ordered-pay-new-mexico-25-billion-violating/story?id=137454455 | EV-meta-131
 - page-get https://about.att.com/story/2026/att-legaledge.html | EV-openai-069
-- page-get https://about.fb.com/news/2026/04/introducing-muse-spark-meta-superintelligence-labs/ | EV-meta-012
-- page-get https://ai.google.dev/gemini-api/docs/openai | EV-openai-062
-- page-get https://ai.meta.com/blog/next-generation-meta-training-inference-accelerator-AI-MTIA/ | EV-meta-056
-- page-get https://ai.meta.com/blog/pytorch-foundation/ | EV-meta-054
-- page-get https://antigravity.google/docs/models | EV-alphabet-115, EV-anthropic-153
 - page-get https://apnews.com/article/taiwan-tsmc-chip-manufacturing-ai-us-arizona-d1fbfb0bec8a914b0365996b39ecc138 | EV-tsmc-118, EV-tesla-140, EV-spacex-xai-135
-- page-get https://appleinsider.com/articles/26/01/29/apple-reaches-25-billion-active-devices-after-record-breaking-quarter | EV-apple-006
 - page-get https://arcprize.org/blog/astra | EV-openai-013
 - page-get https://arena.ai/leaderboard/text | EV-alphabet-033, EV-amazon-051, EV-microsoft-009
 - page-get https://arena.ai/leaderboard/text-to-video | EV-alphabet-032
-- page-get https://arstechnica.com/ai/2026/04/no-longer-exclusive-microsoft-agrees-to-let-openai-see-other-cloud-providers/ | EV-openai-041
-- page-get https://arstechnica.com/gadgets/2026/09/iran-strikes-on-amazon-data-centers-caused-permanent-loss-of-customer-data/ | EV-amazon-092
-- page-get https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/ | EV-microsoft-130
 - page-get https://arstechnica.com/tech-policy/2026/10/meta-may-use-sweeping-new-commercial-tos-to-avoid-millions-in-ai-licensing-fees/ | EV-meta-134
 - page-get https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v4-1-1 | EV-anthropic-156
 - page-get https://artificialanalysis.ai/articles/benchmarking-gpt-6-astra | EV-anthropic-158
 - page-get https://artificialanalysis.ai/articles/claude-fable-5-1 | EV-anthropic-157
 - page-get https://artificialanalysis.ai/articles/claude-haiku-5-5 | EV-anthropic-056
 - page-get https://artificialanalysis.ai/articles/four-frontier-launches-in-eight-days-six-labs-now-field-a-model-above-50-on-the-artificial-analysis-intelligence-index | EV-anthropic-155
-- page-get https://artificialanalysis.ai/articles/gpt-6-1-sol-replaces-gpt-6-sol-after-just-7-days-with-near-astra-intelligence | EV-openai-052
-- page-get https://artificialanalysis.ai/articles/muse-spark-1-2 | EV-meta-019, EV-meta-040
-- page-get https://artificialanalysis.ai/articles/muse-spark-1-3 | EV-meta-014, EV-meta-015, EV-meta-016, EV-meta-017, EV-meta-018
-- page-get https://artificialanalysis.ai/articles/muse-wonder | EV-meta-082, EV-meta-083, EV-meta-084
 - page-get https://artificialanalysis.ai/leaderboards/models | EV-anthropic-050, EV-anthropic-273
 - page-get https://aws.amazon.com/about-aws/whats-new/2024/12/amazon-bedrock-marketplace-100-models-bedrock/ | EV-amazon-045
-- page-get https://aws.amazon.com/about-aws/whats-new/2025/12/amazon-ec2-trn3-ultraservers/ | EV-amazon-033, EV-amazon-034
 - page-get https://aws.amazon.com/about-aws/whats-new/2026/04/aws-announces-ga-AWS-interconnect-multicloud/ | EV-amazon-032
 - page-get https://aws.amazon.com/about-aws/whats-new/2026/08/aws-announces-AWS-interconnect-multicloud-microsoft-azure-preview/ | EV-amazon-031, EV-microsoft-017
 - page-get https://aws.amazon.com/blogs/aws/amazon-bedrock-adds-fully-managed-open-weight-models | EV-amazon-044
-- page-get https://aws.amazon.com/blogs/aws/amazon-s3-vectors-now-supports-metadata-pre-filtering-for-higher-recall-on-filtered-searches/ | EV-amazon-100
-- page-get https://aws.amazon.com/blogs/aws/migration-complete-amazons-consumer-business-just-turned-off-its-final-oracle-database/ | EV-oracle-040
-- page-get https://aws.amazon.com/blogs/aws/qwen-models-are-now-available-in-amazon-bedrock/ | EV-alibaba-024
 - page-get https://azure.microsoft.com/en-us/blog/microsoft-and-facebook-create-open-ecosystem-for-ai-model-interoperability/ | EV-microsoft-036
-- page-get https://beta.bnnbloomberg.ca/business/technology/2026/06/25/apple-raises-prices-of-macbooks-ipads-as-memory-costs-skyrocket/ | EV-apple-090
-- page-get https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q1-2025/ | EV-alphabet-109
-- page-get https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q1-2026/ | EV-alphabet-036, EV-alphabet-111
-- page-get https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2025/ | EV-alphabet-105, EV-alphabet-106
-- page-get https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2026/ | EV-alphabet-107, EV-alphabet-118
-- page-get https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q4-2024/ | EV-alphabet-108
-- page-get https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q4-2025/ | EV-alphabet-039, EV-alphabet-110
 - page-get https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/ | EV-alphabet-034
 - page-get https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/ | EV-alphabet-035
 - page-get https://blog.google/innovation-and-ai/sundar-pichai-io-2026/ | EV-alphabet-038
-- page-get https://blog.google/products-and-platforms/devices/pixel/tensor-g5-pixel-10/ | EV-alphabet-122
-- page-get https://blogs.microsoft.com/blog/2025/10/28/the-next-chapter-of-the-microsoft-openai-partnership/ | EV-microsoft-045, EV-openai-121
-- page-get https://blogs.microsoft.com/blog/2025/11/18/microsoft-nvidia-and-anthropic-announce-strategic-partnerships/ | EV-microsoft-015, EV-microsoft-075
-- page-get https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/ | EV-openai-120
 - page-get https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/ | EV-microsoft-002
-- page-get https://blogs.microsoft.com/blog/2026/10/12/microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments/ | EV-microsoft-070, EV-microsoft-071, EV-microsoft-072, EV-microsoft-073
-- page-get https://blogs.novita.ai/qwen3-8-flash-on-novita-ai-launch-pricing/ | EV-alibaba-061
-- page-get https://blogs.nvidia.com/blog/d-matrix-nvlink-fusion/ | EV-nvidia-036, EV-nvidia-037
-- page-get https://blogs.nvidia.com/blog/gtc-2026-news/ | EV-nvidia-031
-- 이 밖에 주소 629곳. --json 으로 전부 본다
+- page-get https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/ | EV-nvidia-018
+- page-get https://bun.sh/blog/bun-joins-anthropic | EV-anthropic-100
+- page-get https://commandline.microsoft.com/microsoft-decision-1-model-foundry/ | EV-microsoft-043
+- page-get https://cryptobriefing.com/super-micro-contractor-pleads-guilty-nvidia-chips/ | EV-nvidia-080
+- page-get https://cryptobriefing.com/us-officials-question-nvidia-chip-diversion-china/ | EV-nvidia-012
+- page-get https://developer.nvidia.com/blog/inside-the-nvidia-rubin-platform-six-new-chips-one-ai-supercomputer/ | EV-nvidia-022
+- page-get https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/ | EV-alphabet-066
+- page-get https://digiday.com/marketing/openai-moves-to-make-chatgpt-ads-more-measurable-and-more-visual/ | EV-openai-057
+- page-get https://docs.nvidia.com/deeplearning/tensorrt/latest/architecture/architecture-overview.html | EV-microsoft-037
+- page-get https://docs.openvino.ai/2026/openvino-workflow/model-preparation/convert-model-onnx.html | EV-microsoft-038
+- page-get https://driveteslacanada.ca/news/tesla-cybercab-coming-soon-to-dallas/ | EV-tesla-063
+- page-get https://electrek.co/2026/07/20/tesla-starlink-cybercab-integration-why/ | EV-tesla-036, EV-tesla-037
+- page-get https://electrek.co/2026/09/29/tesla-sec-retail-auto-vote-board-spacex-merger/ | EV-tesla-099
+- page-get https://electrek.co/2026/10/12/nhtsa-tesla-robotaxi-school-zone-speeding-petition/ | EV-tesla-101
+- page-get https://electrek.co/2026/10/19/tesla-tsla-proxy-annual-meeting-spacex-merger/ | EV-tesla-138
+- page-get https://english.aawsat.com/technology/5326401-nvidia-backed-reflection-unveils-first-ai-model-take-chinese-open-models | EV-nvidia-013
+- page-get https://finance.biggo.com/news/mRiPlZwBTwP6zY3HRxp- | EV-anthropic-058, EV-openai-058
+- page-get https://finance.yahoo.com/markets/stocks/article/musk-backs-spacex-tesla-merger-idea-as-both-boards-form-special-committees-113219080.html | EV-tesla-132, EV-spacex-xai-131
+- page-get https://finance.yahoo.com/markets/stocks/article/tsmc-stock-drops-despite-record-profit-amid-extremely-robust-demand-for-ai-chips-152649370.html | EV-tsmc-119
+- page-get https://finance.yahoo.com/markets/stocks/articles/alibaba-group-holding-ltd-baba-190335455.html | EV-alibaba-017, EV-alibaba-018, EV-alibaba-020, EV-alibaba-026
+- page-get https://finance.yahoo.com/markets/stocks/articles/amazon-amzn-apple-aapl-must-060818438.html | EV-apple-084
+- page-get https://finance.yahoo.com/markets/stocks/articles/anthropic-revenue-set-more-double-212649753.html | EV-anthropic-047
+- page-get https://finance.yahoo.com/markets/stocks/articles/intel-shares-rise-nearly-4-104812458.html | EV-tesla-129
+- page-get https://finance.yahoo.com/markets/stocks/articles/meta-platforms-q3-earnings-call-230315336.html | EV-meta-129, EV-meta-130
+- page-get https://finance.yahoo.com/markets/stocks/articles/spacex-says-tesla-merger-musks-205238380.html | EV-tesla-133, EV-spacex-xai-132
+- page-get https://finance.yahoo.com/markets/stocks/articles/spcx-stock-climbs-three-thursday-200238930.html | EV-spacex-xai-009
+- page-get https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-said-q3-earnings-000413028.html | EV-tesla-131
+- page-get https://finance.yahoo.com/media-advertising/articles/alphabet-apos-google-must-face-182621152.html | EV-alphabet-008
+- page-get https://finance.yahoo.com/media-advertising/articles/x-continues-lose-eu-users-191349753.html | EV-spacex-xai-017
+- page-get https://finance.yahoo.com/news/exclusive-anthropic-aims-nearly-triple-170234463.html | EV-anthropic-012
+- page-get https://finance.yahoo.com/news/google-payments-apple-reached-20-220947331.html | EV-apple-027
+- page-get https://finance.yahoo.com/news/openai-tops-25-billion-annualized-033836274.html | EV-openai-021
+- page-get https://finance.yahoo.com/sectors/technology/articles/apple-settles-lawsuit-over-siri-213002287.html | EV-apple-045
+- page-get https://finance.yahoo.com/sectors/technology/articles/openai-effectively-abandoned-first-party-160031027.html | EV-openai-130
+- page-get https://finance.yahoo.com/technology/ai/articles/alphabet-unity-level-game-development-115500149.html | EV-alphabet-072
+- page-get https://finance.yahoo.com/technology/ai/articles/broadcom-holds-early-talks-financing-230717190.html | EV-anthropic-063, EV-openai-061
+- page-get https://finance.yahoo.com/technology/ai/articles/did-ai-momentum-france-exit-031647499.html | EV-palantir-064
+- page-get https://finance.yahoo.com/technology/ai/articles/google-grapples-employee-skepticism-gemini-195242680.html | EV-alphabet-037
+- 이 밖에 주소 277곳. --json 으로 전부 본다

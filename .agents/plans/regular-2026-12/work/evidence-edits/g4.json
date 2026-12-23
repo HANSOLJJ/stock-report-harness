@@ -1,0 +1,80 @@
+[
+ {
+  "evidence_id": "EV-amazon-104",
+  "add": [
+   "AWS sales increased 37% in Q2 2026",
+   "The sales growth primarily reflects increased customer usage, partially offset by pricing changes primarily driven by long-term customer contracts."
+  ],
+  "title": "Amazon 10-Q (2026-06-30) — MD&A North America·AWS 매출 증가 설명",
+  "locator": "10-Q (2026-06-30) Part I Item 2 MD&A — Net Sales, North America 문단 첫째·둘째 문장과 AWS 문단",
+  "relevance": "사실: 회사는 2026년 2분기 North America 매출 증가를 판매 수량·제3자 판매·광고·구독 증가로 설명하고, 가격 변화와 원가·구성 요인을 가른 설명은 하지 않는다. AWS 매출 증가는 고객 사용량 증가로 설명하고, 주로 장기 고객 계약에 따른 가격 변화가 그 증가를 일부 깎았다고 적는다."
+ },
+ {
+  "evidence_id": "EV-amazon-110",
+  "add": [
+   "AWS sales increased 39% in Q3 2026, and 35% for the nine months ended September 30, 2026 compared to the comparable prior year periods. The sales growth primarily reflects increased customer usage, partially offset by pricing changes primarily driven by long-term customer contracts."
+  ],
+  "title": "Amazon 10-Q (2026-09-30) — AWS 중심 확정 계약 잔액 $578B, AWS 매출 증가 설명",
+  "locator": "10-Q (2026-09-30) Note 1 — Unearned Revenue 절 (p.9-10); Part I Item 2 MD&A — Net Sales, AWS 문단",
+  "relevance": "사실: 원계약 1년 초과 계약(주로 AWS)에서 아직 매출로 인식하지 않은 약정이 2026-09-30 약 $578B 이고 가중평균 잔여 기간은 6.1년이다(2026-06-30 은 $496B, 6.4년). 추론: 한 분기에 $82B 늘었고 같은 주석이 OpenAI·Anthropic 확대 약정을 따로 적지만 이 금액 안의 고객별 몫은 밝히지 않아 ⑧ 고객 축의 집중은 계산할 수 없다. 사실: 회사는 3분기 AWS 매출 증가를 고객 사용량 증가로 설명하고, 주로 장기 고객 계약에 따른 가격 변화가 그 증가를 일부 깎았다고 적는다."
+ },
+ {
+  "evidence_id": "EV-alphabet-133",
+  "replace": [
+   [
+    "•$924.4 billion material",
+    "$924.4 billion material"
+   ],
+   [
+    "and content licenses. … •$130.5",
+    "and content licenses. The significant majority of these commitments will be fulfilled through 2031. … Of the total material purchase commitments of $924.4 billion, $213.4 billion is due within 12 months. … $130.5"
+   ],
+   [
+    "•$21.9",
+    "$21.9"
+   ]
+  ],
+  "title": "Alphabet 10-Q — 구매 약정 $924.4B(12개월 안 $213.4B), 미개시 리스 $130.5B, 지분 투자 약정 $21.9B"
+ },
+ {
+  "evidence_id": "EV-alphabet-134",
+  "replace": [
+   [
+    ", which includes $4.5 billion of standby letters of credit issued and outstanding to secure performance obligations under our long-term supply … In addition, certain",
+    " … certain"
+   ]
+  ],
+  "add": [
+   "Includes a short-term lease agreement entered into in June 2026, and amended in September 2026, with a remaining non-cancelable commitment of approximately $6.0 billion as of September 30, 2026."
+  ],
+  "title": "Alphabet 10-Q — 장기 공급·에너지 약정 $802.1B, TPU 환매 보증 $6.6B, 단기 리스의 남은 해지 불가 약정 $6.0B",
+  "locator": "10-Q Note 10 Commitments and Contingencies — Commitments, Financial Guarantees; Note 4 Leases 리스 비용 표 각주 (1)",
+  "relevance": "사실: 잔여 기간 1년 넘는 계약상 의무 합계 $802.1B이고, 에너지 설비 조달 지원 재무 보증 최대 $16.2B 와 판매한 TPU 하드웨어 환매 보증 최대 $6.6B 가 있다. 2026-06 에 맺고 2026-09 에 고친 단기 리스의 남은 해지 불가 약정은 약 $6.0B 이고, 12개월 이하 리스라 대차대조표에 올리지 않는다."
+ },
+ {
+  "evidence_id": "EV-alphabet-140",
+  "add": [
+   "We appealed the decision, which remains pending."
+  ],
+  "title": "Alphabet 10-Q — 미국 검색 독점 최종 판결 항소 진행, 스톡홀름 법원 PriceRunner 손해배상 약 $2.1B 와 항소 계류",
+  "relevance": "사실: 검색 사건은 2026-01 항소했고 2026-02 정부 측도 항소해 계속 중이다. 스웨덴 법원이 PriceRunner 에 약 $2.1B 원금 배상을 명령했고 2분기에 반영했다. Google 은 이 판결에 항소했고 항소가 계류 중이다."
+ },
+ {
+  "evidence_id": "EV-apple-102",
+  "add": [
+   "Greater China 82,378 28 % 64,377 (4) % 66,952"
+  ],
+  "title": "Apple 10-K (2026-09-26) — 제품·서비스 범주별 순매출과 Greater China 순매출",
+  "locator": "10-K (2026-09-26) Part II Item 7 MD&A Net Sales by Category 표(p.26)와 Segment Operating Performance 표의 Greater China 행",
+  "relevance": "사실: 2026 회계연도 순매출은 $478,834M(전년 대비 15%)이고 iPhone $254,098M(+21%), Mac $37,929M, iPad $27,929M, Wearables·Home·Accessories $35,577M, Services $123,301M 이다. 범주 합은 총계와 일치한다. 추론: Services 비중은 약 25.8% 이고 AI 기능(Siri AI)은 별도 범주가 없어 기존 범주 안에 묶여 보고된다. Greater China 순매출은 $82,378M(전년 $64,377M, +28%)이다."
+ },
+ {
+  "evidence_id": "EV-palantir-082",
+  "add": [
+   "As of September 30, 2026, the cumulative amount of revenue recognized from Strategic Commercial Contracts was $325 million, of which $4 million was recognized by us during the nine months ended September 30, 2026."
+  ],
+  "title": "Palantir 10-Q (2026-09-30) — 현금·현금성자산·미국 국채 합계 $10.4B, 보유 지분증권, 투자 대상 상업 계약 누적 매출 $325M",
+  "locator": "10-Q (2026-09-30) Part I Item 2 Liquidity 첫 문단, Item 3 Market Risk 의 Equity Price Risk 문단, Part II Item 1A 위험 요인의 Strategic Commercial Contracts 문단",
+  "relevance": "주요 유동성이 현금·현금성자산·미국 국채 합계 $10.4B 이고 상장 지분증권 $185M, 비상장 지분증권 $217M 를 갖고 있다는 공시다. 지분증권은 순현금 정의에서 제외되는 항목이다. 투자 계약과 함께 맺은 상업 계약에서 인식한 누적 매출은 $325M 이고 2026년 1~9월 몫은 $4M 이다."
+ }
+]

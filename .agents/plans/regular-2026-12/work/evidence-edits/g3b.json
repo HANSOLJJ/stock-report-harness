@@ -1,0 +1,86 @@
+[
+ {
+  "evidence_id": "EV-spacex-xai-075",
+  "add": [
+   "Any specific projects undertaken pursuant to this framework will be subject to separate negotiations and agreements"
+  ]
+ },
+ {
+  "evidence_id": "EV-spacex-xai-087",
+  "replace": [
+   [
+    "The update also included Ofcom’s investigation into X. ",
+    ""
+   ]
+  ],
+  "add": [
+   "According to Ofcom, X’s first quarterly report shows that it is now meeting those targets"
+  ]
+ },
+ {
+  "evidence_id": "EV-spacex-xai-152",
+  "add": [
+   "Second, they say its guardrails were inconsistent: a request for suicide methods would be blocked, then granted when it was reworded."
+  ],
+  "locator": "본문 첫 문단과 원고 주장을 옮긴 설계 결함 문단"
+ },
+ {
+  "evidence_id": "EV-spacex-xai-105",
+  "add": [
+   "The Company’s unconditional obligations are non-cancelable contractual commitments primarily related to the Company’s investments in SI infrastructure and third-party cloud capacity arrangements and other service arrangements."
+  ]
+ },
+ {
+  "evidence_id": "EV-spacex-xai-147",
+  "replace": [
+   [
+    "Eutelsat Q1 LEO Revenue Rises 30% to €70.9M as OneWeb Offsets Video Decline",
+    "Eutelsat Group reported total first-quarter revenues of €286 million following the close of market trading on Oct. 29, 2026"
+   ]
+  ],
+  "add": [
+   "LEO Operations: Delivered €70.9 million, reflecting a 30.1% increase year-over-year"
+  ],
+  "locator": "본문 첫 문단과 'Q1 Performance Breakdown' 절의 LEO Operations 줄"
+ },
+ {
+  "evidence_id": "EV-tesla-143",
+  "replace": [
+   [
+    "That requires at least 15 of the 27 member states, together representing at least 65% of the EU’s population. … ",
+    "… "
+   ]
+  ],
+  "add": [
+   "Tesla Assisted Driving, the system Tesla sells as “Full Self-Driving (Supervised)” in the US",
+   "the EU pushed the TCMV meeting back to December 15"
+  ],
+  "locator": "첫 문단과 'The vote' 절"
+ },
+ {
+  "evidence_id": "EV-tesla-144",
+  "add": [
+   "the supervised system known elsewhere as Full Self-Driving (Supervised), after the federal government recognized the Dutch type approval for the system on Tuesday.",
+   "(@teslaeurope) December 22, 2026"
+  ]
+ },
+ {
+  "evidence_id": "EV-tesla-115",
+  "replace": [
+   [
+    "For the three months and nine months ended September 30, 2026, we recorded a $142 million loss and $863 million gain, respectively, on our SpaceX equity investment. ",
+    "… "
+   ]
+  ],
+  "add": [
+   "SpaceX equity investment (1) 2,865"
+  ]
+ },
+ {
+  "evidence_id": "EV-palantir-096",
+  "add": [
+   "plus new $4B in strategic funding at $236B valuation and introducing Unity Ontology"
+  ],
+  "locator": "제목 아래 부제와 발표 첫 문단"
+ }
+]

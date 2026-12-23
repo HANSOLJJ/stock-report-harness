@@ -1,0 +1,24 @@
+{
+ "company": "openai",
+ "factor": "F8",
+ "judgment": null,
+ "up": null,
+ "down": {
+  "replace": [
+   [
+    "약정 몫을 더한",
+    "AWS $1,380억, Azure $2,500억, CoreWeave 최대 $184억에 SB Energy 수주잔고 약 $4,390억의 절반을 더한 가정값인 약 $6,259억 이상은 2026-09 말 연환산 매출 약 $500억의 약 12.5배다(계산). [EV-amazon-017, EV-microsoft-045, EV-openai-106, EV-openai-113, EV-openai-065]"
+   ]
+  ]
+ },
+ "cite": [],
+ "reconfirm": [
+  "EV-amazon-017",
+  "EV-microsoft-045",
+  "EV-openai-106",
+  "EV-openai-113",
+  "EV-openai-065",
+  "EV-oracle-109"
+ ],
+ "reason": "약정 합계에 든 가정값을 줄에 밝힌다"
+}

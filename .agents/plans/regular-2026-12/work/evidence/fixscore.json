@@ -1,0 +1,79 @@
+{
+ "sources": [
+  {
+   "source_id": "SRC-SEC-amazon-000110465926122014-13F",
+   "title": "Amazon 13F-HR (2026-09-30) Information Table",
+   "publisher": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926122014/xslForm13F_X02/infotable.xml",
+   "accessed_at": "2026-12-23T05:47:00Z",
+   "sha256": "2e36fc223486f8409280a58fc89b49f617f764e8dbfdad5d2aabf50a021f9cb0",
+   "conflict_of_interest": null,
+   "note": "sec-get 으로 받아 본문을 읽었다",
+   "kind": "filing",
+   "company_id": "amazon",
+   "published_at_utc": "2026-11-03T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-meta-20260731-similarweb-apps",
+   "title": "AI search is fragmenting, ageing and filling with ads",
+   "publisher": "The Next Web",
+   "url": "https://thenextweb.com/news/similarweb-2026-generative-ai-landscape-ai-search-fragmentation",
+   "accessed_at": "2026-12-23T05:30:00Z",
+   "sha256": "0a17f934f33e9515bf815a87d0ccca429035fe89f4bec778d8e42b28a236778b",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 받아 읽었다. Similarweb 원 보고서 PDF(https://www.similarweb.com/corp/wp-content/uploads/2026/07/attachment-2026-generative-ai-landscape-evolution-ai-search.pdf) 8쪽 표도 함께 읽었다",
+   "kind": "news",
+   "company_id": "meta",
+   "published_at_utc": "2026-07-31T00:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "evidence_id": "EV-amazon-151",
+   "company_id": "amazon",
+   "factors": [
+    "F5"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-SEC-amazon-000110465926122014-13F",
+   "published_at_utc": "2026-11-03T00:00:00Z",
+   "title": "Amazon 은 2026-09-30 Rivian Class A 보통주 158,363,834주를 보유했다",
+   "excerpt": "RIVIAN AUTOMOTIVE INC | COM CL A | 76954A103 | 2,365,955,680 | 158,363,834",
+   "locator": "13F-HR(2026-09-30 기준) Information Table 의 RIVIAN AUTOMOTIVE INC 행 — 평가액(달러)과 주식 수 칸",
+   "relevance": "사실: Amazon 이 기관투자자 보유 신고서에 2026-09-30 Rivian Class A 158,363,834주, 평가액 $2,365,955,680 를 적었다. 추론: 연차 보고서 뒤에도 지분을 그대로 갖고 있다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: 다음 분기 13F 에서 주식 수가 0 이면 ⑤ 지분 동맹에서 뺀다.",
+   "horizon": "short — 분기마다 갱신되는 값",
+   "counter_evidence": [],
+   "unverified": [],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-meta-155",
+   "company_id": "meta",
+   "factors": [
+    "F2"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-meta-20260731-similarweb-apps",
+   "published_at_utc": "2026-07-31T00:00:00Z",
+   "title": "Similarweb 집계에서 미국 AI 앱 월간 활성 사용자는 1년 사이 Meta AI 435%, Grok 117% 늘고 Microsoft 365 Copilot 은 31% 줄었다",
+   "excerpt": "By US monthly active users, year on year, Meta AI grew 435% and Claude 349%. Grok rose 117%, Perplexity 94% and ChatGPT itself 87%. Gemini added 31%. Two names slid backwards: Microsoft’s 365 Copilot fell 31% and DeepSeek 23%. … these are Similarweb’s estimates from web and app traffic, and they exclude API use and AI folded into other apps.",
+   "locator": "기사 'ChatGPT is still the biggest. Its lead is shrinking.' 절 셋째 문단과 끝에서 둘째 문단",
+   "relevance": "사실: 조사기관 Similarweb 이 미국 iOS·Android 단독 앱의 월간 활성 사용자를 2025년 6월과 2026년 5월로 견준 추정치다(원 보고서 8쪽). 다른 앱 안에서 쓰는 AI 와 미국 밖 이용은 빠져 있다. 원 보고서 도표의 2026년 5월 막대는 Meta AI 약 1천만 명, Grok 1천만 명 미만이다. 추론: Meta AI 와 Grok 전체 이용의 작은 일부만 덮어 제품 전체의 1년 배수로 쓸 수 없다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: Meta·SpaceX ② 사용자 플랫폼 층의 채택 배수를 다시 본다.",
+   "horizon": "medium — 해마다 나오는 보고서",
+   "counter_evidence": [],
+   "unverified": [
+    "전 세계 앱 이용자의 1년 전 값은 보고서에 없다"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  }
+ ],
+ "triggers": [],
+ "new_triggers": [],
+ "notes": []
+}

@@ -1,0 +1,25 @@
+{
+ "company": "meta",
+ "factor": "F1",
+ "business": "other_revenue",
+ "judgment": {
+  "replace": [
+   [
+    "대체 공급은 '출하되지만 격차 미측정'이다. 기업이 고객에게 메시지를 보내는 다른 채널인 Google 의 RCS for Business 가 미국·영국·독일 등 11개국 브랜드에 팔리고 있다. 이 근거는 WhatsApp 유료 메시징만 덮고 구독의 대체재는 덮지 않는다. 도달률이나 성과의 격차를 잰 독립 측정은 확정 근거에 없다.",
+    "대체 공급은 '출하되지만 격차 미측정'이다. 기업이 고객에게 메시지를 보내는 다른 채널인 Google 의 RCS for Business 를 Klaviyo 를 통해 미국·영국·독일 등 11개국에 보내는 브랜드가 쓸 수 있다. 이 근거는 WhatsApp 유료 메시징만 덮고 구독의 대체재는 덮지 않는다. 도달률이나 성과의 격차를 잰 독립 측정은 확정 근거에 없다."
+   ]
+  ]
+ },
+ "down": {
+  "replace": [
+   [
+    "기업용 메시지 채널 RCS for Business 는 미국·영국·독일을 비롯한 11개국 브랜드가 쓸 수 있게 팔리고 있다. [EV-meta-154]",
+    "기업용 메시지 채널 RCS for Business 는 Klaviyo 를 통해 미국·영국·독일을 비롯한 11개국에 보내는 브랜드가 쓸 수 있다. [EV-meta-154]"
+   ]
+  ]
+ },
+ "reconfirm": [
+  "EV-meta-154"
+ ],
+ "reason": "11개국은 Klaviyo 서비스의 제공 범위다"
+}

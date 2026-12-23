@@ -8,10 +8,10 @@
   "input_hashes": {
     "run": "3ad25ef1de055ecfbe7428d5286dfe5d42ff9e461e6dadf858efe7da1556b3b4",
     "observations": "82d564dabc091bfbb36d5db6bc12eb80166fddfdaee204ad72dfdfac0df4242e",
-    "judgments": "c14cbb1be27a5b7bec22af4d0a7ccf9c07d5e2b18c6c70ff1a83e94b5ce0ae80",
-    "sources": "8cfc1643f5833647fc3ebcee2f87a8329e5b9d4387a639c64ef6476ba4a082fa",
-    "evidence": "5f591c606fe69aa7b968bd2f35aaa27e60a8ed6206d6499c64f9b4f1d0dd0e60",
-    "triggers": "5f1124e378b6a9de93f46a060bc93b2439686c8413bf21ff49904165b7034313",
+    "judgments": "cdc0d390610e45bc644bd581cfff8de784f62fa9ac5325afa75c7dcff6d2ed2f",
+    "sources": "eed8934c5d36b41023b64f8a1cc1692a9842b5e060aafc5f9e093351b4035a7b",
+    "evidence": "2a5c9d9689496fb5dfa0b2a7441154ed1b30e68be1b0681b5c47d4423aafd1da",
+    "triggers": "ca347c77a9ebe6d832635aabd5421eabc3b11d3d395ddee858c6a2b8850688af",
     "rules": "721fc54f9a528b78a52303f0e1542ab0290c65e3609edd744726d9043f942fc5"
   },
   "decisions_applied": [
@@ -676,7 +676,8 @@
               "미국 4개 주 법무장관의 고위험 AI 모델 개발 금지 소송",
               "미국 FTC 의 Gemini 13세 미만 기본 사용 건(법원 승인 전 명령안)",
               "이탈리아 경쟁당국의 Gemini 구독 사용 한도 조사",
-              "한국 앱 장터 결제 시정명령"
+              "한국 앱 장터 결제 시정명령",
+              "스웨덴 PriceRunner 손해배상 판결 항소"
             ],
             "ended_ignored": [],
             "jurisdictions": [
@@ -685,6 +686,7 @@
               "Italy",
               "Korea",
               "Poland",
+              "Sweden",
               "UK",
               "US"
             ],
@@ -860,8 +862,9 @@
                 "basis": "confirmed",
                 "inputs": {
                   "status": "confirmed",
-                  "multiple": 2.24,
-                  "note": "2026-09-30 구매 약정 $924.4B + 미개시 리스 $130.5B ÷ 최근 1년 매출 $471.098B. 장기 약정 $802.1B 만 쓰면 약 1.98배. 12개월 안 몫과 이행 기간은 확정 근거 발췌에 없음. 보증·되사기 보증·조건부 출자·지분 출자 약정은 ⑦."
+                  "multiple": 2.25,
+                  "note": "2026-09-30 구매 약정 $924.4B + 미개시 리스 $130.5B + 단기 리스의 남은 해지 불가 약정 약 $6.0B ÷ 최근 1년 매출 $471.098B. 단기 리스를 빼면 약 2.24배, 장기 약정 $802.1B 로 바꾸면 약 1.99배. 구매 약정 가운데 12개월 안 지급 $213.4B 와 단기 리스를 더한 $219.4B 는 약 0.47배. $802.1B 는 대부분 2031년까지 이행한다. 보증·되사기 보증·조건부 출자·지분 출자 약정은 ⑦.",
+                  "near_term_burden": 0.47
                 },
                 "policy_default": false
               },
@@ -872,7 +875,7 @@
                   "status": "confirmed",
                   "rung": -1,
                   "supplier_is_competitor": "yes",
-                  "note": "TPU 를 TSMC 에서 만들고(2차) AI 칩용 장비 공급이 소수 자격 공급자에 한정된다(10-K). 끊기면 AI 증설이 막히고 기존 운영은 이어진다. Gemini agent 와 Antigravity 유료 요금제는 경쟁사 Anthropic 의 Claude 를 같은 선택 목록의 Gemini 모델과 함께 싣고, 기본 모델이 무엇인지는 두 문서가 적지 않는다(미확인). Google 은 경쟁 모델 사업자 SpaceX 에서 AI 컴퓨트 용량을 월 $920M 에 사며(2차) 연 약 $110억은 최근 1년 설비투자의 약 7% 다. Google 은 Oracle 과 신규 OCI 계약을 맺었고(Oracle 2026-12-14 발표, Google·Meta 등 합계 $42B), Oracle 은 Google Cloud 와 겨루는 클라우드 사업자다. Google 은 OCI 에 TPU 클러스터를 두고 Gemini 수요에 쓸 GPU 클러스터를 빌린다(Oracle 통화). Google 몫·기간은 미공시."
+                  "note": "TPU 를 TSMC 에서 만들고(2차) AI 칩용 장비 공급이 소수 자격 공급자에 한정된다(10-K). 끊기면 AI 증설이 막히고 기존 운영은 이어진다. Gemini agent 와 Antigravity 유료 요금제는 경쟁사 Anthropic 의 Claude 를 같은 선택 목록의 Gemini 모델과 함께 싣고, 기본 모델이 무엇인지는 두 문서가 적지 않는다(미확인). Google 은 경쟁 모델 사업자 SpaceX 에서 AI 컴퓨트 용량을 월 $920M 에 사며(2차) 연 약 $110억은 최근 1년 설비투자의 약 7% 다. Google 은 Oracle 과 신규 OCI 계약을 맺었고(Oracle 2026-12-14 발표, Google·Meta 등 합계 $42B), Oracle 은 Google Cloud 와 겨루는 클라우드 사업자다. Google 은 OCI 에 TPU 클러스터를 두고 Gemini 수요에 쓸 GPU 클러스터를 빌릴 것이다(Oracle 통화). Google 몫·기간은 미공시."
                 },
                 "policy_default": false
               },
@@ -964,7 +967,7 @@
       "factors": {
         "F1": {
           "factor": "F1",
-          "score": 13,
+          "score": 14,
           "status": "ok",
           "basis": "business",
           "judgment_id": null,
@@ -1124,14 +1127,12 @@
                 "participant": "unknown",
                 "switching": "stay_unmeasured",
                 "A": 4,
-                "pricing": "unknown",
-                "B": 1.6,
+                "pricing": "sustained_or_short_explained",
+                "B": 3,
                 "substitutes": "ships_unmeasured",
                 "C": 0.4,
-                "shared": 6,
-                "unknown_parts": [
-                  "B"
-                ],
+                "shared": 7.4,
+                "unknown_parts": [],
                 "components": [
                   {
                     "name": "Mac",
@@ -1183,9 +1184,9 @@
                       "change_pp": 1,
                       "change_pp_low": 0.9
                     },
-                    "raw": 8.9,
+                    "raw": 10.3,
                     "ai_cap_applied": false,
-                    "score": 8.9
+                    "score": 10.3
                   }
                 ]
               },
@@ -1262,10 +1263,10 @@
               }
             },
             "layer_scores": {
-              "device": 13.758929,
+              "device": 13.908284,
               "user_platform": 12.6
             },
-            "score": 13
+            "score": 14
           },
           "warnings": [
             "구성 Services(App Store·광고·라이선스·AppleCare·클라우드·디지털 콘텐츠·결제) 의 시장이 정해지지 않아 D·E 는 미확인이다"
@@ -1663,7 +1664,7 @@
                 "inputs": {
                   "status": "confirmed",
                   "rung": -4,
-                  "note": "칩 생산이 대만에, 하드웨어 위탁 제조가 중국 본토 등 아시아에 몰려 있다. Greater China 매출은 근거 카드가 있는 2026 회계연도 9개월 기준 약 18%."
+                  "note": "칩 생산이 대만에, 하드웨어 위탁 제조가 중국 본토 등 아시아에 몰려 있다. Greater China 매출은 2026 회계연도 순매출의 약 17.2%."
                 },
                 "policy_default": false
               }
@@ -1724,15 +1725,15 @@
           "pending": null
         }
       },
-      "moat": 44,
+      "moat": 45,
       "trap": -22,
-      "total": 22,
+      "total": 23,
       "complete": true,
       "pending": [],
       "carried_factors": [],
       "rank": 6,
       "unknown_range": {
-        "low": 15,
+        "low": 16,
         "high": 34
       },
       "rank_group": 4
@@ -2151,9 +2152,9 @@
                 "A": 2,
                 "pricing": "sustained_or_short_explained",
                 "B": 3,
-                "substitutes": "gap_remains",
-                "C": 1,
-                "shared": 6,
+                "substitutes": "ships_unmeasured",
+                "C": 0.4,
+                "shared": 5.4,
                 "unknown_parts": [],
                 "components": [
                   {
@@ -2214,15 +2215,15 @@
                       "change_pp": 3,
                       "change_pp_low": 2.9
                     },
-                    "raw": 14,
+                    "raw": 13.4,
                     "ai_cap_applied": false,
-                    "score": 14
+                    "score": 13.4
                   }
                 ]
               }
             },
             "layer_scores": {
-              "foundry": 13.755095
+              "foundry": 13.607026
             },
             "score": 14
           },
@@ -2641,7 +2642,7 @@
       "carried_factors": [],
       "rank": 3,
       "unknown_range": {
-        "low": 33,
+        "low": 32,
         "high": 34
       },
       "rank_group": 2
@@ -4040,14 +4041,12 @@
                 "participant": "none",
                 "switching": "contract_only",
                 "A": 2,
-                "pricing": "unknown",
-                "B": 1.6,
+                "pricing": "declined_or_cut",
+                "B": 0,
                 "substitutes": "narrow",
                 "C": 0,
-                "shared": 3.6,
-                "unknown_parts": [
-                  "B"
-                ],
+                "shared": 2,
+                "unknown_parts": [],
                 "components": [
                   {
                     "name": "AWS",
@@ -4097,9 +4096,9 @@
                     "weight": 0.5,
                     "D_measured": 3,
                     "E_measured": 0,
-                    "raw": 6.7,
+                    "raw": 5.1,
                     "ai_cap_applied": false,
-                    "score": 6.7
+                    "score": 5.1
                   }
                 ]
               },
@@ -4347,7 +4346,7 @@
             },
             "layer_scores": {
               "user_platform": 10.366184,
-              "cloud": 6.7,
+              "cloud": 5.1,
               "outside": 5.74675
             },
             "score": 9
@@ -4569,20 +4568,21 @@
         },
         "F5": {
           "factor": "F5",
-          "score": 11,
+          "score": 12,
           "status": "ok",
           "basis": "alliance",
           "judgment_id": "amazon.F5",
           "observation_ids": [],
           "calc": {
             "neutral": 12,
-            "A": 5.0,
+            "A": 6.0,
             "assignment": {
               "Anthropic": "competitor_onboard",
-              "OpenAI": "equity"
+              "OpenAI": "equity",
+              "Rivian": "equity"
             },
             "part_points": {
-              "equity": 2.0,
+              "equity": 3.0,
               "competitor_onboard": 3.0,
               "commercial": 0.0
             },
@@ -4604,7 +4604,7 @@
             "band": "cost",
             "H": -6.0,
             "formula": "12 + A + H",
-            "score": 11
+            "score": 12
           },
           "warnings": [],
           "pending": null
@@ -4886,15 +4886,15 @@
           "pending": null
         }
       },
-      "moat": 53,
+      "moat": 54,
       "trap": -25,
-      "total": 28,
+      "total": 29,
       "complete": true,
       "pending": [],
       "carried_factors": [],
       "rank": 4,
       "unknown_range": {
-        "low": 22,
+        "low": 23,
         "high": 37
       },
       "rank_group": 3
@@ -5407,7 +5407,7 @@
                 "weight": 0.361301,
                 "no_benchmark": true,
                 "unknown_parts": [],
-                "adoption_multiple": 5.0,
+                "adoption_multiple": 10.0,
                 "adaptation": 5,
                 "standard": 0,
                 "standards": [],
@@ -5451,7 +5451,7 @@
         },
         "F3": {
           "factor": "F3",
-          "score": 7,
+          "score": 8,
           "status": "ok",
           "basis": "layer_cp",
           "judgment_id": null,
@@ -5476,13 +5476,13 @@
                 "unknown_parts": [],
                 "revenue_model": 4,
                 "imitation": 0,
-                "acceleration_ratio": 1.042254,
-                "acceleration": 3,
+                "acceleration_ratio": 1.5,
+                "acceleration": 6,
                 "acceleration_no_data": false,
-                "raw": 7,
+                "raw": 10,
                 "door_closed": false,
                 "caps_applied": [],
-                "score": 7
+                "score": 10
               },
               "data_platform": {
                 "judgment_id": "microsoft.F3.data_platform",
@@ -5555,10 +5555,9 @@
                 "score": 2.4
               }
             },
-            "score": 7
+            "score": 8
           },
           "warnings": [
-            "클라우드: 가속도 지표가 대리 지표 단계라 최고 3",
             "데이터 플랫폼: 가속도 자료 없음 — 2.4 로 계산하고 다음 수집에서 채운다",
             "사용자 플랫폼: 가속도 자료 없음 — 2.4 로 계산하고 다음 수집에서 채운다",
             "층 밖 사업: 수입원이 위협받는 상대가 지금 시장에 없다(끝난 싸움이거나 카운터 포지셔닝이 없음) — 수익모델·모방 불가능성 0",
@@ -5918,15 +5917,15 @@
           "pending": null
         }
       },
-      "moat": 53,
+      "moat": 54,
       "trap": -27,
-      "total": 26,
+      "total": 27,
       "complete": true,
       "pending": [],
       "carried_factors": [],
       "rank": 5,
       "unknown_range": {
-        "low": 23,
+        "low": 24,
         "high": 34
       },
       "rank_group": 3
@@ -7106,7 +7105,8 @@
                 "inputs": {
                   "status": "confirmed",
                   "multiple": 1.38,
-                  "note": "10-Q 주석 10 약정 합계 $518B(공급·용량 $390B, 클라우드 서비스 $28B, 미개시 데이터센터 리스 $74B, 지분 투자 $20B, 설비투자 $6B)에서 지분 투자 약정을 뺀 $498B ÷ 최근 1년 매출 $361.8B. 연도별 지급 일정은 확정 근거에 없어 적지 않았다. 되사기 $32B 와 보증 $118.0B 는 ⑦."
+                  "note": "10-Q 주석 10 약정 합계 $518B(공급·용량 $390B, 클라우드 서비스 $28B, 미개시 데이터센터 리스 $74B, 지분 투자 $20B, 설비투자 $6B)에서 지분 투자 약정을 뺀 $498B ÷ 최근 1년 매출 $361.8B. 지분 투자를 뺀 지급 일정은 2027 회계연도 남은 기간 $77B, 2028 회계연도 $211B, 2029 회계연도 $101B, 2030 회계연도 $20B, 2031 회계연도 $16B, 그 뒤 $73B 이고, 2028 회계연도 말까지 $288B 는 매출의 약 0.80배다. 되사기 $32B 와 보증 $118.0B 는 ⑦.",
+                  "near_term_burden": 0.8
                 },
                 "policy_default": false
               },
@@ -7117,7 +7117,7 @@
                   "status": "confirmed",
                   "rung": -4,
                   "supplier_is_competitor": "yes",
-                  "note": "데이터센터 GPU 웨이퍼를 TSMC(와 삼성전자)에 맡기고 TSMC 의존 비중은 미공시. 공급·용량 약정 $390B 는 주로 다년 메모리 조달. 첨단 공정의 다른 파운드리는 대량 공급 단계가 아니다(2차). 삼성전자는 공급자이면서 10-K 경쟁사 목록에 있다."
+                  "note": "데이터센터 GPU 웨이퍼를 TSMC(와 삼성전자)에 맡기고 TSMC 의존 비중은 미공시. 공급·용량 약정 $390B 는 주로 다년 메모리 조달. 다른 파운드리가 첨단 공정을 외부에 대량 공급한다는 근거는 확인하지 못했다(미확인). 삼성전자는 공급자이면서 10-K 경쟁사 목록에 있다."
                 },
                 "policy_default": false
               },
@@ -7192,7 +7192,7 @@
       "complete": true,
       "pending": [],
       "carried_factors": [],
-      "rank": 7,
+      "rank": 8,
       "unknown_range": {
         "low": 9,
         "high": 22
@@ -8122,12 +8122,13 @@
                 "participant": "none",
                 "switching": "unknown",
                 "A": 0,
-                "pricing": "sustained_or_short_explained",
-                "B": 3,
+                "pricing": "unknown",
+                "B": 1.6,
                 "substitutes": "ships_unmeasured",
                 "C": 0.4,
-                "shared": 3.4,
+                "shared": 2,
                 "unknown_parts": [
+                  "B",
                   "D",
                   "E"
                 ],
@@ -8148,9 +8149,9 @@
                       "E"
                     ],
                     "market": null,
-                    "raw": 6.6,
+                    "raw": 5.2,
                     "ai_cap_applied": false,
-                    "score": 6.6
+                    "score": 5.2
                   }
                 ]
               },
@@ -8221,7 +8222,7 @@
             "layer_scores": {
               "power": 3.6,
               "outside": 5.2,
-              "device": 6.436177
+              "device": 6.182939
             },
             "score": 6
           },
@@ -8720,7 +8721,7 @@
       "rank": 11,
       "unknown_range": {
         "low": -2,
-        "high": 1
+        "high": 2
       },
       "rank_group": 8
     },
@@ -9618,7 +9619,7 @@
         },
         "F2": {
           "factor": "F2",
-          "score": 8,
+          "score": 10,
           "status": "ok",
           "basis": "layer_paths",
           "judgment_id": null,
@@ -9650,22 +9651,18 @@
                 "judgment_id": "alibaba.F2.user_platform",
                 "weight": 0.857652,
                 "no_benchmark": true,
-                "unknown_parts": [
-                  "adoption_multiple"
-                ],
-                "adoption_multiple": null,
-                "adaptation": 3.8,
+                "unknown_parts": [],
+                "adoption_multiple": 51.77,
+                "adaptation": 5,
                 "standard": 0,
                 "standards": [],
                 "multiplier": 2,
-                "score": 7.6
+                "score": 10
               }
             },
-            "score": 8
+            "score": 10
           },
-          "warnings": [
-            "사용자 플랫폼: 채택 지표의 1년 배수 미확인 — 3~5 가운데 3.8"
-          ],
+          "warnings": [],
           "pending": null
         },
         "F3": {
@@ -9706,25 +9703,24 @@
                 "judgment_id": "alibaba.F3.user_platform",
                 "weight": 0.857652,
                 "counterparty": "ByteDance(Doubao 유료 구독)·OpenAI·Anthropic(AI 비서 구독료를 받는 회사)",
+                "fast_growth_floor_applied": true,
                 "active": true,
-                "unknown_parts": [
-                  "acceleration"
-                ],
+                "unknown_parts": [],
                 "revenue_model": 4,
                 "imitation": 0,
-                "acceleration_ratio": null,
-                "acceleration": 2.4,
-                "acceleration_no_data": true,
-                "raw": 6.4,
+                "acceleration_ratio": 0.8785,
+                "acceleration": 3,
+                "acceleration_no_data": false,
+                "raw": 7,
                 "door_closed": false,
                 "caps_applied": [],
-                "score": 6.4
+                "score": 7
               }
             },
             "score": 7
           },
           "warnings": [
-            "사용자 플랫폼: 가속도 자료 없음 — 2.4 로 계산하고 다음 수집에서 채운다"
+            "사용자 플랫폼: 1년 전 대비 51.77배로 자라 가속도는 최저 3(비 0.878 의 곡선 값 0)"
           ],
           "pending": null
         },
@@ -10109,16 +10105,16 @@
           "pending": null
         }
       },
-      "moat": 49,
+      "moat": 51,
       "trap": -35,
-      "total": 14,
+      "total": 16,
       "complete": true,
       "pending": [],
       "carried_factors": [],
-      "rank": 8,
+      "rank": 7,
       "unknown_range": {
-        "low": 5,
-        "high": 26
+        "low": 11,
+        "high": 23
       },
       "rank_group": 5
     },
@@ -10252,7 +10248,7 @@
         },
         "F2": {
           "factor": "F2",
-          "score": 11,
+          "score": 12,
           "status": "ok",
           "basis": "layer_paths",
           "judgment_id": null,
@@ -10269,11 +10265,9 @@
                 "judgment_id": "openai.F2.model",
                 "weight": 1,
                 "no_benchmark": false,
-                "unknown_parts": [
-                  "adoption_multiple"
-                ],
-                "adoption_multiple": null,
-                "adaptation": 3.8,
+                "unknown_parts": [],
+                "adoption_multiple": 3.0,
+                "adaptation": 4.584963,
                 "standard": 3,
                 "standards": [
                   {
@@ -10286,14 +10280,12 @@
                   }
                 ],
                 "leap": 4,
-                "score": 10.8
+                "score": 11.584963
               }
             },
-            "score": 11
+            "score": 12
           },
-          "warnings": [
-            "모델: 채택 지표의 1년 배수 미확인 — 3~5 가운데 3.8"
-          ],
+          "warnings": [],
           "pending": null
         },
         "F3": {
@@ -10657,15 +10649,15 @@
           "pending": null
         }
       },
-      "moat": 38,
+      "moat": 39,
       "trap": -42,
-      "total": -4,
+      "total": -3,
       "complete": true,
       "pending": [],
       "carried_factors": [],
       "rank": 12,
       "unknown_range": {
-        "low": -11,
+        "low": -9,
         "high": 5
       },
       "rank_group": 8
@@ -10703,45 +10695,45 @@
       "rank": 4,
       "company_id": "amazon",
       "display_name": "Amazon / AWS",
-      "moat": 53,
+      "moat": 54,
       "trap": -25,
-      "total": 28,
+      "total": 29,
       "rank_group": 3
     },
     {
       "rank": 5,
       "company_id": "microsoft",
       "display_name": "Microsoft",
-      "moat": 53,
+      "moat": 54,
       "trap": -27,
-      "total": 26,
+      "total": 27,
       "rank_group": 3
     },
     {
       "rank": 6,
       "company_id": "apple",
       "display_name": "Apple",
-      "moat": 44,
+      "moat": 45,
       "trap": -22,
-      "total": 22,
+      "total": 23,
       "rank_group": 4
     },
     {
       "rank": 7,
+      "company_id": "alibaba",
+      "display_name": "Alibaba",
+      "moat": 51,
+      "trap": -35,
+      "total": 16,
+      "rank_group": 5
+    },
+    {
+      "rank": 8,
       "company_id": "nvidia",
       "display_name": "NVIDIA",
       "moat": 43,
       "trap": -28,
       "total": 15,
-      "rank_group": 5
-    },
-    {
-      "rank": 8,
-      "company_id": "alibaba",
-      "display_name": "Alibaba",
-      "moat": 49,
-      "trap": -35,
-      "total": 14,
       "rank_group": 5
     },
     {
@@ -10775,9 +10767,9 @@
       "rank": 12,
       "company_id": "openai",
       "display_name": "OpenAI",
-      "moat": 38,
+      "moat": 39,
       "trap": -42,
-      "total": -4,
+      "total": -3,
       "rank_group": 8
     },
     {
@@ -10806,6 +10798,6 @@
     "note": "미완료 기업은 0점으로 채우지 않고 공식 순위에서 제외한다. 동점은 공동 순위이며 다음 순위를 건너뛴다."
   },
   "pending_rule_decisions": [],
-  "warnings_count": 152,
-  "results_hash": "49320a916cc8f5ef734a95be3424b46823c998b8f32e9dc5245a0f5cc2b40864"
+  "warnings_count": 149,
+  "results_hash": "1182ccf2bbca5599b462d29b38f21114aa26bd0526b25289078156433ec730c7"
 }

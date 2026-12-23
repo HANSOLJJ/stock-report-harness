@@ -1,0 +1,26 @@
+{
+ "company": "nvidia",
+ "factor": "F5",
+ "judgment": {
+  "replace": [
+   [
+    "지분 동맹은 CoreWeave",
+    "지분 동맹은 CoreWeave·Nebius·Anthropic 세 곳이고 모두 NVIDIA 가 맺은 출자라 그 자체로 센다. NVIDIA 는 2026-01 CoreWeave 에 NVIDIA 기술로 데이터센터를 짓는 거래와 함께 $2B 를 넣었고, CoreWeave 의 미판매 용량을 2032-04-13 까지 사들일 주문도 맺었다. Nebius 에도 AI 인프라 배치·AI 공장 설계 계약과 함께 $2B 를 넣었다. Anthropic 에는 상장과 함께 종결된 사모에서 Class N 120,481,927주를 약 $10.0B 에 샀다. 같은 사모에 참여한 Alphabet·Microsoft·TSMC 에도 맺은 출자로 읽는 같은 잣대를 댄다."
+   ]
+  ]
+ },
+ "up": {
+  "replace": [
+   [
+    "NVIDIA 는 2026-01 NVIDIA 기술로",
+    "NVIDIA 는 2026-01 CoreWeave 에 NVIDIA 기술로 데이터센터를 짓는 거래와 함께 $2B 를 넣었다. Nebius 에도 AI 인프라 배치·추론·AI 공장 설계 계약과 함께 $2B 를 넣었다. [EV-nvidia-045]"
+   ]
+  ]
+ },
+ "down": null,
+ "cite": [],
+ "reconfirm": [
+  "EV-nvidia-045"
+ ],
+ "reason": "Nebius 출자에는 근거에 날짜가 없어 2026-01 을 CoreWeave 출자에만 붙인다"
+}

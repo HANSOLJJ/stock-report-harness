@@ -1,0 +1,20 @@
+{
+ "company": "openai",
+ "factor": "F9",
+ "judgment": null,
+ "up": null,
+ "down": {
+  "replace": [
+   [
+    "2026년 3분기 영업손실은",
+    "Dataconomy 는 영업손실이 2분기 $10.1B 에서 3분기 $10.9B 로 커졌다고 보도했고, 주식보상 포함 여부는 적지 않아 $12.3B 와 같은 기준으로 견주지 않는다(2차 보도). [EV-openai-191]"
+   ]
+  ]
+ },
+ "cite": [],
+ "reconfirm": [
+  "EV-openai-191",
+  "EV-openai-066"
+ ],
+ "reason": "3분기 영업손실의 기준이 다를 수 있음을 같은 줄에 적는다"
+}

@@ -1,0 +1,29 @@
+{
+ "company": "anthropic",
+ "factor": "F5",
+ "judgment": null,
+ "up": {
+  "replace": [
+   [
+    "Google 은 동시 사모에서",
+    "Google 은 동시 사모에서 약 $100억어치 Class N 보통주를 사고, 이 매입은 Google 2026 NPA 옵션의 전부 행사로 그 NPA 의 남은 금액을 줄인다. [EV-anthropic-244, EV-anthropic-246, EV-anthropic-240]"
+   ],
+   [
+    "동시 사모로 NVIDIA",
+    "동시 사모로 NVIDIA 가 약 $100억, Broadcom·Micron 이 각 약 $10억, Microsoft 가 약 $10억, TSMC Partners 가 약 $5억의 Class N 보통주를 샀다. [EV-anthropic-244, EV-anthropic-245, EV-anthropic-240]"
+   ]
+  ]
+ },
+ "down": null,
+ "cite": [
+  "EV-anthropic-240"
+ ],
+ "reconfirm": [
+  "EV-anthropic-244",
+  "EV-anthropic-245",
+  "EV-anthropic-246",
+  "EV-anthropic-240",
+  "EV-alphabet-166"
+ ],
+ "reason": "동시 사모 매입 완료를 받치는 8-K 표지를 더한다"
+}

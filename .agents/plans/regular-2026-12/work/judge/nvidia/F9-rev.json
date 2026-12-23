@@ -1,0 +1,22 @@
+{
+ "company": "nvidia",
+ "factor": "F9",
+ "judgment": null,
+ "up": {
+  "replace": [
+   [
+    "최근 1년 영업현금흐름은",
+    "최근 1년 영업현금흐름은 $158.9B, 설비투자는 $10.1B 이고(계산), 2026-10-25 현재 현금·시장성 채무증권 $53.5B·장기 차입금 $32.4B 로 상업어음 발행 잔액은 없다. [EV-nvidia-146, EV-nvidia-064]"
+   ]
+  ]
+ },
+ "down": null,
+ "cite": [
+  "EV-nvidia-064"
+ ],
+ "reconfirm": [
+  "EV-nvidia-146",
+  "EV-nvidia-064"
+ ],
+ "reason": "최근 1년 값이 계산값임을 표시하고 재료가 되는 회계연도 현금흐름 근거를 더한다"
+}

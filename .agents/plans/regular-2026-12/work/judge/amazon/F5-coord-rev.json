@@ -1,0 +1,94 @@
+{
+ "company": "amazon",
+ "factor": "F5",
+ "changes": {
+  "relations": [
+   {
+    "counterparty": "Anthropic",
+    "qualifies": [
+     "equity",
+     "competitor_onboard"
+    ],
+    "evidence_ids": [
+     "EV-amazon-039",
+     "EV-amazon-018",
+     "EV-amazon-087",
+     "EV-amazon-108",
+     "EV-amazon-109",
+     "EV-anthropic-208",
+     "EV-anthropic-211",
+     "EV-amazon-040",
+     "EV-amazon-036",
+     "EV-amazon-024",
+     "EV-amazon-061",
+     "EV-anthropic-084",
+     "EV-anthropic-077",
+     "EV-anthropic-187",
+     "EV-anthropic-185",
+     "EV-anthropic-213",
+     "EV-anthropic-214",
+     "EV-amazon-112",
+     "EV-amazon-113",
+     "EV-amazon-135",
+     "EV-amazon-111",
+     "EV-amazon-129",
+     "EV-anthropic-254",
+     "EV-anthropic-268"
+    ],
+    "note": "Amazon 이 우선주·전환사채를 건 모델 경쟁사(상장 뒤 지분 14.6%)가 2026-05~2036-04 AWS 최소 $110.0B 를 해지 불가로 약정했고(Anthropic 투자설명서) AWS·Trainium 을 주 클라우드·훈련 기반으로 쓰며 Bedrock 과 AWS AI Factories 에서 Claude 가 팔린다. 자기 칩을 출하하지 않아 떠날 수 없음"
+   },
+   {
+    "counterparty": "OpenAI",
+    "qualifies": [
+     "equity",
+     "competitor_onboard"
+    ],
+    "evidence_ids": [
+     "EV-amazon-019",
+     "EV-amazon-020",
+     "EV-amazon-091",
+     "EV-amazon-017",
+     "EV-amazon-035",
+     "EV-amazon-037",
+     "EV-amazon-102",
+     "EV-openai-025",
+     "EV-openai-074",
+     "EV-amazon-114",
+     "EV-amazon-111",
+     "EV-amazon-130",
+     "EV-amazon-122"
+    ],
+    "note": "Amazon 이 시리즈 C 우선주 $50.0B 를 모두 넣은 모델 경쟁사가 AWS 를 8년 $1,000억 늘려 약정하고 공동 협력 계약으로 Bedrock·AWS AI Factories 에 모델·에이전트를 낸다. 자체 칩 Jalapeño 는 출하됐으나 배치 전이고 묶인 약정이 있어 떠날 수 없음"
+   },
+   {
+    "counterparty": "Rivian",
+    "qualifies": [
+     "equity"
+    ],
+    "evidence_ids": [
+     "EV-amazon-105",
+     "EV-amazon-151"
+    ],
+    "note": "Amazon 이 맺은 출자다. 2025-12-31 10-K 가 상장사 지분 투자에 Rivian 이 들어 있다고 적고, 2026-09-30 기준 기관투자자 보유 신고서(13F)가 Class A 158,363,834주를 적는다"
+   }
+  ]
+ },
+ "judgment": null,
+ "up": {
+  "replace": [
+   [
+    "Amazon 의 상장사 지분 투자에는 Rivian",
+    "Amazon 은 2025-12-31 현재 상장사 지분 투자에 Rivian 지분을 두었고, 2026-09-30 에도 Rivian Class A 보통주 158,363,834주를 보유했다. [EV-amazon-105, EV-amazon-151]"
+   ]
+  ]
+ },
+ "down": null,
+ "cite": [
+  "EV-amazon-151"
+ ],
+ "reconfirm": [
+  "EV-amazon-105",
+  "EV-amazon-151"
+ ],
+ "reason": "2026-09-30 기준 보유 신고서를 근거로 잇는다"
+}

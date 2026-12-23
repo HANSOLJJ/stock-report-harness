@@ -1,0 +1,22 @@
+{
+ "company": "microsoft",
+ "factor": "F1",
+ "business": "m365_commercial",
+ "up": {
+  "replace": [
+   [
+    "재편 기준 Microsoft 365 cloud 매출은 2025년 7~9월 $23,694M 이고 2026년 7~9월 10-Q 값 $27,778M 이 그보다 많다. [EV-microsoft-065]",
+    "재편 기준 Microsoft 365 cloud 매출은 2025년 7~9월 $23,694M 이고 2026년 7~9월 10-Q 값 $27,778M 이 그보다 많다. [EV-microsoft-065, EV-microsoft-109]"
+   ]
+  ]
+ },
+ "reconfirm": [
+  "EV-microsoft-065",
+  "EV-microsoft-109"
+ ],
+ "cite": [
+  "EV-microsoft-065",
+  "EV-microsoft-109"
+ ],
+ "reason": "10-Q 값을 받치는 근거 표지를 더한다"
+}

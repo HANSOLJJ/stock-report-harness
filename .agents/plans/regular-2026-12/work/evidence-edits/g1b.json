@@ -1,0 +1,138 @@
+[
+ {
+  "evidence_id": "EV-apple-128",
+  "add": [
+   "For more complex requests, such as product searches or information organization, users are redirected to the standalone Qwen app."
+  ]
+ },
+ {
+  "evidence_id": "EV-apple-108",
+  "add": [
+   "The Company’s third-party cellular network carriers accounted for 33 % and 34 % of total trade receivables as of September 26, 2026 and September 27, 2025, respectively."
+  ]
+ },
+ {
+  "evidence_id": "EV-apple-132",
+  "add": [
+   "Starting with the 2027 software releases, Siri AI and Apple Intelligence features are available for free for users with a supported device set to a supported language.",
+   "Third-party apps using Apple Foundation Models in Private Cloud Compute",
+   "For more access, upgrade to an iCloud+ plan with at least 200 GB of storage."
+  ]
+ },
+ {
+  "evidence_id": "EV-apple-107",
+  "replace": [
+   [
+    "… The Company expects",
+    "… The Company is experiencing supply constraints and rising costs driven by industry-wide supply-demand imbalances for key components, including advanced semiconductors, memory and storage. The Company expects"
+   ]
+  ]
+ },
+ {
+  "evidence_id": "EV-apple-130",
+  "add": [
+   "At the center of the collaboration is the development of a memory solution to be integrated into Apple’s in-house 5G cellular modems."
+  ]
+ },
+ {
+  "evidence_id": "EV-apple-115",
+  "replace": [
+   [
+    "Item 8.01 Other Events. On November 9, 2026, Apple Inc. (“Apple”) consummated the issuance and sale of $500,000,000 aggregate principal amount of its Floating Rate Notes due 2028 (the “2028 Floating Rate Notes”), $750,000,000 aggregate principal amount of its Floating Rate Notes due 2029",
+    "On November 9, 2026, Apple Inc. … $500,000,000 aggregate principal amount of its Floating Rate Notes due 2028 … $750,000,000 aggregate principal amount of its Floating Rate Notes due 2029 … $1,000,000,000 aggregate principal amount of its 4.650% Notes due 2028 … $1,000,000,000 aggregate principal amount of its 4.750% Notes due 2029 … $1,000,000,000 aggregate principal amount of its 4.900% Notes due 2031 … $1,250,000,000 aggregate principal amount of its 5.100% Notes due 2033 … $2,000,000,000 aggregate principal amount of its 5.350% Notes due 2036"
+   ]
+  ]
+ },
+ {
+  "evidence_id": "EV-apple-126",
+  "add": [
+   "The capabilities — called Siri Recap and Live Rewind — were supposed to launch as part of a watchOS 27.3 update released on Monday."
+  ]
+ },
+ {
+  "evidence_id": "EV-nvidia-134",
+  "replace": [
+   [
+    "Our Hyperscale and AI Clouds, Industrial, & Enterprise revenue by market platforms both grew substantially, driven by the introduction of our Rubin infrastructure, our fastest architecture ramp ever, standalone Vera CPUs, and the continued growth of Blackwell Ultra.",
+    "… Data Center $ 107,610 $ 89,023 $ 51,215 21 % 110 % Hyperscale 60,136 48,710 35,140 23 % 71 % AI Clouds, Industrial, & Enterprise 47,474 40,313 16,075 18 % 195 % Edge Computing 8,234 7,198 5,791 14 % 42 % Total revenue $ 115,844 $ 96,221 $ 57,006 20 % 103 %"
+   ]
+  ]
+ },
+ {
+  "evidence_id": "EV-nvidia-141",
+  "add": [
+   "Under these agreements, neoclouds procure our data center infrastructure products, and we commit to cloud service agreements, which the neoclouds can unilaterally stop providing to us and sell to third-party customers at more advantageous rates."
+  ]
+ },
+ {
+  "evidence_id": "EV-nvidia-139",
+  "replace": [
+   [
+    "The maximum potential amount of future payments under these guarantees was $9.5 billion as of October 25, 2026.",
+    "Land, power, and shell guarantees for neoclouds $ 3.5 SB Energy Corp. credit support guarantees 105.0 Power and systems credit support guarantees 9.5 Total $ 118.0"
+   ]
+  ]
+ },
+ {
+  "evidence_id": "EV-nvidia-147",
+  "add": [
+   "Supply and capacity $ 69 $ 203 $ 92 $ 10 $ 8 $ 8 $ 390 Cloud service agreements 2 7 7 6 4 2 28 Data center leases not commenced — 1 2 4 4 63 74 Equity investments 5 11 2 2 — — 20 Capital expenditures 6 — — — — — 6 Total $ 82 $ 222 $ 103 $ 22 $ 16 $ 73 $ 518"
+  ]
+ },
+ {
+  "evidence_id": "EV-nvidia-143",
+  "add": [
+   "China (including Hong Kong) (4) 11,050",
+   "require a BIS license for exports and reexports to, and transfers within, Brazil, Indonesia, Malaysia, Singapore and Thailand"
+  ]
+ },
+ {
+  "evidence_id": "EV-nvidia-144",
+  "replace": [
+   [
+    "On November 22, 2026, following a series of discussions and meetings with Mr. Huang, after which the Board of Directors was satisfied with respect to his candor and his ability to lead NVIDIA, our Board of Directors reinstated Mr. Huang as President, Chief Executive Officer and a member of our Board of Directors, effective immediately. … In November and December 2026, multiple securities class action and derivative lawsuits were filed concerning Megaspeed, Mr. Huang and our public disclosures.",
+    "On November 22, 2026, … our Board of Directors reinstated Mr. Huang as President, Chief Executive Officer … multiple securities class action and derivative lawsuits were filed concerning Megaspeed … government entities, including the SEC, the U.S. Departments of Justice and Commerce, and multiple state authorities, are investigating matters related to Megaspeed … export control compliance … our internal controls … our public disclosures. … We continue to review certain Taiwan deliveries of controlled products involving one customer … potential fines and penalties … could be material."
+   ]
+  ]
+ },
+ {
+  "evidence_id": "EV-nvidia-170",
+  "add": [
+   "The documents also call for providers to vet companies that access computing power downstream of their direct customers and give Nvidia records of those checks on request.",
+   "Two people familiar with the matter told CNBC they expect the additional compliance checks to delay some Nvidia chip shipments."
+  ]
+ },
+ {
+  "evidence_id": "EV-nvidia-146",
+  "replace": [
+   [
+    "We have a commercial paper program to support general corporate purposes, pursuant to which we may issue unsecured paper notes, from time to time or all at once, up to $25.0 billion. ",
+    ""
+   ]
+  ],
+  "add": [
+   "Long-term debt 32,371",
+   "Nine Months Ended Oct 25, 2026 Oct 26, 2025",
+   "Net cash provided by operating activities 122,675 66,530",
+   "Purchases related to property and equipment and intangible assets ( 8,856 ) ( 4,758 )"
+  ]
+ },
+ {
+  "evidence_id": "EV-nvidia-150",
+  "add": [
+   "For the quarter, GAAP and non-GAAP gross margins were 74.8% and 74.9%, respectively."
+  ]
+ },
+ {
+  "evidence_id": "EV-nvidia-160",
+  "add": [
+   "Nvidia's long-term credit rating was lowered by one notch to AA- from AA by S&P Global Ratings Tuesday"
+  ]
+ },
+ {
+  "evidence_id": "EV-nvidia-173",
+  "add": [
+   "they dropped 9.9% quarter over quarter to 11.2 million in Q3"
+  ]
+ }
+]

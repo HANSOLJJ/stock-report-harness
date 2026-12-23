@@ -1,0 +1,22 @@
+{
+ "company": "nvidia",
+ "factor": "F1",
+ "judgment": null,
+ "up": null,
+ "down": {
+  "replace": [
+   [
+    "1년 넘는 계약의",
+    "1년 넘는 계약의 잔여 이행의무는 2026-10-25 현재 $3.9B 에 그친다. [EV-nvidia-175]"
+   ]
+  ]
+ },
+ "cite": [
+  "EV-nvidia-175"
+ ],
+ "reconfirm": [
+  "EV-nvidia-175"
+ ],
+ "reason": "수행의무를 2026-10-25 값으로 맞춘다",
+ "business": "data_center"
+}

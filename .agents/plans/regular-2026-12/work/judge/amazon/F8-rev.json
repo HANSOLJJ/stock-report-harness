@@ -1,0 +1,39 @@
+{
+ "company": "amazon",
+ "factor": "F8",
+ "up": {
+  "replace": [
+   [
+    "OpenAI 의 AWS 약정 확대는 8.0년 $100.0B 로 연환산 약 $125억이고 최근 1년 매출 $7,974.55억의 약 1.6% 다(계산). [EV-amazon-111]",
+    "OpenAI 의 AWS 약정 확대는 8.0년 $100.0B 로 연환산 약 $125억이고 최근 1년 매출 $7,974.55억의 약 1.6% 다(계산). [EV-amazon-111, EV-amazon-080, EV-amazon-127]"
+   ],
+   [
+    "Anthropic 은 2026-05~2036-04 AWS 에 최소 $110.0B 를 약정했고, 연환산 약 $110억은 최근 1년 매출의 약 1.4% 다(계산, Anthropic 투자설명서). [EV-anthropic-254]",
+    "Anthropic 은 2026-05~2036-04 AWS 에 최소 $110.0B 를 약정했고, 연환산 약 $110억은 최근 1년 매출의 약 1.4% 다(계산, Anthropic 투자설명서). [EV-anthropic-254, EV-amazon-080, EV-amazon-127]"
+   ]
+  ]
+ },
+ "down": {
+  "replace": [
+   [
+    "2026-09-30 미개시 리스는 $164,922M, 설비 취득 약정은 $159,640M, 무조건 구매 의무는 $94,759M 이고 셋을 더한 $419,321M 은 최근 1년 매출의 약 0.53배다(계산). [EV-amazon-118]",
+    "2026-09-30 미개시 리스는 $164,922M, 설비 취득 약정은 $159,640M, 무조건 구매 의무는 $94,759M 이고 셋을 더한 $419,321M 은 최근 1년 매출의 약 0.53배다(계산). [EV-amazon-118, EV-amazon-080, EV-amazon-127]"
+   ]
+  ]
+ },
+ "reconfirm": [
+  "EV-amazon-111",
+  "EV-anthropic-254",
+  "EV-amazon-118",
+  "EV-amazon-080",
+  "EV-amazon-127"
+ ],
+ "cite": [
+  "EV-amazon-111",
+  "EV-anthropic-254",
+  "EV-amazon-118",
+  "EV-amazon-080",
+  "EV-amazon-127"
+ ],
+ "reason": "최근 1년 매출 분모의 근거 표지를 단다"
+}

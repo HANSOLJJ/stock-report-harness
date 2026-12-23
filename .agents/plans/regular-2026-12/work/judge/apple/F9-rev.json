@@ -1,0 +1,19 @@
+{
+ "company": "apple",
+ "factor": "F9",
+ "judgment": null,
+ "up": null,
+ "down": {
+  "replace": [
+   [
+    "Apple 은 2026-11-09 만기",
+    "Apple 은 2026-11-09 만기 2028~2036년 선순위 사채 합계 $7.5B(계산)를 발행했다. [EV-apple-115]"
+   ]
+  ]
+ },
+ "cite": [],
+ "reconfirm": [
+  "EV-apple-115"
+ ],
+ "reason": "사채 합계가 종류별 금액을 더한 값임을 표시한다"
+}

@@ -1,0 +1,24 @@
+{
+ "company": "palantir",
+ "factor": "F8",
+ "judgment": null,
+ "up": null,
+ "down": {
+  "replace": [
+   [
+    "제3자 클라우드 계약",
+    "제3자 클라우드 계약의 최소 지출 약정 $56억(2036-02-29 까지, 연 최소 $2.68억~$9.79억)은 최근 1년 매출 $72.88억의 약 0.77배다(계산). [EV-palantir-083, EV-palantir-085, EV-palantir-043]"
+   ]
+  ]
+ },
+ "cite": [
+  "EV-palantir-085",
+  "EV-palantir-043"
+ ],
+ "reconfirm": [
+  "EV-palantir-083",
+  "EV-palantir-085",
+  "EV-palantir-043"
+ ],
+ "reason": "최근 1년 매출을 받치는 근거를 단다"
+}

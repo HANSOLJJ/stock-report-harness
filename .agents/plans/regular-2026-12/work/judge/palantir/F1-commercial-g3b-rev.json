@@ -1,0 +1,20 @@
+{
+ "company": "palantir",
+ "factor": "F1",
+ "business": "commercial",
+ "judgment": null,
+ "up": null,
+ "down": {
+  "replace": [
+   [
+    "HCA 소속 간호사들이",
+    "HCA 소속 간호사들은 HCA 의 Palantir 계약 종료를 요구하는 시위를 2026-12-02 Tampa 에서 열겠다고 발표했다(간호사 노조 발표). [EV-palantir-094]"
+   ]
+  ]
+ },
+ "cite": [],
+ "reconfirm": [
+  "EV-palantir-094"
+ ],
+ "reason": "시위 예고문이므로 예고로 적는다"
+}

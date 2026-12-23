@@ -1,0 +1,29 @@
+{
+ "company": "tsmc",
+ "factor": "F9",
+ "up": {
+  "replace": [
+   [
+    "2025-07-01~2026-06-30 창의 잉여현금흐름은 US$36.45B 로, 2025-10-01~2026-09-30 창의 US$47.20B 가 그보다 크다. [EV-tsmc-056, EV-tsmc-057, EV-tsmc-058, EV-tsmc-059, EV-tsmc-060]",
+    "2025-07-01~2026-06-30 창의 잉여현금흐름은 US$36.45B 로, 2025-10-01~2026-09-30 창의 US$47.20B 가 그보다 크다(계산). [EV-tsmc-056, EV-tsmc-057, EV-tsmc-058, EV-tsmc-059, EV-tsmc-060, EV-tsmc-137]"
+   ]
+  ]
+ },
+ "reconfirm": [
+  "EV-tsmc-056",
+  "EV-tsmc-057",
+  "EV-tsmc-058",
+  "EV-tsmc-059",
+  "EV-tsmc-060",
+  "EV-tsmc-137"
+ ],
+ "cite": [
+  "EV-tsmc-056",
+  "EV-tsmc-057",
+  "EV-tsmc-058",
+  "EV-tsmc-059",
+  "EV-tsmc-060",
+  "EV-tsmc-137"
+ ],
+ "reason": "뒤 창의 근거 표지와 계산 표시를 단다"
+}

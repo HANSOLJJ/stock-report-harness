@@ -1,0 +1,205 @@
+{
+ "company": "alphabet",
+ "factor": "F5",
+ "changes": {
+  "fronts": [
+   {
+    "name": "미국 검색 독점 소송 구제 판결 항소",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "yes",
+    "evidence_ids": [
+     "EV-alphabet-140",
+     "EV-alphabet-040",
+     "EV-alphabet-041"
+    ]
+   },
+   {
+    "name": "미국 애드테크 독점 소송 행위 구제",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-alphabet-139",
+     "EV-alphabet-068",
+     "EV-alphabet-004"
+    ]
+   },
+   {
+    "name": "미국 Epic 소송의 Google Play 구제 명령 이행",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "yes",
+    "evidence_ids": [
+     "EV-alphabet-186"
+    ]
+   },
+   {
+    "name": "미국 출판사 애드테크 손해배상 청구",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-alphabet-008"
+    ]
+   },
+   {
+    "name": "EU 검색 데이터 공유·Android AI 상호운용 결정 불복",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "EU",
+    "remedy_in_progress": "yes",
+    "evidence_ids": [
+     "EV-alphabet-005"
+    ]
+   },
+   {
+    "name": "영국 Play 장터 수수료 소비자 집단소송",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "UK",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-alphabet-010",
+     "EV-alphabet-049"
+    ]
+   },
+   {
+    "name": "폴란드 경쟁당국 언론사 사용료 조사",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "Poland",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-alphabet-009",
+     "EV-alphabet-050"
+    ]
+   },
+   {
+    "name": "핀란드 AI 데이터센터 공사 중지 통지",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "Finland",
+    "remedy_in_progress": "yes",
+    "evidence_ids": [
+     "EV-alphabet-071"
+    ]
+   },
+   {
+    "name": "미국 Gemini 개발 진척 관련 증권사기 집단소송",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-alphabet-112"
+    ]
+   },
+   {
+    "name": "EU 디지털시장법 검색 자사 우대·Google Play 유도 제한 벌금 불복과 시정 명령 이행 평가",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "EU",
+    "remedy_in_progress": "yes",
+    "evidence_ids": [
+     "EV-alphabet-138",
+     "EV-alphabet-113"
+    ]
+   },
+   {
+    "name": "EU 집행위 AI 용 퍼블리셔·YouTube 콘텐츠 이용 경쟁법 조사",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "EU",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-alphabet-153"
+    ]
+   },
+   {
+    "name": "미국 4개 주 법무장관의 고위험 AI 모델 개발 금지 소송",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-alphabet-166"
+    ]
+   },
+   {
+    "name": "미국 FTC 의 Gemini 13세 미만 기본 사용 건(법원 승인 전 명령안)",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-alphabet-165"
+    ]
+   },
+   {
+    "name": "이탈리아 경쟁당국의 Gemini 구독 사용 한도 조사",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "Italy",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-alphabet-167"
+    ]
+   },
+   {
+    "name": "한국 앱 장터 결제 시정명령",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "Korea",
+    "remedy_in_progress": "yes",
+    "evidence_ids": [
+     "EV-alphabet-180",
+     "EV-alphabet-181",
+     "EV-alphabet-182"
+    ]
+   },
+   {
+    "name": "스웨덴 PriceRunner 손해배상 판결 항소",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "Sweden",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-alphabet-140"
+    ]
+   }
+  ]
+ },
+ "judgment": {
+  "replace": [
+   [
+    "Alphabet ⑤ 는",
+    "Alphabet ⑤ 는 중립점 12 + 동맹 7 + 적대 −6 = 13 이다. 동맹은 경쟁사 편입 3(Anthropic), 지분 동맹 3(SpaceX·Jio Platforms 두 곳), 상업 동맹 폭 1(Apple 한 상대)로 프로그램이 배정했다. 적대는 비용형 전선뿐이라 기본 −2, 구제 조치 진행 −2, 관할 여덟 곳(미국·EU·영국·폴란드·핀란드·이탈리아·한국·스웨덴) −2 로 −6 이다."
+   ],
+   [
+    "적대는 모두 비용형이다.",
+    "적대는 모두 비용형이다. 검색 독점 소송 구제 판결 항소, 애드테크 행위 구제, Epic 소송의 Google Play 구제 명령, 출판사 애드테크 손해배상 청구, Gemini 개발 진척 관련 증권사기 집단소송, 4개 주의 고위험 모델 소송, FTC 의 Gemini 13세 미만 건, EU 데이터 공유·상호운용 결정, EU 디지털시장법 벌금 불복과 시정 명령, EU 의 AI 용 퍼블리셔·YouTube 콘텐츠 이용 조사, 영국 Play 장터 소비자 집단소송, 폴란드 언론사 사용료 조사, 핀란드 데이터센터 공사 중지 통지, 이탈리아 Gemini 구독 조사, 한국 앱 장터 시정명령, 스웨덴 PriceRunner 손해배상 판결은 규제기관·소송 상대가 낸 것으로 져도 검색·광고·클라우드 수요가 남는다. 구제 조치는 지금 효력을 갖거나 이행 기한이 걸린 때만 진행 중으로 센다. 검색 구제 판결, Google Play 의 2024-10 구제 명령, EU 의 데이터 공유·상호운용 의무와 자사 우대·앱 장터 유도 제한 시정, 핀란드 공사 중지, 한국 시정명령이 여기에 든다. 전선이 걸린 관할은 모두 여덟 곳이다."
+   ],
+   [
+    "스톡홀름 법원은 가격 비교",
+    "스톡홀름 법원은 2026-07 가격 비교 사이트 PriceRunner 에 약 $2.1B 의 손해배상과 이자·비용을 명령했고 Alphabet 은 이를 2026년 2분기에 인식했다. Google 이 항소해 계류 중이라 진행 중인 비용형 전선으로 센다. 돈으로 갚는 배상이고 행위를 바꾸라는 명령은 확인되지 않아 구제 조치는 진행 중이 아니다. 스웨덴을 관할로 더해도 관할 셋 이상 −2 는 같다."
+   ]
+  ]
+ },
+ "down": {
+  "replace": [
+   [
+    "스톡홀름 법원은 PriceRunner",
+    "스톡홀름 법원은 PriceRunner 에 약 $2.1B 의 손해배상과 이자·비용을 명령했고 Alphabet 은 이를 2026년 2분기에 인식했으며, 항소가 계류 중이다. [EV-alphabet-140]"
+   ]
+  ]
+ },
+ "reconfirm": [
+  "EV-alphabet-140"
+ ],
+ "reason": "3분기 10-Q 가 PriceRunner 판결의 항소가 계류 중이라고 적어 스웨덴 비용형 전선을 더한다."
+}

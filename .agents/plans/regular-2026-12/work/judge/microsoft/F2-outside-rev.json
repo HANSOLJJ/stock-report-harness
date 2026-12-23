@@ -1,0 +1,20 @@
+{
+ "company": "microsoft",
+ "factor": "F2",
+ "layer": "outside",
+ "up": {
+  "replace": [
+   [
+    "이 사업은 대화형 AI 솔루션의 개발·배치·운영도 돕는다. [EV-microsoft-083]",
+    "Microsoft 의 Enterprise and partner services 는 고객의 서버·데스크톱 솔루션과 대화형 AI 솔루션의 개발·배치·관리를 돕는다. [EV-microsoft-083]"
+   ]
+  ]
+ },
+ "reconfirm": [
+  "EV-microsoft-083"
+ ],
+ "cite": [
+  "EV-microsoft-083"
+ ],
+ "reason": "어느 사업의 사실인지 문장에 밝힌다"
+}

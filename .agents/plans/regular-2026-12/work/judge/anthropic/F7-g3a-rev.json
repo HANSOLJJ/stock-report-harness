@@ -1,0 +1,19 @@
+{
+ "company": "anthropic",
+ "factor": "F7",
+ "judgment": null,
+ "up": null,
+ "down": {
+  "replace": [
+   [
+    "Grok Build 안에서",
+    "Grok Build 안에서 Grok 의 몫은 2026-08 약 39% 에서 11월 약 19% 로 내려갔고 개발자 대부분이 Claude 로 옮겼다는 보도가 있다(2차 보도). [EV-anthropic-286]"
+   ]
+  ]
+ },
+ "cite": [],
+ "reconfirm": [
+  "EV-anthropic-286"
+ ],
+ "reason": "사용 비중에서 구매량을 추론한 절을 뺀다"
+}
