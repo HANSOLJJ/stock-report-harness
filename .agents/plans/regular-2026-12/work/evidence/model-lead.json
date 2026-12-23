@@ -1,0 +1,280 @@
+{
+ "sources": [
+  {
+   "source_id": "SRC-WEB-anthropic-20261027-aa-index-v5",
+   "title": "Announcing Artificial Analysis Intelligence Index v5",
+   "publisher": "Artificial Analysis",
+   "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "ceb8d9c3a4a8b1098cba7002fc6c4a69aebf12271fad70b7b5a866320f8d6627",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "anthropic",
+   "published_at_utc": "2026-10-27T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-alphabet-20261028-aa-carbon",
+   "title": "Gemini 4 Carbon is the new #1 on the Artificial Analysis Intelligence Index v5",
+   "publisher": "Artificial Analysis",
+   "url": "https://artificialanalysis.ai/articles/gemini-4-carbon-new-number-1",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "787c8e112125b33d5e451b8dbbe81c193911aed367800452b8d2a5673acea077",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "alphabet",
+   "published_at_utc": "2026-10-28T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-anthropic-20261110-officechai-fable-5-2",
+   "title": "Anthropic Jumps To Top Of Artificial Analysis Intelligence Index With Fable 5.2, Beats Gemini 4 Carbon By 5 Points",
+   "publisher": "OfficeChai",
+   "url": "https://officechai.com/ai/anthropic-jumps-to-top-of-artificial-analysis-intelligence-index-with-fable-5-2-beats-gemini-4-carbon-by-5-points/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "116645435e1c843ccbde4c2515f0dd9ad429e02ba325bd1167314e3f597a5d28",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "anthropic",
+   "published_at_utc": "2026-11-10T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-anthropic-20261118-aa-neon",
+   "title": "Google continues to accelerate its release cadence with Gemini 4 Neon",
+   "publisher": "Artificial Analysis",
+   "url": "https://artificialanalysis.ai/articles/gemini-4-neon-intelligence-gain",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "5e1fb10e5366a64474ca59e7ff0101522472214537c6415a65cc493b10bb96b2",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "anthropic",
+   "published_at_utc": "2026-11-18T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-anthropic-20261211-aa-astra-6-3",
+   "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task",
+   "publisher": "Artificial Analysis",
+   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "6c31532b90a8c99f39c5caa5c4a91e1d8c55ef09374abf4932300e8970b83f0e",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "anthropic",
+   "published_at_utc": "2026-12-11T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-anthropic-20261218-aa-index-v5-1",
+   "title": "Announcing Artificial Analysis Intelligence Index v5.1",
+   "publisher": "Artificial Analysis",
+   "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "5574882ca17fd33c5138ab1e8388b2119d4c763d2e540d80d43edda63f588079",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장해 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "anthropic",
+   "published_at_utc": "2026-12-18T00:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "evidence_id": "EV-anthropic-287",
+   "company_id": "anthropic",
+   "factors": [
+    "F2"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-anthropic-20261027-aa-index-v5",
+   "published_at_utc": "2026-10-27T00:00:00Z",
+   "title": "Artificial Analysis 종합 지수 v5 공개 시점에 Claude Opus 5.5 가 58 로 1위였다",
+   "excerpt": "Claude Opus 5.5 (max) leads at 58, ahead of GPT-6 Astra (max, 57) and GPT-6.1 Sol (max, 55): Anthropic and OpenAI hold the top five models. Gemini 4 Argon (high) is next at 50",
+   "locator": "Key results 첫 항목",
+   "relevance": "사실: 2026-10-27 종합 지수 v5 에서 Claude Opus 5.5 58, GPT-6 Astra 57, Gemini 4 Argon 50 이다. 추론: 이 시점까지 Anthropic 이 종합 지수 1위다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: ② 의 성능 도약 경로와 세대 격차 개월 수를 셀 때 1위가 이어진 구간을 다시 본다.",
+   "horizon": "medium — 모델 출시 주기가 짧아 순위가 몇 주 단위로 바뀐다",
+   "counter_evidence": [],
+   "unverified": [],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-anthropic-288",
+   "company_id": "anthropic",
+   "factors": [
+    "F2"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-anthropic-022",
+   "published_at_utc": "2026-09-22T00:00:00Z",
+   "title": "Claude Opus 5.5 가 에이전트 지식 업무 측정 AA-Briefcase 와 GDPval-AA 에서 1위다",
+   "excerpt": "Claude Opus 5.5 (max) is a top performer in agentic knowledge work. It leads AA-Briefcase v1.1 at 1,822 Elo (+143 over Fable 5.1) and GDPval-AA v2.1 at 1,846 Elo (+111 over Claude Fable 5.1, +138 over Claude Opus 5).",
+   "locator": "본문 AA-Briefcase·GDPval-AA 문단",
+   "relevance": "사실: 2026-09-22 에 AA-Briefcase 1822, GDPval-AA v2.1 1846 으로 1위다. 2위로 적힌 모델은 Anthropic 의 앞선 모델이다. 추론: 에이전트 지식 업무 축의 1위가 이 시점에 Anthropic 에 있다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: ② 의 성능 도약 경로와 세대 격차 개월 수를 셀 때 1위가 이어진 구간을 다시 본다.",
+   "horizon": "medium — 모델 출시 주기가 짧아 순위가 몇 주 단위로 바뀐다",
+   "counter_evidence": [],
+   "unverified": [],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-alphabet-172",
+   "company_id": "alphabet",
+   "factors": [
+    "F2"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-alphabet-20261028-aa-carbon",
+   "published_at_utc": "2026-10-28T00:00:00Z",
+   "title": "Gemini 4 Carbon 이 종합 지수 v5 에서 59 로 1위가 됐고 코딩 에이전트 지수는 Claude Opus 5.5 에 이은 2위였다",
+   "excerpt": "With Antigravity CLI, Gemini 4 Carbon (high) scores 59 only 3 points behind Claude Code with Claude Opus 5.5 (max, 62) on the Artificial Analysis Coding Agent Index. … On AA-Briefcase, Gemini 4 Carbon (high) scores 1609 Elo",
+   "locator": "Key results 2·3번째 항목, 제목과 첫 문단",
+   "relevance": "사실: Artificial Analysis 는 2026-10-28 글의 제목과 첫 문단에서 Gemini 4 Carbon 이 종합 지수 v5 59 로 1위라고 적는다. 코딩 에이전트 지수는 Claude Opus 5.5 62 대 Carbon 59 이고 AA-Briefcase 의 Carbon 은 1609 다. 추론: Anthropic 은 종합 지수 1위를 내줬고 코딩과 AA-Briefcase 는 지켰다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: ② 의 성능 도약 경로와 세대 격차 개월 수를 셀 때 1위가 이어진 구간을 다시 본다.",
+   "horizon": "medium — 모델 출시 주기가 짧아 순위가 몇 주 단위로 바뀐다",
+   "counter_evidence": [],
+   "unverified": [
+    "Carbon 은 선별 사용자에게만 제공돼 공개 API 가 없었다"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-anthropic-289",
+   "company_id": "anthropic",
+   "factors": [
+    "F2"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-anthropic-20261110-officechai-fable-5-2",
+   "published_at_utc": "2026-11-10T00:00:00Z",
+   "title": "Claude Fable 5.2 가 종합 지수 65 로 1위를 되찾았고 Gemini 4 Carbon 은 60 이었다",
+   "excerpt": "Anthropic has taken back the top spot on the Artificial Analysis Intelligence Index. … Anthropic’s newly-released Claude Fable 5.2 scores 65 on the index at max effort, five points ahead of Google’s Gemini 4 Carbon (high effort, 60) and six ahead of Claude Opus 5.5 (max, 59).",
+   "locator": "기사 첫 두 문단",
+   "relevance": "사실: 2026-11-09 출시한 Claude Fable 5.2 가 Artificial Analysis 종합 지수 v5.0.1 에서 65 이고 Carbon 60, Opus 5.5 59 다. 추론: 종합 지수 1위가 이 출시일부터 Anthropic 에 돌아왔다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: ② 의 성능 도약 경로와 세대 격차 개월 수를 셀 때 1위가 이어진 구간을 다시 본다.",
+   "horizon": "medium — 모델 출시 주기가 짧아 순위가 몇 주 단위로 바뀐다",
+   "counter_evidence": [],
+   "unverified": [
+    "Artificial Analysis 의 X 게시물 본문은 JavaScript 없이 열리지 않아 읽지 못했다"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-anthropic-290",
+   "company_id": "anthropic",
+   "factors": [
+    "F2"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-anthropic-20261118-aa-neon",
+   "published_at_utc": "2026-11-18T00:00:00Z",
+   "title": "Gemini 4 Neon 출시 때 종합 지수는 Claude Fable 5.2 가 앞섰고 코딩 에이전트 지수는 Neon 이 Anthropic 최고치보다 1점 높았다",
+   "excerpt": "With Antigravity CLI, Neon (xhigh) scores 59 on the Artificial Analysis Coding Agent Index, 3 points ahead of Carbon (high, 55). It scores in line with Claude Code with Claude Fable 5.2 (xhigh, 58) and Claude Opus 5.5 (max, 58) at a much lower Cost per Task.",
+   "locator": "Key takeaways 2번째 항목",
+   "relevance": "사실: 2026-11-18 코딩 에이전트 지수는 Neon 59, Claude 58 이다. 같은 글에서 Neon 의 종합 지수는 61 로 GPT-6.2 Astra 와 Claude Fable 5.2 에 이은 3위이고 AA-Briefcase 는 1700 이다. 추론: 코딩 축은 Google 이 앞섰고 종합 지수는 Anthropic 이 지켰다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: ② 의 성능 도약 경로와 세대 격차 개월 수를 셀 때 1위가 이어진 구간을 다시 본다.",
+   "horizon": "medium — 모델 출시 주기가 짧아 순위가 몇 주 단위로 바뀐다",
+   "counter_evidence": [],
+   "unverified": [],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-anthropic-291",
+   "company_id": "anthropic",
+   "factors": [
+    "F2"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-anthropic-20261211-aa-astra-6-3",
+   "published_at_utc": "2026-12-11T00:00:00Z",
+   "title": "GPT-6.3 Astra 출시 때 종합 지수 1위는 Claude Fable 5.2 65, Astra 는 64 였다",
+   "excerpt": "Second in the Intelligence Index: With max effort, GPT-6.3 Astra gains 2 points over GPT-6.2 Astra to 64, behind only Claude Fable 5.2 (65) and still ahead of Gemini 4 Neon (62) … its AA-Briefcase Elo rises 113 points to 1755, the highest of any non-Anthropic model",
+   "locator": "Key takeaways 1번째·3번째 항목",
+   "relevance": "사실: 2026-12-11 종합 지수는 Claude Fable 5.2 65, GPT-6.3 Astra 64 이고 Astra 의 AA-Briefcase 1755 는 Anthropic 밖에서 가장 높은 값이다. 추론: 두 축 모두 Anthropic 이 앞선다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: ② 의 성능 도약 경로와 세대 격차 개월 수를 셀 때 1위가 이어진 구간을 다시 본다.",
+   "horizon": "medium — 모델 출시 주기가 짧아 순위가 몇 주 단위로 바뀐다",
+   "counter_evidence": [],
+   "unverified": [],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-anthropic-292",
+   "company_id": "anthropic",
+   "factors": [
+    "F2"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-anthropic-20261218-aa-index-v5-1",
+   "published_at_utc": "2026-12-18T00:00:00Z",
+   "title": "종합 지수 v5.1 전환 때 Claude Fable 5.2 62, GPT-6.3 Astra 61 로 1위 순서가 유지됐다",
+   "excerpt": "Claude Fable 5.2 (max) and GPT-6.3 Astra (max) continue to lead the Artificial Analysis Intelligence Index in v5.1: Claude Fable 5.2 (max, 62) edges out GPT-6.3 Astra (max, 61), followed by Gemini 4 Neon (xhigh, 59), Claude Opus 5.5 (max, 55), Gemini 4 Carbon (high, 55)",
+   "locator": "Results 첫 문단",
+   "relevance": "사실: 2026-12-18 지수 판이 v5.1 로 바뀐 뒤에도 Claude Fable 5.2 가 1위다. 추론: 판 교체는 1위 구간을 끊지 않는다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: ② 의 성능 도약 경로와 세대 격차 개월 수를 셀 때 1위가 이어진 구간을 다시 본다.",
+   "horizon": "medium — 모델 출시 주기가 짧아 순위가 몇 주 단위로 바뀐다",
+   "counter_evidence": [],
+   "unverified": [],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  }
+ ],
+ "triggers": [
+  {
+   "trigger_id": "TRG-097",
+   "status": "watching",
+   "deadline": "2027-05-31",
+   "evidence_ids": [
+    "EV-anthropic-049",
+    "EV-anthropic-051",
+    "EV-anthropic-052",
+    "EV-anthropic-054",
+    "EV-meta-082",
+    "EV-meta-083",
+    "EV-meta-084",
+    "EV-anthropic-158",
+    "EV-anthropic-273",
+    "EV-anthropic-277",
+    "EV-anthropic-278",
+    "EV-anthropic-279",
+    "EV-anthropic-280",
+    "EV-anthropic-287",
+    "EV-anthropic-288",
+    "EV-anthropic-289",
+    "EV-anthropic-290",
+    "EV-anthropic-291",
+    "EV-anthropic-292",
+    "EV-alphabet-172"
+   ],
+   "source_ids": [],
+   "observation": "Anthropic 은 2026-11-09 부터 2026-12-23 까지 Artificial Analysis 종합 지수와 AA-Briefcase 두 축에서 1위다. 종합 지수 1위는 2026-10-28 부터 2026-11-08 까지 Google Gemini 4 Carbon 에 있었고, 코딩 에이전트 지수는 2026-11-18 Gemini 4 Neon 이 1점 앞선 때가 있다. 2026-12-23 화면에서는 종합 지수·코딩 지수·AA-Briefcase 모두 Anthropic 이 1위다.",
+   "condition": "Anthropic 이 종합 지수와 AA-Briefcase 두 축의 독립 측정 1위를 2027-05-09(2026-11-09 두 축 1위 시작 뒤 6개월)까지 유지하면 ② 세대 격차 개월 수를 다시 센다. 그 전에 다른 회사 모델이 두 축 가운데 하나에서 같은 수준에 도달하면 2026-11-09 부터 도달일까지의 개월 수로 세대 격차를 판정하고 관찰을 끝낸다. 지수 판이 바뀌면 절대값을 잇지 않고 순위만 잇는다.",
+   "recheck": {
+    "factors": [
+     "F2"
+    ],
+    "what": "종합 지수와 AA-Briefcase 두 축 1위의 유지 기간과 2위의 같은 수준 도달일"
+   },
+   "finding": "Artificial Analysis 종합 지수 1위는 2026-10-27 Claude Opus 5.5(58), 2026-10-28 Gemini 4 Carbon(59), 2026-11-09 Claude Fable 5.2(65, Carbon 60), 2026-12-21 Claude Opus 5.6(65, v5.1)로 이어진다. AA-Briefcase 는 확인한 출시 글과 화면에서 Anthropic 최고치를 넘은 다른 회사 모델이 없다(근거 EV-anthropic-287, EV-alphabet-172, EV-anthropic-289, EV-anthropic-290, EV-anthropic-291, EV-anthropic-292, EV-anthropic-277, EV-anthropic-279)."
+  }
+ ],
+ "new_triggers": [],
+ "notes": [
+  "anthropic.F2 TRG-097: 종합 지수·코딩·AA-Briefcase 세 축 중 아무 두 축으로 세면 2026-09-22 부터 끊김이 없다(Carbon 이 종합 지수 1위이던 때에도 코딩과 AA-Briefcase 는 Anthropic). 트리거는 종합 지수와 AA-Briefcase 를 고정 두 축으로 좁혀 2026-11-09 시작으로 썼다. 어느 읽기를 쓸지는 판정이 확인한다.",
+  "anthropic.F2: AA-Briefcase 다른 회사 최고는 Gemini 4 Neon 1700(2026-11-18), GPT-6.3 Astra 1755(2026-12-11), Gemini Helium 1753(2026-12-18, artificialanalysis.ai/articles/gemini-helium). Anthropic 은 Claude Fable 5.2 1785(2026-11-10), Claude Opus 5.5 1789(2026-12-21) 다.",
+  "anthropic.F2: Claude Opus 5.6 의 종합 지수 65 는 2026-12-21 Artificial Analysis 글(articles/claude-opus-5-6-and-sonnet-5-6) 기준이다."
+ ]
+}

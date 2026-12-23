@@ -4,7 +4,7 @@
 
 ## 1. 회사마다 바꿀 것
 
-"① 몇 사업"은 5.2 표대로 `substitutes` 를 `ships_unmeasured` 로 바꾸는 일이고 모두 46개다. 점수가 적히지 않은 항목은 점수가 그대로다.
+"① 몇 사업"은 5.2 표대로 `substitutes` 를 `ships_unmeasured` 로 바꾸는 일이고 모두 48개다. 점수가 적히지 않은 항목은 점수가 그대로다.
 
 | 회사 | 바꿀 것 |
 |---|---|
@@ -13,13 +13,13 @@
 | tsmc | ⑤ `relations` 에 Anthropic 지분을 더한다. ① 네 사업. smartphone 의 `gap_remains` 는 독립 분해 분석(tsmc-091)을 근거로 달아야 유지된다. |
 | spacex-xai | ⑤ 전선 둘을 더한다(4개 주 소송, OpenAI 반소). Tesla 결합을 검토 중이라는 문장과 "OpenAI 가 공급 종료를 통지했다"를 고친다. ⑧ 지정학 칸을 −1 에서 −2 로, 약정에 새 금융리스를 넣는다. ① 세 사업. |
 | anthropic | ⑤ 에 4개 주 소송을 더한다. ⑧ 에 Nscale 공사 중단을 적되 약정 칸은 둔다. ⑦⑨ 의 FCF·매출을 투자설명서 분기표 하나로 맞춘다. |
-| amazon | ⑤ 에서 Oracle 전선을 빼면 10에서 11이 된다. NLRB 고발을 더한다. ① 다섯 사업을 바꾸면 10에서 9가 된다(`other` 는 그대로 둔다). |
+| amazon | ⑤ 에서 Oracle 전선을 빼면 10에서 11이 된다. NLRB 고발을 더한다. ① 여섯 사업을 바꾸면 10에서 9가 된다(`other` 도 바꾼다). |
 | microsoft | ⑤ 전선 하나를 더하고(영국 CMA 지정안), 이탈리아 전선에 Game Pass 조사를 더한다. ① 일곱 사업. `productivity_server_licensing` 과 `windows_devices` 의 전환비용은 `stay_unmeasured` 로 한다. |
 | meta | ⑤ 전선 셋을 더한다(4개 주 소송, 영국 CMA 잠정 조치, Muse 개인정보 소송). ① 세 사업. ⑨ 문장은 FCF÷매출 11.9%, 0 이다. |
 | nvidia | ⑤ `relations` 에 Anthropic 지분을 더한다. 뉴욕주 소환장은 기존 미국 당국 조사 전선에 합친다. ① `edge_computing`. |
 | oracle | ⑤ 에 첨단 연산 서비스 규칙 전선을 더하고 xAI 전선을 빼면 7에서 9가 된다. "10-Q 가 제출되지 않았다"를 모두 지우고 ⑧⑨ 를 2026-11-30 값으로 바꾼다. ① 세 사업. |
 | tesla | ⑤⑦ 의 SpaceX 결합 검토 문장을 끝난 일로 고친다. EU 전선은 집행위 공표 전까지 둔다. ① 네 사업. ⑨ 문장은 FCF÷매출 3.19%, −3 이다. |
-| palantir | ① `commercial` 을 바꾸면 12에서 11이 된다. `government` 는 `unknown` 으로 둔다. ⑧ 고객 축은 `not_disclosed` 로 한다. |
+| palantir | ① `commercial` 을 바꾸면 12에서 11이 된다. `government` 도 바꾼다. ⑧ 고객 축은 `not_disclosed` 로 한다. |
 | alibaba | ⑤ 에 4개 주 소송을 더한다. ① 일곱 사업을 바꾸면 9에서 8이 된다. |
 | openai | ⑤ 에 4개 주 소송을 더한다. ⑨ `buffer_erosion` 을 `no` 에서 `unknown` 으로 바꾼다. ⑦⑧ 에 Broadcom 보증 보도를 넣지 않는다. |
 
@@ -44,7 +44,7 @@
 | 영국 CMA 의 Microsoft 전략적 시장 지위 지정안 | 잠정 결정. 최종 기한 2027-02-13 | microsoft-141 | microsoft ⑤ 비용형·UK·구제 no. 같은 발표의 AWS·Azure 협의는 정식 지정 절차 밖의 자율 이행이라 amazon·microsoft 모두 전선이 아니다 |
 | EU 디지털시장법의 AWS·Azure 지정 | 2026-12-08 지정. 의무는 6개월 뒤 | amazon-128, amazon-134, microsoft-127 | amazon·microsoft ⑤ 비용형·EU·구제 no 로 이미 같다 |
 | FTC 의 Gemini 13세 미만 기본 사용 건 | $1B 벌금과 행위 명령안. 법원 승인 전 | alphabet-165 | alphabet ⑤ 비용형·US·구제 no. Amazon 의 Prime 명령은 승인돼 이행 중이라 yes 다. 갈리는 이유는 단계다 |
-| 한국의 앱 장터 결제 시정명령 | 명령이 나왔고 Apple 의 이행 기한은 2027-02-23 | apple-134 | apple·alphabet ⑤ 둘 다 비용형·Korea·구제 yes. apple-134 의 원문은 위원회가 Apple 과 Google 에 과징금과 시정명령을 함께 내렸다고 적는다. 지금 발췌에는 Apple 만 있어, alphabet 이 인용하려면 그 문장을 발췌한 근거가 필요하다 |
+| 한국의 앱 장터 결제 시정명령 | 명령이 나왔고 Apple 의 이행 기한은 2027-02-23 | apple-134 | apple·alphabet ⑤ 둘 다 비용형·Korea·구제 yes. apple-134 의 원문은 위원회가 Apple 과 Google 에 과징금과 시정명령을 함께 내렸다고 적는다. 지금 발췌에는 Apple 만 있어, alphabet 은 alphabet-180~182(과징금 429억 원, 외부 결제 링크 허용과 수수료 구조 변경, 명령을 받은 뒤 3개월 안 이행)를 인용한다 |
 | WhatsApp 의 외부 AI 비서 배제 | 영국은 잠정 조치 시행, EU 는 임시 조치, 인도는 면담 방침 | meta-145, meta-146 | meta ⑤ 에 영국 전선을 비용형·UK·구제 yes 로 더한다. EU 임시 조치와 같은 성격이다. 인도는 세지 않는다. 막힌 쪽(openai·anthropic·spacex-xai)은 전선 없음 |
 | Muse 의 개인정보 접근 소송 | 2026-12 제기 | meta-148 | meta ⑤ 비용형·US·구제 no |
 | Amazon 의 Muse 차단과 Instinct 연동 | 시행 중 | meta-147, amazon-140 | meta·amazon ⑤ 전선 없음. Instinct 는 떠날 수 있는 연동이라 상업 동맹 아님 |
@@ -90,7 +90,7 @@
 
 ### 3.1 구조형을 가르는 두 질문
 
-첫째, **고객이 내게서 사는 것의 대체품을 스스로 내는가.** OpenAI 와 Anthropic 은 클라우드를 팔지 않으므로 amazon·microsoft·alphabet 의 구조형 전선이 아니다. 둘째, **그 고객이 주요 고객인가.** 공시된 가장 최근 창의 회사 전체 인식 매출 10% 이상을 주요 고객으로 읽는다. anthropic ⑤ 가 이 잣대로 Cursor 를 뺐으므로 다른 회사에도 댄다.
+첫째, **고객이 내게서 사는 것의 대체품을 스스로 내는가.** OpenAI 와 Anthropic 은 연산을 빌려주지 않으므로 amazon·microsoft·alphabet 의 구조형 전선이 아니다. 둘째, **그 고객이 주요 고객인가.** 공시된 가장 최근 창의 회사 전체 인식 매출 10% 이상을 주요 고객으로 읽는다. anthropic ⑤ 가 이 잣대로 Cursor 를 뺐으므로 다른 회사에도 댄다.
 
 | 파는 회사 | 고객 | 공시로 좁힐 수 있는가 | 읽기 |
 |---|---|---|---|
@@ -187,11 +187,11 @@ oracle 에 규칙 전선만 더하고 xAI 를 두면 적대는 −8.32, 점수�
 - `narrow` 는 독립 측정에서 차이가 작거나, **같은 물건을 다른 회사도 파는 것**이 확인될 때다. 같은 NVIDIA GPU 와 같은 모델을 파는 클라우드 여섯(google_cloud, aws, server_cloud, oci, alibaba cloud, ai_solutions_infrastructure)이 뒤쪽이고, claude 와 chatgpt_api 가 앞쪽이다.
 - `gap_remains` 는 독립 측정에 차이가 남거나, 경쟁 제품이 기존 코드·응용을 그대로 돌리지 못하는 것이 확인될 때다. nvidia data_center 와 oracle software, tsmc hpc 가 여기에 든다.
 - `ships_unmeasured` 는 경쟁 제품이 팔리고 있다는 근거가 있고 차이를 잰 자료가 없을 때다. 출하 점유율은 시장 순위 칸의 재료라 차이를 잰 자료로 쓰지 않는다.
-- `unknown` 은 팔리고 있는지조차 확인하지 못했을 때만 쓴다. 48개 가운데 46개를 옮기고 둘이 남는다.
+- `unknown` 은 팔리고 있는지조차 확인하지 못했을 때만 쓴다. 48개를 모두 옮긴다.
 
 ### 5.2 `unknown` 이던 48개 사업
 
-굵게 표시한 둘만 `unknown` 으로 두고 나머지는 모두 `ships_unmeasured` 로 한다.
+모두 `ships_unmeasured` 로 한다.
 
 | 회사 | 사업 | 출하 근거 |
 |---|---|---|
@@ -218,7 +218,7 @@ oracle 에 규칙 전선만 더하고 xAI 를 두면 적대는 −8.32, 점수�
 | amazon | advertising | amazon-136 |
 | amazon | subscriptions | amazon-138 |
 | amazon | physical_stores | amazon-136, amazon-103(실물 소매 경쟁자) |
-| amazon | other | 없음. **unknown 유지** |
+| amazon | other | amazon-146(이 줄의 정의), amazon-147(UPS, 배송 서비스만 덮는다) |
 | microsoft | m365_commercial | alphabet-086, alphabet-087, microsoft-003 |
 | microsoft | dynamics | microsoft-135 |
 | microsoft | windows_devices | apple-104, microsoft-134 |
@@ -234,7 +234,7 @@ oracle 에 규칙 전선만 더하고 xAI 를 두면 적대는 −8.32, 점수�
 | tesla | services_other | tesla-149(충전만 덮는다) |
 | tesla | energy | tesla-148 |
 | tesla | regulatory_credits | tesla-150 |
-| palantir | government | palantir-097, palantir-102 는 후보 검토와 설명회다. 팔리는 제품 이름이 없다. **unknown 유지** |
+| palantir | government | palantir-106(프랑스 정보기관이 ChapsVision 을 선정해 계약) |
 | palantir | commercial | palantir-096 |
 | alibaba | cn_ecom_cmr | alibaba-151 |
 | alibaba | cn_ecom_direct | alibaba-149 |
@@ -257,6 +257,20 @@ oracle 에 규칙 전선만 더하고 xAI 를 두면 적대는 −8.32, 점수�
 | microsoft 의 Copilot Credits 인상, tsmc 의 성숙 공정 인상 | 가격 칸 불변 | 2027년에 시행할 계획이거나 보도다(microsoft-143, tsmc-157). 시행 뒤 두 분기 매출로 잰다 |
 | apple wearables_home_accessories | 가격 `declined_or_cut` 유지 | HomePod·Apple TV 인상 뒤 이 줄 매출이 8% 줄었다. Watch 시작가 유지(apple-137)는 줄 전체의 칸을 바꾸지 않는다. 문장에 함께 적는다 |
 
+### 5.4 ① 시장 점유율은 2026년 3분기 값으로 쓴다
+
+실행의 관측을 3분기 값으로 갱신했다. 문장에 2분기 값이 남아 있으면 아래 값으로 다시 쓴다. 순위는 모두 그대로이고 방향만 달라진 곳이 있다.
+
+| 시장 | 2026년 3분기(1년 전) | 닿는 사업 | 근거 |
+|---|---|---|---|
+| 클라우드 인프라 | Amazon 26%(29%), Microsoft 19%(20%), Google 16%(13%) | aws, server_cloud, google_cloud, 상위 3곳 밖인 oci·alibaba cloud·ai_solutions_infrastructure | amazon-148 |
+| 파운드리 | TSMC 74.0%(71.0%), 삼성 5.4%(6.8%) | tsmc 의 여섯 사업 | tsmc-163 |
+| 순수 전기차 | BYD 17%(16%), Tesla 11%(13%) | tesla vehicles | tesla-153 |
+| 태블릿 | Apple 36.0%(38.2%) | apple iphone_services 의 iPad 부분 | apple-138 |
+| 웨어러블 | Apple 16.9%(18.9%) | apple wearables_home_accessories | apple-139 |
+
+TV 시청 시간은 측정 방법이 2026년 9월에 바뀌어 2분기 값을 그대로 쓴다.
+
 ## 6. 정하지 못한 것
 
 1. **Tesla 의 EU 전선이 끝난 날.** 위원회는 가결했고 독일은 배포를 허용했으나 집행위 공표일이 확인되지 않았다. 공표 전까지 두기를 권한다. 끝난 것으로 보면 ⑤ 는 8 이다.
@@ -265,7 +279,7 @@ oracle 에 규칙 전선만 더하고 xAI 를 두면 적대는 −8.32, 점수�
 4. **SpaceX 금융리스의 겹침과 이자.** 9월 말 약정에 일부가 이미 들어 있는지, 이자를 더한 임대료 총액이 얼마인지 공시되지 않았다. 3배를 넘어 칸이 −3 이 되어도 고객 축과 같아 ⑧ 점수는 −12 다.
 5. **Oracle 이 취소한 계약의 고객과 금액.** 10-Q 에 없다.
 6. **2026-11 규칙이 다른 클라우드 회사 계약에 닿았는지.** amazon·microsoft·alphabet·spacex-xai 의 다음 제출본에서 확인한다.
-7. **한국 시정명령의 Google 몫.** 명령을 받은 사실은 보도에 있으나 이행 기한과 내용은 확인하지 못했다. 점수는 같다.
+7. **한국 시정명령에서 Google 의 이행 기한 날짜.** 명령을 받은 뒤 3개월 안이라는 내용만 확인했다. 점수는 같다.
 8. **영국의 Google·Apple 전략적 시장 지위.** 확정 근거에 없어 두 회사 전선에 넣지 않았다. 넣어도 점수는 같다.
-9. **palantir `government` 와 amazon `other` 의 대체재.** 팔리는 경쟁 제품의 근거를 하나 확정하면 `ships_unmeasured` 로 바꾼다. palantir ① 은 어느 쪽이든 11 이다.
+9. **palantir `government` 의 대체재.** ChapsVision 계약은 확인됐으나 제품 이름은 원문에 없다. palantir ① 은 어느 칸이든 11 이다.
 10. **완충 잠식의 기계 정의.** 규칙의 미결 항목(C-06)이다. 지금 입력에서는 점수에 닿지 않는다.

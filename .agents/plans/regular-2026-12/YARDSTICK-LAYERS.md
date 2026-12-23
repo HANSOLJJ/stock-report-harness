@@ -31,13 +31,20 @@
 | 칩 설계·시스템 | Alphabet(무게 0) | `unknown` | MLPerf 결과가 확정 근거에 없음 | 없음 | 없음 |
 | 파운드리 | TSMC | `first_3m`, `gap_months` 5 | 2나노 매출이 처음 잡힌 분기의 끝 2026-06-30 부터 5개월 | 지금 근거 유지 | 없음 |
 
-**Anthropic 1위 이력에서 고칠 사실.** 지금 문장은 2026-06-09 부터 확인되는 시점마다 Anthropic 이 종합 지수 1위였다고 적고, 2026-09-22 를 단독 1위의 시작으로 봅니다. 2026-09-22 부터 세면 92일이라 `first_3m`(8점)이 되지만, 그 사이에 1위가 바뀌었으므로 이 계산은 쓸 수 없습니다.
+**Anthropic 1위 이력.** 아래 사실은 모두 원문으로 확인해 근거로 확정했다. 지금 판단의 "2026-06-09 부터 확인되는 시점마다 종합 지수 1위"는 사실과 달라 다시 쓴다.
 
-- 2026-10-27 종합 지수 5.0판을 낼 때는 Claude Opus 5.5 가 58 로 1위였습니다([Artificial Analysis 글](https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5)).
-- 2026-10-28~29 무렵 Google Gemini 4 Carbon 이 59 로 1위가 됐습니다([Google 발표](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/), [2차 보도](https://xenospectrum.com/en/gemini-4-carbon-benchmark-comparison/)).
-- 2026-11-09 Claude Fable 5.2 가 65 로 1위를 되찾았고, 그때 Gemini 4 Carbon 은 60, Claude Opus 5.5 는 59 였습니다([Artificial Analysis 게시물](https://x.com/ArtificialAnlys/status/2119878995386982508)).
-- 그래서 지금의 두 축 1위는 2026-11-09 부터 44일입니다. 이 네 자료는 검색 결과와 자동 요약으로 읽었고 근거 파일에 없습니다. 판단 세션이 원문을 열어 근거로 확정한 뒤 인용해야 합니다.
-- 에이전트 실무 축은 2026-09-22 글이 Claude Opus 5.5 가 AA-Briefcase(1,822)와 GDPval-AA(1,846)에서 앞선다고 적고([글](https://artificialanalysis.ai/articles/claude-opus-5-5)), 2026-12-23 표에서도 다른 회사 모델이 그 위에 없습니다.
+| 날짜 | 종합 지수 | 코딩 | 에이전트 실무(AA-Briefcase) | 근거 |
+|---|---|---|---|---|
+| 2026-09-22 | Anthropic | 2026-10-08 에 Meta 와 같은 68 | Anthropic 1822 | anthropic-288, meta-082~084 |
+| 2026-10-27 | Anthropic 58, OpenAI 57 | | | anthropic-287 |
+| 2026-10-28 | **Google 59** | Anthropic 62, Google 59 | Anthropic | alphabet-172 |
+| 2026-11-09 | Anthropic 65, Google 60 | | Anthropic | anthropic-289(2차 보도) |
+| 2026-11-18 | Anthropic | **Google 59**, Anthropic 58 | Anthropic | anthropic-290 |
+| 2026-12-11 | Anthropic 65, OpenAI 64 | Google | Anthropic | anthropic-291 |
+| 2026-12-18 | 5.1판: Anthropic 62, OpenAI 61 | Google | Anthropic | anthropic-292 |
+| 2026-12-23 | Anthropic 65, OpenAI 61 | Anthropic 60, Google 59 | Anthropic 1804, Google 1751 | anthropic-277~279 |
+
+규칙의 8점 칸은 "1위이고 2위가 3개월 이상 못 따라옴"이다. 2026-09-22 뒤로 Google 이 종합 지수를 36일 만에, 코딩을 57일 만에 따라잡았으므로 세 축에서 어느 둘을 골라도 3개월 동안 이어진 1위가 없다. 지금 이어지는 두 축 1위(종합 지수와 에이전트 실무)는 2026-11-09 부터 44일이다. 그래서 `first`, `gap_months` 1 이다. 어느 시점에나 두 축에서 1위였다는 이유로 2026-09-22 부터 세지 않는다. 그렇게 세면 경쟁사가 따라온 사실이 기간에서 사라진다.
 
 **공통 기준.** 1위 유지 기간은 필요한 축에서 모두 1위가 된 날부터 세고, 그 사이 다른 회사가 한 축이라도 같은 점수에 오르거나 앞서 두 축 1위가 깨지면 되찾은 날부터 다시 셉니다. 등록된 공인 측정만 쓰므로 AMD 칩의 비용을 견준 SemiAnalysis 추정(nvidia-168)과 회사 발표만 있는 1위는 칸을 바꾸지 않습니다. 코딩 축은 회사 자체 제품끼리 견준 값이고, 2026-12-17 글에서는 여러 회사 모델을 섞은 Perplexity CLI 와 GitHub Copilot Fusion 이 60 으로 앞섰으므로([글](https://artificialanalysis.ai/articles/perplexity-cli-ties-github-copilot-fusion-to-lead-the-coding-agent-index)) "Anthropic 이 코딩 단독 1위"라고 쓰지 않습니다.
 
