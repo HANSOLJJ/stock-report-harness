@@ -1,0 +1,747 @@
+{
+ "sources": [
+  {
+   "source_id": "SRC-WEB-nvidia-20261221-hfac-ecma",
+   "title": "Chairman Mast Applauds House Passage of the Export Controls Modernization Act of 2026",
+   "publisher": "U.S. House Foreign Affairs Committee",
+   "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "97d5163f1a90ebd94fb1aedde559ffd92bf2f55f484fc8948f8bb8f57d1b6999",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장한 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "nvidia",
+   "published_at_utc": "2026-12-21T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-nvidia-20261221-techtarget-ecma",
+   "title": "Congress passes sweeping expansion of AI chip export controls",
+   "publisher": "TechTarget",
+   "url": "https://www.techtarget.com/news/senate-passes-sweeping-expansion-of-ai-chip-export-controls/886481/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "bb1f46490a8e0ad2d5cc4533c74733a55b4e50b8ddc78907ead1adb6721c85b3",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장한 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "nvidia",
+   "published_at_utc": "2026-12-21T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-nvidia-20261223-investing-trump-bill",
+   "title": "Trump signals skepticism on chip export bill in WSJ interview",
+   "publisher": "Investing.com (Yahoo Finance)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "014c2c268b77e864757419257bdc79380af2284eb4215f6720b94d70da66b820",
+   "conflict_of_interest": null,
+   "note": "앱 안 브라우저로 읽음.",
+   "kind": "news",
+   "company_id": "nvidia",
+   "published_at_utc": "2026-12-23T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-nvidia-20261222-3843e44f",
+   "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+   "publisher": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "745766d4d2a01628ae65b230fa835a2374b91c3d8f580f0afb3bcf285a2cafb4",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장한 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "nvidia",
+   "published_at_utc": "2026-12-22T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-nvidia-20261215-d3a1d595",
+   "title": "Nvidia halts China shipments of several AI chips that meet U.S. export rules: Reuters",
+   "publisher": "CNBC (Reuters)",
+   "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "b63a2f4df2996e9ec16e12293b2617cfa8f7d8b5ac13fce73db2e7ef9073ca1d",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장한 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "nvidia",
+   "published_at_utc": "2026-12-15T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-nvidia-20261215-yahoo-amazon-terms",
+   "title": "Nvidia Gives Amazon Up to a Year to Pay for AI Chips, Report Says",
+   "publisher": "Bloomberg (Yahoo Finance)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-gives-amazon-pay-ai-065551225.html",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "7bee39233cf8ef76b40ccbdb44118c244712552682b8581d81ba2f5454c3789c",
+   "conflict_of_interest": null,
+   "note": "앱 안 브라우저로 읽음.",
+   "kind": "news",
+   "company_id": "nvidia",
+   "published_at_utc": "2026-12-15T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-nvidia-20261221-eb256568",
+   "title": "Nvidia customer Megaspeed could face further action in Singapore",
+   "publisher": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "8cee9ca14caaef2e0bdfef9ec14e8b0b661fc812d2dfec685786377e09cbe083",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장한 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "nvidia",
+   "published_at_utc": "2026-12-21T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-nvidia-20261216-ap-nyag",
+   "title": "New York attorney general is investigating Nvidia, a source tells AP",
+   "publisher": "AP (WFSB)",
+   "url": "https://www.wfsb.com/2026/12/16/new-york-attorney-general-is-investigating-nvidia-source-tells-ap/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "eb04cd998950c74d4c91e984fb363ac529dd851f42a009977d0c4fc421277c48",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장한 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "nvidia",
+   "published_at_utc": "2026-12-16T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-nvidia-20261222-bnt-hf-eu",
+   "title": "Nvidia’s $12.9bn Hugging Face deal faces a fresh regulatory test as Brussels takes charge of merger review",
+   "publisher": "Business News Today",
+   "url": "https://business-news-today.com/nvidias-12-9bn-hugging-face-deal-faces-a-fresh-regulatory-test-as-brussels-takes-charge-of-merger-review/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "cb0d3b788d3d65c5d0c2ed25231b8ed100b2d7410b4b61980ff47a818fdcc291",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장한 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "nvidia",
+   "published_at_utc": "2026-12-22T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-nvidia-20261222-silicon-hf-senators",
+   "title": "Senators Call For ‘Close’ Scrutiny Of Nvidia’s Hugging Face Buy",
+   "publisher": "Silicon UK",
+   "url": "https://www.silicon.co.uk/cloud/ai/senate-nvidia-hugging-face-632764",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "2f3ee82fb6d333bde9631a097f6ee5738b1f4a6958c108d2618e22b7ee622337",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장한 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "nvidia",
+   "published_at_utc": "2026-12-22T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-EDGAR-0000002488-26-000188",
+   "title": "AMD Reports Third Quarter 2026 Financial Results (8-K Exhibit 99.1)",
+   "publisher": "Advanced Micro Devices (SEC)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "3af7f0e89413bdb2af1ad94f2f99bbfab09a7a4a93321664bd8c6aaa971399c3",
+   "conflict_of_interest": null,
+   "note": "sec-get 으로 받은 원문을 읽었다.",
+   "kind": "filing",
+   "company_id": "nvidia",
+   "published_at_utc": "2026-11-03T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-nvidia-20261222-75420612",
+   "title": "Nvidia’s Software Moat in Trouble? OpenAI Helped AMD Beat Blackwell on Cost, SemiAnalysis Finds",
+   "publisher": "Benzinga",
+   "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64382467/openai-amd-nvidia-software-moat",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "532a48ad2990b3b54190b953c2ffe05eba7132e6e78541f15720800221bef9fd",
+   "conflict_of_interest": null,
+   "note": "앱 안 브라우저로 읽음.",
+   "kind": "news",
+   "company_id": "nvidia",
+   "published_at_utc": "2026-12-22T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-nvidia-20261222-gsmarena-intel-china",
+   "title": "China's AI giants are reportedly lining up for Intel chips instead of Nvidia's",
+   "publisher": "GSMArena (Reuters 인용)",
+   "url": "https://www.gsmarena.com/chinas_ai_giants_are_reportedly_lining_up_for_intel_chips_instead_of_nvidias-news-76024.php",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "0d62aea950ac94bf9098a15f0f79dc16f46fa3f9ca5be4d7c6f64c6f35b55108",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장한 본문을 읽었다. Reuters 원문은 접근이 막혀 열지 않았다.",
+   "kind": "news",
+   "company_id": "nvidia",
+   "published_at_utc": "2026-12-22T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-nvidia-20261218-4886cb13",
+   "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+   "publisher": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "6fed66ad9117817e0f5be72b63afed157bf46408c24fc2f322af7a95a9505203",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장한 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "nvidia",
+   "published_at_utc": "2026-12-18T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-nvidia-20261213-khaleej-rental",
+   "title": "Nvidia trades chip sales for rentals, taking on risks of aging hardware",
+   "publisher": "Reuters (Khaleej Times)",
+   "url": "https://www.khaleejtimes.com/business/nvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "f3a49798079f3dc9e6675fae4ee4d8ab0cfd2c36237d7158d2ed0cac4d0e3461",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장한 본문을 읽었다.",
+   "kind": "news",
+   "company_id": "nvidia",
+   "published_at_utc": "2026-12-13T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-nvidia-20261205-techpowerup-jpr",
+   "title": "Graphics Card Shipments Drop 9.9% in Q3 2026 as Buyers Pull Back, AMD Gains Ground",
+   "publisher": "TechPowerUp (Jon Peddie Research)",
+   "url": "https://www.techpowerup.com/355500/graphics-card-shipments-drop-9-9-in-q3-2026-as-buyers-pull-back-amd-gains-ground",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "daf2fe5e7af74c7ae586cb0fd567ef48c2052787673cbd83d5cfc88bef08bca0",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 저장한 본문을 읽었다. Jon Peddie Research 원문은 403 으로 막혔다.",
+   "kind": "news",
+   "company_id": "nvidia",
+   "published_at_utc": "2026-12-05T00:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "evidence_id": "EV-nvidia-157",
+   "company_id": "nvidia",
+   "factors": [
+    "F5",
+    "F8"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-nvidia-20261221-hfac-ecma",
+   "published_at_utc": "2026-12-21T00:00:00Z",
+   "title": "미 하원이 2026-12-21 첨단 AI 칩 중국 수출 차단을 담은 수출통제현대화법(S.6088)을 331-0 으로 통과시켰다",
+   "excerpt": "The bill passed the House 331-0. … Keeps America's most advanced AI chips, like NVIDIA’s Blackwell, out of China and gives Congress oversight of advanced chip export licenses. … Codifies and strengthens the Administration’s remote access restrictions on AI chips.",
+   "locator": "하원 외교위원회 보도자료 본문과 법안 조항 요약",
+   "relevance": "사실: 상원이 만장일치로 보낸 법안을 하원이 통과시켜 대통령에게 넘겼다. 추론: 서명되면 NVIDIA 의 중국 첨단 칩 판매 금지가 행정 조치에서 법률로 고정된다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: NVIDIA ⑤ 의 미국 수출 통제 전선(구제 조치)과 ⑧ 지정학 축 입력을 다시 본다.",
+   "horizon": "medium — 대통령 서명 여부가 남았다",
+   "counter_evidence": [],
+   "unverified": [
+    "대통령 서명 여부"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-nvidia-158",
+   "company_id": "nvidia",
+   "factors": [
+    "F5",
+    "F8"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-nvidia-20261221-techtarget-ecma",
+   "published_at_utc": "2026-12-21T00:00:00Z",
+   "title": "수출통제현대화법은 클라우드·인터넷을 통한 대상 칩 원격 접속에도 허가를 요구하고 시행 뒤 60일 안에 최종 규칙을 내게 한다",
+   "excerpt": "The bill directs BIS to require licenses for certain remote access to covered integrated circuits through an internet connection or cloud service. The rules would apply to entities in countries subject to U.S. arms embargoes, including China, Russia, Iran and North Korea. The bill also explicitly includes Hong Kong and Macau in its definition of countries of concern. … BIS must publish final regulations within 60 days of enactment and set an aggregate computing threshold that triggers the requirement.",
+   "locator": "'Cloud access creates new compliance requirements' 절",
+   "relevance": "사실: 원격 접속 허가 의무가 법안에 들어 있다. 추론: 중국 고객이 제3국 클라우드로 NVIDIA 칩을 빌려 쓰는 길이 좁아지고, 대상 칩을 빌려주는 클라우드 사업자와 중국 임차 기업에도 닿는다.",
+   "channel": "press",
+   "conditional_impact": "재검토: NVIDIA ⑤ 수출 통제 전선, Alibaba 의 해외 연산 접근, Microsoft·Amazon 클라우드의 고객 확인 의무를 다시 본다.",
+   "horizon": "medium — 서명과 상무부 규칙 제정이 남았다",
+   "counter_evidence": [],
+   "unverified": [
+    "대통령 서명 여부",
+    "원격 접속 규칙의 연산량 기준"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-nvidia-159",
+   "company_id": "nvidia",
+   "factors": [
+    "F5",
+    "F8"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-nvidia-20261223-investing-trump-bill",
+   "published_at_utc": "2026-12-23T00:00:00Z",
+   "title": "트럼프 대통령은 2026-12-22 수출통제현대화법에 유보적 입장을 보이며 서명도 거부권 행사도 정하지 않았다",
+   "excerpt": "According to an interview with The Wall Street Journal, the president said the measure \"could drive these stocks down very substantially,\" … While declining to commit to a signature or veto, telling reporters \"We'll see.\"",
+   "locator": "본문 1·3번째 문단",
+   "relevance": "사실: 법안은 대통령 책상에 있고 서명이 정해지지 않았다. 추론: 거부권이나 회기 종료(2027-01-03)에 따른 폐기 가능성이 남는다.",
+   "channel": "press",
+   "conditional_impact": "재검토: 법 시행 여부가 정해진 뒤 ⑤ 수출 통제 전선을 다시 본다.",
+   "horizon": "short — 회기 종료 전에 결론이 난다",
+   "counter_evidence": [],
+   "unverified": [
+    "대통령의 최종 결정"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-nvidia-160",
+   "company_id": "nvidia",
+   "factors": [
+    "F5",
+    "F9"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-nvidia-20261222-3843e44f",
+   "published_at_utc": "2026-12-22T00:00:00Z",
+   "title": "S&P 는 2026-12-22 NVIDIA 장기 신용등급을 AA 에서 AA- 로 내리고 전망을 부정적으로 두었다",
+   "excerpt": "\"NVIDIA's business and financial fundamentals remain strong but potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said in the report.",
+   "locator": "본문 2~4번째 문단",
+   "relevance": "사실: 등급 하향 사유는 수출 통제 위반 가능성, 진행 중인 조사, 경영진 감독 미비다. 추론: 재무 체력이 아니라 거버넌스 위험에 따른 하향이며 여전히 투자등급 상위다.",
+   "channel": "press",
+   "conditional_impact": "재검토: ⑨ 재무 신뢰 단서와 ⑤ 비용형 전선 근거 문장을 다시 본다.",
+   "horizon": "medium — 조사 결과에 따라 추가 하향 가능",
+   "counter_evidence": [
+    "등급은 여전히 투자등급 상위이고 S&P 는 사업·재무 기초가 견조하다고 적었다."
+   ],
+   "unverified": [],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-nvidia-161",
+   "company_id": "nvidia",
+   "factors": [
+    "F1",
+    "F5",
+    "F8"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-nvidia-20261215-d3a1d595",
+   "published_at_utc": "2026-12-15T00:00:00Z",
+   "title": "NVIDIA 가 미국 수출 규정을 충족하는 L20·RTX Pro 등 네 제품의 중국 출하 중단을 고객에게 알렸다는 보도가 있다",
+   "excerpt": "Nvidia has told Chinese customers it is suspending shipments of several AI chips it is permitted to sell to China under U.S. export controls, two people familiar with the matter said … The suspension covers four products, ​including the L20, RTX Pro 5000 and RTX Pro 6000D",
+   "locator": "본문 첫 세 문단",
+   "relevance": "사실: 익명 소식통 두 명의 말이며 NVIDIA 는 답하지 않았다. 추론: 허용 제품까지 멈추면 중국 매출 공백이 커지고 중국 고객은 대체 칩을 찾는다.",
+   "channel": "press",
+   "conditional_impact": "재검토: ⑧ 지정학 축의 중국 노출, ⑤ 중국 전선, ① Data Center 대체 공급을 다시 본다.",
+   "horizon": "short — 중단 기간이 알려지지 않았다",
+   "counter_evidence": [],
+   "unverified": [
+    "중단 사유와 기간",
+    "NVIDIA 의 확인"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-nvidia-162",
+   "company_id": "nvidia",
+   "factors": [
+    "F1",
+    "F7",
+    "F9"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-nvidia-20261215-yahoo-amazon-terms",
+   "published_at_utc": "2026-12-15T00:00:00Z",
+   "title": "NVIDIA 가 Amazon 에 364일, Meta 에 90일의 칩 대금 지급 유예를 주었다는 FT 보도가 있다",
+   "excerpt": "The contract gives Amazon 364 days to pay for deliveries of Nvidia's most advanced graphics processing units, the FT said, citing unnamed people familiar with the terms. In a separate deal, Meta Platforms Inc. secured a 90-day stay for its deliveries of Nvidia GPUs, according to the report.",
+   "locator": "본문 2번째 문단",
+   "relevance": "사실: FT 를 옮긴 보도이며 회사 공시는 투자등급 고객에게 최대 1년의 지급 조건을 줄 수 있다고만 적는다. 추론: 자체 칩을 가진 대형 고객에게 조건을 양보해 물량을 지키는 정황이다.",
+   "channel": "press",
+   "conditional_impact": "재검토: ① 전환비용·고객 협상력, ⑦ 공급자 신용 제공, ⑨ 운전자본 추세 문장을 다시 본다. Amazon·Meta 판단에도 닿는다.",
+   "horizon": "medium — 다음 10-Q 회수일수에서 확인된다",
+   "counter_evidence": [
+    "Amazon 은 2026년 8월 NVIDIA GPU 200만 개를 추가로 사기로 했다고 같은 기사가 적는다."
+   ],
+   "unverified": [
+    "FT 원문과 계약 금액",
+    "회사 확인"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-nvidia-163",
+   "company_id": "nvidia",
+   "factors": [
+    "F5",
+    "F8"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-nvidia-20261221-eb256568",
+   "published_at_utc": "2026-12-21T00:00:00Z",
+   "title": "싱가포르 당국은 NVIDIA 고객 Megaspeed 에 추가 법적 조치의 근거를 찾았고 조사관을 임명했다",
+   "excerpt": "Singapore’s prosecutors have found a legal basis for further action against Nvidia customer Megaspeed and could make an announcement within days. … Separately, Singapore has also appointed an inspector with broad powers to examine Megaspeed and some related companies.",
+   "locator": "Key Points 첫 두 줄",
+   "relevance": "사실: 조치 대상은 Megaspeed 이며 NVIDIA 가 아니다. 추론: 조사 범위가 늘어 NVIDIA 의 수출 통제 준수 조사와 평판 위험이 이어진다.",
+   "channel": "press",
+   "conditional_impact": "재검토: Megaspeed 관련 조사 문장을 다시 본다.",
+   "horizon": "short — 며칠 안 발표 예고",
+   "counter_evidence": [],
+   "unverified": [
+    "NVIDIA 에 대한 싱가포르의 조치 여부"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-nvidia-164",
+   "company_id": "nvidia",
+   "factors": [
+    "F5",
+    "F9"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-nvidia-20261216-ap-nyag",
+   "published_at_utc": "2026-12-16T00:00:00Z",
+   "title": "뉴욕주 법무장관실이 NVIDIA 를 민사 조사하며 2026년 11월 중순 소환장을 보냈다는 AP 보도가 있다",
+   "excerpt": "Attorney General Letitia James’ office issued subpoenas to Nvidia in mid-November seeking information about what the company knew about Huang’s activities and any communications the company may have had with the Trump administration regarding the situation, the person said.",
+   "locator": "본문 2번째 문단",
+   "relevance": "사실: 익명 소식통 한 명의 말이며 형사가 아닌 민사 조사 초기 단계다. 추론: 10-Q 의 여러 주 당국 조사 가운데 하나가 뉴욕으로 특정된다.",
+   "channel": "press",
+   "conditional_impact": "재검토: NVIDIA 조사 관련 우발 위험 문장을 다시 본다.",
+   "horizon": "medium — 초기 단계",
+   "counter_evidence": [],
+   "unverified": [
+    "조사 범위와 결과"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-nvidia-165",
+   "company_id": "nvidia",
+   "factors": [
+    "F1",
+    "F4",
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-nvidia-20261222-bnt-hf-eu",
+   "published_at_utc": "2026-12-22T00:00:00Z",
+   "title": "EU 집행위원회는 2026-12-21 NVIDIA 의 Hugging Face 인수를 기업결합 심사하겠다고 확인했고, 미 상원의원 4명은 법무부에 면밀한 심사를 요청했다",
+   "excerpt": "the European Commission confirmed on 21 December 2026 that it would assess the transaction under the European Union’s merger control framework. The development follows a referral request submitted by Nvidia in November",
+   "locator": "본문 첫 문단",
+   "relevance": "사실: NVIDIA 가 EU 로의 회부를 직접 신청했고 정식 신고와 승인은 남았다. 추론: 종결 시점과 조건의 불확실성이 커진다.",
+   "channel": "press",
+   "conditional_impact": "재검토: 종결 전 인수를 ①·④ 에 넣지 않는 판단의 전제를 확인한다.",
+   "horizon": "medium — 2027 상반기 종결 예정",
+   "counter_evidence": [],
+   "unverified": [
+    "EU 집행위원회 원문 발표"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-nvidia-166",
+   "company_id": "nvidia",
+   "factors": [
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-nvidia-20261222-silicon-hf-senators",
+   "published_at_utc": "2026-12-22T00:00:00Z",
+   "title": "워런 등 미 민주당 상원의원들이 법무부에 Hugging Face 인수를 안보·경쟁 측면에서 심사하라고 요청했다",
+   "excerpt": "Warren co-wrote a letter with other Senate Democrats to the Justice Department calling for the deal to be analysed over its safety, competition and national security implications.",
+   "locator": "본문 중간 서한 문단",
+   "relevance": "사실: 의원 서한이며 당국의 조치는 아니다. 추론: 미국 반독점 심사 압력이 높아진다.",
+   "channel": "press",
+   "conditional_impact": "재검토: ⑤ 비용형 전선의 미국 반독점 문장을 다시 본다.",
+   "horizon": "medium — 심사 진행에 달림",
+   "counter_evidence": [],
+   "unverified": [],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-nvidia-167",
+   "company_id": "nvidia",
+   "factors": [
+    "F1",
+    "F5"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-0000002488-26-000188",
+   "published_at_utc": "2026-11-03T00:00:00Z",
+   "title": "AMD 는 랙 단위 Helios(MI450)에서 Anthropic·Meta·Microsoft·OpenAI·Oracle 이 모델과 작업을 돌리고 있다고 발표했다",
+   "excerpt": "Anthropic, Meta, Microsoft, OpenAI and Oracle Cloud Infrastructure are running models and workloads on the first AMD Helios ™ rackscale solutions, powered by AMD Instinct MI450 Series GPUs",
+   "locator": "Recent Highlights 첫 항목",
+   "relevance": "사실: AMD 회사 발표다. 추론: NVIDIA 랙 시스템의 대체재가 주요 고객에게 출하돼 돌고 있다. 배치 물량과 성능 격차는 이 문장으로 알 수 없다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: ① Data Center 대체 공급 칸과 ⑤ 주요 상대의 대체 구매 근거를 다시 본다.",
+   "horizon": "medium — 다음 분기 실적에서 물량이 드러난다",
+   "counter_evidence": [],
+   "unverified": [
+    "고객별 배치 규모"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-nvidia-168",
+   "company_id": "nvidia",
+   "factors": [
+    "F1",
+    "F2"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-nvidia-20261222-75420612",
+   "published_at_utc": "2026-12-22T00:00:00Z",
+   "title": "SemiAnalysis 시험에서 OpenAI 모델이 짠 코드를 쓴 AMD 칩이 공개 소프트웨어를 쓴 Blackwell 보다 토큰당 비용이 낮았고, 같은 코드를 쓰면 Blackwell 이 앞섰다는 보도가 있다",
+   "excerpt": "On Monday, SemiAnalysis said code from OpenAI helped an AMD chip run an AI model for as little as half the cost of Nvidia's Blackwell. … AMD's chip came out cheaper than a Blackwell running the best public software, but Blackwell won when both used OpenAI's code, according to one estimate.",
+   "locator": "본문 2·6번째 문단",
+   "relevance": "사실: 모델 하나(Moonshot Kimi)의 시험을 옮긴 2차 보도다. 추론: AI 가 커널을 짜면 CUDA 에 쌓인 소프트웨어 우위에 기대는 전환비용이 낮아질 수 있다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: ① Data Center 전환비용과 대체 공급, ② 칩 설계 층의 소프트웨어 우위 문장을 다시 본다.",
+   "horizon": "medium — 한 모델 시험이라 일반화 확인이 필요하다",
+   "counter_evidence": [
+    "같은 코드를 쓰면 Blackwell 이 달러당 2.7배 일을 했다는 추정이 함께 실렸다."
+   ],
+   "unverified": [
+    "SemiAnalysis 원문"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-nvidia-169",
+   "company_id": "nvidia",
+   "factors": [
+    "F1",
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-nvidia-20261222-gsmarena-intel-china",
+   "published_at_utc": "2026-12-22T00:00:00Z",
+   "title": "ByteDance·Alibaba·Tencent 가 Intel 의 Crescent Island 칩 200만 개 넘게를 사겠다고 약속했으나 확정 주문은 없다는 보도가 있다",
+   "excerpt": "ByteDance, Alibaba, and Tencent are among the customers that have committed to buy more than 2 million Crescent Island chips combined, according to three people familiar with the matter. No firm orders have been placed yet, though.",
+   "locator": "본문 3번째 문단",
+   "relevance": "사실: 익명 소식통 보도이고 칩은 고객 시험 출하 단계다. 추론: NVIDIA 의 중국 공백을 다른 공급자가 채우려 한다. Alibaba 의 연산 조달에도 닿는다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: ⑤·⑧ 중국 시장 상실 문장을 다시 본다.",
+   "horizon": "long — 양산 출하 전",
+   "counter_evidence": [],
+   "unverified": [
+    "확정 주문",
+    "Reuters 원문"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-nvidia-170",
+   "company_id": "nvidia",
+   "factors": [
+    "F5",
+    "F8"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-nvidia-20261218-4886cb13",
+   "published_at_utc": "2026-12-18T00:00:00Z",
+   "title": "NVIDIA 가 네오클라우드에 하위 이용자 확인과 수출 통제 위반 신고를 요구하기 시작했고 일부 출하가 늦어질 것으로 예상된다는 보도가 있다",
+   "excerpt": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
+   "locator": "Key Points 첫 줄",
+   "relevance": "사실: CNBC 가 본 준수 문서에 관한 보도다. 추론: 수출 통제 준수 부담이 NVIDIA 의 클라우드 고객에게 넘어간다.",
+   "channel": "press",
+   "conditional_impact": "재검토: ⑧ 지정학 축과 ⑤ 고객 관계 문장을 다시 본다.",
+   "horizon": "short",
+   "counter_evidence": [],
+   "unverified": [
+    "지연 규모"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-nvidia-171",
+   "company_id": "nvidia",
+   "factors": [
+    "F7",
+    "F8",
+    "F9"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-nvidia-20261213-khaleej-rental",
+   "published_at_utc": "2026-12-13T00:00:00Z",
+   "title": "NVIDIA 는 해외 지역 클라우드에 공급하는 시스템의 소유권을 팔지 않고 보유하겠다고 밝혔다",
+   "excerpt": "CEO Jensen Huang said on Thursday that Nvidia would retain ownership of the computer systems it supplies to regional cloud providers, a move aimed at tackling chip smuggling to China amid mounting scrutiny of the company's export-control compliance.",
+   "locator": "본문 2번째 문단",
+   "relevance": "사실: CEO 의 의회 사전 발언이며 요율과 시작 규모는 공시되지 않았다. 추론: 감가·잔존가치 위험과 고객 신용 위험이 NVIDIA 재무상태표로 옮겨 온다.",
+   "channel": "press",
+   "conditional_impact": "재검토: ⑦ 공급자 신용 제공 구조, ⑨ 자산·현금흐름 추세를 다음 공시에서 다시 본다.",
+   "horizon": "long — 다음 10-K 부터 드러난다",
+   "counter_evidence": [],
+   "unverified": [
+    "적용 물량과 회계 처리"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-nvidia-172",
+   "company_id": "nvidia",
+   "factors": [
+    "F1"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-0000002488-26-000188",
+   "published_at_utc": "2026-11-03T00:00:00Z",
+   "title": "AMD 는 2026년 3분기에 PC·게임용 칩 37억 달러, 자동차·산업용 임베디드 칩 11억 달러를 팔았다",
+   "excerpt": "Client and Gaming segment revenue was $3.7 billion, down 8% year-over-year. Client business revenue was $2.9 billion, up 7% year-over-year, driven by sales of AMD Ryzen™ mobile processors. … Embedded segment revenue was $1.1 billion, up 29% year-over-year, led by growth in aerospace and defense, automotive, communications and industrial end markets.",
+   "locator": "Segment Summary",
+   "relevance": "사실: AMD 의 부문 매출이다. 추론: NVIDIA Edge Computing 의 PC·게임·자동차용 칩에는 지금 팔리는 대체재가 있다. 성능 격차 측정은 아니다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: ① Edge Computing 대체 공급 칸을 다시 본다.",
+   "horizon": "medium — 분기 실적",
+   "counter_evidence": [],
+   "unverified": [
+    "제품별 성능 격차",
+    "로봇·AI-RAN 칩의 대체재"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-nvidia-173",
+   "company_id": "nvidia",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-nvidia-20261205-techpowerup-jpr",
+   "published_at_utc": "2026-12-05T00:00:00Z",
+   "title": "Jon Peddie Research 집계에서 2026년 3분기 데스크톱 그래픽카드 출하 점유율은 NVIDIA 약 89%, AMD 약 9%, Intel 약 2% 다",
+   "excerpt": "NVIDIA still owns the vast majority of the market with roughly 89% share, though that's down 0.7 points from the previous quarter. AMD, however, gained 0.65 points to about 9%, while Intel also inched up 0.05 points and sits around 2%.",
+   "locator": "본문 2번째 문단",
+   "relevance": "사실: 독립 조사의 출하 점유율을 옮긴 보도다. 추론: 대체재는 출하되지만 게임용 그래픽카드의 격차는 크다. 데스크톱 애드인 보드만 재며 Edge Computing 전체의 시장은 아니다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: ① Edge Computing 대체 공급 칸을 다시 본다.",
+   "horizon": "medium — 분기 조사",
+   "counter_evidence": [],
+   "unverified": [
+    "Jon Peddie Research 원문"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  }
+ ],
+ "triggers": [
+  {
+   "trigger_id": "TRG-013",
+   "status": "watching",
+   "finding": "미 의회는 2026-12-21 첨단 AI 칩 중국 수출 차단과 원격 접속 허가를 담은 수출통제현대화법을 통과시켰으나, 트럼프 대통령은 12-22 서명 여부를 정하지 않았다. 중국 당국의 구매 허용 발표는 2026-12-14~12-23 기사에서 찾지 못했다(근거 EV-nvidia-157, EV-nvidia-159).",
+   "deadline": "2027-03-31",
+   "evidence_ids": [
+    "EV-nvidia-157",
+    "EV-nvidia-158",
+    "EV-nvidia-159"
+   ],
+   "source_ids": [],
+   "observation": "수출통제현대화법(S.6088)은 2026-12-21 상·하원을 통과해 대통령 결정을 기다린다. NVIDIA 는 미국 규정을 충족하는 중국용 AI 칩 네 제품의 출하도 멈췄다는 보도가 있다. NVIDIA ⑤ 는 미국 수출 통제(판매 금지 진행 중)와 중국 정부의 구매 억제를 비용형 전선으로 센다."
+  },
+  {
+   "trigger_id": "TRG-015",
+   "status": "watching",
+   "finding": "EU 집행위원회는 2026-12-21 Hugging Face 인수를 심사하겠다고 확인했고, 미 상원의원들은 법무부에 심사를 요청했다. 종결이나 구조 변경 공시는 없다(근거 EV-nvidia-165, EV-nvidia-166).",
+   "deadline": "2027-06-30",
+   "evidence_ids": [
+    "EV-nvidia-165",
+    "EV-nvidia-166"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-042",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 기사에서 보증 발동 지급이나 부채 계상에 관한 새 공시를 찾지 못했다. S&P 의 등급 하향 사유는 수출 통제와 감독 문제이며 보증 발동이 아니다(근거 EV-nvidia-160).",
+   "deadline": "2027-03-31",
+   "evidence_ids": [
+    "EV-nvidia-160"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-081",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사에서 SpaceX 의 400억 달러 GPU 자금 조달 종결이나 NVIDIA 의 보증·출자 참여에 관한 새 발표를 찾지 못했다. 다음 확인은 SpaceX 연간 보고 뒤가 되도록 기한을 늦춘다.",
+   "deadline": "2027-03-31",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-102",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사에서 NVIDIA 와 Reflection AI 의 인수·라이선스·투자 계약 발표를 찾지 못했다.",
+   "deadline": "2027-03-31",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-171",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사에서 Microsoft 나 다른 하이퍼스케일 고객의 주력 추론이 자체 칩으로 옮겨 갔다는 공시나 NVIDIA 의 고객 비중 감소 공시를 찾지 못했다.",
+   "deadline": "2027-02-28",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-260",
+   "status": "watching",
+   "finding": "Amazon 과 Meta 에 지급 유예를 주었다는 보도는 있으나 두 회사의 NVIDIA 매출 비중이나 주요 고객 지위를 밝힌 공시·1차 발표는 2026-12-14~12-23 에 찾지 못했다(근거 EV-nvidia-162).",
+   "deadline": "2027-03-31",
+   "evidence_ids": [
+    "EV-nvidia-162"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-261",
+   "status": "watching",
+   "finding": "가격 인상 뒤의 2028 회계연도 분기 실적은 아직 없고, 2026-12-14~12-23 기사에서 가격 인상에 관한 새 회사 발표를 찾지 못했다.",
+   "deadline": "2027-09-30",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-262",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사에서 중국 반독점 당국의 최종 처분이나 조사 종결 발표를 찾지 못했다.",
+   "deadline": "2027-03-31",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-395",
+   "status": "watching",
+   "finding": "FT 를 옮긴 보도는 연장 지급 조건 고객을 Amazon(364일)과 Meta(90일)로 지목했으나 NVIDIA 공시는 이름과 금액을 밝히지 않았고 다음 10-Q·10-K 는 아직 없다(근거 EV-nvidia-162).",
+   "deadline": "2027-06-30",
+   "evidence_ids": [
+    "EV-nvidia-162"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-396",
+   "status": "watching",
+   "finding": "뉴욕주 민사 조사 보도와 싱가포르의 Megaspeed 추가 조치 예고, S&P 등급 하향이 있었으나 독립 조사 결과나 처분·벌금을 확인하는 NVIDIA 공시는 2026-12-23 까지 찾지 못했다(근거 EV-nvidia-160, EV-nvidia-163, EV-nvidia-164).",
+   "deadline": "2027-05-31",
+   "evidence_ids": [
+    "EV-nvidia-160",
+    "EV-nvidia-163",
+    "EV-nvidia-164"
+   ],
+   "source_ids": []
+  }
+ ],
+ "new_triggers": [],
+ "notes": [
+  "nvidia.F5/F8 법안: 수출통제현대화법(S.6088)은 상원(만장일치)·하원(331-0, 12-21) 통과, 2026-12-23 현재 대통령 서명 전이다. 서명하지 않고 회기(2027-01-03)가 끝나면 폐기될 수 있다(폐기 방식은 1차 자료로 확인하지 못했다). 내용은 첨단 칩 대중 수출 18개월 이상 금지(OVERWATCH), 클라우드 원격 접속 허가(상무부 60일 내 규칙), 칩 위치 확인, 반도체 장비 수출 차단(MATCH, 동맹 150일), 모델 탈취 제재, 벌금 상향이다(EV-nvidia-157, 158, 159).",
+  "다른 회사: alibaba(F5·F8) 원격 접속 허가와 중국용 칩 중단·Intel 구매 약속(EV-nvidia-157, 158, 161, 169). microsoft·amazon(F5·F8) 클라우드 원격 접속 고객 확인 의무(EV-nvidia-158). tsmc(F8) MATCH 의 장비 조항은 중국 장비 판매를 막는 것이고 면허 신청자의 파운드리 물량 전용 금지 증명 조항이 있어 간접으로만 닿는다. TSMC 에 직접 부과되는 의무는 확인하지 못했다. ASML 은 채점 대상 여부에 따라 본다.",
+  "다른 회사: amazon(F7·F9)·meta(F7·F9) 지급 유예 보도(EV-nvidia-162). amd 관련 대체재(EV-nvidia-167, 168, 172)는 anthropic·openai·meta·microsoft 의 공급자 다변화에도 닿는다. openai(F1·F2) 커널 작성 모델 시험(EV-nvidia-168).",
+  "nvidia.F1.edge_computing: AMD 부문 매출(EV-nvidia-172)과 JPR 점유율(EV-nvidia-173)로 PC·게임 칩 대체재 출하가 확인된다. 그래픽카드는 NVIDIA 89% 로 격차가 크다. 자동차는 AMD 임베디드 매출에 포함된다고만 적혀 있고, 로봇·AI-RAN 용 대체재는 따로 확인하지 못했다.",
+  "nvidia.F1.data_center: AMD Helios 가동(EV-nvidia-167, 2026-11-03 발표)은 '대체재 출하' 를 보강한다.",
+  "못 푼 것: 10% 이상 고객 이름, 최대 파트너 긴장, 가격 실측은 새 자료가 없다. Reuters 의 Intel 중국 기사 원문과 The Hill 의 트럼프 발언 기사는 봇 확인 화면으로 열지 않았다. FT 지급 유예 원문은 403 이다."
+ ]
+}
