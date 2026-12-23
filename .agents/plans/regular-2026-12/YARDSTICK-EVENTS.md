@@ -97,7 +97,7 @@
 | anthropic | SpaceX(Cursor) | 2026년 1~9월 10% 초과 고객 없음(anthropic-260) | 전선 아님. 유지 |
 | oracle | SpaceX(xAI) | 2024~2026 회계연도에 10% 이상 고객 없음(oracle-043). xAI 는 그 창 안의 고객이다 | **전선에서 뺀다** |
 | oracle | Google | 계약이 그 창 뒤에 맺어졌다 | 구조형 미확인 유지 |
-| amazon | Oracle | Amazon 최근 1년 매출의 10%(약 $79.7B)가 Oracle 의 최근 1년 매출 $77.8B 보다 크다. Oracle 이 매출을 다 써도 닿지 않는다 | **전선에서 뺀다** |
+| amazon | Oracle | Amazon 최근 1년 매출의 10%(약 $79.7B)가 Oracle 의 최근 1년 매출 $77.8B 보다 크다. 최근 1년으로 재면 Oracle 이 매출을 다 써도 닿지 않는다. 최근 분기만 보면 Oracle 매출 $22.1B 가 Amazon 매출의 10%($20.2B)를 넘지만 분기 영업비용은 $14.7B 로 못 미친다 | **전선에서 뺀다** |
 | spacex-xai | Google | 고객 A·B 가 익명이다 | 구조형 미확인 유지 |
 | nvidia | Alphabet·Amazon·Microsoft·Meta·OpenAI | 직접 고객 셋이 14%·11%·11% 이나 익명이다(nvidia-137) | 다섯 모두 구조형 미확인 유지 |
 | openai | SpaceX(Cursor) | 고객 비중 미공시 | 구조형 미확인 유지 |
@@ -133,7 +133,7 @@ oracle 에 규칙 전선만 더하고 xAI 를 두면 적대는 −8.32, 점수�
 
 | 고객 | 읽기 | 같은 읽기를 댈 회사 |
 |---|---|---|
-| Anthropic | 최근 1년 FCF −$4,096M, 매출 $35,282M. 자기 영업이익이 아니라 조달로 약정을 감당한다 | alphabet, amazon, microsoft, spacex-xai |
+| Anthropic | 최근 1년(2025-10~2026-09) 영업손실 $4,096M, 매출 $35,282M. 잉여현금흐름은 +$5,011M(영업현금흐름 5,956 − 설비투자 945)로 플러스지만, 약 $765.0B 의 확정 약정은 자기 영업이익이 아니라 조달로 감당한다 | alphabet, amazon, microsoft, spacex-xai |
 | OpenAI | 영업손실과 진행 중인 자금 조달(openai-191, openai-192 보도) | microsoft, amazon, oracle, nvidia |
 | SpaceX(xAI·Cursor) | 최근 1년 FCF 가 음수이고 금융리스로 GPU 를 산다 | oracle, tesla, anthropic, openai |
 | Amazon·Meta·Google·Microsoft | 자기 영업이익으로 낸다. 지급 유예가 있어도 같다 | nvidia, oracle |
