@@ -1,0 +1,1224 @@
+{
+ "sources": [
+  {
+   "source_id": "SRC-WEB-alibaba-20261117-jd-q3",
+   "title": "JD Announces Third Quarter 2026 Results",
+   "publisher": "MENAFN (JD.com 보도자료 전재)",
+   "url": "https://menafn.com/1111974386/JD-Announces-Third-Quarter-2026-Results",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "be16065525da80d34a8fa65fedb80bb436cfb5ce3de344235d6e6ee98b23f1c3",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 받아 읽었다.",
+   "kind": "news",
+   "company_id": "alibaba",
+   "published_at_utc": "2026-11-17T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-alibaba-20261127-meituan-q3",
+   "title": "Meituan posts second straight quarterly profit as delivery subsidy war eases",
+   "publisher": "South China Morning Post",
+   "url": "https://www.scmp.com/tech/big-tech/article/3376041/meituan-logs-second-straight-quarterly-profit-it-fends-alibaba-jd-instant-retail",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "cabcbd1efb5316bb99802a02575b0c7077f509ef11ff5e3e02f03b0f024e76a2",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 받아 읽었다.",
+   "kind": "news",
+   "company_id": "alibaba",
+   "published_at_utc": "2026-11-27T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-alibaba-20261119-pdd-q3",
+   "title": "PDD Holdings Announces Third Quarter 2026 Unaudited Financial Results",
+   "publisher": "finviz (GlobeNewswire 전재)",
+   "url": "https://finviz.com/news/425032/pdd-holdings-announces-third-quarter-2026-unaudited-financial-results",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "85b9a4bd3f2aef133199e4fd21c5dc26c301afa40af99a17bf42701dd6ff528c",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 받아 읽었다.",
+   "kind": "news",
+   "company_id": "alibaba",
+   "published_at_utc": "2026-11-19T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-alibaba-20261110-sea-q3",
+   "title": "Sea Limited Reports Third Quarter 2026 Results",
+   "publisher": "finviz (Business Wire 전재)",
+   "url": "https://finviz.com/news/419799/sea-limited-reports-third-quarter-2026-results",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "c4f850d31eab94e3b02544cb76deb5a9aab5029caf3209d67363eb87fe85ebb8",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 받아 읽었다.",
+   "kind": "news",
+   "company_id": "alibaba",
+   "published_at_utc": "2026-11-10T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-alibaba-20261026-focus-q3",
+   "title": "焦点科技投资者关系活动记录 (2026年三季报)",
+   "publisher": "同花顺",
+   "url": "https://news.10jqka.com.cn/20261026/c681104742.shtml",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "4a0cd4876c3e38da517b987df2946bcafb3ad4644b7c3dcbbd1640dcea419f4e",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 받아 읽었다.",
+   "kind": "news",
+   "company_id": "alibaba",
+   "published_at_utc": "2026-10-26T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-alibaba-20260904-jdi-h1",
+   "title": "JD Industrials Half-Year 2026 Results: Revenue Up 27.4%, Net Profit Reaches RMB 619.16 Million",
+   "publisher": "Tiger Brokers (Bulletin Express)",
+   "url": "https://www.itiger.com/news/1104457368",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "d2b6b42c08b8e276516e66900072ae2a3850219dc9936a6f45ee6e7a63e2d4fb",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 받아 읽었다.",
+   "kind": "news",
+   "company_id": "alibaba",
+   "published_at_utc": "2026-09-04T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-alibaba-20260714-questmobile-h1",
+   "title": "QuestMobile 2026年上半年AI应用市场盘点",
+   "publisher": "澎湃号 (QuestMobile)",
+   "url": "https://m.thepaper.cn/newsDetail_forward_33582491",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "f5728c0ad86921318a40af80c7662ce09b0a62613baba89ff1bea3d5c1804f8a",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 받아 읽었다.",
+   "kind": "news",
+   "company_id": "alibaba",
+   "published_at_utc": "2026-07-14T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-alibaba-20261103-chaincatcher-qwen",
+   "title": "Qianwen had 158 million monthly active users in September, a year-on-year increase of 5077%",
+   "publisher": "ChainCatcher",
+   "url": "https://www.chaincatcher.com/en/article/2301251",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "76088fbf14b92666569b1d31e9b0df532e75384935d2c023a5c5d9fea4ecf2c9",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 받아 읽었다.",
+   "kind": "news",
+   "company_id": "alibaba",
+   "published_at_utc": "2026-11-03T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-alibaba-20261218-213674cf",
+   "title": "Alibaba’s HappyWan model powers AI revenue as Chinese tech giant surpasses growth target",
+   "publisher": "South China Morning Post",
+   "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "e584ac7bee77580b969b55637f654c8e9dec5612510a8994c74ba0a9d6e40259",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 받아 읽었다.",
+   "kind": "news",
+   "company_id": "alibaba",
+   "published_at_utc": "2026-12-18T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-alibaba-20261214-c4fe5bf1",
+   "title": "Alibaba’s $12 AI video model could pressure ByteDance and Google",
+   "publisher": "Cryptopolitan",
+   "url": "https://www.cryptopolitan.com/alibaba-ai-video-model-bytedance-google/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "c4749bfdb9ad0d6a96d855861ec16abe3a8ce0672052f6a494b067bd37d48d3f",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 받아 읽었다.",
+   "kind": "news",
+   "company_id": "alibaba",
+   "published_at_utc": "2026-12-14T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-alibaba-20261216-nvidia-halt",
+   "title": "NVIDIA Halts RTX PRO 5500 and RTX PRO 6000D Shipments to China",
+   "publisher": "TechPowerUp",
+   "url": "https://techpowerup.com/355841/nvidia-halts-rtx-pro-5500-and-rtx-pro-6000d-shipments-to-china",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "17c57c347e07e3a7af4f3824dbcb3afe682687c08c4ca1aab78761e8734a8407",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 받아 읽었다.",
+   "kind": "news",
+   "company_id": "alibaba",
+   "published_at_utc": "2026-12-16T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-alibaba-20261222-3670d27b",
+   "title": "US Senate Bill Targets Alibaba, Tencent and ByteDance in Wider Push to Restrict China’s Access to Advanced AI Chips",
+   "publisher": "Tekedia",
+   "url": "https://www.tekedia.com/us-senate-bill-targets-alibaba-tencent-and-bytedance-in-wider-push-to-restrict-chinas-access-to-advanced-ai-chips/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "7600d706f27cf1dc9d5f2204d3ea658f8069fb1c8b32ad460bb52f8b28729bcb",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 받아 읽었다.",
+   "kind": "news",
+   "company_id": "alibaba",
+   "published_at_utc": "2026-12-22T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-alibaba-20261222-51c0c6cd",
+   "title": "ByteDance, Alibaba, Tencent pledge to buy 2 million Intel AI chips as Nvidia falters",
+   "publisher": "South China Morning Post (Reuters)",
+   "url": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "a95af748ff75259ca99c58c289abe6e33e5f679ee52a0a7037217b1e5affc20e",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 받아 읽었다.",
+   "kind": "news",
+   "company_id": "alibaba",
+   "published_at_utc": "2026-12-22T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-alibaba-20261215-d51dc1a9",
+   "title": "Firm controlled by Alibaba executive was a customer of company linked to Nvidia chip smuggling",
+   "publisher": "Lianhe Zaobao",
+   "url": "https://www.zaobao.com.sg/en/news/china/firm-controlled-alibaba-executive-was-customer-company-linked-nvidia-chip-smuggling",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "e73fe84b9f1007a058aca586a6a829727254dfdd0c16fed04bd3ad4335fe991e",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 받아 읽었다.",
+   "kind": "news",
+   "company_id": "alibaba",
+   "published_at_utc": "2026-12-15T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-alibaba-20261029-lobbying-injunction",
+   "title": "Alibaba wins preliminary injunction against Pentagon lobbying rule",
+   "publisher": "The Star (SCMP)",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/29/alibaba-wins-preliminary-injunction-against-pentagon-lobbying-rule",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "918d7749033f5216baa4bc938faf043ddd54a36c304a0f3bd8b6097c6ad0d692",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 받아 읽었다.",
+   "kind": "news",
+   "company_id": "alibaba",
+   "published_at_utc": "2026-10-29T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-alibaba-20261215-a6a26347",
+   "title": "Apple Intelligence Launches in China With Alibaba Qwen Behind Sign-In; Siri AI Withheld",
+   "publisher": "Tech Times",
+   "url": "https://www.techtimes.com/articles/332605/20261215/apple-intelligence-launches-china-alibaba-qwen-behind-sign-siri-ai-withheld.htm",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "83414a3c8e27f18d7aa920731ed04495b8ec15ae1ce6dcd6149079b6ceddaeb7",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 받아 읽었다.",
+   "kind": "news",
+   "company_id": "alibaba",
+   "published_at_utc": "2026-12-15T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-alibaba-20261221-fd3289f9",
+   "title": "Memory Chip Contracts Under Strain: Alibaba, ByteDance, Tencent Reportedly Seek Cuts",
+   "publisher": "Tech Times",
+   "url": "https://www.techtimes.com/articles/332816/20261221/memory-chip-contracts-under-strain-alibaba-bytedance-tencent-reportedly-seek-cuts.htm",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "9f3b8fa1bea864a0a8fb03aee6ec7ad9d960356b50e6eb83a95d2d3deadeb17a",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 받아 읽었다.",
+   "kind": "news",
+   "company_id": "alibaba",
+   "published_at_utc": "2026-12-21T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-EDGAR-0001628280-26-077444",
+   "title": "SpaceX 8-K (2026-12-04) Item 2.03 Master Equipment Lease Agreement",
+   "publisher": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "7f0b9be6c4537d051bc5e19ed97dd9da783972f4b88b1d1d60bf838cdfa75bc9",
+   "conflict_of_interest": null,
+   "note": "sec-get 으로 제출본을 받아 읽었다.",
+   "kind": "filing",
+   "company_id": "spacex-xai",
+   "published_at_utc": "2026-12-04T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-EDGAR-0001628280-26-077534",
+   "title": "SpaceX 8-K (2026-12-07) Item 8.01",
+   "publisher": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "7e265e711d60a079b82b32f067798a893b15867689f331b808d48c51c0dd079b",
+   "conflict_of_interest": null,
+   "note": "sec-get 으로 제출본을 받아 읽었다.",
+   "kind": "filing",
+   "company_id": "spacex-xai",
+   "published_at_utc": "2026-12-07T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-EDGAR-0001628280-26-071689",
+   "title": "SpaceX 8-K (2026-11-06) Item 5.02",
+   "publisher": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026071689/spcx-20261104.htm",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "37e7a6970dc7a3e244f5f7d5b83048c99c1cb5eb52e338a26249ea6cc7729f87",
+   "conflict_of_interest": null,
+   "note": "sec-get 으로 제출본을 받아 읽었다.",
+   "kind": "filing",
+   "company_id": "spacex-xai",
+   "published_at_utc": "2026-11-06T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-spacex-xai-20260911-dcd-contract",
+   "title": "SpaceX signs compute contract valued at $13.3bn annually",
+   "publisher": "Data Center Dynamics",
+   "url": "https://datacenterdynamics.com/en/news/spacex-signs-compute-contract-valued-at-133bn-annually",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "c3396d48bf952de9b8b1a4e2594badb594faa0f1dc879f41dbd4975a0cf6a816",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 받아 읽었다.",
+   "kind": "news",
+   "company_id": "spacex-xai",
+   "published_at_utc": "2026-09-11T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-spacex-xai-20261101-eutelsat-q1",
+   "title": "Eutelsat Q1 LEO Revenue Rises 30% to €70.9M as OneWeb Offsets Video Decline",
+   "publisher": "SatNews",
+   "url": "https://satnews.com/2026/11/01/eutelsat-q1-leo-revenue-rises-30-to-e70-9m-as-oneweb-offsets-video-decline/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "1c575281ed72bf547d208ee31f38c1db6908c79a9d8eeee56ee5472c36dd4fcb",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 받아 읽었다.",
+   "kind": "news",
+   "company_id": "spacex-xai",
+   "published_at_utc": "2026-11-01T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-spacex-xai-20261120-leo",
+   "title": "Amazon Leo faces next launch after Vulcan failure: 20 Nov",
+   "publisher": "Orbital Radar",
+   "url": "https://orbitalradar.com/blog/orbital-briefing-2026-11-20",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "3dec2861a970a4bf7c188af4bd9c18d545fc86f096b2d97c5d60865df497b6c0",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 받아 읽었다.",
+   "kind": "news",
+   "company_id": "spacex-xai",
+   "published_at_utc": "2026-11-20T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-spacex-xai-20261029-tmobile-q3",
+   "title": "T-Mobile Q3 2026 Revenue Rises 7% to $23.6 Billion, Profit Jumps 27% as 5G Broadband and Fiber Drive Growth",
+   "publisher": "TelecomLead",
+   "url": "https://telecomlead.com/5g/t-mobile-q3-2026-revenue-rises-7-to-23-6-billion-profit-jumps-27-as-5g-broadband-and-fiber-drive-growth-128443",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "c709306c9ee2a184cd565a19061e928c500eabe981d4e11e7d957a97c43b2800",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 받아 읽었다.",
+   "kind": "news",
+   "company_id": "spacex-xai",
+   "published_at_utc": "2026-10-29T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-spacex-xai-20261029-reddit-q3",
+   "title": "Reddit Reports Third Quarter 2026 Results",
+   "publisher": "FinancialContent (Business Wire 전재)",
+   "url": "https://www.financialcontent.com/article/bizwire-2026-10-29-reddit-reports-third-quarter-2026-results",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "e0585eb44f596869ed18b357469b0ed01ce0eda6fed64f75e34ec7165e8780a9",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 받아 읽었다.",
+   "kind": "news",
+   "company_id": "spacex-xai",
+   "published_at_utc": "2026-10-29T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-WEB-spacex-xai-20260716-ec-x-plan",
+   "title": "Commission accepts X’s action plan to comply with Digital Services Act",
+   "publisher": "European Commission",
+   "url": "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-xs-action-plan-comply-digital-services-act",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "16e398b35530f911a25711bffdd00415e3d37ffca56ca433891ff232c4094c76",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 받아 읽었다.",
+   "kind": "news",
+   "company_id": "spacex-xai",
+   "published_at_utc": "2026-07-16T00:00:00Z"
+  },
+  {
+   "source_id": "SRC-NEWS-spacex-xai-20261218-crum-suit",
+   "title": "Family sues xAI and Musk over Grok's alleged role in a Maryland man's gambling losses and death",
+   "publisher": "Startup Fortune",
+   "url": "https://startupfortune.com/family-sues-xai-and-musk-over-groks-alleged-role-in-a-maryland-mans-gambling-losses-and-death/",
+   "accessed_at": "2026-12-23T05:00:00Z",
+   "sha256": "b67148f513da687b55aaad88612b67904acd287daab97ceaa7b6c341ee74bbe4",
+   "conflict_of_interest": null,
+   "note": "page-get 으로 원문을 받아 읽었다.",
+   "kind": "news",
+   "company_id": "spacex-xai",
+   "published_at_utc": "2026-12-18T00:00:00Z"
+  }
+ ],
+ "evidence": [
+  {
+   "evidence_id": "EV-alibaba-149",
+   "company_id": "alibaba",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-alibaba-20261117-jd-q3",
+   "published_at_utc": "2026-11-17T00:00:00Z",
+   "title": "JD.com 은 2026년 3분기에 상품 매출을 3.1% 늘렸고 JD Food Delivery·JD Logistics·JD Industrials 를 운영한다",
+   "excerpt": "Net product revenues increased by 3.1%, while net service revenues increased by 4.7% for the third quarter of 2026, compared to the third quarter of 2025. … JD Food Delivery continued to see healthy development, while overall quarterly investment narrowed significantly year-on-year",
+   "locator": "보도자료 Third Quarter 2026 Financial Results 와 New Businesses 절",
+   "relevance": "사실: 중국 직매출·물류·즉시배송·산업용 조달의 경쟁사 JD 가 2026년 3분기에도 직매출과 음식 배달을 팔고 있다. 추론: cn_ecom_direct·quick_commerce·all_others·cn_wholesale 사업의 대체재가 출하 중이다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: 알리바바 ① 직매출·즉시배송·그 밖 사업의 대체 공급 판정을 다시 본다.",
+   "horizon": "medium — 분기마다 갱신된다",
+   "counter_evidence": [],
+   "unverified": [
+    "Alibaba 대비 품질·가격 격차를 잰 독립 측정은 없다"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-alibaba-150",
+   "company_id": "alibaba",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-alibaba-20261127-meituan-q3",
+   "published_at_utc": "2026-11-27T00:00:00Z",
+   "title": "Meituan 은 2026년 3분기에 조정 순이익 19억 위안을 내며 Taobao 즉시배송·JD 와 경쟁하고 있다",
+   "excerpt": "Meituan still faces continued competition from Alibaba’s Taobao Instant Commerce and JD.com.",
+   "locator": "기사 셋째 문단",
+   "relevance": "사실: Meituan 이 2026년 9월 분기에 흑자를 내며 즉시배송·음식 배달을 팔고 있고 보조금 전쟁이 잦아들었다. 추론: quick_commerce 사업의 대체재가 출하 중이다.",
+   "channel": "press",
+   "conditional_impact": "재검토: 알리바바 ① 즉시배송 커머스의 대체 공급 판정을 다시 본다.",
+   "horizon": "medium — 분기마다 갱신된다",
+   "counter_evidence": [],
+   "unverified": [
+    "격차를 잰 독립 측정은 없다",
+    "Alibaba 는 SCMP 의 소유주다"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-alibaba-151",
+   "company_id": "alibaba",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-alibaba-20261119-pdd-q3",
+   "published_at_utc": "2026-11-19T00:00:00Z",
+   "title": "PDD 는 2026년 3분기에 온라인 마케팅 서비스 매출을 1년 전보다 12% 늘렸다",
+   "excerpt": "Revenues from online marketing services and others were RMB59.8 billion (US$8.9 billion), an increase of 12% from RMB53.3 billion in the same quarter of 2025.",
+   "locator": "Third Quarter 2026 Unaudited Financial Results 둘째 문단",
+   "relevance": "사실: 판매자 광고·수수료를 두고 겨루는 PDD 가 2026년 3분기 판매자 마케팅 매출을 12% 늘렸다. 추론: cn_ecom_cmr 사업의 대체 장터가 출하 중이고 Temu 를 가진 PDD 가 intl_retail 에서도 겨룬다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: 알리바바 ① 중국 전자상거래 고객관리의 대체 공급 판정을 다시 본다.",
+   "horizon": "medium — 분기마다 갱신된다",
+   "counter_evidence": [],
+   "unverified": [
+    "PDD 매출에서 Temu 몫은 따로 공시되지 않는다",
+    "격차를 잰 독립 측정은 없다"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-alibaba-152",
+   "company_id": "alibaba",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-alibaba-20261110-sea-q3",
+   "published_at_utc": "2026-11-10T00:00:00Z",
+   "title": "Lazada 의 경쟁 장터 Shopee 는 2026년 3분기 총거래액이 1년 전보다 23.3% 늘었다",
+   "excerpt": "GMV was US$39.7 billion for the quarter, increasing by 23.3% year-on-year.",
+   "locator": "Third Quarter 2026 Business Highlights, Shopee",
+   "relevance": "사실: 동남아 장터에서 Lazada 와 겨루는 Shopee 가 2026년 3분기에 총거래액 397억 달러를 처리했다. 추론: intl_retail 사업의 대체재가 출하 중이다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: 알리바바 ① 국제 소매의 대체 공급 판정을 다시 본다.",
+   "horizon": "medium — 분기마다 갱신된다",
+   "counter_evidence": [],
+   "unverified": [
+    "AliExpress·Trendyol 시장의 대체재는 이 자료가 재지 않는다",
+    "Lazada 와의 격차 수치는 없다"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-alibaba-153",
+   "company_id": "alibaba",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-alibaba-20261026-focus-q3",
+   "published_at_utc": "2026-10-26T00:00:00Z",
+   "title": "국제 도매 경쟁 장터 Made-in-China.com 의 유료 회원은 2026년 9월 말 31,289곳으로 1년 전보다 7% 늘었다",
+   "excerpt": "截至2026年9月30日，中国制造网(Made-in-China.com)平台收费会员数为31,289位，较上年同期增长了7%",
+   "locator": "회사 답변 첫 문단",
+   "relevance": "사실: Alibaba.com 과 같은 수출 도매 장터인 Made-in-China.com 이 유료 판매자를 늘리며 팔리고 있다. 추론: intl_wholesale 사업의 대체재가 출하 중이다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: 알리바바 ① 국제 도매의 대체 공급 판정을 다시 본다.",
+   "horizon": "medium — 분기마다 갱신된다",
+   "counter_evidence": [],
+   "unverified": [
+    "Alibaba.com 대비 격차를 잰 독립 측정은 없다"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-alibaba-154",
+   "company_id": "alibaba",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-alibaba-20260904-jdi-h1",
+   "published_at_utc": "2026-09-04T00:00:00Z",
+   "title": "중국 산업용 B2B 조달 플랫폼 JD Industrials 는 2026년 상반기 상품 매출을 28.2% 늘렸다",
+   "excerpt": "Product sales, largely MRO and BOM items, climbed 28.2% to RMB 12.29 billion, buoyed by an increase in key-account customers to about 13,000 (vs. ~11,000 a year earlier).",
+   "locator": "Revenue and Mix 둘째 항목",
+   "relevance": "사실: 기업용 도매·조달을 두고 겨루는 JD Industrials 가 2026년 상반기에 주요 고객과 상품 매출을 늘렸다. 추론: cn_wholesale 사업(1688.com)의 일부 구매에 대체재가 출하 중이다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: 알리바바 ① 중국 도매의 대체 공급 판정을 다시 본다.",
+   "horizon": "medium — 반기마다 갱신된다",
+   "counter_evidence": [
+    "JD Industrials 는 MRO·부품 조달이라 1688.com 의 일반 상품 도매와 범위가 다르다"
+   ],
+   "unverified": [
+    "격차를 잰 독립 측정은 없다"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-alibaba-155",
+   "company_id": "alibaba",
+   "factors": [
+    "F2"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-alibaba-20260714-questmobile-h1",
+   "published_at_utc": "2026-07-14T00:00:00Z",
+   "title": "千问 App 의 월간 활성 사용자는 2026년 5월 1.67억 명이고 1년 전보다 5,792.9% 늘었다",
+   "excerpt": "豆包、千问、DeepSeek构成的第一梯队月活跃用户规模分别达到3.82亿、1.67亿、1.30亿；马太效应之下，同比增长率也高度集中于第一梯队玩家，其中，豆包增长率为172.1%，千问增长率为5792.9%。",
+   "locator": "상위 AI 원생 App 단락",
+   "relevance": "사실: QuestMobile 이 같은 정의(AI 원생 App 월간 활성 사용자)로 잰 千问 App 사용자가 2026년 5월 1.67억 명이고 1년 사이 58배 남짓이다. 추론: user_platform 층의 1년 배수가 두 배를 넘는다. 다만 1년 전 값은 이름을 바꾸기 전 Tongyi 앱이고 그 사이 대규모 판촉이 있었다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: 알리바바 ② 사용자 플랫폼 층의 패러다임 적응 채택 배수를 다시 본다.",
+   "horizon": "medium — 분기마다 갱신된다",
+   "counter_evidence": [
+    "2026년 9월 값은 1.58억 명으로 6월보다 약 900만 명 적다"
+   ],
+   "unverified": [
+    "2025년 5월의 사용자 수 원값은 기사에 없다"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-alibaba-156",
+   "company_id": "alibaba",
+   "factors": [
+    "F2"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-alibaba-20261103-chaincatcher-qwen",
+   "published_at_utc": "2026-11-03T00:00:00Z",
+   "title": "千问 App 의 월간 활성 사용자는 2026년 9월 1.58억 명이고 1년 전보다 5,077% 늘었다",
+   "excerpt": "reached 158 million monthly active users, a year-on-year increase of 5077%, ranking first in growth among apps with over 100 million monthly active users.",
+   "locator": "기사 첫 문단",
+   "relevance": "사실: QuestMobile 순위를 전한 보도는 千问 App 이 2026년 9월 1.58억 명으로 1년 전보다 5,077% 늘었다고 적는다. 추론: 1년 전 값은 약 300만 명이다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: 알리바바 ② 사용자 플랫폼 층의 채택 배수를 다시 본다.",
+   "horizon": "medium — 분기마다 갱신된다",
+   "counter_evidence": [],
+   "unverified": [
+    "2025년 9월 값의 앱 이름과 정의가 지금과 같은지 원문 QuestMobile 표로 확인하지 못했다"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-alibaba-157",
+   "company_id": "alibaba",
+   "factors": [
+    "F2",
+    "F3"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-alibaba-20261218-213674cf",
+   "published_at_utc": "2026-12-18T00:00:00Z",
+   "title": "알리바바의 AI 모델·응용 서비스 연환산 매출이 300억 위안을 넘어 회계연도 목표를 석 달 일찍 채웠다",
+   "excerpt": "Alibaba Group Holding’s annualised recurring revenue (ARR) from artificial intelligence models and application services has surpassed 30 billion yuan (US$4.47 billion), hitting its financial year target three months ahead of schedule on the back of its latest video generation model.",
+   "locator": "기사 첫 문단",
+   "relevance": "사실: 회사의 AI 모델·응용 서비스 연환산 반복 매출이 2026년 12월 중순 300억 위안을 넘었고 12월 초 낸 영상 생성 모델 HappyWan 이 성장을 이끌었다. 추론: 모델·응용의 AI 유료 매출이 가속한다.",
+   "channel": "press",
+   "conditional_impact": "재검토: 알리바바 ③ 모델·응용 층 가속도와 별도 수익모델 판정을 다시 본다.",
+   "horizon": "medium — 분기 실적에서 확인한다",
+   "counter_evidence": [],
+   "unverified": [
+    "연환산 방식과 회계 매출과의 대응은 공시되지 않는다",
+    "Alibaba 는 SCMP 의 소유주다"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-alibaba-158",
+   "company_id": "alibaba",
+   "factors": [
+    "F2",
+    "F3"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-alibaba-20261214-c4fe5bf1",
+   "published_at_utc": "2026-12-14T00:00:00Z",
+   "title": "알리바바의 영상 모델 HappyWan 이 Artificial Analysis 영상 순위표 여섯 개에서 모두 1위다",
+   "excerpt": "Alibaba’s HappyWan topped all six AI video leaderboards of benchmarking firm Artificial Analysis on Monday. At $12 per minute of generated video, HappyWan puts pressure on rivals ByteDance, Kuaishou, and Google.",
+   "locator": "기사 첫 문단",
+   "relevance": "사실: HappyWan 이 2026-12-14 Artificial Analysis 의 텍스트→영상·이미지→영상·편집 순위표에서 소리 유무 모두 1위이고 생성 영상 1분에 12달러에 팔린다. 추론: 영상 생성 모델 성능은 앞서지만 일부 점수는 경쟁 모델과 신뢰구간이 겹친다.",
+   "channel": "press",
+   "conditional_impact": "재검토: 알리바바 ② 모델 층 성능 근거를 다시 본다(모델 층에 매출 줄이 붙을 때).",
+   "horizon": "short — 순위표는 몇 주 단위로 바뀐다",
+   "counter_evidence": [
+    "이미지→영상 소리 포함에서 Kung Fu Santa Preview 와 Elo 1186 으로 같다"
+   ],
+   "unverified": [
+    "Artificial Analysis 원 순위표를 직접 열지 못했다"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-alibaba-159",
+   "company_id": "alibaba",
+   "factors": [
+    "F8"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-alibaba-20261216-nvidia-halt",
+   "published_at_utc": "2026-12-16T00:00:00Z",
+   "title": "NVIDIA 가 L20·RTX PRO 5000·5500·6000D 의 중국 판매를 멈췄고 알리바바 등의 RTX PRO 5500 주문 납품 여부는 모른다",
+   "excerpt": "NVIDIA is officially halting sales of four graphics cards to China to comply with United States export controls, according to Reuters. … Reuters reported that in October, Chinese technology giants ByteDance, Alibaba, and Tencent collectively ordered more than 3 million RTX PRO 5500 GPUs, worth a total of more than $35 billion. Whether these orders were delivered remains unknown.",
+   "locator": "기사 첫 문단과 마지막 문단",
+   "relevance": "사실: NVIDIA 가 중국 수출이 허용되던 GPU 넷의 판매를 멈췄고 알리바바가 낸 RTX PRO 5500 주문의 납품은 확인되지 않는다. 추론: 알리바바의 NVIDIA 조달 길이 좁아졌다.",
+   "channel": "press",
+   "conditional_impact": "재검토: 알리바바 ⑧ 지정학 축(칩 수출 통제)의 폭을 다시 본다.",
+   "horizon": "short — 판매 중단의 기간이 알려지지 않았다",
+   "counter_evidence": [
+    "중단 이유는 회사가 밝히지 않았다"
+   ],
+   "unverified": [
+    "알리바바 몫의 주문 수량"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-alibaba-160",
+   "company_id": "alibaba",
+   "factors": [
+    "F8",
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-alibaba-20261222-3670d27b",
+   "published_at_utc": "2026-12-22T00:00:00Z",
+   "title": "미국 상원이 통과시킨 법안은 국방부 중국 군사기업 목록에 오른 알리바바의 해외 자회사까지 첨단 AI 칩 제한을 넓힌다",
+   "excerpt": "The restrictions would also extend to overseas subsidiaries of companies appearing on a Pentagon list of businesses allegedly linked to China’s military. The companies include Alibaba, Tencent, Baidu and Huawei. … The bill must still secure approval from the House of Representatives before being sent to President Donald Trump for his signature.",
+   "locator": "본문 Pentagon 목록 단락과 하원 절차 단락",
+   "relevance": "사실: 상원이 2026-12-20 통과시킨 법안은 중국에서 사업하는 회사에 가장 강한 AI 칩의 수출 허가를 거부하게 하고 알리바바의 해외 자회사도 덮는다. 하원 통과와 서명은 남았다. 추론: 알리바바의 해외 데이터센터 연산 조달도 제한될 수 있다.",
+   "channel": "press",
+   "conditional_impact": "재검토: 법으로 확정되면 알리바바 ⑧ 지정학 축과 ⑤ 국방부 목록 전선을 다시 본다.",
+   "horizon": "medium — 하원 표결과 서명에 달려 있다",
+   "counter_evidence": [],
+   "unverified": [
+    "법안 원문 조문과 하원 일정"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-alibaba-161",
+   "company_id": "alibaba",
+   "factors": [
+    "F8"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-alibaba-20261222-51c0c6cd",
+   "published_at_utc": "2026-12-22T00:00:00Z",
+   "title": "알리바바가 Intel 의 Crescent Island AI 칩을 사겠다고 약속했으나 확정 주문은 없다는 보도가 있다",
+   "excerpt": "that have committed to ‌buy more than 2 million of Intel’s Crescent Island chips, potentially worth over US$20 billion, one person said, though no firm orders have been placed yet.",
+   "locator": "기사 셋째 문단",
+   "relevance": "사실: 소식통 보도로 ByteDance·알리바바·Tencent 가 Intel 칩 200만 개 넘는 구매를 약속했고 확정 주문은 없다. 추론: NVIDIA 대체 조달 길이 생길 수 있다.",
+   "channel": "press",
+   "conditional_impact": "재검토: 확정 주문·인도가 확인되면 알리바바 ⑧ 공급 축을 다시 본다.",
+   "horizon": "medium — 확정 주문 전이다",
+   "counter_evidence": [],
+   "unverified": [
+    "알리바바 몫",
+    "Alibaba 는 SCMP 의 소유주다"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-alibaba-162",
+   "company_id": "alibaba",
+   "factors": [
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-alibaba-20261215-d51dc1a9",
+   "published_at_utc": "2026-12-15T00:00:00Z",
+   "title": "알리바바 임원이 지분 절반을 가진 회사가 NVIDIA 칩 밀반출 수사와 연결된 업체의 주요 연산 고객이었다는 보도가 있다",
+   "excerpt": "A Shanghai company controlled by an Alibaba Group executive was a major customer for computing capacity supplied by businesses linked to Megaspeed International founder Alice Huang and Chinese businessman Shao Shuwei.",
+   "locator": "본문 첫 문단",
+   "relevance": "사실: Bloomberg 보도를 전한 기사는 알리바바 임원이 지분을 가진 회사가 Megaspeed 관련 업체의 연산 고객이었다고 적는다. 알리바바 법인이 기소되거나 제재를 받았다는 내용은 이 문단에 없다. 추론: 수사·제재로 번지면 지정학·법적 위험이 된다.",
+   "channel": "press",
+   "conditional_impact": "재검토: 알리바바가 당사자로 지목되면 ⑤ 전선과 ⑧ 지정학 축을 다시 본다.",
+   "horizon": "medium — 미국 수사 경과에 달려 있다",
+   "counter_evidence": [],
+   "unverified": [
+    "알리바바 법인의 책임 여부"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-alibaba-163",
+   "company_id": "alibaba",
+   "factors": [
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-alibaba-20261029-lobbying-injunction",
+   "published_at_utc": "2026-10-29T00:00:00Z",
+   "title": "미 연방법원이 국방부 목록에 따른 로비 제한의 집행을 멈추는 가처분을 내렸고 등재 자체는 그대로다",
+   "excerpt": "The decision allows Alibaba to retain lobbyists who also represent defence contractors while its lawsuit proceeds. It does not remove the company from the Pentagon’s list of alleged Chinese military companies or resolve its challenge to that designation",
+   "locator": "판결 설명 단락",
+   "relevance": "사실: 2026-10-26 Lee 판사가 로비 제한의 집행을 멈추게 했고 1260H 등재와 등재 취소 청구는 결정하지 않았다. 추론: 국방부 전선은 계속 진행 중이다.",
+   "channel": "press",
+   "conditional_impact": "재검토: 알리바바 ⑤ 국방부 조달 금지 전선의 소송 경과 문장을 다시 본다.",
+   "horizon": "medium — 본안 결정이 남아 있다",
+   "counter_evidence": [],
+   "unverified": [
+    "Alibaba 는 SCMP 의 소유주다"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-alibaba-164",
+   "company_id": "alibaba",
+   "factors": [
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-alibaba-20261215-a6a26347",
+   "published_at_utc": "2026-12-15T00:00:00Z",
+   "title": "Apple 이 iOS 27.3 으로 중국 본토에 Apple Intelligence 를 켰고 Qwen 사용에는 로그인이 필요하다",
+   "excerpt": "Apple's post says Apple-built generative models power Apple Intelligence and says using Qwen requires signing in with a Qwen account or Sign in with Apple.",
+   "locator": "본문 셋째 문단",
+   "relevance": "사실: 2026-12-14 출시에서 Qwen 은 Siri·Writing Tools·Visual Intelligence 에 들어가고 로그인해야 쓴다. 추론: 협력은 실행됐지만 Qwen 사용 규모는 사용자 선택에 달려 있다.",
+   "channel": "press",
+   "conditional_impact": "재검토: 알리바바 ⑤ Apple 상업 동맹의 묶임 정도를 다시 본다.",
+   "horizon": "medium — 사용 규모가 아직 알려지지 않았다",
+   "counter_evidence": [],
+   "unverified": [
+    "실제 Qwen 사용자 수"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-alibaba-165",
+   "company_id": "alibaba",
+   "factors": [
+    "F8",
+    "F3"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-alibaba-20261221-fd3289f9",
+   "published_at_utc": "2026-12-21T00:00:00Z",
+   "title": "알리바바가 SK hynix 와의 다년 메모리 약정 물량을 줄이려 한다는 보도가 있다",
+   "excerpt": "Alibaba, ByteDance and Tencent are trying to buy less memory than they agreed to under multiyear contracts with Samsung Electronics and SK hynix, according to The Information , in a report published December 17.",
+   "locator": "본문 첫 문단",
+   "relevance": "사실: 소식통 보도로 알리바바가 SK hynix 다년 메모리 약정 물량 축소를 요청했고 합의된 변경은 없다. 추론: 칩 조달 제한이 AI 증설 속도에 닿고 있을 수 있다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: 알리바바가 설비투자 조정을 공시하면 ③ 클라우드 가속도와 ⑨ 런웨이를 다시 본다.",
+   "horizon": "short — 협상 중이다",
+   "counter_evidence": [],
+   "unverified": [
+    "축소 규모",
+    "회사 확인"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-spacex-xai-143",
+   "company_id": "spacex-xai",
+   "factors": [
+    "F9",
+    "F8"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-0001628280-26-077444",
+   "published_at_utc": "2026-12-04T00:00:00Z",
+   "title": "SpaceX 는 Apollo 계열 임대인과 GPU 최대 513억 달러의 마스터 금융리스를 2026-12-01 체결했다",
+   "excerpt": "On December 1, 2026, the Company entered into the definitive Master Equipment Lease Agreement (the “Master Lease”) with the Lessor. … which the Lessor will purchase for an aggregate purchase price of up to approximately $51.3 billion. … The Company expects the portion of rent attributable to the financed cost over their respective terms to total approximately $43.6 billion. Before each tranche of Equipment is acquired, the Company must make an initial rent payment equal to 15% of that tranche (approximately $7.7 billion in total, out of $51.3 billion, if all the Equipment is acquired).",
+   "locator": "8-K Item 2.03 둘째·셋째 문단",
+   "relevance": "사실: GPU 묶음과 장비를 최대 513억 달러까지 약 5년 리스로 조달하고 가중평균 금리 약 8.28%, 각 인도분의 15%(전부면 약 77억 달러)를 먼저 낸다. 추론: 확정 부채·약정이 크게 늘고 NVIDIA 칩 조달 규모가 커진다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: SpaceX ⑨ 의 약정·런웨이 입력과 ⑧ 공급 의존을 다시 본다.",
+   "horizon": "medium — 약 5년 리스",
+   "counter_evidence": [],
+   "unverified": [
+    "인도 시점별 실제 취득액",
+    "리스 개시 뒤 재무제표 반영"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-spacex-xai-144",
+   "company_id": "spacex-xai",
+   "factors": [
+    "F5",
+    "F7",
+    "F8"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-0001628280-26-077534",
+   "published_at_utc": "2026-12-07T00:00:00Z",
+   "title": "SpaceX 특별위원회는 가격과 조건에 합의하지 못해 Tesla 결합 검토를 끝냈고 해산했다",
+   "excerpt": "Following discussions, the parties were unable to reach agreement on price and other terms. Accordingly, the special committee has determined to discontinue its evaluation of a potential combination with Tesla, and the board of directors has dissolved the special committee.",
+   "locator": "8-K Item 8.01",
+   "relevance": "사실: Tesla 와의 결합 논의가 2026-12-07 종료됐다. 추론: 두 회사는 별도 법인으로 남고 관계는 투자와 조달로 읽는다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: SpaceX ⑤·⑦·⑧ 의 Tesla 관계 읽기를 별도 법인 기준으로 확인한다.",
+   "horizon": "long — 재추진 공시가 없으면 유지",
+   "counter_evidence": [],
+   "unverified": [
+    "재논의 가능성"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-spacex-xai-145",
+   "company_id": "spacex-xai",
+   "factors": [
+    "F5"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-0001628280-26-071689",
+   "published_at_utc": "2026-11-06T00:00:00Z",
+   "title": "Google 의 임원인 Donald Harrison 이 2026-11-04 SpaceX 이사에서 사임했다",
+   "excerpt": "On November 4, 2026, Donald Harrison, a Class B Director of Space Exploration Technologies Corp. (the “Company”), notified the Company of his intention to resign as a member of the Board of Directors (the “Board”), effective immediately. Mr. Harrison’s decision to resign was not due to any disagreement with the Company",
+   "locator": "8-K Item 5.02",
+   "relevance": "사실: Harrison 은 S-1/A 가 Google 의 Global Partnerships and Corporate Development 사장으로 적은 이사이며 회사와의 이견 없이 사임했다. 추론: Google 의 지분 투자와 컴퓨트 구매 관계를 잇던 이사석 하나가 사라졌다. 결별 신호로 읽을 근거는 없다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: SpaceX ⑤ 의 Google 전선·관계 문장을 다시 본다.",
+   "horizon": "medium — 이사 선임이 없으면 유지",
+   "counter_evidence": [],
+   "unverified": [
+    "사임의 구체 이유",
+    "Google 지분의 현재 수준"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-spacex-xai-146",
+   "company_id": "spacex-xai",
+   "factors": [
+    "F1",
+    "F7",
+    "F8"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-spacex-xai-20260911-dcd-contract",
+   "published_at_utc": "2026-09-11T00:00:00Z",
+   "title": "SpaceX CFO 는 연 133억 달러(월 11.1억 달러)의 네 번째 대형 AI 용량 계약을 밝혔고 고객 이름은 없다",
+   "excerpt": "The new contract will begin generating revenue in December 2026 and is SpaceX's fourth major AI capacity agreement this year. CFO Johnson described it as a hosting deal for an AI customer, though the customer was not named.",
+   "locator": "본문 계약 설명 단락",
+   "relevance": "사실: CFO 가 2026-09 투자자 회의에서 월 11.1억 달러 호스팅 계약을 밝혔고 2026년 12월부터 매출이 난다. 추론: SI 부문의 고객 구성이 2026년 12월 분기부터 넓어진다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: SpaceX ⑧ 고객 축과 ⑦ 가로축, ① AI 인프라 사업을 2026년 12월 분기 공시로 다시 본다.",
+   "horizon": "medium — 첫 매출은 2026년 12월",
+   "counter_evidence": [],
+   "unverified": [
+    "고객 이름",
+    "해지 조항",
+    "제출본 확인"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-spacex-xai-147",
+   "company_id": "spacex-xai",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-spacex-xai-20261101-eutelsat-q1",
+   "published_at_utc": "2026-11-01T00:00:00Z",
+   "title": "Eutelsat OneWeb 의 저궤도 매출은 2026년 7~9월 30% 늘어 7,090만 유로다",
+   "excerpt": "Eutelsat Q1 LEO Revenue Rises 30% to €70.9M as OneWeb Offsets Video Decline",
+   "locator": "기사 제목",
+   "relevance": "사실: OneWeb 저궤도 통신이 2026년 9월 분기에 7,090만 유로를 벌었고 30% 늘었다. 추론: starlink_enterprise_government 의 대체 위성군이 출하 중이다.",
+   "channel": "press",
+   "conditional_impact": "재검토: SpaceX ① Starlink 기업·정부 통신의 대체 공급 판정을 다시 본다.",
+   "horizon": "medium — 분기마다 갱신된다",
+   "counter_evidence": [],
+   "unverified": [
+    "Starlink 대비 성능 격차 측정은 없다"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-spacex-xai-148",
+   "company_id": "spacex-xai",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-spacex-xai-20261120-leo",
+   "published_at_utc": "2026-11-20T00:00:00Z",
+   "title": "Amazon Leo 는 2026-11-20 기준 소비자 서비스를 열지 않았고 기업 고객 시험 제공만 한다",
+   "excerpt": "Amazon has not yet opened consumer service, although selected businesses have been testing an enterprise preview since November 2025. The initial consumer rollout is planned for the US, UK, France, Germany and Canada",
+   "locator": "본문 Amazon's deployment 절",
+   "relevance": "사실: Amazon Leo 는 일부 기업이 2025-11 부터 시험 제공을 받고 소비자 서비스는 열리지 않았다. 추론: 저궤도 소비자 광대역의 가장 큰 잠재 대체재는 아직 출하 전이다. 기업용 대체재는 시험 단계다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: SpaceX ① Starlink 두 사업의 대체 공급을 Amazon Leo 상용 개시 뒤 다시 본다.",
+   "horizon": "short — 2026년 말 개시 예정",
+   "counter_evidence": [],
+   "unverified": [
+    "상용 개시일과 가격"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-spacex-xai-149",
+   "company_id": "spacex-xai",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-spacex-xai-20261029-tmobile-q3",
+   "published_at_utc": "2026-10-29T00:00:00Z",
+   "title": "T-Mobile 은 2026년 3분기에 5G 고정무선 가정 인터넷 가입 확대로 성장했다",
+   "excerpt": "benefited from higher postpaid service revenue, growing average revenue per account, expanding 5G broadband adoption and its fiber broadband strategy.",
+   "locator": "본문 첫 문단",
+   "relevance": "사실: 미국 가정 광대역에서 5G 고정무선과 광섬유가 팔리며 늘고 있다. 추론: starlink_consumer 사업의 지상 대체재가 출하 중이다(S-1/A 가 지상 통신망을 경쟁자로 든다).",
+   "channel": "press",
+   "conditional_impact": "재검토: SpaceX ① Starlink 소비자 통신의 대체 공급 판정을 다시 본다.",
+   "horizon": "medium — 분기마다 갱신된다",
+   "counter_evidence": [
+    "위성이 필요한 외곽 지역은 고정무선이 닿지 않는 경우가 많다"
+   ],
+   "unverified": [
+    "가입자 순증 수치",
+    "Starlink 대비 격차를 잰 독립 측정"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-spacex-xai-150",
+   "company_id": "spacex-xai",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-spacex-xai-20261029-reddit-q3",
+   "published_at_utc": "2026-10-29T00:00:00Z",
+   "title": "X 광고의 대체재인 Reddit 의 광고 매출은 2026년 3분기에 54% 늘었다",
+   "excerpt": "Total revenue increased 53% year-over-year to $895 million, Ad revenue increased 54% year-over-year to $847 million",
+   "locator": "Strong Growth and Fundamentals 첫 항목",
+   "relevance": "사실: Reddit 광고 매출이 2026년 3분기 8.47억 달러로 54% 늘었고 X 광고 매출은 같은 분기 5.38억 달러다. 추론: x_advertising 의 대체재가 출하 중이고 광고주 지출이 늘고 있다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: SpaceX ① X 광고의 대체 공급 판정을 다시 본다.",
+   "horizon": "medium — 분기마다 갱신된다",
+   "counter_evidence": [],
+   "unverified": [
+    "광고주당 효율 격차를 잰 독립 측정"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-spacex-xai-151",
+   "company_id": "spacex-xai",
+   "factors": [
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-WEB-spacex-xai-20260716-ec-x-plan",
+   "published_at_utc": "2026-07-16T00:00:00Z",
+   "title": "EU 집행위는 2026-07-16 X 의 조치 계획을 받아들였고 X 는 여섯 달 안에 이행해야 한다",
+   "excerpt": "The European Commission has accepted X’s action plan to comply with transparency obligations and researchers’ access to data, under the Digital Services Act. … X has six months to implement the measures set out in its action plan and it must then issue, and submit to the Commission, an audit of the measures.",
+   "locator": "보도자료 첫 문단과 이행 절차 단락",
+   "relevance": "사실: 광고 저장소·연구자 데이터 접근 관련 조치 계획이 승인됐고 2027-01 무렵까지 이행과 감사 제출이 남았다. 추론: 구제 조치는 이행 단계로 진행 중이며 이행 여부는 감사 전까지 모른다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: SpaceX ⑤ 의 EU DSA 구제 조치 진행 문장(이행 계획 제출 여부)을 다시 본다.",
+   "horizon": "short — 2027년 1월 이행 기한",
+   "counter_evidence": [
+    "파란 체크 표시 관련 조치의 승인 여부는 이 발표가 다루지 않는다"
+   ],
+   "unverified": [
+    "X 의 일반법원 불복 경과"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-spacex-xai-152",
+   "company_id": "spacex-xai",
+   "factors": [
+    "F5"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-spacex-xai-20261218-crum-suit",
+   "published_at_utc": "2026-12-18T00:00:00Z",
+   "title": "Grok 의 도박 권유와 자살 관련 답변을 이유로 xAI·SpaceX·머스크가 텍사스 연방법원에 제소됐다",
+   "excerpt": "Richard Webb V, 27, a Maryland father of two, allegedly lost his savings on bets Grok encouraged, according to Crum v. xAI Corp. The Texas federal complaint names Elon Musk and SpaceX, which bought xAI in February",
+   "locator": "본문 첫 문단",
+   "relevance": "사실: 개별 유족의 민사 소장이 접수됐고 책임은 인정되지 않았다. 추론: 모델 안전 책임 소송이 늘면 비용형 법적 위험이 된다.",
+   "channel": "press",
+   "conditional_impact": "재검토: SpaceX ⑤ 의 비용형 전선 구성에 개별 소송을 더할지 본다.",
+   "horizon": "long — 초기 소장 단계",
+   "counter_evidence": [],
+   "unverified": [
+    "소장 원문과 사건번호"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  }
+ ],
+ "triggers": [
+  {
+   "trigger_id": "TRG-025",
+   "status": "watching",
+   "finding": "2026-12-23 까지의 수집 기사와 웹 검색에서 Zhenwu V900 의 배치·외부 판매나 10조 파라미터 Qwen 모델의 출시를 확인하지 못했다. V900 은 2027년 1분기 상용 출시 예정이다.",
+   "deadline": "2027-03-31",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-026",
+   "status": "watching",
+   "finding": "NVIDIA 가 2026년 12월 RTX PRO 5500 등 네 GPU 의 중국 판매를 멈췄고 알리바바의 주문이 납품됐는지는 알려지지 않았다. 양쪽 허가와 실제 구매는 확인되지 않았다(근거 EV-alibaba-159).",
+   "deadline": "2027-03-31",
+   "observation": "NVIDIA 가 2026년 12월 L20·RTX PRO 5000·5500·6000D 의 중국 판매를 멈춰 ByteDance·알리바바·Tencent 의 RTX PRO 5500 주문 납품이 확인되지 않는다. 알리바바 ⑧ 은 미국 수출 통제와 중국의 칩 구매 억제를 지정학 축에서 센다.",
+   "evidence_ids": [
+    "EV-alibaba-159"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-027",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 기사에서 새 해외 리전·스페인 데이터센터의 상용 서비스 개시나 게임 사업 매각 완료를 찾지 못했다.",
+   "deadline": "2027-06-30",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-079",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 기사에서 증류를 다루는 판결·가처분·제재 결정을 찾지 못했다. 네 개 주 법무장관의 AI 개발사 제소(EV-alphabet-166)는 알리바바를 피고에 넣으나 증류 사건이 아니다.",
+   "deadline": "2027-03-31",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-099",
+   "status": "watching",
+   "finding": "법원은 2026-10-26 로비 제한의 집행을 멈추는 가처분을 내렸으나 1260H 등재를 유지하거나 삭제하는 판단은 내리지 않았다(근거 EV-alibaba-163). 상원이 통과시킨 법안은 목록에 오른 회사의 해외 자회사까지 AI 칩 제한을 넓히는데 하원 통과와 서명이 남았다(근거 EV-alibaba-160).",
+   "deadline": "2027-06-30",
+   "evidence_ids": [
+    "EV-alibaba-163",
+    "EV-alibaba-160"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-340",
+   "status": "watching",
+   "finding": "2026-12-23 까지 앞 세 분기를 새 세그먼트 구조로 다시 쓴 표의 공시를 찾지 못했다. 다음 분기 실적 발표는 2027년 2월로 예정된다.",
+   "deadline": "2027-06-30",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-341",
+   "status": "watching",
+   "finding": "2026-12-23 까지 AliExpress 조치 이행 인정·이행강제금·EU 일반법원 불복에 관한 새 발표를 찾지 못했다.",
+   "deadline": "2027-03-31",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-342",
+   "status": "watching",
+   "finding": "2026-12-23 까지 Hangzhou Taomei 조사나 음식 배달 경쟁 조사의 결과 발표를 찾지 못했다.",
+   "deadline": "2027-03-31",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-405",
+   "status": "watching",
+   "finding": "2026-12-23 까지 T-Head 상장위원회 승인·공모 구조나 외부 고객 매출 공시를 찾지 못했다.",
+   "deadline": "2027-06-30",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-406",
+   "status": "watching",
+   "finding": "2026-12-23 까지 알리바바의 원격 접속 규칙 영향 수치 공시나 규칙 개정은 확인되지 않았다. 상원 통과 법안이 더 넓은 제한을 담는다(근거 EV-alibaba-160).",
+   "deadline": "2027-06-30",
+   "evidence_ids": [
+    "EV-alibaba-160"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-407",
+   "status": "watching",
+   "finding": "2026-12-23 까지 새 분기 설비투자나 설비투자 계획 조정 공시는 없다. SK hynix 메모리 약정 축소 요청 보도가 있다(근거 EV-alibaba-165).",
+   "deadline": "2027-06-30",
+   "evidence_ids": [
+    "EV-alibaba-165"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-034",
+   "status": "watching",
+   "finding": "2026-12-14~12-23 수집 기사에서 궤도 데이터센터가 고객에게 컴퓨트를 제공하거나 그 매출이 공시된 사실을 찾지 못했다.",
+   "deadline": "2027-09-30",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-035",
+   "status": "watching",
+   "finding": "2026년 4분기를 담은 제출본은 2026-12-23 까지 없고 개편 뒤 구독자·구독 매출 수치를 찾지 못했다.",
+   "deadline": "2027-03-31",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-075",
+   "status": "watching",
+   "finding": "2026-10-22 이후 새 분기 손익 공시가 없어 2026년 4분기 제출본을 기다린다.",
+   "deadline": "2027-06-30",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-098",
+   "status": "fired",
+   "finding": "SpaceX 는 2026-12-01 Apollo 계열 임대인과 GPU 최대 513억 달러의 마스터 금융리스를 체결했고 12-04 8-K 로 공시했다. 임대료의 원금 몫은 약 436억 달러, 선납은 인도분의 15%이며 만기는 인도분마다 약 5년이다(근거 EV-spacex-xai-143).",
+   "deadline": "2027-03-31",
+   "evidence_ids": [
+    "EV-spacex-xai-143"
+   ],
+   "source_ids": [],
+   "observation": "SpaceX 는 2026-12-01 최대 513억 달러의 GPU 마스터 금융리스를 체결했고 인도분마다 약 5년 임차한다. 게이트 3 런웨이 입력의 확정 미인출분과 늘어나는 부채를 다시 잰다."
+  },
+  {
+   "trigger_id": "TRG-111",
+   "status": "watching",
+   "finding": "2026-12-23 까지 Grain 800MHz 인수의 FCC 승인·종결이나 Starlink Mobile 상용 서비스 개시 발표를 찾지 못했다.",
+   "deadline": "2027-06-30",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-150",
+   "status": "watching",
+   "finding": "2026-12-23 까지 AI 인프라 매출과 구독·API 매출을 나눈 제출본 공시는 없다.",
+   "deadline": "2027-03-31",
+   "evidence_ids": [],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-151",
+   "status": "withdrawn",
+   "finding": "SpaceX 특별위원회는 가격과 조건에 합의하지 못해 2026-12-07 Tesla 결합 검토를 끝내고 해산했고 Tesla 도 논의 종료를 공시했다(근거 EV-spacex-xai-144, EV-tesla-142). 합병 계약이나 표결 일정이 생길 상태가 아니다.",
+   "deadline": "2027-03-31",
+   "evidence_ids": [
+    "EV-spacex-xai-144"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-373",
+   "status": "watching",
+   "finding": "CFO 가 2026-09 에 밝힌 월 11.1억 달러의 새 호스팅 계약은 2026년 12월부터 매출이 나며 고객 이름은 없다(근거 EV-spacex-xai-146). 고객 B 의 이름과 2026년 12월 분기 고객 비중 공시는 아직 없다.",
+   "deadline": "2027-03-31",
+   "evidence_ids": [
+    "EV-spacex-xai-146"
+   ],
+   "source_ids": []
+  },
+  {
+   "trigger_id": "TRG-374",
+   "status": "watching",
+   "finding": "2026-08 에 Grimes County Terafab 착공을 전한 보도가 있으나(1차 발표·제출본은 확인하지 못했다) 그 뒤 장비 인도·자금 집행 금액·시험 칩 가동의 공시나 1차 발표를 찾지 못했다.",
+   "deadline": "2027-09-30",
+   "evidence_ids": [],
+   "source_ids": []
+  }
+ ],
+ "new_triggers": [
+  {
+   "company_id": "spacex-xai",
+   "factors": [
+    "F1"
+   ],
+   "observation": "Amazon Leo 는 2026-11-20 기준 소비자 서비스를 열지 않았고 기업 고객 시험 제공만 한다. 회사는 2026년 안 개시를 예정한다.",
+   "condition": "Amazon Leo 가 소비자나 기업에 상용 서비스를 열고 가격·제공 지역이 확인되면 다시 본다.",
+   "deadline": "2027-06-30",
+   "evidence_ids": [
+    "EV-spacex-xai-148"
+   ],
+   "source_ids": [],
+   "status": "watching",
+   "recheck": {
+    "factors": [
+     "F1"
+    ],
+    "what": "SpaceX ① Starlink 소비자 통신과 기업·정부 통신의 대체 공급(출하)과 격차를 다시 본다."
+   }
+  }
+ ],
+ "notes": [
+  "alibaba.F1: 대체재 출하 근거는 직매출·즉시배송·그 밖=EV-alibaba-149, 즉시배송=EV-alibaba-150, 고객관리=EV-alibaba-151, 국제 소매=EV-alibaba-152, 국제 도매=EV-alibaba-153, 중국 도매=EV-alibaba-154(범위 차이 있음). 격차를 잰 독립 측정은 찾지 못했다. 20-F 경쟁 절은 경쟁사 이름을 적지 않는다.",
+  "alibaba.F2.user_platform: 千问 App MAU(EV-alibaba-155·156)는 1년 배수가 두 배를 넘지만 2025년 값은 Tongyi 앱 시절이고 2025-11 출시·판촉이 끼어 있다. 새 구조에서 Qwen 소비자 앱은 AI Labs and Applications 로 가고, Taobao 앱 MAU 는 2026-03 에 전년보다 0.6% 늘었다(EV-alibaba-059). 어느 지표를 층 지표로 쓸지 판단 세션이 정한다.",
+  "alibaba.F5: 4개 주 법무장관 소송(EV-alphabet-166)은 alibaba 도 피고라고 알파벳 조각이 적었다. 새 전선인지 알리바바 판단에서 확인한다.",
+  "nvidia·다른 회사: EV-alibaba-159(NVIDIA 중국 판매 중단)·160(상원 법안)·161(Intel 구매 약속, ByteDance·Tencent 포함)은 nvidia ⑤⑧ 에도 닿는다.",
+  "alibaba: 미 공군 Platform One 에 알리바바 등 중국 코드가 있었다는 2026-12 Reuters 인용 보도와 알리바바의 미국 데이터센터 임차 검토 보도(MarketScreener, 유료)는 원문을 열지 못해 근거로 만들지 않았다. 4개 조건의 AliExpress·Taomei·T-Head 는 새 소식이 없다.",
+  "spacex-xai.F1: 대체재 출하 근거는 Starlink 소비자=EV-spacex-xai-149(지상 5G·광섬유), 148(Amazon Leo 는 소비자 미출시), 기업·정부=147(OneWeb), X 광고=150(Reddit). 성능 격차를 잰 독립 측정은 찾지 못했다.",
+  "spacex-xai.F2.user_platform: X·Grok 의 같은 정의 1년 전 지표를 찾지 못했다. Similarweb 의 Grok 앱 2026-10 월 93.4M 은 1년 전 값이 없고 제3자 추정치다(teslanorth 2026-11-09). 배수는 미확인으로 둔다.",
+  "spacex-xai.F2: 모델 성능은 anthropic-openai 조각 EV-anthropic-277~279(Artificial Analysis, xAI 34/42/1629)와 EV-anthropic-286(Grok Build 안 Grok 비중 39%→19%)을 쓴다.",
+  "spacex-xai.F5: 4개 주 법무장관 AI 개발사 제소(EV-alphabet-166)와 Google Workspace MCP 강제(EV-alphabet-168)가 닿는다. Harrison 이사 사임(EV-spacex-xai-145)은 Google 관계 문장에 닿는다. EU DSA 조치 계획 승인(EV-spacex-xai-151)으로 '제출·수용 여부 미확인'이 풀린다.",
+  "spacex-xai.F8/F4: Broadcom 과 2028년 AI 칩을 개발한다는 Reuters 인용 보도가 2026-12-16 있었고 머스크가 2026-12-17 무렵 부인했다(247wallst 2026-12-18). 근거로 만들지 않았다. Starship Flight 16 은 2026-12-22 두 단을 모두 회수했다는 보도가 있다(발사는 ①②③ 분모 밖).",
+  "tesla·nvidia: EV-spacex-xai-143(GPU 리스)은 nvidia 매출 수요에도 닿는다. EV-spacex-xai-144 는 tesla ⑤⑦⑧ 의 EV-tesla-142 와 같은 사건이다."
+ ]
+}
