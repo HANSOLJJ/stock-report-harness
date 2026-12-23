@@ -816,7 +816,7 @@ def render_kpis(results: dict[str, Any], rules: Any = None) -> str:
     cands = [c for c in moat_pool if c["moat"] >= threshold]
     pop = results["population"]
     lead = f"{len(top)}개사 공동" if len(top) > 1 else top[0]["display_name"]
-    lead_d = " · ".join(r["display_name"] for r in top) if len(top) > 1 else (f"2위와 {top[0]['total'] - second}점 차" if second is not None else "단독")
+    lead_d = " · ".join(r["display_name"] for r in top) if len(top) > 1 else (f"2위와 {top[0]['total'] - second}점 차{rc.same_group_text(rules, results)}" if second is not None else "단독")
     return "".join([
         f'<div class="kpi"><div class="k">{"공동" if len(top) > 1 else "단독"} 1위 (조정 {top[0]["total"]}점)</div><div class="v">{esc(lead)}</div><div class="d">{esc(lead_d)}</div></div>',
         f'<div class="kpi"><div class="k">과점 factor 최고</div><div class="v">{max_moat}점</div><div class="d">{esc(" · ".join(moat_top))}</div></div>',
@@ -1139,6 +1139,15 @@ def _html_table(head: list[str], rows: list[list[str]], *, text_cols: set[int] =
     body = "".join("<tr>" + "".join(f'<td class="{cls(i)}">{"<b>" + esc(c) + "</b>" if i == 0 else esc(c)}</td>'
                                     for i, c in enumerate(r)) + "</tr>" for r in rows)
     return f'<div class="tablewrap"><table class="figures"><thead><tr>{th}</tr></thead><tbody>{body}</tbody></table></div>'
+
+
+def render_rank_groups(ctx: Any, results: dict[str, Any]) -> str:
+    """종합 순위표 아래의 묶음·미확인 폭 표(2026-12-23, 규칙 v3.2). 묶음 번호가 없는 결과(v3.1 이하)는 빈 글자다."""
+    view = rc.rank_group_view(ctx.rules, results)
+    if view is None:
+        return ""
+    return (f'\n<h3>{esc(view["title"])}</h3>\n{_html_table(view["head"], view["rows"])}\n'
+            f'<ul class="fpts">{"".join(f"<li>{inline_html(x)}</li>" for x in view["notes"])}</ul>')
 
 
 def _token_hero(ctx: Any, view: dict[str, Any]) -> str:
@@ -2232,7 +2241,19 @@ def _mode_doc(rules: Any, mode: str) -> tuple[str, str, str]:
     name, note, src = MODE_DOC[mode]
     if mode == "paths" and rules.factor("F2").get("leap_requires_independent_measurement"):
         note = note.replace(PATHS_DOC_CARRIED_TAIL, PATHS_DOC_INPUT_TAIL)
+    if mode == "gates" and not _uses_fcf_trend(rules):
+        note = note.replace(", 현금흐름 추세", "")
+    # 2026-12-23 규칙 v3.2: 채택 배수가 ② 적응 점수를, AI 무관 매출 몫이 ④ 그 분야의 힘을 함께 정한다.
+    if mode == "layer_paths" and rules.factor("F2").get("adoption"):
+        note = note.replace("격차 개월·채택 배수·표준 지원 시점은 근거로 적는다", "채택 배수는 적응 점수를 정하며, 격차 개월·표준 지원 시점은 근거로 적는다")
+    if mode == "holdings" and rules.factor("F4")["field_strength"].get("share_full_at"):
+        note = note.replace("AI 무관 부문 이익률로 그 분야의 힘을", "AI 무관 부문 이익률과 그 매출 몫으로 그 분야의 힘을")
     return name, note, src
+
+
+def _uses_fcf_trend(rules: Any) -> bool:
+    """⑨ 현금 관문을 사람이 정한 추세(`fcf_trend`)로 매기는 규칙인가. 규칙 v3.2 부터는 FCF ÷ 매출 곡선이라 추세가 점수에 들어가지 않는다."""
+    return "g2_fcf_margin_curve" not in rules.payload["policies"]["f9"]
 
 
 _MANUAL_COUNT = {1: "하나", 2: "둘", 3: "셋", 4: "넷"}
@@ -2327,7 +2348,8 @@ def render_code_index(ctx: Any, results: dict[str, Any]) -> str:
     used_basis = {c["factors"][f]["basis"] for c in results["companies"] for f in FACTOR_IDS}
     # 2026-10-08 규칙 v2.0: 사람이 직접 매기는 항목이 ①④⑧ 에서 ④⑧ 로 줄었다. 그 목록을 규칙의 `mode` 에서 읽는다.
     marks = _manual_marks(rules)
-    bases = [(rc.BASIS_LABELS.get(k, k), BASIS_DOC[k][0], BASIS_DOC[k][1].replace("(①④⑧)", f"({marks})"), BASIS_DOC[k][2], k)
+    trend = "" if _uses_fcf_trend(rules) else "`fcf_trend`·"
+    bases = [(rc.BASIS_LABELS.get(k, k), BASIS_DOC[k][0], BASIS_DOC[k][1].replace("(①④⑧)", f"({marks})").replace(trend, ""), BASIS_DOC[k][2], k)
              for k in BASIS_DOC if k in used_basis]
     used_modes = [m for m in MODE_DOC if any(rules.factor(f)["mode"] == m for f in FACTOR_IDS)]
     modes = [(rc.MODE_LABELS.get(m, m), *_mode_doc(rules, m), m) for m in used_modes]
@@ -2708,7 +2730,7 @@ def render_document(ctx: Any, results: dict[str, Any], baseline: dict[str, Any] 
 {render_judgment_status(ctx, results)}
 <h2><span class="num">01</span>종합 순위표</h2>
 <p class="sub">열 제목을 누르면 정렬되고, 행을 누르면 해당 기업 카드가 열린다.<span class="m-only"> 폰에서는 합계 열만 보이고 factor 별 점수는 카드에서 본다.</span></p>
-{render_ranking(results, ctx)}
+{render_ranking(results, ctx)}{render_rank_groups(ctx, results)}
 {conditions}
 {render_incomplete(results, ctx.rules)}
 {render_layers(results, ctx)}{render_holdings_v3(results, ctx)}

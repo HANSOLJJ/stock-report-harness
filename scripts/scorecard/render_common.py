@@ -45,6 +45,8 @@ GATE_LABELS = {
     "pass": "통과", "fail": "실패", "positive_stable": "FCF 흑자·추세 안정", "positive_deteriorating": "FCF 흑자·추세 악화",
     "negative": "FCF 마이너스", "not_disclosed": "미공시", "zero": "0", "pending": "대기", "skipped": "생략",
     "computed": "산출", "undetermined": "판정 불가", "incompatible": "비교 불가", "no_obligations": "약정 없음",
+    # 2026-12-23 규칙 v3.2: 게이트 2 는 추세 대신 FCF ÷ 매출 곡선으로 매긴다. 비율은 f9_gate_text 가 붙인다.
+    "margin_positive": "FCF 흑자", "margin_negative": "FCF 마이너스",
 }
 # 2026-09-17 FIX-67: 사용자 지시로 본문에서 `P1`·`G3` 같은 번호를 쓰지 않고 이름을 그대로 쓴다.
 # 번호는 `results.json`·규칙·감사 기록에만 남는다 — 아래 표가 데이터의 번호를 화면 이름으로 옮긴다.
@@ -668,6 +670,25 @@ def _p4_note(ctx: Any, fr: dict[str, Any]) -> dict[str, Any] | None:
     return {"kind": "cut", "text": f"입력 신뢰도 −{steps} — " + " · ".join(reasons) + "." + tail}
 
 
+# 2026-12-23 규칙 v3.2: 계산기가 남기는 두 경고. '비'·'곡선 값' 은 카드만 읽는 사람이 알 수 없어 뜻으로 옮긴다.
+_ADOPTION_UNKNOWN_RE = re.compile(r"^(.+): 채택 지표의 1년 배수 미확인 — ([\d.]+)~([\d.]+) 가운데 ([\d.]+)$")
+_FAST_GROWTH_RE = re.compile(r"^(.+): 1년 전 대비 ([\d.]+)배로 자라 가속도는 최저 ([\d.]+)\(비 ([\d.]+) 의 곡선 값 ([\d.]+)\)$")
+
+
+def _v32_note(w: str) -> str | None:
+    m = _ADOPTION_UNKNOWN_RE.match(w)
+    if m:
+        layer, lo, hi, used = m.groups()
+        return (f"{layer}: 채택 지표는 있으나 1년 사이 몇 배가 됐는지 확인하지 못했다. 패러다임 적응을 {lo}~{hi} 사이에서 "
+                f"낮은 쪽에 가까운 {used} 로 계산했다.")
+    m = _FAST_GROWTH_RE.match(w)
+    if m:
+        layer, multiple, floor, ratio, curve = m.groups()
+        return (f"{layer}: 이번 분기의 지표가 1년 전 같은 분기의 {_score_text(round(float(multiple), 1))}배라 가속도를 {floor} 아래로 내리지 않았다. "
+                f"1년 성장 배수는 지난 기간의 {float(ratio):.2f}배로, 이 하한이 없으면 가속도는 {_score_text(curve)} 이다.")
+    return None
+
+
 def factor_notes(ctx: Any, fid: str, fr: dict[str, Any]) -> list[dict[str, Any]]:
     """카드 한 칸의 사유·참고 문구. `{kind, text, ids}` 이고 `ids` 는 감사 기록으로 보낼 관측 ID 다.
 
@@ -760,6 +781,9 @@ def factor_notes(ctx: Any, fid: str, fr: dict[str, Any]) -> list[dict[str, Any]]
         if w.startswith("C-09"):
             out.append({"kind": "note", "text": f"조합표의 두 축 판정이 남아 있지 않아 사람이 매긴 점수({fr.get('score')})를 "
                                                "그대로 쓴다. 조합표를 다시 태우지 못한다."})
+            continue
+        if _v32_note(w):
+            out.append({"kind": "note", "text": _v32_note(w)})
             continue
         if "수동 판단을 무시함" in w:
             out.append({"kind": "note", "text": "판단 기록에 사람이 적어 둔 ⑥ 점수가 있지만, 이번 규칙은 그 점수를 쓰지 않고 "
@@ -916,6 +940,8 @@ def f9_gate_text(p: dict[str, Any]) -> str:
     if p.get("mode") == "diagnostic":
         name += " 진단"
     text = f"{name} {label}".rstrip()
+    if p.get("fcf_margin") is not None:   # 2026-12-23 규칙 v3.2: 게이트 2 의 점수를 정하는 값
+        text += f"(매출의 {p['fcf_margin']:.1%})"
     # 2026-09-15 FIX-53 2단계: G3 런웨이와 가장 가까운 임계까지의 거리를 보인다. 경계 표시(⚠️)는 F6 와 같은 허용폭 안일 때만.
     if p.get("runway_years") is not None:
         # 관문 이름이 이미 `런웨이` 라 그대로 붙이면 말이 겹친다.
@@ -1444,10 +1470,17 @@ def raw_caption(ctx: Any) -> str:
             "원문 상태(미공시·적자·∞)는 그대로 표기한다.")
 
 
+def listed_f6_parameters(rules: Any) -> set[str]:
+    """상장 트랙 가운데 하나라도 쓰는 ⑥ 잣대. 비상장은 자기 곡선(policies.f6.private_*)으로 매기므로 세지 않는다.
+    규칙 v3.2 부터 신규 상장 트랙도 PER·EV/매출만 써서 매출 성장(P3)은 어느 상장 트랙에도 없다."""
+    return {pid for tid, t in rules.payload["policies"]["f6"]["tracks"].items() if tid != "private" for pid in t["parameters"]}
+
+
 def price_notice(ctx: Any) -> str:
     if is_layered(ctx.rules):
         # 2026-10-14 규칙 v3.0: 잣대마다 곡선(연속값)이라 한 칸 조정·구간 경계 표시가 없다.
-        return ("⑥ 상장 점수는 **PER(성장 조정) · EV/매출(시총에서 순현금을 뺀 값 ÷ 매출) · 매출 성장**을 곡선으로 재서 더한 뒤 "
+        growth = " · 매출 성장**을" if "P3" in listed_f6_parameters(ctx.rules) else "**을"
+        return (f"⑥ 상장 점수는 **PER(성장 조정) · EV/매출(시총에서 순현금을 뺀 값 ÷ 매출){growth} 곡선으로 재서 더한 뒤 "
                 "**입력 신뢰도**로 깎은 값이다. "
                 "아래 표의 NTM PER·TTM PER·P/S·영업외 비중 열은 사용자 원본 참고값이고 점수는 이 열이 아니라 원자료에서 다시 계산한다. "
                 "곡선은 연속값이라 구간 경계 표시가 없다.")
@@ -2421,7 +2454,9 @@ def limitations(ctx: Any) -> list[str]:
         missing = [ctx.companies[c]["display_name"] for c in listed if c not in with_gains]
         out.append("**⑥ 이익 조정은 가정을 담는다.** 지분증권 평가·처분 손익에 회사 전체 실효세율을 적용하고, 그 손익의 비지배 몫은 미미하다고 본다. "
                    "평가손익을 같은 정의로 가를 수 있는 회사만 조정했고"
-                   + (f", 나머지({', '.join(missing)})는 보고 순이익을 썼다(신규 상장 트랙은 PER 을 재지 않는다)." if missing else "."))
+                   + (f", 나머지({', '.join(missing)})는 보고 순이익을 썼다"
+                      + ("." if "P1" in f6["tracks"].get("listed_newly", {}).get("parameters", []) else "(신규 상장 트랙은 PER 을 재지 않는다).")
+                      if missing else "."))
     pga = f6.get("private_growth_adjusted")
     if pga:
         rev, prior = pga["growth_inputs"]
@@ -2466,10 +2501,11 @@ def _share_text(weight: float) -> str:
     return f"{weight * 100:.1f}%" if 0 < weight < 0.01 else f"{weight * 100:.0f}%"
 
 
-def _anchor_text(curve: dict[str, Any], fmt: Any) -> str:
-    """곡선 기준점을 '0% −8, 30% 이상 −16' 처럼 읽는다. 마지막 기준점 뒤는 그 점수로 잘린다."""
+def _anchor_text(curve: dict[str, Any], fmt: Any, *, low: str = "") -> str:
+    """곡선 기준점을 '0% −8, 30% 이상 −16' 처럼 읽는다. 마지막 기준점 뒤는 그 점수로 잘린다. 첫 기준점 앞에도 값이 있는 곡선은
+    `low=" 이하"` 로 그 앞도 잘린다고 적는다."""
     points = curve["anchors"]
-    return ", ".join(f"{fmt(x)}{' 이상' if i == len(points) - 1 else ''} {s:g}" for i, (x, s) in enumerate(points))
+    return ", ".join(f"{fmt(x)}{' 이상' if i == len(points) - 1 else low if i == 0 else ''} {s:g}" for i, (x, s) in enumerate(points))
 
 
 def layered_calc_text(fr: dict[str, Any], rules: Any) -> str:
@@ -2481,7 +2517,11 @@ def layered_calc_text(fr: dict[str, Any], rules: Any) -> str:
         text = (f"수직계열화 {_score_text(calc['vertical'])}(칸 합 {_score_text(calc['vertical_raw'])}) + "
                 f"다각화 {_score_text(calc['diversification'])}(AI 무관 {calc['non_ai_share'] * 100:.0f}%) + "
                 f"그 분야의 힘 {_score_text(calc['field_strength'])}")
-        if calc.get("non_ai_margin_source") == "company":
+        company_margin = calc.get("non_ai_margin_source") == "company"
+        if calc.get("field_strength_share_factor") is not None:   # 2026-12-23 규칙 v3.2
+            text += (f"(이익률 점수 {_score_text(calc['field_strength_margin_score'])} × 몫 배수 {_score_text(calc['field_strength_share_factor'])}"
+                     f"{', 회사 전체 이익률로 대신' if company_margin else ''})")
+        elif company_margin:
             text += "(회사 전체 이익률로 대신)"
         return text
     if basis in ("layer_paths", "layer_cp") and calc.get("layers"):
@@ -2670,6 +2710,10 @@ def method_sections_v3(ctx: Any, results: dict[str, Any]) -> list[tuple[str | No
     acc = f3["acceleration"]["curve"]["anchors"]
     f6p = rules.payload["policies"]["f6"]
     f9 = rules.payload["policies"]["f9"]
+    # 2026-12-23 규칙 v3.2 의 새 키. 없는 규칙에서는 아래 덧붙는 문장이 모두 빈 글자라 확인된 실행의 문장이 그대로다.
+    adoption, fast = f2.get("adoption"), f3["acceleration"].get("fast_growth")
+    full_at, g2 = f4["field_strength"].get("share_full_at"), f9.get("g2_fcf_margin_curve")
+    listed_params = listed_f6_parameters(rules)
 
     def pct(x: float) -> str:
         return f"{x:.0%}"
@@ -2691,32 +2735,45 @@ def method_sections_v3(ctx: Any, results: dict[str, Any]) -> list[tuple[str | No
                   f"시장이 사업의 일부만 재거나 시장의 일부만 재는 간접 자료면 반영 비율 × 잰 점수 + (1 − 반영 비율) × 미확인 점수로 반영한다"
                   f"(덮는 비율을 모르면 {_score_text(f['F1']['markets']['partial_weight'] * 100)}%)."
                   if (f["F1"].get("markets") or {}).get("files") else
-                  f"시장 정의표가 아직 없어 D·E 는 모든 사업이 미확인({_score_text(d_unknown)}점씩)이다.")],
+                  f"시장 정의표가 아직 없어 D·E 는 모든 사업이 미확인({_score_text(d_unknown)}점씩)이다.")
+               + (f" {SHIPS_UNMEASURED_TEXT} C 는 {_score_text(p3['levels']['ships_unmeasured'])}점이다."
+                  if "ships_unmeasured" in p3["levels"] else "")],
         "F2": [f"층마다 성능 도약(0~{max(f2['leap'].values())})·패러다임 적응(0~{max(f2['adaptation'].values())})·표준 선점"
                f"(0~{max(f2['standard'].values())})을 더한다. 독립 측정이 없는 층({', '.join(names.get(x, x) for x in f2['no_benchmark_layers'])})은 "
-               f"(적응 + 표준) × {f2['no_benchmark_formula']['multiplier']} 다. 표준은 최근 {months}개월 안에 새로 지원한 주요 회사가 있을 때만 센다."],
+               f"(적응 + 표준) × {f2['no_benchmark_formula']['multiplier']} 다. 표준은 최근 {months}개월 안에 새로 지원한 주요 회사가 있을 때만 센다."
+               + (f" 패러다임 적응은 새 판용 제품에 채택 지표(고객 수·사용량·매출)가 있으면 그 지표가 1년 사이 몇 배가 됐는지로 매긴다"
+                  f"({_anchor_text(adoption['curve'], _times, low=' 이하')}). 지표는 있으나 배수를 모르면 {_score_text(adoption_unknown(rules))} 이다."
+                  if adoption else "")],
         "F3": [f"층마다 별도 수익모델(0~{max(f3['revenue_model'].values())})·모방 불가능성(0~{max(f3['imitation'].values())})·가속도"
                f"(0~{f3['acceleration']['max']})를 더한다. 가속도는 두 기간 성장 배수의 비가 {acc[0][0]:g} 이하면 {acc[0][1]:g}, "
                f"{acc[-1][0]:g} 이상이면 {acc[-1][1]:g} 이고 그 사이는 비례한다. 가속도가 {gates['slow_cap']['below']} 미만이면 층 최고 "
                f"{gates['slow_cap']['cap']}, 모방 불가능성이 만점이 아니면 최고 {gates['imitation_gate']['cap']}, 최근 {months}개월 안에 문 닫힘 "
-               f"증거가 없으면 최고 {gates['door_closed_gate']['cap']} 이다. 수입원이 위협받는 상대가 지금 시장에 없으면 수익모델·모방은 0 이다."],
+               f"증거가 없으면 최고 {gates['door_closed_gate']['cap']} 이다. 수입원이 위협받는 상대가 지금 시장에 없으면 수익모델·모방은 0 이다."
+               + (f" 이번 분기의 지표가 1년 전 같은 분기의 {_times(fast['min_multiple'])} 이상이면 가속도를 {fast['floor']:g} 아래로 내리지 않는다. "
+                  "성장 배수가 클수록 같은 증가 폭에도 비가 내려가기 때문이다." if fast else "")],
         "F4": [f"수직계열화(AI 사슬 조건을 채운 칸 값 합 ÷ {f4['vertical']['full_at']} × {f4['vertical']['max']}, 최고 {f4['vertical']['max']}) + "
                f"다각화(AI 무관 매출 몫 {_anchor_text(f4['diversification']['curve'], pct)}) + 그 분야의 힘(AI 무관 부문 영업이익률 "
-               f"{_anchor_text(f4['field_strength']['curve'], pct)})이다. 부문 이익률을 공시하지 않으면 회사 전체 영업이익률로 대신하고 표시한다."],
+               f"{_anchor_text(f4['field_strength']['curve'], pct)}{'. 이 이익률 점수에 몫 배수를 곱한다' if full_at else ''})이다. "
+               "부문 이익률을 공시하지 않으면 회사 전체 영업이익률로 대신하고 표시한다."
+               + (f" 몫 배수는 AI 무관 매출 몫 ÷ {pct(full_at)}(최고 1)이다. 매출의 작은 부분만 차지하는 사업은 이익률이 높아도 회사를 "
+                  "떠받치지 못하기 때문이다." if full_at else "")],
         "F5": [f"중립점 {f5['neutral']} + 동맹(지분 동맹·경쟁사 편입·상업 동맹 폭, 최고 {f5['alliance']['max']}) + 적대"
                f"({f5['hostility']['min']}~0)다. 한 관계는 점수가 가장 높아지는 한 부분에만 넣고, 적대는 진행 중인 전선만 센다. 금액은 쓰지 않는다."],
         "F6": ["관측에서 계산한다. 상장사는 잣대마다 곡선으로 점수를 내 더한다. "
                + " · ".join(f"{prm.get('label') or F6_PARAM_LABELS.get(pid, pid)} 곡선은 {_curve_note(prm.get('curve'))}"
-                            for pid, prm in f6p["parameters"].items() if prm.get("curve"))
+                            for pid, prm in f6p["parameters"].items() if prm.get("curve") and pid in listed_params)
                + f". 입력 신뢰도로 최대 {f6p['p4']['cap_steps']} 를 깎는다. 비상장사의 곡선과 트랙별 바닥은 규칙 파일 policies.f6 에 있다."],
         "F7": ["두 축의 판정(조달 의존 고객 비중 · 내 돈 환류)을 조합표에서 찾는다. "
                + ", ".join(f"비중 {SHARE_LABELS.get(k.split('|')[0])}·환류 {YESNO_LABELS.get(k.split('|')[1])} {v}"
                            for k, v in f["F7"]["matrix"].items()) + " 이다."],
         "F8": [f"고객·약정·공급·지정학 네 축 가운데 가장 낮은 칸에 {f['F8']['score_multiplier']} 를 곱한다."],
         "F9": [f"관문 넷을 차례로 지난다. 본업 영업손실률({_anchor_text(f9['g1_loss_curve'], pct)}, 이익이면 통과), "
+               + (f"현금(최근 1년 잉여현금흐름 ÷ 매출 {_anchor_text(g2, pct, low=' 이하')}), " if g2 else "") +
                f"런웨이({_anchor_text(f9['g3_runway_curve'], lambda x: f'{x:g}년')}), "
                f"약정 커버리지({_anchor_text(f9['g4_coverage_curve'], lambda x: f'{x:g}배')})를 곡선으로 잇고, 약정 커버리지의 미공시가 확인되면 "
-               f"{f9.get('g4_not_disclosed_score')} 다. 이 항목의 최저점은 {f9['floor']} 이다."],
+               f"{f9.get('g4_not_disclosed_score')} 다. "
+               + ("현금 비율이 0% 이상이면 현금 관문에서 끝나고, 0% 미만이면 런웨이와 약정 커버리지의 감점을 이어서 더한다. " if g2 else "")
+               + f"이 항목의 최저점은 {f9['floor']} 이다."],
     }
     common = [
         f"**과점 점수 부분의 값이 미확인이면 그 부분 만점의 {share:.0%} 로 계산하고 미확인을 표시한다.** 층 매출 몫·AI 무관 몫을 내는 "
@@ -2793,15 +2850,21 @@ def layer_summary(rules: Any, factors: dict[str, dict[str, Any]]) -> dict[str, A
             "head": ["층", "층 매출 몫", *(factor_label(rules, f) for f in fids)], "rows": kept, "notes": notes}
 
 
+# 2026-12-23 규칙 v3.2 ① C 의 새 칸(`ships_unmeasured`). 다른 칸은 정수라 표의 소수 값이 무엇인지 풀어 준다.
+SHIPS_UNMEASURED_TEXT = "대체재가 출하되는 것은 확인했으나 성능·품질 격차를 잰 자료가 없을 때"
+
+
 def _f1_parts(rules: Any, factors: dict[str, dict[str, Any]]) -> dict[str, Any] | None:
     spec = rules.factor("F1")
     parts, cap = spec["parts"], spec["ai_cap"]["cap"]
     pct = f"{rules.payload['scoring']['unknown_share'] * 100:g}"
     names = v3_layer_names(rules)
     order = {u: i for i, u in enumerate(_layer_order(rules))}
-    rows = []
+    ships = parts["C"]["levels"].get("ships_unmeasured")
+    rows, has_ships = [], False
     for b in ((factors["F1"].get("calc") or {}).get("businesses") or {}).values():
         shared_unknown = set(b.get("unknown_parts") or [])
+        has_ships = has_ships or (ships is not None and "C" not in shared_unknown and b.get("C") == ships)
         for comp in b.get("components") or []:
             comp_unknown = set(comp.get("unknown_parts") or [])
             total = _score_text(comp.get("score"))
@@ -2826,7 +2889,8 @@ def _f1_parts(rules: Any, factors: dict[str, dict[str, Any]]) -> dict[str, Any] 
                        "rows": market_rows, "text_cols": {1}, "note": MARKET_PARTIAL_NOTE})
     return {"lead": f"① 은 사업마다 아래 다섯 부분을 더한다(만점 {hi}).",
             "items": [(f'{k} {p["label"]}', f'만점 {_num(p["max"])}', F1_PART_HINTS[k]) for k, p in parts.items()],
-            "after": f"AI 수익화가 '예'가 아닌 사업은 최고 {_num(cap)} 이다. 층 점수는 그 층 안 사업 점수를 매출 몫으로 평균한 값이다.",
+            "after": f"AI 수익화가 '예'가 아닌 사업은 최고 {_num(cap)} 이다. 층 점수는 그 층 안 사업 점수를 매출 몫으로 평균한 값이다."
+                     + (f" C 의 {_score_text(ships)} 는 {SHIPS_UNMEASURED_TEXT}의 값이다." if has_ships else ""),
             "tables": tables}
 
 
@@ -2836,6 +2900,17 @@ def _layer_parts_rows(rules: Any, factors: dict[str, dict[str, Any]], f: str) ->
     weights = (factors["F4"].get("calc") or {}).get("layer_weights") or {}
     layers = (factors[f].get("calc") or {}).get("layers") or {}
     return [(names.get(u, u), _share_text(weights[u]), layers[u]) for u in _layer_order(rules) if u in layers and weights.get(u, 0) > 0]
+
+
+def _times(x: float) -> str:
+    return f"{x:g}배"
+
+
+def adoption_unknown(rules: Any) -> float:
+    """규칙 v3.2 ②: 채택 지표는 있으나 1년 배수를 모를 때의 패러다임 적응 점수(곡선의 낮은 끝에서 높은 끝으로 미확인 비율만큼 간 값)."""
+    anchors = rules.factor("F2")["adoption"]["curve"]["anchors"]
+    lo, hi = float(anchors[0][1]), float(anchors[-1][1])
+    return lo + float(rules.payload["scoring"]["unknown_share"]) * (hi - lo)
 
 
 def _f2_parts(rules: Any, factors: dict[str, dict[str, Any]]) -> dict[str, Any] | None:
@@ -2853,17 +2928,26 @@ def _f2_parts(rules: Any, factors: dict[str, dict[str, Any]]) -> dict[str, Any] 
     for name, share, d in rows:
         unk = set(d.get("unknown_parts") or [])
         nb = d.get("no_benchmark")
-        body.append([name, share, "측정 없음" if nb else _pt(d.get("leap"), "leap" in unk), _pt(d.get("adaptation"), "adaptation" in unk),
+        body.append([name, share, "측정 없음" if nb else _pt(d.get("leap"), "leap" in unk),
+                     _pt(d.get("adaptation"), bool(unk & {"adaptation", "adoption_multiple"})),
                      _pt(d.get("standard"), False), _score_text(d.get("score")) + (f"(합 × {mult})" if nb else "")])
+    note, adoption = UNKNOWN_MARK_NOTE.format(pct=pct), spec.get("adoption")
+    if any("adoption_multiple" in (d.get("unknown_parts") or []) for _n, _s, d in rows):
+        # 2026-12-23 규칙 v3.2: 이 별표는 만점의 40% 가 아니다. 곡선의 양 끝 사이 값이라 따로 설명한다.
+        ends = adoption["curve"]["anchors"]
+        note += (f" 패러다임 적응의 {_score_text(adoption_unknown(rules))}* 은 예외다. 채택 지표는 있으나 1년 배수를 확인하지 못해 "
+                 f"{ends[0][1]:g}~{ends[-1][1]:g} 사이에서 낮은 쪽부터 {pct}% 간 값이다.")
     return {"lead": f"② 는 층마다 아래 세 경로를 더한다(만점 {hi}).",
             "items": [("성능 도약", f"만점 {leap_max}", "독립 측정에서 1위인가"),
                       ("패러다임 적응", f"만점 {ad_max}", "새 판용 제품을 내고 채택이 느는가"),
                       ("표준 선점", f"만점 {st_max}", "경쟁사가 내 규격을 따르는가")],
-            "after": (f"성능을 잴 독립 측정이 없는 층({no_bench})은 (패러다임 적응 + 표준 선점) × {mult} 로 계산한다. "
+            "after": ((f"새 판용 제품에 채택 지표가 있으면 패러다임 적응은 그 지표가 1년 사이 몇 배가 됐는지로 매긴다({_anchor_text(adoption['curve'], _times, low=' 이하')}). "
+                       if adoption else "")
+                      + f"성능을 잴 독립 측정이 없는 층({no_bench})은 (패러다임 적응 + 표준 선점) × {mult} 로 계산한다. "
                       "회사 ② 는 층 점수를 층 매출 몫으로 가중 평균한 값이다."),
             "tables": [{"title": "층별 경로 점수", "head": ["층", "층 매출 몫", "성능 도약", "패러다임 적응", "표준 선점", "층 점수"],
                         "sub": [None, None, f"만점 {leap_max}", f"만점 {ad_max}", f"만점 {st_max}", f"만점 {hi}"],
-                        "rows": body, "text_cols": set(), "note": UNKNOWN_MARK_NOTE.format(pct=pct)}]}
+                        "rows": body, "text_cols": set(), "note": note}]}
 
 
 def _f3_parts(rules: Any, factors: dict[str, dict[str, Any]]) -> dict[str, Any] | None:
@@ -2878,12 +2962,14 @@ def _f3_parts(rules: Any, factors: dict[str, dict[str, Any]]) -> dict[str, Any] 
     # 관문 조건은 표 위 정의에 있다. 칸에는 상한과 관문 이름만 적어 한 줄에 둔다.
     gate_text = {"slow": f"최고 {_num(g['slow_cap']['cap'])}(가속도)", "imitation": f"최고 {_num(g['imitation_gate']['cap'])}(모방)",
                  "door_closed": f"최고 {_num(g['door_closed_gate']['cap'])}(문 닫힘)"}
+    fast = spec["acceleration"].get("fast_growth")   # 2026-12-23 규칙 v3.2
     pct = f"{rules.payload['scoring']['unknown_share'] * 100:g}"
     hi = _num(rules.factor_range("F3")[1])
     body = []
     for name, share, d in rows:
         unk = set(d.get("unknown_parts") or [])
-        gates = " · ".join(gate_text.get(k, k) for k in d.get("caps_applied") or [])
+        gates = " · ".join(([f"최저 {_num(fast['floor'])}(고성장)"] if d.get("fast_growth_floor_applied") else [])
+                           + [gate_text.get(k, k) for k in d.get("caps_applied") or []])
         if d.get("active") is False:
             gates = "상대 없음(0)" + (f" · {gates}" if gates else "")
         body.append([name, share, _pt(d.get("revenue_model"), "revenue_model" in unk), _pt(d.get("imitation"), "imitation" in unk),
@@ -2895,7 +2981,10 @@ def _f3_parts(rules: Any, factors: dict[str, dict[str, Any]]) -> dict[str, Any] 
             "after": (f"관문 셋이 층 점수의 상한을 건다. 가속도가 {_num(g['slow_cap']['below'])} 미만이면 최고 {_num(g['slow_cap']['cap'])}, "
                       f"모방 불가능성이 만점({im_max})이 아니면 최고 {_num(g['imitation_gate']['cap'])}, 최근 {years}년 안에 상대의 가격 결정력이 "
                       f"무너졌거나 점유율이 넘어온 증거가 없으면 최고 {_num(g['door_closed_gate']['cap'])} 이다. 수입원이 위협받는 상대가 지금 "
-                      "시장에 없으면 수익모델·모방 불가능성은 0 이다. 회사 ③ 은 층 점수를 층 매출 몫으로 가중 평균한 값이다."),
+                      "시장에 없으면 수익모델·모방 불가능성은 0 이다. "
+                      + (f"이번 분기의 지표가 1년 전 같은 분기의 {_times(fast['min_multiple'])} 이상이면 가속도를 {_num(fast['floor'])} 아래로 내리지 않는다(고성장). "
+                         if fast else "")
+                      + "회사 ③ 은 층 점수를 층 매출 몫으로 가중 평균한 값이다."),
             "tables": [{"title": "층별 부분 점수", "head": ["층", "층 매출 몫", "수익모델", "모방 불가능성", "가속도", "세 부분 합", "걸린 관문", "층 점수"],
                         "sub": [None, None, f"만점 {rm_max}", f"만점 {im_max}", f"만점 {ac_max}", None, None, f"만점 {hi}"],
                         "rows": body, "text_cols": {6}, "note": UNKNOWN_MARK_NOTE.format(pct=pct)}]}
@@ -2914,6 +3003,36 @@ def factor_parts(rules: Any, factors: dict[str, dict[str, Any]], f: str) -> dict
         if str(tb.get("note") or "").startswith("별표(*)") and not any("*" in str(cell) for row in tb["rows"] for cell in row):
             tb["note"] = None
     return parts
+
+
+# ------------------------------------------------------------------ 순위 묶음과 미확인 폭(2026-12-23, 규칙 v3.2 rules.md 5절)
+# 1~2점 차이도 순위로만 보이고, 미확인이 총점을 얼마나 움직일 수 있는지 리포트에 없었다. 초안과 HTML 이 같은 표를 그린다.
+
+def rank_group_view(rules: Any, results: dict[str, Any]) -> dict[str, Any] | None:
+    """종합 순위표 아래의 표. 결과에 묶음 번호가 없는 규칙(v3.1 이하)은 None 이라 확인된 실행의 초안·HTML 이 그대로다."""
+    ranking = results["ranking"]
+    if not any("rank_group" in r for r in ranking):
+        return None
+    scoring = rules.payload["scoring"]
+    ranges = {c["company_id"]: c.get("unknown_range") for c in results["companies"]}
+
+    def width(cid: str) -> str:
+        r = ranges.get(cid)
+        return f"{r['low']} ~ {r['high']}" if r else "—"
+    gap = scoring["meaningless_gap"]
+    return {"title": "순위 묶음과 미확인 폭", "head": ["기업", "묶음", "조정총점", "미확인 폭"],
+            "rows": [[r["display_name"], str(r["rank_group"]), str(r["total"]), width(r["company_id"])] for r in ranking],
+            "notes": [f"**묶음**: {str(gap['note']).rstrip('.')}. 여러 회사가 이어진 묶음은 양 끝의 차이가 {gap['points']:g}점을 넘을 수 있다.",
+                      "**미확인 폭**: 과점 항목(①~⑤)에서 확인하지 못한 부분을 모두 가장 낮은 점수로 두었을 때와 모두 가장 높은 점수로 두었을 때의 "
+                      f"조정총점이다. 지금 총점은 그 부분을 낮은 쪽에서 {float(scoring['unknown_share']):.0%} 간 값으로 계산했다. 폭은 점수와 순위에 쓰지 않는다."]}
+
+
+def same_group_text(rules: Any, results: dict[str, Any]) -> str:
+    """첫 화면의 '2위와 N점 차' 뒤에 붙이는 말. 단독 1위와 그다음 회사가 같은 묶음이면 그 사실을, 아니면 빈 글자를 돌려준다."""
+    ranking = results["ranking"]
+    if len(ranking) < 2 or ranking[0].get("rank_group") is None or ranking[1]["rank_group"] != ranking[0]["rank_group"]:
+        return ""
+    return f" · {rules.payload['scoring']['meaningless_gap']['points']:g}점 미만이라 같은 묶음"
 
 
 # ------------------------------------------------------------------ 실적 반영 실행 표시(2026-10-22, 규칙 v3.1 rules.md 2.9)

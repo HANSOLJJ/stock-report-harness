@@ -496,6 +496,10 @@ def render_draft(ctx: Any, results: dict[str, Any], baseline: dict[str, Any] | N
                     ["---:", "---"] + ["---:"] * 12), ""]
     if rc.is_layered(ctx.rules):
         lines += [_bounds_line(ctx.rules), ""]
+    groups = rc.rank_group_view(ctx.rules, results)
+    if groups:
+        lines += [f"### {groups['title']}", "", table(groups["head"], groups["rows"], ["---", "---:", "---:", "---:"]), ""]
+        lines += [f"- {x}" for x in groups["notes"]] + [""]
     if population["incomplete"]:
         inc_rows = [[i["display_name"], fmt_score(i["moat"]), fmt_score(i["trap"]), "; ".join(f"{rc.factor_label(ctx.rules, p['factor'])} {STATUS_LABEL.get(p['status'], p['status'])}" + (f"({p['decision_id']})" if p.get("decision_id") else "") for p in i["reasons"])] for i in population["incomplete"]]
         lines += ["미완료(순위 제외):", "", table(["기업", "과점(부분)", "함정(부분)", "대기 사유"], inc_rows), ""]
