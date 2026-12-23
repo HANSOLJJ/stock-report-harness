@@ -7,6 +7,8 @@ description: scorecard 실행의 원자료(observations)·판단(judgments)·출
 
 실행 입력을 검증하고 `output/<run_id>/research.md` 를 만든다. 새 자료를 넣는 단계이기도 하다. 순서는 `collect` → 후보 선별 → `research` 이다.
 
+판단에 필요한 현재 내용은 `scorecard_cli.py brief <run_id> --company <id> --factor F4,F5 --rules` 로 읽는다. 판단·점수·계산에 쓴 관측·근거·트리거와 규칙 절이 한 번에 나온다. `judgments.json`·`observations.json`·`evidence.json` 을 직접 뒤지지 않는다. 옛 근거의 발췌까지 볼 때만 `--excerpts` 를 붙인다. 판단 세션은 `score-goal` 스킬의 「세션 나누기」대로 짧게 끊는다(2026-12-23).
+
 ## 절차
 
 1. `output/<run_id>/plan.md` 와 `output/<run_id>/run.json` 이 있는지 확인한다. 근거 후보가 필요하면 `/score-collect <run_id>` 를 먼저 수행했는지 확인한다.
