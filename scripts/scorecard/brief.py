@@ -112,14 +112,15 @@ def _company(ctx: Any, results: dict[str, Any] | None, company_id: str, factors:
             out.append("### 근거")
         for e in rows:
             tag = "인용" if e["evidence_id"] in cited else "이번 실행에서 확정, 아직 인용 안 함"
+            published = (e["published_at_utc"] or "게시일 없음")[:10]   # 2026-12-23: 게시일이 빈 이어받은 공시 근거가 있다
             if e["evidence_id"] in shown:
                 out.append(f"- {e['evidence_id']} ({tag}) 위에 적었다")
                 continue
             shown.add(e["evidence_id"])
             if not (excerpts or e["evidence_id"] in fresh or e["status"] != "confirmed"):
-                out.append(f"- {e['evidence_id']} ({tag}, {e['published_at_utc'][:10]}) {e['title']}")
+                out.append(f"- {e['evidence_id']} ({tag}, {published}) {e['title']}")
                 continue
-            out += [f"- {e['evidence_id']} ({tag}, {e['status']}, {e['published_at_utc'][:10]}) {e['title']}",
+            out += [f"- {e['evidence_id']} ({tag}, {e['status']}, {published}) {e['title']}",
                     f"  발췌: {' '.join(e['excerpt'].split())}",
                     f"  위치: {e.get('locator')} | {(sources.get(e['source_id']) or {}).get('url')}"]
         rest = len(touching - cited - fresh)

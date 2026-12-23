@@ -57,6 +57,13 @@ class BriefTest(unittest.TestCase):
         d = engine.run_dir(RUN)
         self.assertEqual(self.before, {p: hashlib.sha256(p.read_bytes()).hexdigest() for p in d.rglob("*.json")})
 
+    def test_evidence_without_a_publish_date_is_listed(self):
+        # 2026-12-23: 게시일이 빈 이어받은 공시 근거(EV-amazon-001 등)를 인용한 판단에서 멈췄다
+        undated = [e for e in self.evidence.values() if not e["published_at_utc"]]
+        self.assertTrue(undated)
+        text = brief.render(RUN, sorted({e["company_id"] for e in undated}))
+        self.assertIn("게시일 없음", text)
+
     def test_companies_side_by_side_and_bad_names(self):
         text = brief.render(RUN, ["microsoft", "amazon"], factors=["F7"])
         self.assertLess(text.index("(microsoft)"), text.index("(amazon)"))
