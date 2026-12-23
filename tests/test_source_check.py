@@ -19,7 +19,7 @@ os.environ["SCORECARD_DOTENV"] = ""
 
 import scorecard_cli  # noqa: E402
 from scorecard import evidence_lib, source_check  # noqa: E402
-from scorecard.collect_filings import PAGE_USER_AGENT, page_get  # noqa: E402
+from scorecard.collect_filings import page_get  # noqa: E402
 from scorecard.inputs import ObsLookup  # noqa: E402
 
 URL = "https://example.com/news/q3-results"
@@ -47,9 +47,7 @@ class PageGetTest(DataRoot):
         self.addCleanup(os.environ.pop, "SEC_UA", None)
         first = page_get(URL + "#part", fetch=self.fetch, now="2026-12-23T00:00:00Z")
         self.assertEqual((first["cached"], page_get(URL, fetch=self.fetch)["cached"]), (False, True))
-        self.assertEqual(self.calls, [(URL + "#part", PAGE_USER_AGENT)])
-        self.assertNotIn("@", PAGE_USER_AGENT)
-        self.assertNotIn("Mozilla", PAGE_USER_AGENT)
+        self.assertEqual(self.calls, [(URL + "#part", evidence_lib.WEB_USER_AGENT)])
         self.assertEqual(Path(first["path"]).read_bytes(), PAGE)
 
     def test_browser_text_goes_in_from_a_file(self):

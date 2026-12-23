@@ -37,7 +37,6 @@ def require_user_agent() -> str:
 SEC_HOSTS = {"www.sec.gov", "sec.gov", "data.sec.gov", "efts.sec.gov"}
 # 2026-12-23: 공시가 아닌 원문(기사·회사 발표)의 본문을 두는 곳. 본문이 없으면 발췌를 코드로 대조할 수 없다(source_check).
 WEB_DIR = "_web"
-PAGE_USER_AGENT = "page-archiver/0.1"   # 연락처·프로젝트 이름을 넣지 않고, 브라우저인 척하지도 않는다
 
 
 def sec_get(url: str, *, fetch: Callable[..., bytes] = fetch_bytes, now: str | None = None,
@@ -72,7 +71,7 @@ def page_get(url: str, *, from_file: str | Path | None = None, fetch: Callable[.
         raise ValueError(f"Google News 중계 주소다. resolve-urls --url 로 원문 주소를 먼저 얻는다: {url}")
     if from_file is None and browser_first(url):
         raise ValueError(f"스크립트를 막는 매체다. 앱 안 브라우저로 열어 본문을 파일로 저장한 뒤 --from-file 로 넣는다: {url}")
-    get = (lambda: Path(from_file).read_bytes()) if from_file is not None else (lambda: fetch(url, user_agent=PAGE_USER_AGENT))
+    get = (lambda: Path(from_file).read_bytes()) if from_file is not None else (lambda: fetch(url, user_agent=evidence_lib.user_agent_for("web")))
     return _cached_doc(url.split("#")[0], evidence_lib.DATA_ROOT / WEB_DIR / "docs", get, now=now, refresh=refresh)
 
 

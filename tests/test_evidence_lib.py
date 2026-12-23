@@ -157,24 +157,26 @@ class UserAgentTest(unittest.TestCase):
     def test_sec_returns_env_value(self):
         with mock.patch.dict(os.environ, {"SEC_UA": "Name contact@example.com"}):
             self.assertEqual(user_agent_for("sec"), "Name contact@example.com")
-            self.assertIn("contact@example.com", user_agent_for("news"))
 
-    def test_other_without_sec_ua(self):
-        with mock.patch.dict(os.environ, {}, clear=False):
-            os.environ.pop("SEC_UA", None)
-            self.assertIn("contact unset", user_agent_for("news"))
+    def test_contact_and_project_name_go_nowhere_but_sec(self):
+        """2026-12-23 사용자 결정: 뉴스·국면 지표·기사 사이트에는 SEC_UA 의 연락처를 보내지 않는다."""
+        with mock.patch.dict(os.environ, {"SEC_UA": "Name contact@example.com"}):
+            for kind in ("news", "web"):
+                ua = user_agent_for(kind)
+                for word in ("Name", "@", "stock-report", "Mozilla"):
+                    self.assertNotIn(word, ua, kind)
+                self.assertTrue(ua)
 
     def test_non_ascii_sec_ua_is_refused_before_any_request_without_the_value(self):
         """2026-10-01 레인 J(F-M-1): 영문 밖 글자는 urllib 머리글 인코딩에서 터진다. 요청 전에 막고 값은 메시지에 넣지 않는다."""
         value = "Harness 홍길동 hong@example.com"
         with mock.patch.dict(os.environ, {"SEC_UA": value}), \
                 mock.patch.object(evidence_lib.urllib.request, "urlopen", side_effect=AssertionError("요청하면 안 된다")):
-            for kind in ("sec", "news"):
-                with self.subTest(kind=kind), self.assertRaises(RuntimeError) as ctx:
-                    user_agent_for(kind)
-                self.assertIn("SEC_UA 는 영문으로 적는다(HTTP 머리글 제약)", str(ctx.exception))
-                self.assertNotIn("홍길동", str(ctx.exception))
-                self.assertNotIn("hong@example.com", str(ctx.exception))
+            with self.assertRaises(RuntimeError) as ctx:
+                user_agent_for("sec")
+            self.assertIn("SEC_UA 는 영문으로 적는다(HTTP 머리글 제약)", str(ctx.exception))
+            self.assertNotIn("홍길동", str(ctx.exception))
+            self.assertNotIn("hong@example.com", str(ctx.exception))
 
 
 class LocalSettingTest(unittest.TestCase):

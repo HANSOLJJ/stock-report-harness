@@ -15,7 +15,8 @@ from report_contract_lib import ROOT
 
 DATA_ROOT = Path(os.environ["SCORECARD_DATA_ROOT"]) if os.environ.get("SCORECARD_DATA_ROOT") else ROOT / "data"
 
-TOOL_NAME = "stock-report-harness-scorecard"
+# 2026-12-23 사용자 결정: 연락처(SEC_UA)는 SEC 에만 보낸다. 그 밖의 사이트에는 연락처도 프로젝트 이름도 넣지 않고, 브라우저인 척하지도 않는다.
+WEB_USER_AGENT = "page-fetcher/0.1"
 GOOGLE_MAX_FETCH_PER_QUERY_PER_DAY = 4
 SEC_SLEEP_S = 1.0
 
@@ -85,7 +86,7 @@ def sec_user_agent() -> str:
     """SEC 가 요구하는 식별 문자열(이름과 연락처). 없으면 빈 문자열.
 
     2026-10-01 레인 J(F-M-1): 영문 범위 밖 글자가 있으면 urllib 이 머리글 인코딩에서 실패한다. 네트워크 요청 전에
-    여기서 막는다. 뉴스 UA 도 이 값을 쓰므로 같은 검사를 거친다. 값은 오류 메시지에 넣지 않는다.
+    여기서 막는다. 값은 오류 메시지에 넣지 않는다.
     """
     value = read_local_setting("SEC_UA")
     if value and not value.isascii():
@@ -94,12 +95,8 @@ def sec_user_agent() -> str:
 
 
 def user_agent_for(kind: str) -> str:
-    """SEC 조회는 SEC_UA 값을 그대로, 그 밖은 식별 UA를 돌려준다."""
-    sec_ua = sec_user_agent()
-    if kind == "sec":
-        return sec_ua
-    contact = sec_ua if sec_ua else "contact unset"
-    return f"{TOOL_NAME}/0.1 ({contact})"
+    """SEC 조회는 SEC_UA 값을 그대로, 그 밖은 연락처 없는 식별 문자열을 돌려준다."""
+    return sec_user_agent() if kind == "sec" else WEB_USER_AGENT
 
 
 def fetch_bytes(url: str, *, user_agent: str, timeout: int = 20, retries: int = 2,

@@ -1,6 +1,7 @@
 # collect 단계(후보 파일 결정론, 창 C-17, SEC_UA 없는 공시, 가격 관측·출처 등록과 중복 거부)를 임시 샌드박스에서 잠근다
 from __future__ import annotations
 
+import io
 import json
 import os
 import random
@@ -140,15 +141,33 @@ class WindowTest(_SandboxTest):
         os.environ["SEC_UA"] = "Harness 홍길동 hong@example.com"   # Sandbox.close 가 원래 값으로 되돌린다
         self.addCleanup(os.environ.pop, "SEC_UA", None)
         with mock.patch.object(evidence_lib.urllib.request, "urlopen", side_effect=AssertionError("요청하면 안 된다")):
-            out = stages.collect(SLUG, now=NOW, kinds=("news", "filings"))
+            out = stages.collect(SLUG, now=NOW, kinds=("filings",))
             prices = stages.collect(SLUG, kinds=("prices",), from_file=str(QUOTES), now=NOW)
-        rows = [*out["news"], *out["filings"]]
+        rows = out["filings"]
         failed = sorted(r["company_id"] for r in rows if r["status"] == "failed"
                         and r["error"].startswith("SEC_UA 는 영문으로 적는다(HTTP 머리글 제약)"))
-        self.assertEqual(failed, ["nvidia", "nvidia", "openai", "tsmc"])   # 뉴스 셋 + 공시(cik 있는 nvidia)
+        self.assertEqual(failed, ["nvidia"])   # 공시(cik 있는 nvidia)만. 뉴스는 SEC_UA 를 쓰지 않는다
         self.assertTrue(all("홍길동" not in r.get("error", "") for r in rows))
         self.assertEqual({r["company_id"]: r["status"] for r in prices["prices"]},
                          {"nvidia": "collected", "tsmc": "collected", "openai": "skipped_unlisted"})
+
+    def test_news_requests_carry_no_contact(self):
+        """2026-12-23 사용자 결정: SEC_UA 의 연락처는 SEC 에만 보낸다. 실제 수집 경로가 보내는 머리글을 본다."""
+        os.environ["SEC_UA"] = "Harness hong@example.com"
+        self.addCleanup(os.environ.pop, "SEC_UA", None)
+        sent = []
+
+        def urlopen(req, timeout):
+            sent.append((req.full_url, dict(req.header_items())))
+            return io.BytesIO(RSS.read_bytes())
+
+        with mock.patch.object(evidence_lib.urllib.request, "urlopen", urlopen):
+            out = stages.collect(SLUG, now=NOW, kinds=("news",))
+        self.assertEqual({r["status"] for r in out["news"]}, {"collected"})
+        self.assertTrue(sent)
+        for url, headers in sent:
+            for word in ("hong", "example.com", "Harness", "stock-report"):
+                self.assertNotIn(word, url + json.dumps(headers))
 
     def test_argument_errors(self):
         with self.assertRaises(SchemaError):
