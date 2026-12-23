@@ -2721,7 +2721,7 @@ def rule_change_note(ctx: Any, prev_results: dict[str, Any], causes: Any) -> str
     old = prev_results.get("rule_version")
     if not (current_values_only(ctx.rules) and old and old != ctx.rules.version and any("📐" in c for c in causes)):
         return ""
-    return f" 이전 실행은 규칙 {old}, 이번 실행은 규칙 {ctx.rules.version} 으로 계산했다. 원인이 규칙인 칸은 산식이 바뀐 결과이고 회사가 달라진 것이 아니다."
+    return f" 이전 실행은 규칙 {old}, 이번 실행은 규칙 {ctx.rules.version} 로 계산했다. 원인이 규칙인 칸은 산식이 바뀐 결과이고 회사가 달라진 것이 아니다."
 
 
 def _curve_note(curve: dict[str, Any] | None) -> str:
