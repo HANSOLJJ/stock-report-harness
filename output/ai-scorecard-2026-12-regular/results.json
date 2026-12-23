@@ -8,10 +8,10 @@
   "input_hashes": {
     "run": "3ad25ef1de055ecfbe7428d5286dfe5d42ff9e461e6dadf858efe7da1556b3b4",
     "observations": "82d564dabc091bfbb36d5db6bc12eb80166fddfdaee204ad72dfdfac0df4242e",
-    "judgments": "cdc0d390610e45bc644bd581cfff8de784f62fa9ac5325afa75c7dcff6d2ed2f",
+    "judgments": "16142ab3bfbf2bbb5804d67eb7202a893981e97451930de8ffe4b3ca0da94243",
     "sources": "eed8934c5d36b41023b64f8a1cc1692a9842b5e060aafc5f9e093351b4035a7b",
-    "evidence": "2a5c9d9689496fb5dfa0b2a7441154ed1b30e68be1b0681b5c47d4423aafd1da",
-    "triggers": "ca347c77a9ebe6d832635aabd5421eabc3b11d3d395ddee858c6a2b8850688af",
+    "evidence": "c1fa990bc0a791155a62c01b2f27a4d07da8e6f7b1d1e7ebe54348e25db5b0a9",
+    "triggers": "81ba6aa442f486c799cc4f0cb5f162131fc06e63377968642fe4a76cc8098114",
     "rules": "721fc54f9a528b78a52303f0e1542ab0290c65e3609edd744726d9043f942fc5"
   },
   "decisions_applied": [
@@ -458,12 +458,12 @@
                 "weight": 0.197792,
                 "no_benchmark": true,
                 "unknown_parts": [],
-                "adoption_multiple": 2.03,
-                "adaptation": 4.02148,
+                "adoption_multiple": 9.0,
+                "adaptation": 5,
                 "standard": 0,
                 "standards": [],
                 "multiplier": 2,
-                "score": 8.042959
+                "score": 10
               },
               "application": {
                 "judgment_id": "alphabet.F2.application",
@@ -499,7 +499,7 @@
         },
         "F3": {
           "factor": "F3",
-          "score": 6,
+          "score": 7,
           "status": "ok",
           "basis": "layer_cp",
           "judgment_id": null,
@@ -525,13 +525,13 @@
                 "unknown_parts": [],
                 "revenue_model": 4,
                 "imitation": 0,
-                "acceleration_ratio": 1.115385,
-                "acceleration": 3,
+                "acceleration_ratio": 1.8,
+                "acceleration": 6,
                 "acceleration_no_data": false,
-                "raw": 7,
+                "raw": 10,
                 "door_closed": false,
                 "caps_applied": [],
-                "score": 7
+                "score": 10
               },
               "application": {
                 "judgment_id": "alphabet.F3.application",
@@ -567,11 +567,10 @@
                 "score": 6
               }
             },
-            "score": 6
+            "score": 7
           },
           "warnings": [
             "매출 몫 0 층 AI 칩 설계, 시스템·네트워크, 개발 플랫폼, 데이터 플랫폼, 모델, 기기 의 카운터 포지셔닝 판단은 계산에 쓰지 않는다(④ 보유표로만 센다)",
-            "클라우드: 가속도 지표가 대리 지표 단계라 최고 3",
             "응용: 1년 전 대비 2배로 자라 가속도는 최저 3(비 0.750 의 곡선 값 0)"
           ],
           "pending": null
@@ -945,16 +944,16 @@
           "pending": null
         }
       },
-      "moat": 61,
+      "moat": 62,
       "trap": -15,
-      "total": 46,
+      "total": 47,
       "complete": true,
       "pending": [],
       "carried_factors": [],
       "rank": 1,
       "unknown_range": {
-        "low": 43,
-        "high": 49
+        "low": 44,
+        "high": 50
       },
       "rank_group": 1
     },
@@ -1736,7 +1735,7 @@
         "low": 16,
         "high": 34
       },
-      "rank_group": 4
+      "rank_group": 5
     },
     {
       "company_id": "tsmc",
@@ -2645,7 +2644,7 @@
         "low": 32,
         "high": 34
       },
-      "rank_group": 2
+      "rank_group": 3
     },
     {
       "company_id": "spacex-xai",
@@ -3415,7 +3414,7 @@
         "low": -22,
         "high": -7
       },
-      "rank_group": 10
+      "rank_group": 11
     },
     {
       "company_id": "anthropic",
@@ -3970,7 +3969,7 @@
         "low": -13,
         "high": -7
       },
-      "rank_group": 9
+      "rank_group": 10
     },
     {
       "company_id": "amazon",
@@ -4897,7 +4896,7 @@
         "low": 23,
         "high": 37
       },
-      "rank_group": 3
+      "rank_group": 4
     },
     {
       "company_id": "microsoft",
@@ -5928,7 +5927,7 @@
         "low": 24,
         "high": 34
       },
-      "rank_group": 3
+      "rank_group": 4
     },
     {
       "company_id": "meta",
@@ -6595,7 +6594,7 @@
         "low": 37,
         "high": 51
       },
-      "rank_group": 1
+      "rank_group": 2
     },
     {
       "company_id": "nvidia",
@@ -7197,7 +7196,7 @@
         "low": 9,
         "high": 22
       },
-      "rank_group": 5
+      "rank_group": 6
     },
     {
       "company_id": "oracle",
@@ -8017,7 +8016,7 @@
         "low": -6,
         "high": 16
       },
-      "rank_group": 7
+      "rank_group": 8
     },
     {
       "company_id": "tesla",
@@ -8723,7 +8722,7 @@
         "low": -2,
         "high": 2
       },
-      "rank_group": 8
+      "rank_group": 9
     },
     {
       "company_id": "palantir",
@@ -9252,7 +9251,7 @@
         "low": -1,
         "high": 25
       },
-      "rank_group": 6
+      "rank_group": 7
     },
     {
       "company_id": "alibaba",
@@ -10116,7 +10115,7 @@
         "low": 11,
         "high": 23
       },
-      "rank_group": 5
+      "rank_group": 6
     },
     {
       "company_id": "openai",
@@ -10660,7 +10659,7 @@
         "low": -9,
         "high": 5
       },
-      "rank_group": 8
+      "rank_group": 9
     }
   ],
   "ranking": [
@@ -10668,9 +10667,9 @@
       "rank": 1,
       "company_id": "alphabet",
       "display_name": "Alphabet / Google",
-      "moat": 61,
+      "moat": 62,
       "trap": -15,
-      "total": 46,
+      "total": 47,
       "rank_group": 1
     },
     {
@@ -10680,7 +10679,7 @@
       "moat": 55,
       "trap": -12,
       "total": 43,
-      "rank_group": 1
+      "rank_group": 2
     },
     {
       "rank": 3,
@@ -10689,7 +10688,7 @@
       "moat": 50,
       "trap": -17,
       "total": 33,
-      "rank_group": 2
+      "rank_group": 3
     },
     {
       "rank": 4,
@@ -10698,7 +10697,7 @@
       "moat": 54,
       "trap": -25,
       "total": 29,
-      "rank_group": 3
+      "rank_group": 4
     },
     {
       "rank": 5,
@@ -10707,7 +10706,7 @@
       "moat": 54,
       "trap": -27,
       "total": 27,
-      "rank_group": 3
+      "rank_group": 4
     },
     {
       "rank": 6,
@@ -10716,7 +10715,7 @@
       "moat": 45,
       "trap": -22,
       "total": 23,
-      "rank_group": 4
+      "rank_group": 5
     },
     {
       "rank": 7,
@@ -10725,7 +10724,7 @@
       "moat": 51,
       "trap": -35,
       "total": 16,
-      "rank_group": 5
+      "rank_group": 6
     },
     {
       "rank": 8,
@@ -10734,7 +10733,7 @@
       "moat": 43,
       "trap": -28,
       "total": 15,
-      "rank_group": 5
+      "rank_group": 6
     },
     {
       "rank": 9,
@@ -10743,7 +10742,7 @@
       "moat": 37,
       "trap": -27,
       "total": 10,
-      "rank_group": 6
+      "rank_group": 7
     },
     {
       "rank": 10,
@@ -10752,7 +10751,7 @@
       "moat": 39,
       "trap": -36,
       "total": 3,
-      "rank_group": 7
+      "rank_group": 8
     },
     {
       "rank": 11,
@@ -10761,7 +10760,7 @@
       "moat": 36,
       "trap": -37,
       "total": -1,
-      "rank_group": 8
+      "rank_group": 9
     },
     {
       "rank": 12,
@@ -10770,7 +10769,7 @@
       "moat": 39,
       "trap": -42,
       "total": -3,
-      "rank_group": 8
+      "rank_group": 9
     },
     {
       "rank": 13,
@@ -10779,7 +10778,7 @@
       "moat": 40,
       "trap": -51,
       "total": -11,
-      "rank_group": 9
+      "rank_group": 10
     },
     {
       "rank": 14,
@@ -10788,7 +10787,7 @@
       "moat": 37,
       "trap": -52,
       "total": -15,
-      "rank_group": 10
+      "rank_group": 11
     }
   ],
   "population": {
@@ -10798,6 +10797,6 @@
     "note": "미완료 기업은 0점으로 채우지 않고 공식 순위에서 제외한다. 동점은 공동 순위이며 다음 순위를 건너뛴다."
   },
   "pending_rule_decisions": [],
-  "warnings_count": 149,
-  "results_hash": "1182ccf2bbca5599b462d29b38f21114aa26bd0526b25289078156433ec730c7"
+  "warnings_count": 148,
+  "results_hash": "379174d650eebdc6099a972e1ee75623925c0fa26e2b55571c720e5471339b3e"
 }

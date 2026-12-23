@@ -1,0 +1,44 @@
+{
+ "sources": [],
+ "evidence": [
+  {
+   "evidence_id": "EV-alphabet-187",
+   "company_id": "alphabet",
+   "factors": ["F2", "F3"],
+   "kind": "news",
+   "source_id": "SRC-WEB2-alphabet-002",
+   "published_at_utc": "2026-02-04T00:00:00Z",
+   "title": "Google Cloud 의 생성형 AI 제품 매출은 2025년 4분기에 1년 전보다 400% 가까이 늘었다",
+   "excerpt": "In December alone, nearly 350 customers each processed more than 100 billion tokens. In Q4, revenue from products built on our generative AI models grew nearly 400% year-over-year, significantly accelerating from the prior quarter.",
+   "locator": "2025년 4분기 실적 발표 CEO 발언문의 Google Cloud 절, 토큰을 많이 쓰는 고객 수 다음 문장",
+   "relevance": "사실: 자체 생성형 AI 모델로 만든 제품의 매출이 2025년 4분기에 1년 전보다 400% 가까이 늘었다고 회사가 밝혔다. 배수로는 약 5배다. 추론: 클라우드 층에서 AI 에 귀속되는 매출의 1년 배수라 ③ 가속도의 지난 기간 값이 된다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: Alphabet ③ 클라우드 가속도를 AI 귀속 매출(단계 b)로 잰다.",
+   "horizon": "medium — 회사가 같은 지표를 다시 밝힐 때까지",
+   "counter_evidence": [],
+   "unverified": ["매출 금액은 공시되지 않았다", "'가까이'라는 표현이라 실제 배수는 5.0 보다 조금 낮다"],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-alphabet-188",
+   "company_id": "alphabet",
+   "factors": ["F2", "F3"],
+   "kind": "news",
+   "source_id": "SRC-WEB2-alphabet-016",
+   "published_at_utc": "2026-04-29T00:00:00Z",
+   "title": "Google Cloud 의 생성형 AI 제품 매출은 2026년 1분기에 1년 전보다 800% 가까이 늘었다",
+   "excerpt": "Our enterprise AI solutions have become our primary growth driver for Cloud for the first time. In Q1, revenue from products built on our gen AI models grew nearly 800% year-over-year.",
+   "locator": "2026년 1분기 실적 발표 CEO 발언문의 Google Cloud 절, 신규 고객 목록 바로 앞 문단",
+   "relevance": "사실: 자체 생성형 AI 모델로 만든 제품의 매출이 2026년 1분기에 1년 전보다 800% 가까이 늘었다고 회사가 밝혔다. 배수로는 약 9배다. 추론: ② 클라우드 채택 배수와 ③ 가속도의 이번 기간 값이 된다. 2026년 2분기와 3분기 실적 통화 전사에는 같은 지표가 없어 마지막으로 공개된 값이다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: Alphabet ② 클라우드 채택 배수와 ③ 클라우드 가속도를 이 값으로 잰다.",
+   "horizon": "medium — 회사가 같은 지표를 다시 밝힐 때까지",
+   "counter_evidence": [],
+   "unverified": ["매출 금액은 공시되지 않았다", "'가까이'라는 표현이라 실제 배수는 9.0 보다 조금 낮다"],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  }
+ ],
+ "triggers": []
+}

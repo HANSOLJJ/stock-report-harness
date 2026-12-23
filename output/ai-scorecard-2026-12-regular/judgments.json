@@ -18251,12 +18251,12 @@
       "inputs": {
         "adaptation": "doubled",
         "standards": [],
-        "adoption_multiple": 2.03
+        "adoption_multiple": 9.0
       },
       "evidence": [
-        "클라우드 ② 는 성능 도약을 잴 독립 측정이 확정되지 않은 층이라 (패러다임 적응 4.02 + 표준 선점 0) × 2 = 8.04 다.",
-        "패러다임 적응은 '새 판용 제품을 냈고 채택 지표가 1년 사이 두 배 이상'이고, 1년 배수 2.03 이 4.02 로 환산된다. AI 인프라·Vertex AI(모델과 에이전트 개발 플랫폼)·Gemini Enterprise(기업용 AI 비서)를 팔고, 채택 지표는 그 제품이 든 Google Cloud 매출 줄로 잰다. 2026년 3분기 Google Cloud 매출은 $30,709M 으로 2025년 3분기 $15,157M 의 2.03배다(계산). 클라우드 층의 다른 회사도 새 판용 제품의 매출이나 그 제품이 든 매출 줄로 재고 고객 수·토큰·계약 금액은 쓰지 않는다.",
-        "3분기 성장에는 회사가 의미 있게 기여했다고 밝힌 TPU 시스템 판매가 들어 있고 그 금액은 공시되지 않는다(미확인). TPU 시스템도 AI 인프라라 새 판용 제품이고, 회사가 금액을 밝히지 않은 매출을 어림으로 빼지 않는다. 같은 줄의 업무용 소프트웨어 Workspace 는 AI 만의 제품이 아니고 금액 구분이 공시되지 않는다(미확인). 2026년 2분기 배수는 1.82배($24,768M ÷ $13,624M)였다.",
+        "클라우드 ② 는 성능 도약을 잴 독립 측정이 확정되지 않은 층이라 (패러다임 적응 5 + 표준 선점 0) × 2 = 10 이다.",
+        "패러다임 적응은 '새 판용 제품을 냈고 채택 지표가 1년 사이 두 배 이상'이고, 1년 배수가 4배를 넘어 만점 5 다. AI 인프라·Vertex AI(모델과 에이전트 개발 플랫폼)·Gemini Enterprise(기업용 AI 비서)를 팔고, 채택 지표는 Google 의 생성형 AI 모델로 만든 제품의 매출이다. 회사는 이 매출이 2026년 1분기에 1년 전보다 800% 가까이 늘었다고 밝혔고 배수로는 약 9배다(계산). 클라우드 층의 다른 회사도 새 판용 제품의 매출이나 그 제품이 든 매출 줄로 재고 고객 수·토큰·계약 금액은 쓰지 않는다.",
+        "회사는 2026년 2분기와 3분기 실적 통화에서 같은 지표를 밝히지 않아 2026년 1분기 값이 마지막으로 공개된 값이고, 매출 금액은 공시되지 않는다(미확인). AI 밖 매출이 섞인 Google Cloud 전체 매출로 재면 2026년 3분기 배수는 2.03($30,709M ÷ $15,157M, 계산)이고, 여기에는 회사가 의미 있게 기여했다고 밝힌 TPU 시스템 판매가 들어 있으며 그 금액도 공시되지 않는다(미확인).",
         "회사가 밝힌 AI 제품 사용 고객 비중(약 80%)과 토큰 1조 개 넘게 처리한 고객 수(약 500곳)는 1년 전 값이 없어 채택 배수로 쓰지 않는다.",
         "표준 선점은 0 이다. 클라우드 층에서 최근 2년 안에 새로 퍼진 Alphabet 규격은 확정 근거에 없다."
       ],
@@ -18267,7 +18267,8 @@
         "2026년 3분기 Google Cloud 매출은 $30,709M 으로 2025년 3분기 $15,157M 의 2.03배다(계산). [EV-alphabet-154]",
         "2026년 3분기 Google Cloud 매출은 기업용 AI 인프라와 AI 솔루션이 이끌어 103% 늘었다. [EV-alphabet-129]",
         "Google Cloud 고객의 약 80% 가 AI 제품을 쓰고 지난 1년 고객 약 500곳이 각각 토큰 1조 개 넘게 처리했다(회사 발표). [EV-alphabet-069]",
-        "Gemini Enterprise 유료 좌석은 출시 넉 달 만에 800만 개를 넘었다. [EV-alphabet-039]"
+        "Gemini Enterprise 유료 좌석은 출시 넉 달 만에 800만 개를 넘었다. [EV-alphabet-039]",
+        "Google 의 생성형 AI 모델로 만든 제품의 매출은 2026년 1분기에 1년 전보다 800% 가까이 늘었다(회사 발표). [EV-alphabet-188]"
       ],
       "evidence_down": [
         "2026년 3분기 Google Cloud 성장에는 금액이 공시되지 않은 TPU 시스템 판매가 의미 있게 기여했다. [EV-alphabet-129]"
@@ -18277,7 +18278,8 @@
         "EV-alphabet-039",
         "EV-alphabet-069",
         "EV-alphabet-092",
-        "EV-alphabet-118"
+        "EV-alphabet-118",
+        "EV-alphabet-188"
       ],
       "reconfirmed": [
         {
@@ -18289,6 +18291,15 @@
             "EV-alphabet-092",
             "EV-alphabet-129",
             "EV-alphabet-154"
+          ]
+        },
+        {
+          "at": "2026-12-23",
+          "by": "claude 판단 세션(2026년 12월 정기)",
+          "evidence_ids": [
+            "EV-alphabet-188",
+            "EV-alphabet-154",
+            "EV-alphabet-129"
           ]
         }
       ],
@@ -18323,6 +18334,53 @@
             ],
             "evidence_down": [
               "2026년 3분기 Google Cloud 성장에는 금액이 공시되지 않은 TPU 시스템 판매가 의미 있게 기여했다. [EV-alphabet-129]"
+            ]
+          },
+          "session": "agent"
+        },
+        {
+          "revised_at": "2026-12-23",
+          "revised_by": "claude 판단 세션(2026년 12월 정기)",
+          "reason": "제안 PRP-340 반영: 새 판용 제품의 매출 배수가 공개돼 있어 클라우드 전체 매출 배수 대신 쓴다. 최근 분기 값이 없으면 마지막으로 공개된 값을 쓴다(2026-12-23 사용자 결정)",
+          "previous": {
+            "kind": "layer_paths",
+            "score": null,
+            "inputs": {
+              "adaptation": "doubled",
+              "standards": [],
+              "adoption_multiple": 2.03
+            },
+            "evidence": [
+              "클라우드 ② 는 성능 도약을 잴 독립 측정이 확정되지 않은 층이라 (패러다임 적응 4.02 + 표준 선점 0) × 2 = 8.04 다.",
+              "패러다임 적응은 '새 판용 제품을 냈고 채택 지표가 1년 사이 두 배 이상'이고, 1년 배수 2.03 이 4.02 로 환산된다. AI 인프라·Vertex AI(모델과 에이전트 개발 플랫폼)·Gemini Enterprise(기업용 AI 비서)를 팔고, 채택 지표는 그 제품이 든 Google Cloud 매출 줄로 잰다. 2026년 3분기 Google Cloud 매출은 $30,709M 으로 2025년 3분기 $15,157M 의 2.03배다(계산). 클라우드 층의 다른 회사도 새 판용 제품의 매출이나 그 제품이 든 매출 줄로 재고 고객 수·토큰·계약 금액은 쓰지 않는다.",
+              "3분기 성장에는 회사가 의미 있게 기여했다고 밝힌 TPU 시스템 판매가 들어 있고 그 금액은 공시되지 않는다(미확인). TPU 시스템도 AI 인프라라 새 판용 제품이고, 회사가 금액을 밝히지 않은 매출을 어림으로 빼지 않는다. 같은 줄의 업무용 소프트웨어 Workspace 는 AI 만의 제품이 아니고 금액 구분이 공시되지 않는다(미확인). 2026년 2분기 배수는 1.82배($24,768M ÷ $13,624M)였다.",
+              "회사가 밝힌 AI 제품 사용 고객 비중(약 80%)과 토큰 1조 개 넘게 처리한 고객 수(약 500곳)는 1년 전 값이 없어 채택 배수로 쓰지 않는다.",
+              "표준 선점은 0 이다. 클라우드 층에서 최근 2년 안에 새로 퍼진 Alphabet 규격은 확정 근거에 없다."
+            ],
+            "status": "new",
+            "reviewer": "claude 판단 세션(2026년 12월 정기)",
+            "reviewed_at": "2026-12-23",
+            "evidence_up": [
+              "2026년 3분기 Google Cloud 매출은 $30,709M 으로 2025년 3분기 $15,157M 의 2.03배다(계산). [EV-alphabet-154]",
+              "2026년 3분기 Google Cloud 매출은 기업용 AI 인프라와 AI 솔루션이 이끌어 103% 늘었다. [EV-alphabet-129]",
+              "Google Cloud 고객의 약 80% 가 AI 제품을 쓰고 지난 1년 고객 약 500곳이 각각 토큰 1조 개 넘게 처리했다(회사 발표). [EV-alphabet-069]",
+              "Gemini Enterprise 유료 좌석은 출시 넉 달 만에 800만 개를 넘었다. [EV-alphabet-039]"
+            ],
+            "evidence_down": [
+              "2026년 3분기 Google Cloud 성장에는 금액이 공시되지 않은 TPU 시스템 판매가 의미 있게 기여했다. [EV-alphabet-129]"
+            ],
+            "reconfirmed": [
+              {
+                "at": "2026-12-23",
+                "by": "claude 판단 세션(2026년 12월 정기)",
+                "evidence_ids": [
+                  "EV-alphabet-039",
+                  "EV-alphabet-069",
+                  "EV-alphabet-092",
+                  "EV-alphabet-129",
+                  "EV-alphabet-154"
+                ]
+              }
             ]
           },
           "session": "agent"
@@ -19139,31 +19197,29 @@
         "imitation": "copied",
         "door_closed_at": null,
         "acceleration": {
-          "metric": "Google Cloud 매출 전년 같은 분기 대비 성장 배수",
-          "tier": "c",
+          "metric": "생성형 AI 제품 매출의 전년 같은 분기 대비 성장 배수(회사 발표)",
+          "tier": "b",
           "basis": "yoy_quarter",
-          "prior_multiple": 1.82,
-          "current_multiple": 2.03,
+          "prior_multiple": 5.0,
+          "current_multiple": 9.0,
           "delayed": "no",
           "evidence_ids": [
-            "EV-alphabet-092",
-            "EV-alphabet-011",
-            "EV-alphabet-154",
-            "EV-alphabet-129"
+            "EV-alphabet-187",
+            "EV-alphabet-188"
           ],
           "one_off_excluded": null,
-          "note": "지난: 2026년 2분기 24,768 ÷ 13,624 = 1.82. 이번: 2026년 3분기 30,709 ÷ 15,157 = 2.03. TPU 시스템 판매가 3분기 성장에 의미 있게 기여했으나 금액이 공시되지 않아 빼지 않았다"
+          "note": "지난: 2025년 4분기 '400% 가까이' 증가 = 약 5.0배. 이번: 2026년 1분기 '800% 가까이' 증가 = 약 9.0배. 2026년 2분기와 3분기 실적 통화 전사에는 같은 지표가 없어 이 두 분기가 마지막으로 공개된 값이다. 매출 금액은 공시되지 않았다"
         },
         "imitators": 4
       },
       "evidence": [
-        "클라우드 ③ 은 별도 수익모델 4 + 모방 불가능성 0 + 가속도 3(단계 c 최고) = 7 이다. 가속도가 3 이상이라 작동 증거 관문은 걸리지 않고, 모방 불가능성 관문(층 최고 15)과 문 닫힘 관문(층 최고 18)은 점수보다 높아 닿지 않는다.",
+        "클라우드 ③ 은 별도 수익모델 4 + 모방 불가능성 0 + 가속도 6 = 10 이다. 가속도가 3 이상이라 작동 증거 관문은 걸리지 않고, 모방 불가능성 관문(층 최고 15)과 문 닫힘 관문(층 최고 18)은 점수보다 높아 닿지 않는다.",
         "전략은 Gemma 4 같은 개방형 모델을 Apache 2.0 라이선스로 무료 공개하고, 그 모델을 돌리는 Google Cloud 의 Vertex AI·연산 사용으로 거두는 것이다. 상대는 모델 사용을 토큰 사용량으로 파는 OpenAI·Anthropic 이고 지금 그 시장에서 돈을 번다. 공짜로 주는 것은 모델이지만 점수는 돈을 거두는 클라우드 층에서 센다. 연산을 사용량 과금으로 빌려주는 본업은 AWS·Azure 와 같은 방식이라 별도 수익모델이 되지 않고, 거둘 장치가 있는 이 공짜 전략으로 매긴다.",
         "별도 수익모델은 '다른 수익 구조와 회수 장치는 있으나 회수 매출이 확인되지 않음'(4)이다. Gemma 4 의 가중치는 누구나 무료로 내려받고, 같은 모델을 Google Cloud 가 관리형 서비스로 100만 토큰당 입력 $0.15·출력 $0.60 에 팔아 거둘 장치가 있다. Gemma 에서 나온 Google Cloud 매출은 공시되지 않았다. 가중치를 공개한 자체 모델을 자기 클라우드에서 요금을 받고 돌리는 Amazon(Ergo)·Microsoft(Phi)·Alibaba(Qwen)도 같은 칸으로 읽는다.",
         "모방 불가능성은 0(이미 따라 했음)이다. 나 말고 개방형 모델을 무료로 내놓고 자기 클라우드·칩으로 거두는 같은 방식을 이미 쓰는 회사는 Ergo 를 공개하고 Bedrock 으로 거두는 Amazon, Qwen 가중치를 공개하고 Model Studio 로 거두는 Alibaba, Phi-4 를 공개하고 Azure AI Foundry 로 거두는 Microsoft, Nemotron 을 공개하고 GPU 로 거두는 NVIDIA 네 곳이다. 거둘 장치가 확인되지 않은 Meta 의 공개 모델은 세지 않는다.",
         "여러 회사 모델을 작업마다 골라 쓰게 하는 중립 라우터(작업마다 모델을 골라 보내는 기능) 전략으로 읽어도 이 층의 값은 오르지 않는다. Vertex AI 는 Gemini 와 제3자·오픈 모델 200개 넘게를 함께 팔고 Gemini agent 는 Gemini 와 Claude 가운데 맞는 모델을 고르지만, 여러 회사 모델을 사용량으로 과금하는 것은 상대인 OpenAI·Anthropic 과 같은 곳에서 같은 방식으로 버는 것이라 별도 수익모델이 0 이다. Microsoft·Amazon·Oracle 도 자기 클라우드에서 여러 회사 모델을 함께 팔아 모방 불가능성도 0 이다.",
-        "가속도는 지표 단계 c(클라우드 전체 매출 대리 지표)로 쟀다. 전년 같은 분기 대비 성장 배수가 2026년 2분기 1.82, 3분기 2.03 으로 비가 1.115 라 곡선 값은 6 이지만 단계 c 라 3 이다. 3분기 성장에 TPU 시스템 판매가 의미 있게 기여했고 금액이 공시되지 않아 빼지 않았다.",
-        "AI 만의 클라우드 매출(단계 b)은 공시되지 않는다(미확인). 문 닫힘 증거는 없다."
+        "가속도는 AI 귀속 지표인 생성형 AI 제품 매출(Google 의 생성형 AI 모델로 만든 제품의 매출)로 쟀다(단계 b). 회사는 이 매출이 1년 전 같은 분기보다 2025년 4분기에 400% 가까이, 2026년 1분기에 800% 가까이 늘었다고 밝혔다. 배수로는 약 5.0 과 약 9.0 이고 비가 약 1.8(계산)로 1.10 이상이라 6 이다. '가까이'라는 표현이라 실제 배수는 두 값보다 조금 낮다. 2026년 2분기와 3분기 실적 통화에서는 같은 지표를 밝히지 않아, 마지막으로 공개된 이어진 두 분기의 값을 쓴다. 매출 금액은 공시되지 않는다(미확인). AI 밖 매출이 섞인 Google Cloud 전체 매출의 배수도 2026년 2분기 1.82, 3분기 2.03 으로 같은 방향이다.",
+        "문 닫힘 증거는 없다."
       ],
       "reviewer": "claude 판단 세션(2026년 12월 정기)",
       "reviewed_at": "2026-12-23",
@@ -19174,7 +19230,8 @@
         "Vertex AI 는 Gemini 와 제3자·오픈 모델 200개 넘게로 앱과 에이전트를 만들게 한다. [EV-alphabet-081]",
         "Gemini agent 는 작업마다 Gemini 와 Anthropic 의 Claude 가운데 맞는 모델을 골라 돌린다. [EV-alphabet-070]",
         "Google Cloud 는 2026-10-21 OpenAI 모델을 Model Garden 에 들인다고 발표했다. [EV-openai-185]",
-        "Google Cloud 는 Gemma 4 26B 를 관리형 서비스로 100만 토큰당 입력 $0.15·출력 $0.60 에 팔고, 고객이 Vertex AI 에서 연산 자원을 사서 직접 배포하게도 한다. [EV-alphabet-169, EV-alphabet-170]"
+        "Google Cloud 는 Gemma 4 26B 를 관리형 서비스로 100만 토큰당 입력 $0.15·출력 $0.60 에 팔고, 고객이 Vertex AI 에서 연산 자원을 사서 직접 배포하게도 한다. [EV-alphabet-169, EV-alphabet-170]",
+        "Google 의 생성형 AI 모델로 만든 제품의 매출은 2025년 4분기에 1년 전보다 400% 가까이, 2026년 1분기에 800% 가까이 늘었다(회사 발표). [EV-alphabet-187, EV-alphabet-188]"
       ],
       "evidence_down": [
         "Amazon 은 2026년 2분기 Bedrock 에 Gemma 4 를 들여, Gemma 를 쓰는 고객이 Google Cloud 로만 오지 않는다. [EV-amazon-024]",
@@ -19195,6 +19252,8 @@
         "EV-alphabet-063",
         "EV-alphabet-169",
         "EV-alphabet-170",
+        "EV-alphabet-187",
+        "EV-alphabet-188",
         "EV-amazon-024",
         "EV-amazon-038",
         "EV-amazon-141",
@@ -19236,6 +19295,15 @@
             "EV-amazon-141",
             "EV-oracle-052",
             "EV-openai-185"
+          ]
+        },
+        {
+          "at": "2026-12-23",
+          "by": "claude 판단 세션(2026년 12월 정기)",
+          "evidence_ids": [
+            "EV-alphabet-187",
+            "EV-alphabet-188",
+            "EV-alphabet-129"
           ]
         }
       ],
@@ -19307,6 +19375,106 @@
                 "by": "claude 판단 세션(실적 반영 2단계)",
                 "evidence_ids": [
                   "EV-alphabet-129"
+                ]
+              }
+            ]
+          },
+          "session": "agent"
+        },
+        {
+          "revised_at": "2026-12-23",
+          "revised_by": "claude 판단 세션(2026년 12월 정기)",
+          "reason": "제안 PRP-339 반영: AI 에 귀속되는 매출의 1년 배수가 이어진 두 분기에 공개돼 있어 클라우드 전체 매출 대신 쓴다. 최근 분기 값이 없으면 마지막으로 공개된 값을 쓴다(2026-12-23 사용자 결정)",
+          "previous": {
+            "kind": "layer_cp",
+            "score": null,
+            "inputs": {
+              "strategy": "Gemma 4 같은 개방형 모델을 Apache 2.0 으로 무료 공개하고, 그 모델을 돌리는 Google Cloud 의 Vertex AI·연산 사용으로 거둔다",
+              "counterparty": "OpenAI·Anthropic(모델 API 를 토큰 사용량으로 파는 회사)",
+              "counterparty_present": "yes",
+              "revenue_model": "mechanism",
+              "imitation": "copied",
+              "door_closed_at": null,
+              "acceleration": {
+                "metric": "Google Cloud 매출 전년 같은 분기 대비 성장 배수",
+                "tier": "c",
+                "basis": "yoy_quarter",
+                "prior_multiple": 1.82,
+                "current_multiple": 2.03,
+                "delayed": "no",
+                "evidence_ids": [
+                  "EV-alphabet-092",
+                  "EV-alphabet-011",
+                  "EV-alphabet-154",
+                  "EV-alphabet-129"
+                ],
+                "one_off_excluded": null,
+                "note": "지난: 2026년 2분기 24,768 ÷ 13,624 = 1.82. 이번: 2026년 3분기 30,709 ÷ 15,157 = 2.03. TPU 시스템 판매가 3분기 성장에 의미 있게 기여했으나 금액이 공시되지 않아 빼지 않았다"
+              },
+              "imitators": 4
+            },
+            "evidence": [
+              "클라우드 ③ 은 별도 수익모델 4 + 모방 불가능성 0 + 가속도 3(단계 c 최고) = 7 이다. 가속도가 3 이상이라 작동 증거 관문은 걸리지 않고, 모방 불가능성 관문(층 최고 15)과 문 닫힘 관문(층 최고 18)은 점수보다 높아 닿지 않는다.",
+              "전략은 Gemma 4 같은 개방형 모델을 Apache 2.0 라이선스로 무료 공개하고, 그 모델을 돌리는 Google Cloud 의 Vertex AI·연산 사용으로 거두는 것이다. 상대는 모델 사용을 토큰 사용량으로 파는 OpenAI·Anthropic 이고 지금 그 시장에서 돈을 번다. 공짜로 주는 것은 모델이지만 점수는 돈을 거두는 클라우드 층에서 센다. 연산을 사용량 과금으로 빌려주는 본업은 AWS·Azure 와 같은 방식이라 별도 수익모델이 되지 않고, 거둘 장치가 있는 이 공짜 전략으로 매긴다.",
+              "별도 수익모델은 '다른 수익 구조와 회수 장치는 있으나 회수 매출이 확인되지 않음'(4)이다. Gemma 4 의 가중치는 누구나 무료로 내려받고, 같은 모델을 Google Cloud 가 관리형 서비스로 100만 토큰당 입력 $0.15·출력 $0.60 에 팔아 거둘 장치가 있다. Gemma 에서 나온 Google Cloud 매출은 공시되지 않았다. 가중치를 공개한 자체 모델을 자기 클라우드에서 요금을 받고 돌리는 Amazon(Ergo)·Microsoft(Phi)·Alibaba(Qwen)도 같은 칸으로 읽는다.",
+              "모방 불가능성은 0(이미 따라 했음)이다. 나 말고 개방형 모델을 무료로 내놓고 자기 클라우드·칩으로 거두는 같은 방식을 이미 쓰는 회사는 Ergo 를 공개하고 Bedrock 으로 거두는 Amazon, Qwen 가중치를 공개하고 Model Studio 로 거두는 Alibaba, Phi-4 를 공개하고 Azure AI Foundry 로 거두는 Microsoft, Nemotron 을 공개하고 GPU 로 거두는 NVIDIA 네 곳이다. 거둘 장치가 확인되지 않은 Meta 의 공개 모델은 세지 않는다.",
+              "여러 회사 모델을 작업마다 골라 쓰게 하는 중립 라우터(작업마다 모델을 골라 보내는 기능) 전략으로 읽어도 이 층의 값은 오르지 않는다. Vertex AI 는 Gemini 와 제3자·오픈 모델 200개 넘게를 함께 팔고 Gemini agent 는 Gemini 와 Claude 가운데 맞는 모델을 고르지만, 여러 회사 모델을 사용량으로 과금하는 것은 상대인 OpenAI·Anthropic 과 같은 곳에서 같은 방식으로 버는 것이라 별도 수익모델이 0 이다. Microsoft·Amazon·Oracle 도 자기 클라우드에서 여러 회사 모델을 함께 팔아 모방 불가능성도 0 이다.",
+              "가속도는 지표 단계 c(클라우드 전체 매출 대리 지표)로 쟀다. 전년 같은 분기 대비 성장 배수가 2026년 2분기 1.82, 3분기 2.03 으로 비가 1.115 라 곡선 값은 6 이지만 단계 c 라 3 이다. 3분기 성장에 TPU 시스템 판매가 의미 있게 기여했고 금액이 공시되지 않아 빼지 않았다.",
+              "AI 만의 클라우드 매출(단계 b)은 공시되지 않는다(미확인). 문 닫힘 증거는 없다."
+            ],
+            "status": "new",
+            "reviewer": "claude 판단 세션(2026년 12월 정기)",
+            "reviewed_at": "2026-12-23",
+            "evidence_up": [
+              "Google Cloud 매출은 2026년 2분기 82%, 3분기 103% 늘었다. [EV-alphabet-011, EV-alphabet-129]",
+              "Google 은 자사 개방형 모델 가운데 가장 성능이 좋은 Gemma 4 를 2026-04-02 Apache 2.0 라이선스로 냈다. [EV-alibaba-022]",
+              "Vertex AI 는 Gemini 와 제3자·오픈 모델 200개 넘게로 앱과 에이전트를 만들게 한다. [EV-alphabet-081]",
+              "Gemini agent 는 작업마다 Gemini 와 Anthropic 의 Claude 가운데 맞는 모델을 골라 돌린다. [EV-alphabet-070]",
+              "Google Cloud 는 2026-10-21 OpenAI 모델을 Model Garden 에 들인다고 발표했다. [EV-openai-185]",
+              "Google Cloud 는 Gemma 4 26B 를 관리형 서비스로 100만 토큰당 입력 $0.15·출력 $0.60 에 팔고, 고객이 Vertex AI 에서 연산 자원을 사서 직접 배포하게도 한다. [EV-alphabet-169, EV-alphabet-170]"
+            ],
+            "evidence_down": [
+              "Amazon 은 2026년 2분기 Bedrock 에 Gemma 4 를 들여, Gemma 를 쓰는 고객이 Google Cloud 로만 오지 않는다. [EV-amazon-024]",
+              "Alibaba 는 2026-08-12 Qwen 최대 등급 모델의 가중치를 처음으로 내려받게 했다. [EV-alibaba-023]",
+              "NVIDIA 는 Nemotron·Cosmos 같은 개방형 모델의 출시 주기를 빠르게 했다. [EV-nvidia-089]",
+              "Microsoft 는 Phi-4 를 MIT 라이선스의 오픈 모델로 공개하고 Azure AI Foundry 와 Hugging Face 에 내놓았다. [EV-microsoft-102, EV-microsoft-106]",
+              "2026년 3분기 Google Cloud 성장에는 금액이 공시되지 않은 TPU 시스템 판매가 의미 있게 기여했다. [EV-alphabet-129]",
+              "Microsoft Foundry 는 OpenAI·Anthropic·Mistral·xAI 모델과 자체 MAI 계열을 포함해 1만 1천 개 넘는 모델을 판다. [EV-microsoft-055]",
+              "Amazon Bedrock 은 Nova 와 Anthropic·Google·OpenAI·Qwen 등 여러 회사 모델을 코드를 다시 쓰지 않고 바꿔 쓰게 한다. [EV-amazon-061]",
+              "Oracle 의 OCI Enterprise AI 는 Grok·Cohere·gpt-oss 같은 외부 선도 모델에 관리형 접근을 준다. [EV-oracle-052]",
+              "Amazon 은 자체 모델 Ergo 의 가중치를 무료 라이선스로 공개하고 Bedrock 에서 100만 토큰당 입력 $1·출력 $3 에 판다. [EV-amazon-141]"
+            ],
+            "reconfirmed": [
+              {
+                "at": "2026-12-15",
+                "by": "claude 판단 세션(실적 반영 2단계)",
+                "evidence_ids": [
+                  "EV-alphabet-129"
+                ]
+              },
+              {
+                "at": "2026-12-23",
+                "by": "claude 판단 세션(2026년 12월 정기)",
+                "evidence_ids": [
+                  "EV-alphabet-011",
+                  "EV-alphabet-070",
+                  "EV-alphabet-081",
+                  "EV-alphabet-092",
+                  "EV-alphabet-129",
+                  "EV-alphabet-154",
+                  "EV-alphabet-169",
+                  "EV-alphabet-170",
+                  "EV-alibaba-022",
+                  "EV-alibaba-023",
+                  "EV-nvidia-089",
+                  "EV-microsoft-055",
+                  "EV-microsoft-102",
+                  "EV-microsoft-106",
+                  "EV-amazon-024",
+                  "EV-amazon-061",
+                  "EV-amazon-141",
+                  "EV-oracle-052",
+                  "EV-openai-185"
                 ]
               }
             ]
@@ -63223,7 +63391,7 @@
         "모방 불가능성은 0(이미 따라 했음)이다. 나 말고 모델 가중치를 공짜로 공개하고 자기 클라우드·칩으로 거두는 방식을 이미 쓰는 회사는 Alphabet(Gemma 4)·Amazon(Ergo)·Alibaba(Qwen)·NVIDIA(Nemotron) 네 곳이다.",
         "여러 모델 업체를 작업마다 경쟁시키는 중립 라우터(작업마다 모델을 골라 보내는 기능) 전략으로 읽어도 이 층의 값은 바뀌지 않는다. CEO 는 2026-10-29 실적 통화에서 이 라우터의 가치를 강조했지만, 여러 회사 모델을 한곳에서 사용량으로 과금하는 것은 상대인 OpenAI·Anthropic 과 같은 곳에서 같은 방식으로 버는 것이라 별도 수익모델이 0 이다. Alphabet·Amazon·Oracle 도 자기 클라우드에서 여러 회사 모델을 함께 팔아 모방 불가능성도 0 이다. 라우터만의 매출은 공시되지 않았다.",
         "Microsoft 는 자체 MAI 모델을 Foundry 에 함께 올리고 OpenAI·Anthropic 에 출자해 순수한 중립 계층도 아니다. 출자 관계는 ⑤ 에서, 라우터 위에 쌓이는 운영 의존은 고객 락인이라 ① 에서 센다.",
-        "가속도는 AI 귀속 지표인 Foundry(AI 모델·에이전트 개발 플랫폼) 매출로 쟀다(단계 b). 1년 전 같은 분기 대비 배수가 2026년 4~6월 '두 배 넘게'에서 7~9월 '세 배 넘게'로 커져, 2.0 과 3.0 으로 적은 비는 1.5 이고 1.10 이상이라 6 이다. 두 배수는 모두 하한이고 1.5 는 하한끼리 나눈 값이라 정확한 가속 폭이 아니다. 7~9월이 3.0 일 때 4~6월이 2.73 을 넘으면 비가 1.10 아래로 내려가 6 에 못 미친다(계산). 매출 금액과 Foundry 안의 AI 밖 매출은 공시되지 않는다(미확인). AI 밖 매출이 섞인 재편 기준 Azure 매출의 배수는 4~6월 1.420, 7~9월 1.48 로 같은 방향이다. 같은 층의 Alphabet·Amazon 은 AI 제품 매출의 1년 배수를 이어진 두 분기에 밝히지 않아 클라우드 매출(단계 c)로 잰다.",
+        "가속도는 AI 귀속 지표인 Foundry(AI 모델·에이전트 개발 플랫폼) 매출로 쟀다(단계 b). 1년 전 같은 분기 대비 배수가 2026년 4~6월 '두 배 넘게'에서 7~9월 '세 배 넘게'로 커져, 2.0 과 3.0 으로 적은 비는 1.5 이고 1.10 이상이라 6 이다. 두 배수는 모두 하한이고 1.5 는 하한끼리 나눈 값이라 정확한 가속 폭이 아니다. 7~9월이 3.0 일 때 4~6월이 2.73 을 넘으면 비가 1.10 아래로 내려가 6 에 못 미친다(계산). 매출 금액과 Foundry 안의 AI 밖 매출은 공시되지 않는다(미확인). AI 밖 매출이 섞인 재편 기준 Azure 매출의 배수는 4~6월 1.420, 7~9월 1.48 로 같은 방향이다. 같은 층의 Alphabet 은 생성형 AI 제품 매출의 1년 배수를 마지막으로 밝힌 2025년 4분기와 2026년 1분기 값으로 재고, Amazon 은 AI 제품 매출의 1년 배수를 이어진 두 분기에 밝히지 않아 클라우드 매출(단계 c)로 잰다.",
         "문 닫힘 증거는 없다. 여러 회사 모델을 중개하는 OpenRouter 에서 Anthropic 모델은 토큰의 12% 로 플랫폼 매출의 46% 를 가져가(2026년 6월 보도) 모델 업체의 가격 결정력이 남아 있다."
       ],
       "reviewer": "claude 판단 세션(2026년 12월 정기)",
@@ -63324,6 +63492,14 @@
             "EV-microsoft-121",
             "EV-microsoft-012",
             "EV-microsoft-111"
+          ]
+        },
+        {
+          "at": "2026-12-23",
+          "by": "claude 판단 세션(2026년 12월 정기)",
+          "evidence_ids": [
+            "EV-microsoft-053",
+            "EV-microsoft-121"
           ]
         }
       ],
@@ -63511,6 +63687,125 @@
                   "EV-nvidia-032",
                   "EV-openai-185",
                   "EV-oracle-052"
+                ]
+              }
+            ]
+          },
+          "session": "agent"
+        },
+        {
+          "revised_at": "2026-12-23",
+          "revised_by": "claude 판단 세션(2026년 12월 정기)",
+          "reason": "제안 PRP-341 반영: 같은 층의 Alphabet 이 생성형 AI 제품 매출의 1년 배수를 밝힌 사실에 맞춘다",
+          "previous": {
+            "kind": "layer_cp",
+            "score": null,
+            "inputs": {
+              "strategy": "Phi 오픈 모델 가중치를 MIT 라이선스로 공개하고 Azure(Foundry)에서 돌리는 사용량으로 거둔다",
+              "counterparty": "OpenAI·Anthropic(모델 API 로 돈을 받는 회사)",
+              "counterparty_present": "yes",
+              "revenue_model": "mechanism",
+              "imitation": "copied",
+              "door_closed_at": null,
+              "imitators": 4,
+              "acceleration": {
+                "metric": "Foundry 매출의 전년 같은 분기 대비 성장 배수(회사 발표, 하한)",
+                "tier": "b",
+                "basis": "yoy_quarter",
+                "prior_multiple": 2.0,
+                "current_multiple": 3.0,
+                "delayed": "no",
+                "evidence_ids": [
+                  "EV-microsoft-053",
+                  "EV-microsoft-121"
+                ],
+                "one_off_excluded": null,
+                "note": "2026년 4~6월은 '두 배 넘게', 7~9월은 '세 배 넘게'라는 회사 발표의 하한이다. 매출 금액은 공시되지 않아 비 1.5 는 하한끼리 나눈 근사값이다"
+              }
+            },
+            "evidence": [
+              "클라우드 ③ 은 별도 수익모델 4 + 모방 불가능성 0 + 가속도 6 = 10 이다. 관문은 모방 불가능성(최고 15)과 문 닫힘(최고 18)이 걸리지만 점수에 닿지 않는다.",
+              "이 층에는 AWS·Google Cloud 와 같은 방식(연산과 모델을 사용량 과금·기간 계약으로 빌려줌)의 돈벌이와 공짜 전략이 함께 있다. Microsoft 는 Phi 모델 가중치를 MIT 라이선스의 오픈 모델로 공개하고, 같은 모델을 Foundry 에서 돌리게 해 클라우드 사용량으로 거두는 장치를 갖췄다. 공짜 전략에 거둘 장치가 있어 이 층의 ③ 은 공짜 전략으로 매긴다. 상대는 모델 사용에 돈을 받는 OpenAI·Anthropic 이다.",
+              "별도 수익모델은 '회수 구조와 장치는 있으나 회수 매출이 확인되지 않음'(4)이다. Foundry 매출이 1년 새 3배 넘게 늘었지만 Phi 를 Foundry 에서 돌려 생긴 매출은 따로 공시되지 않는다.",
+              "모방 불가능성은 0(이미 따라 했음)이다. 나 말고 모델 가중치를 공짜로 공개하고 자기 클라우드·칩으로 거두는 방식을 이미 쓰는 회사는 Alphabet(Gemma 4)·Amazon(Ergo)·Alibaba(Qwen)·NVIDIA(Nemotron) 네 곳이다.",
+              "여러 모델 업체를 작업마다 경쟁시키는 중립 라우터(작업마다 모델을 골라 보내는 기능) 전략으로 읽어도 이 층의 값은 바뀌지 않는다. CEO 는 2026-10-29 실적 통화에서 이 라우터의 가치를 강조했지만, 여러 회사 모델을 한곳에서 사용량으로 과금하는 것은 상대인 OpenAI·Anthropic 과 같은 곳에서 같은 방식으로 버는 것이라 별도 수익모델이 0 이다. Alphabet·Amazon·Oracle 도 자기 클라우드에서 여러 회사 모델을 함께 팔아 모방 불가능성도 0 이다. 라우터만의 매출은 공시되지 않았다.",
+              "Microsoft 는 자체 MAI 모델을 Foundry 에 함께 올리고 OpenAI·Anthropic 에 출자해 순수한 중립 계층도 아니다. 출자 관계는 ⑤ 에서, 라우터 위에 쌓이는 운영 의존은 고객 락인이라 ① 에서 센다.",
+              "가속도는 AI 귀속 지표인 Foundry(AI 모델·에이전트 개발 플랫폼) 매출로 쟀다(단계 b). 1년 전 같은 분기 대비 배수가 2026년 4~6월 '두 배 넘게'에서 7~9월 '세 배 넘게'로 커져, 2.0 과 3.0 으로 적은 비는 1.5 이고 1.10 이상이라 6 이다. 두 배수는 모두 하한이고 1.5 는 하한끼리 나눈 값이라 정확한 가속 폭이 아니다. 7~9월이 3.0 일 때 4~6월이 2.73 을 넘으면 비가 1.10 아래로 내려가 6 에 못 미친다(계산). 매출 금액과 Foundry 안의 AI 밖 매출은 공시되지 않는다(미확인). AI 밖 매출이 섞인 재편 기준 Azure 매출의 배수는 4~6월 1.420, 7~9월 1.48 로 같은 방향이다. 같은 층의 Alphabet·Amazon 은 AI 제품 매출의 1년 배수를 이어진 두 분기에 밝히지 않아 클라우드 매출(단계 c)로 잰다.",
+              "문 닫힘 증거는 없다. 여러 회사 모델을 중개하는 OpenRouter 에서 Anthropic 모델은 토큰의 12% 로 플랫폼 매출의 46% 를 가져가(2026년 6월 보도) 모델 업체의 가격 결정력이 남아 있다."
+            ],
+            "status": "new",
+            "reviewer": "claude 판단 세션(2026년 12월 정기)",
+            "reviewed_at": "2026-12-23",
+            "evidence_up": [
+              "Phi-4 는 Microsoft Research 가 MIT 라이선스로 공개한 오픈 모델이다. [EV-microsoft-102]",
+              "Microsoft 는 Phi-4 를 Azure AI Foundry 와 Hugging Face 에 함께 내놓았다. [EV-microsoft-106]",
+              "Foundry 고객은 12만 곳을 넘고 Foundry 매출은 1년 새 3배 넘게 늘었다. [EV-microsoft-121]",
+              "재편 기준 Azure 매출은 2026년 4~6월 $29,417M(1년 전 $20,712M)이다. [EV-microsoft-012]",
+              "2026년 7~9월 Azure 매출은 48% 늘었다. [EV-microsoft-111]",
+              "Foundry 는 OpenAI·Anthropic·Mistral·xAI 의 최신 모델을 포함해 1만 1천 개 넘는 모델을 판다. [EV-microsoft-055]",
+              "2026년 4~6월 Foundry 매출은 1년 전의 두 배를 넘었고 고객은 10만 곳이다. [EV-microsoft-053]"
+            ],
+            "evidence_down": [
+              "Google 은 Gemma 4 를 Apache 2.0 라이선스로 공개하고, Google Cloud 에서 Gemma 4 26B 를 토큰당 요금을 받고 판다. [EV-alibaba-022, EV-alphabet-169]",
+              "Alibaba 는 2026-08-12 Max 급 Qwen 의 가중치를 처음 공개했다. [EV-alibaba-023]",
+              "NVIDIA 는 장기 에이전트용 오픈 모델 Nemotron 3 Ultra 를 공개했다. [EV-nvidia-032]",
+              "Claude 는 AWS(Bedrock)·Google Cloud(Vertex AI)·Microsoft Azure(Foundry) 세 곳에서 모두 팔린다. [EV-amazon-038]",
+              "OpenAI 의 Azure 독점이 끝난 다음 날 Amazon Bedrock 에 OpenAI 모델이 올라갔다. [EV-microsoft-018]",
+              "Foundry 카탈로그에는 자체 MAI 계열도 함께 오른다. [EV-microsoft-055]",
+              "Alphabet 의 Vertex AI 는 Gemini 와 제3자·오픈 모델 200개 넘게로 앱과 에이전트를 만들게 한다. [EV-alphabet-081]",
+              "Google 의 Gemini agent 는 작업마다 Gemini 와 Anthropic 의 Claude 가운데 맞는 모델을 골라 돌린다. [EV-alphabet-070]",
+              "Google Cloud 는 2026-10-21 OpenAI 모델을 Model Garden 에 들인다고 발표했다. [EV-openai-185]",
+              "Amazon Bedrock 은 Nova 와 Anthropic·Google·OpenAI·Qwen 등 여러 회사 모델을 코드를 다시 쓰지 않고 바꿔 쓰게 한다. [EV-amazon-061]",
+              "Oracle 의 OCI Enterprise AI 는 Grok·Cohere·gpt-oss 같은 외부 선도 모델에 관리형 접근을 준다. [EV-oracle-052]",
+              "OpenRouter 에서 Anthropic 모델은 토큰의 12% 로 플랫폼 매출의 46% 를 가져갔다(2026년 6월 보도). [EV-alibaba-025]",
+              "Amazon 은 자체 모델 Ergo 의 가중치를 무료 라이선스로 공개하고 Bedrock 에서 100만 토큰당 입력 $1·출력 $3 에 판다. [EV-amazon-141]"
+            ],
+            "reconfirmed": [
+              {
+                "at": "2026-12-15",
+                "by": "claude 판단 세션(실적 반영 2단계)",
+                "evidence_ids": [
+                  "EV-microsoft-111",
+                  "EV-microsoft-118",
+                  "EV-microsoft-121"
+                ]
+              },
+              {
+                "at": "2026-12-23",
+                "by": "claude 판단 세션(2026년 12월 정기)",
+                "evidence_ids": [
+                  "EV-microsoft-012",
+                  "EV-microsoft-018",
+                  "EV-microsoft-055",
+                  "EV-microsoft-102",
+                  "EV-microsoft-106",
+                  "EV-microsoft-111",
+                  "EV-microsoft-116",
+                  "EV-microsoft-118",
+                  "EV-microsoft-121",
+                  "EV-microsoft-126",
+                  "EV-alibaba-022",
+                  "EV-alibaba-023",
+                  "EV-alibaba-025",
+                  "EV-alphabet-070",
+                  "EV-alphabet-081",
+                  "EV-alphabet-169",
+                  "EV-amazon-038",
+                  "EV-amazon-061",
+                  "EV-amazon-141",
+                  "EV-nvidia-032",
+                  "EV-openai-185",
+                  "EV-oracle-052"
+                ]
+              },
+              {
+                "at": "2026-12-23",
+                "by": "claude 판단 세션(2026년 12월 정기)",
+                "evidence_ids": [
+                  "EV-microsoft-053",
+                  "EV-microsoft-121",
+                  "EV-microsoft-012",
+                  "EV-microsoft-111"
                 ]
               }
             ]
@@ -67921,10 +68216,10 @@
       },
       "evidence": [
         "사용자 플랫폼 ② 는 성능 도약을 잴 독립 측정이 없는 층이라 (패러다임 적응 5 + 표준 선점 0) × 2 = 10 이다.",
-        "패러다임 적응은 '새 판용 제품을 냈고 채택 지표가 1년 사이 두 배 이상'이고, 1년 배수가 4배를 넘어 만점 5 다. Taobao 앱에 AI 쇼핑 에이전트 Qwen Shopping Assistant 를 내고 무료 AI 비서 Qwen 앱에 Taobao·Tmall·즉시배송 커머스를 넣었다. 지표는 조사기관 QuestMobile 이 같은 정의로 잰 Qwen 앱의 월간 활성 사용자다. 2026년 9월 1.58억 명으로 1년 전보다 5,077% 늘어 51.77배(계산)다(2차 보도). 회사가 밝힌 값은 2026년 3월 2.95억 명 초과(모든 플랫폼 합) 하나라 회사 발표로는 1년 배수가 서지 않는다.",
+        "패러다임 적응은 '새 판용 제품을 냈고 채택 지표가 1년 사이 두 배 이상'이고, 1년 배수가 4배를 넘어 만점 5 다. Taobao 앱에 AI 쇼핑 에이전트 Qwen Shopping Assistant 를 내고 무료 AI 비서 Qwen 앱에 Taobao·Tmall·즉시배송 커머스를 넣었다. 지표는 조사기관 QuestMobile 이 집계한 Qwen 앱의 월간 활성 사용자다. 2026년 9월 1.58억 명으로 1년 전보다 5,077% 늘어 51.77배(계산)다(2차 보도). 회사가 밝힌 값은 2026년 3월 2.95억 명 초과(모든 플랫폼 합) 하나라 회사 발표로는 1년 배수가 서지 않는다.",
         "채택 배수는 어느 층, 어느 회사든 같은 순서로 정한다. 그 층에 얹은 AI 제품 하나의 이용자나 매출을 같은 정의로 잰 1년 배수를 회사 발표에서 먼저 찾고, 회사가 밝히지 않으면 널리 인용되는 조사기관이 그 제품 이용의 절반 넘게 덮어 잰 1년 배수를 쓴다. QuestMobile 은 모바일 앱만 세지만, 회사 발표와 같은 2026년 3월의 1.66억 명이 모든 플랫폼 합의 약 56%(계산)라 이용의 절반을 넘게 덮는다. 같은 층의 Meta AI 와 Grok 은 조사기관의 1년 배수가 미국의 단독 앱만 덮어 쓰지 않는다.",
         "표준 선점은 0 이다. 이 층에서 최근 2년 안에 새로 퍼진 알리바바 규격은 확정 근거에 없다. Qwen 오픈웨이트와 파생 모델 수는 규격의 채택이 아니라 공개 모델 위에 쌓은 결과물이다.",
-        "배수에는 한계가 있다. 1년 전 이 앱의 이름은 Tongyi 였고 사용자가 약 305만 명으로 적었으며, 2025년 11월 이름을 바꾸고 대규모 판촉을 했다. 앱 밖 이용의 1년 전 값과 알리바바의 다른 AI 앱 Quark 가 회사 합계에 드는지는 미확인이다. 다만 배수가 만점 문턱 4배 아래로 내려가려면 1년 전 전체 이용자가 약 7,400만 명(2.95억 ÷ 4, 계산)을 넘었어야 한다. Qwen 앱의 에이전트 기능으로 첫 AI 쇼핑을 한 2.5억 명은 한 기능의 출시 뒤 누적이라 배수로 쓰지 않는다."
+        "배수에는 한계가 있다. 1년 전 이 앱의 이름은 Tongyi 였고 사용자가 약 305만 명으로 적었으며, 2025년 11월 이름을 바꾸고 대규모 판촉을 했다. 두 시점의 집계 정의가 같은지는 QuestMobile 원문 표로 확인하지 못했다(미확인). 앱 밖 이용의 1년 전 값과 알리바바의 다른 AI 앱 Quark 가 회사 합계에 드는지는 미확인이다. 다만 배수가 만점 문턱 4배 아래로 내려가려면 1년 전 전체 이용자가 약 7,400만 명(2.95억 ÷ 4, 계산)을 넘었어야 한다. Qwen 앱의 에이전트 기능으로 첫 AI 쇼핑을 한 2.5억 명은 한 기능의 출시 뒤 누적이라 배수로 쓰지 않는다."
       ],
       "reviewer": "claude 판단 세션(2026년 12월 정기)",
       "reviewed_at": "2026-12-23",
@@ -67934,7 +68229,7 @@
         "Qwen 앱의 에이전트 기능으로 첫 AI 쇼핑을 한 사용자가 출시 뒤 2.5억 명이다. [EV-alibaba-099]",
         "Taobao 앱은 쇼핑 전 과정을 돕는 AI 에이전트 Qwen Shopping Assistant 를 냈다. [EV-alibaba-100]",
         "조사기관 QuestMobile 집계에서 Qwen 앱의 월간 활성 사용자는 2026년 9월 1.58억 명으로 1년 전보다 5,077% 늘었다(2차 보도). [EV-alibaba-156]",
-        "QuestMobile 의 2026년 상반기 집계에서도 Qwen 앱의 월간 활성 사용자는 1.67억 명으로 1년 전보다 5,792.9% 늘었다. [EV-alibaba-155]"
+        "QuestMobile 의 2026년 상반기 보고서에서도 Qwen 앱의 월간 활성 사용자는 2026년 5월 1.67억 명으로 1년 전보다 5,792.9% 늘었다(2차 보도). [EV-alibaba-155]"
       ],
       "evidence_down": [
         "Qwen 기반 파생 모델은 15만 개를 넘지만 다른 회사가 채택한 규격이 아니다. [EV-alibaba-033]"
@@ -67978,6 +68273,14 @@
             "EV-alibaba-155",
             "EV-alibaba-156",
             "EV-alibaba-099"
+          ]
+        },
+        {
+          "at": "2026-12-23",
+          "by": "claude 판단 세션(2026년 12월 정기)",
+          "evidence_ids": [
+            "EV-alibaba-155",
+            "EV-alibaba-156"
           ]
         }
       ],
@@ -68072,6 +68375,75 @@
                   "EV-alibaba-100",
                   "EV-alibaba-155",
                   "EV-alibaba-156"
+                ]
+              }
+            ]
+          },
+          "session": "agent"
+        },
+        {
+          "revised_at": "2026-12-23",
+          "revised_by": "claude 판단 세션(2026년 12월 정기)",
+          "reason": "제안 PRP-342 반영: 두 시점의 집계 정의가 같은지 확인하지 못한 사실에 맞춘다",
+          "previous": {
+            "kind": "layer_paths",
+            "score": null,
+            "inputs": {
+              "adaptation": "doubled",
+              "standards": [],
+              "adoption_multiple": 51.77
+            },
+            "evidence": [
+              "사용자 플랫폼 ② 는 성능 도약을 잴 독립 측정이 없는 층이라 (패러다임 적응 5 + 표준 선점 0) × 2 = 10 이다.",
+              "패러다임 적응은 '새 판용 제품을 냈고 채택 지표가 1년 사이 두 배 이상'이고, 1년 배수가 4배를 넘어 만점 5 다. Taobao 앱에 AI 쇼핑 에이전트 Qwen Shopping Assistant 를 내고 무료 AI 비서 Qwen 앱에 Taobao·Tmall·즉시배송 커머스를 넣었다. 지표는 조사기관 QuestMobile 이 같은 정의로 잰 Qwen 앱의 월간 활성 사용자다. 2026년 9월 1.58억 명으로 1년 전보다 5,077% 늘어 51.77배(계산)다(2차 보도). 회사가 밝힌 값은 2026년 3월 2.95억 명 초과(모든 플랫폼 합) 하나라 회사 발표로는 1년 배수가 서지 않는다.",
+              "채택 배수는 어느 층, 어느 회사든 같은 순서로 정한다. 그 층에 얹은 AI 제품 하나의 이용자나 매출을 같은 정의로 잰 1년 배수를 회사 발표에서 먼저 찾고, 회사가 밝히지 않으면 널리 인용되는 조사기관이 그 제품 이용의 절반 넘게 덮어 잰 1년 배수를 쓴다. QuestMobile 은 모바일 앱만 세지만, 회사 발표와 같은 2026년 3월의 1.66억 명이 모든 플랫폼 합의 약 56%(계산)라 이용의 절반을 넘게 덮는다. 같은 층의 Meta AI 와 Grok 은 조사기관의 1년 배수가 미국의 단독 앱만 덮어 쓰지 않는다.",
+              "표준 선점은 0 이다. 이 층에서 최근 2년 안에 새로 퍼진 알리바바 규격은 확정 근거에 없다. Qwen 오픈웨이트와 파생 모델 수는 규격의 채택이 아니라 공개 모델 위에 쌓은 결과물이다.",
+              "배수에는 한계가 있다. 1년 전 이 앱의 이름은 Tongyi 였고 사용자가 약 305만 명으로 적었으며, 2025년 11월 이름을 바꾸고 대규모 판촉을 했다. 앱 밖 이용의 1년 전 값과 알리바바의 다른 AI 앱 Quark 가 회사 합계에 드는지는 미확인이다. 다만 배수가 만점 문턱 4배 아래로 내려가려면 1년 전 전체 이용자가 약 7,400만 명(2.95억 ÷ 4, 계산)을 넘었어야 한다. Qwen 앱의 에이전트 기능으로 첫 AI 쇼핑을 한 2.5억 명은 한 기능의 출시 뒤 누적이라 배수로 쓰지 않는다."
+            ],
+            "status": "new",
+            "reviewer": "claude 판단 세션(2026년 12월 정기)",
+            "reviewed_at": "2026-12-23",
+            "evidence_up": [
+              "소비자용 Qwen 앱의 월간 사용자는 2026년 3월 2.95억 명을 넘었다(회사 공시). [EV-alibaba-083]",
+              "Qwen 앱의 에이전트 기능으로 첫 AI 쇼핑을 한 사용자가 출시 뒤 2.5억 명이다. [EV-alibaba-099]",
+              "Taobao 앱은 쇼핑 전 과정을 돕는 AI 에이전트 Qwen Shopping Assistant 를 냈다. [EV-alibaba-100]",
+              "조사기관 QuestMobile 집계에서 Qwen 앱의 월간 활성 사용자는 2026년 9월 1.58억 명으로 1년 전보다 5,077% 늘었다(2차 보도). [EV-alibaba-156]",
+              "QuestMobile 의 2026년 상반기 집계에서도 Qwen 앱의 월간 활성 사용자는 1.67억 명으로 1년 전보다 5,792.9% 늘었다. [EV-alibaba-155]"
+            ],
+            "evidence_down": [
+              "Qwen 기반 파생 모델은 15만 개를 넘지만 다른 회사가 채택한 규격이 아니다. [EV-alibaba-033]"
+            ],
+            "reconfirmed": [
+              {
+                "at": "2026-12-15",
+                "by": "claude 판단 세션(실적 반영 2단계)",
+                "evidence_ids": [
+                  "EV-alibaba-099",
+                  "EV-alibaba-100",
+                  "EV-alibaba-033",
+                  "EV-alibaba-121"
+                ]
+              },
+              {
+                "at": "2026-12-23",
+                "by": "claude 판단 세션(2026년 12월 정기)",
+                "evidence_ids": [
+                  "EV-alibaba-033",
+                  "EV-alibaba-083",
+                  "EV-alibaba-099",
+                  "EV-alibaba-100",
+                  "EV-alibaba-155",
+                  "EV-alibaba-156"
+                ]
+              },
+              {
+                "at": "2026-12-23",
+                "by": "claude 판단 세션(2026년 12월 정기)",
+                "evidence_ids": [
+                  "EV-alibaba-083",
+                  "EV-alibaba-155",
+                  "EV-alibaba-156",
+                  "EV-alibaba-099"
                 ]
               }
             ]
@@ -68209,7 +68581,7 @@
             "EV-alibaba-156",
             "EV-alibaba-083"
           ],
-          "note": "조사기관 QuestMobile 이 같은 정의로 잰 월간 활성 사용자다. 2분기 값(상반기 보고서)은 1.67억 명, +5,792.9% 이고 3분기 값(2026년 9월)은 1.58억 명, +5,077% 다(2차 보도). 회사 발표는 2026년 3월 2.95억 명 한 값뿐이다"
+          "note": "조사기관 QuestMobile 이 집계한 월간 활성 사용자다. 2분기 값은 2026년 5월 1.67억 명, +5,792.9% 이고 3분기 값은 2026년 9월 1.58억 명, +5,077% 다(2차 보도). 두 시점과 1년 전의 집계 정의가 같은지는 확인하지 못했다. 회사 발표는 2026년 3월 2.95억 명 한 값뿐이다"
         }
       },
       "evidence": [
@@ -68217,7 +68589,7 @@
         "전략은 Qwen 앱과 Taobao 의 쇼핑 에이전트를 무료로 주고 커머스 장터의 고객관리 매출로 거두는 것이다. 상대는 AI 비서 구독료를 받는 회사다. 중국에서는 ByteDance 가 2026-06-24 Doubao 에 유료 구독을 붙였고 Qwen 은 무료로 남았으며, 중국 밖에서는 OpenAI·Anthropic 이 구독료를 받는다. 상대가 지금 시장에 있다.",
         "별도 수익모델은 '다른 수익 구조와 회수 장치는 있으나 회수 매출이 확인되지 않음'(4)이다. 회사는 Qwen 앱 통합이 커머스의 고객 도달을 넓힌다고 밝히고 2.5억 명이 Qwen 앱으로 첫 AI 쇼핑을 했다고 공시했지만, 그로 늘어난 고객관리 매출(판매자가 내는 광고·수수료)은 공시되지 않는다. 2026-07-01~09-30 고객관리 매출은 보고 기준으로 1년 전보다 5% 줄었고 같은 기준으로는 1% 늘었다. 무료 AI 가 거두는 쪽의 매출이나 그 직접 동인을 늘렸다고 회사가 밝힌 Amazon(Rufus 의 추가 판매)·Alphabet(AI 기능이 이끈 검색 질의 증가)과 이 점이 다르고, 무료 AI 비서가 늘린 매출을 밝히지 않은 Meta·Microsoft·SpaceX 와 같은 칸이다.",
         "모방 불가능성은 0(이미 따라 했음)이다. 나 말고 무료 AI 비서·답변을 주고 광고·쇼핑·구독에서 거두는 같은 방식을 이미 쓰는 회사는 Alphabet(검색의 AI 답변과 광고), Meta(Meta AI 와 광고), OpenAI(ChatGPT 무료·Go 요금제 광고), SpaceX(Grok 무료 등급과 X 광고·구독), Amazon(AI 쇼핑 비서와 상점 매출), Microsoft(소비자용 Copilot 앱과 검색 광고) 여섯 곳이다. 중국의 DeepSeek·Tencent Yuanbao 도 2026-06-24 보도 때 무료였으나 그 회수 장치는 확정 근거에 없어 세지 않았다.",
-        "가속도는 3 이다. 지표는 조사기관 QuestMobile 이 같은 정의로 잰 Qwen 앱의 월간 활성 사용자다(2차 보도). 1년 전 같은 기간 대비 배수가 2분기 58.93(1.67억 명)에서 3분기 51.77(1.58억 명)로 낮아져 두 배수의 비는 0.88(계산)이지만, 이번 배수가 2 를 넘어 최저 3 이다. 회사가 밝힌 월간 사용자는 2026년 3월 2.95억 명 한 값뿐이라 회사 발표로는 두 배수가 서지 않고, AI 쇼핑 사용자 2.5억 명은 출시 뒤 누적이라 쓰지 않는다. AI Labs and Applications 매출의 1년 전 대비 배수(2026-04-01~06-30 1.158, 2026-07-01~09-30 1.508)는 모델 연구·Qwen 소비자 사업·업무용 QwenWork 를 묶은 세그먼트의 값이고, 이 층의 회수 장치인 고객관리 매출과 다른 돈줄이라 쓰지 않는다.",
+        "가속도는 3 이다. 지표는 조사기관 QuestMobile 이 집계한 Qwen 앱의 월간 활성 사용자다(2차 보도). 1년 전 앱의 이름은 Tongyi 였고 두 시점의 집계 정의가 같은지는 확인하지 못했다(미확인). 1년 전 같은 달 대비 배수가 2026년 5월 58.93(1.67억 명)에서 9월 51.77(1.58억 명)로 낮아져 두 배수의 비는 0.88(계산)이지만, 이번 배수가 2 를 넘어 최저 3 이다. 회사가 밝힌 월간 사용자는 2026년 3월 2.95억 명 한 값뿐이라 회사 발표로는 두 배수가 서지 않고, AI 쇼핑 사용자 2.5억 명은 출시 뒤 누적이라 쓰지 않는다. AI Labs and Applications 매출의 1년 전 대비 배수(2026-04-01~06-30 1.158, 2026-07-01~09-30 1.508)는 모델 연구·Qwen 소비자 사업·업무용 QwenWork 를 묶은 세그먼트의 값이고, 이 층의 회수 장치인 고객관리 매출과 다른 돈줄이라 쓰지 않는다.",
         "문 닫힘 증거는 없다. Taobao 월간 사용자 규모는 ① 이 센 락인이라 모방 불가능성의 근거로 쓰지 않는다."
       ],
       "reviewer": "claude 판단 세션(2026년 12월 정기)",
@@ -68240,7 +68612,7 @@
         "SpaceX 의 The X Subscription 무료 요금제는 Grok 일일 사용을 주고, AI 세그먼트는 X 광고와 구독 등으로 매출을 낸다. [EV-spacex-xai-086, EV-spacex-xai-069]",
         "Amazon 의 AI 쇼핑 비서 Rufus 는 고객 3억 명 넘게 썼고 2025년 연환산 약 $120억의 추가 판매에 기여했다. [EV-amazon-082]",
         "Microsoft 는 소비자용 Copilot 앱의 일간 사용자를 1년 사이 세 배 가까이 늘렸고, 검색·광고를 한 매출 줄로 판다. [EV-microsoft-097, EV-microsoft-084]",
-        "QuestMobile 집계에서 Qwen 앱의 월간 활성 사용자는 상반기 보고서의 1.67억 명(1년 전 대비 +5,792.9%)에서 2026년 9월 1.58억 명(+5,077%)으로 줄었다(2차 보도). [EV-alibaba-155, EV-alibaba-156]"
+        "QuestMobile 집계에서 Qwen 앱의 월간 활성 사용자는 2026년 5월 1.67억 명(1년 전 대비 +5,792.9%)에서 9월 1.58억 명(+5,077%)으로 줄었다(2차 보도). [EV-alibaba-155, EV-alibaba-156]"
       ],
       "evidence_ids": [
         "EV-alibaba-065",
@@ -68313,6 +68685,14 @@
             "EV-alibaba-155",
             "EV-alibaba-156",
             "EV-alibaba-083"
+          ]
+        },
+        {
+          "at": "2026-12-23",
+          "by": "claude 판단 세션(2026년 12월 정기)",
+          "evidence_ids": [
+            "EV-alibaba-155",
+            "EV-alibaba-156"
           ]
         }
       ],
@@ -68583,6 +68963,124 @@
                   "EV-alibaba-083",
                   "EV-alibaba-155",
                   "EV-alibaba-156"
+                ]
+              }
+            ]
+          },
+          "session": "agent"
+        },
+        {
+          "revised_at": "2026-12-23",
+          "revised_by": "claude 판단 세션(2026년 12월 정기)",
+          "reason": "제안 PRP-343 반영: 두 시점의 집계 정의가 같은지 확인하지 못한 사실에 맞춘다",
+          "previous": {
+            "kind": "layer_cp",
+            "score": null,
+            "inputs": {
+              "strategy": "Qwen 앱(AI 비서)과 Taobao 의 Qwen Shopping Assistant 를 무료로 주고 커머스 장터의 고객관리 매출로 거둔다",
+              "counterparty": "ByteDance(Doubao 유료 구독)·OpenAI·Anthropic(AI 비서 구독료를 받는 회사)",
+              "counterparty_present": "yes",
+              "revenue_model": "mechanism",
+              "imitation": "copied",
+              "imitators": 6,
+              "door_closed_at": null,
+              "acceleration": {
+                "metric": "Qwen 앱 월간 활성 사용자의 1년 전 같은 기간 대비 배수(QuestMobile 집계, 모바일 앱)",
+                "tier": "d",
+                "basis": "yoy_quarter",
+                "prior_multiple": 58.93,
+                "current_multiple": 51.77,
+                "delayed": "no",
+                "evidence_ids": [
+                  "EV-alibaba-155",
+                  "EV-alibaba-156",
+                  "EV-alibaba-083"
+                ],
+                "note": "조사기관 QuestMobile 이 같은 정의로 잰 월간 활성 사용자다. 2분기 값(상반기 보고서)은 1.67억 명, +5,792.9% 이고 3분기 값(2026년 9월)은 1.58억 명, +5,077% 다(2차 보도). 회사 발표는 2026년 3월 2.95억 명 한 값뿐이다"
+              }
+            },
+            "evidence": [
+              "사용자 플랫폼 ③ 은 별도 수익모델 4 + 모방 불가능성 0 + 가속도 3 = 7 이다. 모방 불가능성이 0 이라 층 점수가 더 오르려면 회수 매출이 확인돼야 한다.",
+              "전략은 Qwen 앱과 Taobao 의 쇼핑 에이전트를 무료로 주고 커머스 장터의 고객관리 매출로 거두는 것이다. 상대는 AI 비서 구독료를 받는 회사다. 중국에서는 ByteDance 가 2026-06-24 Doubao 에 유료 구독을 붙였고 Qwen 은 무료로 남았으며, 중국 밖에서는 OpenAI·Anthropic 이 구독료를 받는다. 상대가 지금 시장에 있다.",
+              "별도 수익모델은 '다른 수익 구조와 회수 장치는 있으나 회수 매출이 확인되지 않음'(4)이다. 회사는 Qwen 앱 통합이 커머스의 고객 도달을 넓힌다고 밝히고 2.5억 명이 Qwen 앱으로 첫 AI 쇼핑을 했다고 공시했지만, 그로 늘어난 고객관리 매출(판매자가 내는 광고·수수료)은 공시되지 않는다. 2026-07-01~09-30 고객관리 매출은 보고 기준으로 1년 전보다 5% 줄었고 같은 기준으로는 1% 늘었다. 무료 AI 가 거두는 쪽의 매출이나 그 직접 동인을 늘렸다고 회사가 밝힌 Amazon(Rufus 의 추가 판매)·Alphabet(AI 기능이 이끈 검색 질의 증가)과 이 점이 다르고, 무료 AI 비서가 늘린 매출을 밝히지 않은 Meta·Microsoft·SpaceX 와 같은 칸이다.",
+              "모방 불가능성은 0(이미 따라 했음)이다. 나 말고 무료 AI 비서·답변을 주고 광고·쇼핑·구독에서 거두는 같은 방식을 이미 쓰는 회사는 Alphabet(검색의 AI 답변과 광고), Meta(Meta AI 와 광고), OpenAI(ChatGPT 무료·Go 요금제 광고), SpaceX(Grok 무료 등급과 X 광고·구독), Amazon(AI 쇼핑 비서와 상점 매출), Microsoft(소비자용 Copilot 앱과 검색 광고) 여섯 곳이다. 중국의 DeepSeek·Tencent Yuanbao 도 2026-06-24 보도 때 무료였으나 그 회수 장치는 확정 근거에 없어 세지 않았다.",
+              "가속도는 3 이다. 지표는 조사기관 QuestMobile 이 같은 정의로 잰 Qwen 앱의 월간 활성 사용자다(2차 보도). 1년 전 같은 기간 대비 배수가 2분기 58.93(1.67억 명)에서 3분기 51.77(1.58억 명)로 낮아져 두 배수의 비는 0.88(계산)이지만, 이번 배수가 2 를 넘어 최저 3 이다. 회사가 밝힌 월간 사용자는 2026년 3월 2.95억 명 한 값뿐이라 회사 발표로는 두 배수가 서지 않고, AI 쇼핑 사용자 2.5억 명은 출시 뒤 누적이라 쓰지 않는다. AI Labs and Applications 매출의 1년 전 대비 배수(2026-04-01~06-30 1.158, 2026-07-01~09-30 1.508)는 모델 연구·Qwen 소비자 사업·업무용 QwenWork 를 묶은 세그먼트의 값이고, 이 층의 회수 장치인 고객관리 매출과 다른 돈줄이라 쓰지 않는다.",
+              "문 닫힘 증거는 없다. Taobao 월간 사용자 규모는 ① 이 센 락인이라 모방 불가능성의 근거로 쓰지 않는다."
+            ],
+            "status": "new",
+            "reviewer": "claude 판단 세션(2026년 12월 정기)",
+            "reviewed_at": "2026-12-23",
+            "evidence_up": [
+              "Taobao 앱은 Qwen Shopping Assistant 를 냈고 Qwen 앱에 Taobao·Tmall 커머스를 넣었다. [EV-alibaba-100]",
+              "Qwen 앱의 에이전트 기능으로 첫 AI 쇼핑을 한 사용자가 출시 뒤 2.5억 명이다. [EV-alibaba-099]",
+              "ByteDance 는 2026-06-24 Doubao 에 유료 구독을 붙였고 Qwen 은 무료로 남았다. [EV-alibaba-109]",
+              "소비자용 Qwen 앱 월간 사용자는 2026년 3월 2.95억 명을 넘었다. [EV-alibaba-083]",
+              "AI Labs and Applications 매출은 2026-07-01~09-30 에 RMB4,435M 으로 1년 전보다 51% 늘었다(이 층의 가속도 지표로 쓰지 않는다). [EV-alibaba-121]",
+              "QuestMobile 집계에서 Qwen 앱의 월간 활성 사용자는 2026년 9월 1.58억 명으로 1년 전보다 5,077% 늘었다(2차 보도). [EV-alibaba-156]"
+            ],
+            "evidence_down": [
+              "2026-07-01~09-30 고객관리 매출은 1년 전보다 5% 줄었고 같은 기준으로는 1% 늘었다. [EV-alibaba-118]",
+              "AI Labs and Applications 의 조정 EBITA(주식보상·상각 전 영업손익) 손실은 2026-07-01~09-30 에 RMB10,503M 으로 1년 전 RMB3,435M 보다 커졌고, 회사는 AI 투자와 Qwen 앱 추론 비용 증가를 이유로 든다. [EV-alibaba-122]",
+              "Alphabet 은 검색의 AI Overviews·AI Mode 를 전 세계에 출시했다. [EV-alphabet-104]",
+              "Meta AI 는 월간 사용자 10억 명을 넘었고, Meta 는 매출 거의 전부를 광고로 번다. [EV-meta-049, EV-meta-031]",
+              "OpenAI 는 2026년 2월 미국 ChatGPT 무료·Go 요금제에 광고 시험을 시작했고, 출시 200일이 안 돼 광고 연환산 매출 $10억에 이르렀다. [EV-openai-105, EV-openai-151]",
+              "SpaceX 의 The X Subscription 무료 요금제는 Grok 일일 사용을 주고, AI 세그먼트는 X 광고와 구독 등으로 매출을 낸다. [EV-spacex-xai-086, EV-spacex-xai-069]",
+              "Amazon 의 AI 쇼핑 비서 Rufus 는 고객 3억 명 넘게 썼고 2025년 연환산 약 $120억의 추가 판매에 기여했다. [EV-amazon-082]",
+              "Microsoft 는 소비자용 Copilot 앱의 일간 사용자를 1년 사이 세 배 가까이 늘렸고, 검색·광고를 한 매출 줄로 판다. [EV-microsoft-097, EV-microsoft-084]",
+              "QuestMobile 집계에서 Qwen 앱의 월간 활성 사용자는 상반기 보고서의 1.67억 명(1년 전 대비 +5,792.9%)에서 2026년 9월 1.58억 명(+5,077%)으로 줄었다(2차 보도). [EV-alibaba-155, EV-alibaba-156]"
+            ],
+            "reconfirmed": [
+              {
+                "at": "2026-12-15",
+                "by": "claude 판단 세션(실적 반영 2단계)",
+                "evidence_ids": [
+                  "EV-alibaba-121",
+                  "EV-alibaba-118",
+                  "EV-alibaba-122"
+                ]
+              },
+              {
+                "at": "2026-12-23",
+                "by": "claude 판단 세션(2026년 12월 정기)",
+                "evidence_ids": [
+                  "EV-alibaba-083",
+                  "EV-alibaba-099",
+                  "EV-alibaba-100",
+                  "EV-alibaba-109",
+                  "EV-alibaba-118",
+                  "EV-alibaba-121",
+                  "EV-alibaba-122",
+                  "EV-alibaba-155",
+                  "EV-alibaba-156",
+                  "EV-alphabet-101",
+                  "EV-alphabet-104",
+                  "EV-meta-031",
+                  "EV-meta-049",
+                  "EV-openai-105",
+                  "EV-openai-151",
+                  "EV-spacex-xai-069",
+                  "EV-spacex-xai-086",
+                  "EV-amazon-082",
+                  "EV-microsoft-097",
+                  "EV-microsoft-084"
+                ]
+              },
+              {
+                "at": "2026-12-23",
+                "by": "claude 판단 세션(2026년 12월 정기)",
+                "evidence_ids": [
+                  "EV-alibaba-083",
+                  "EV-alibaba-155",
+                  "EV-alibaba-156"
+                ]
+              },
+              {
+                "at": "2026-12-23",
+                "by": "claude 판단 세션(2026년 12월 정기)",
+                "evidence_ids": [
+                  "EV-alibaba-155",
+                  "EV-alibaba-156",
+                  "EV-alibaba-083"
                 ]
               }
             ]
@@ -70193,7 +70691,7 @@
   "company_summaries": [
     {
       "company_id": "alphabet",
-      "text": "Alphabet 은 검색과 YouTube 광고, 구독과 기기 판매로 매출의 79.9% 를 벌고, 기업에 연산과 AI 를 빌려주는 Google Cloud 로 19.8% 를 번다. 과점 쪽에서는 AI 와 무관한 매출이 80.2% 이고 그 부문의 영업이익률이 39.7% 라 ④ 호황 이후 비전이 20점이고, 경쟁사인 Anthropic 에 출자해 장기 고객으로 묶어 ⑤ 아군 확보가 13점이며, 2026년 3분기 검색 엔진 점유율이 90.81% 로 1위라 ① 네트워크 효과가 12점이다. 함정 쪽에서는 구매 약정과 아직 시작되지 않은 리스, 단기 리스를 더한 금액이 최근 1년 매출의 약 2.25배라 ⑧ 비대칭 의존이 −8점으로 감점이 가장 크다. Anthropic 이 Google 에 최소 약 $121.3B 를 쓰기로 해서 출자한 돈이 대금으로 돌아오므로 ⑦ 순환금융도 −4점이다. 과점 소계 61점과 함정 소계 −15점을 더한 조정 점수는 46점이고 순위는 1위다.",
+      "text": "Alphabet 은 검색과 YouTube 광고, 구독과 기기 판매로 매출의 79.9% 를 벌고, 기업에 연산과 AI 를 빌려주는 Google Cloud 로 19.8% 를 번다. 과점 쪽에서는 AI 와 무관한 매출이 80.2% 이고 그 부문의 영업이익률이 39.7% 라 ④ 호황 이후 비전이 20점이고, 경쟁사인 Anthropic 에 출자해 장기 고객으로 묶어 ⑤ 아군 확보가 13점이며, 2026년 3분기 검색 엔진 점유율이 90.81% 로 1위라 ① 네트워크 효과가 12점이다. 함정 쪽에서는 구매 약정과 아직 시작되지 않은 리스, 단기 리스를 더한 금액이 최근 1년 매출의 약 2.25배라 ⑧ 비대칭 의존이 −8점으로 감점이 가장 크다. Anthropic 이 Google 에 최소 약 $121.3B 를 쓰기로 해서 출자한 돈이 대금으로 돌아오므로 ⑦ 순환금융도 −4점이다. 과점 소계 62점과 함정 소계 −15점을 더한 조정 점수는 47점이고 순위는 1위다.",
       "reviewer": "claude 판단 세션(2026년 12월 정기)",
       "reviewed_at": "2026-12-23",
       "revision_history": [
@@ -70202,6 +70700,13 @@
           "revised_by": "claude 판단 세션(2026년 12월 정기)",
           "reason": "제안 PRP-332 반영: 이 실행의 점수와 판단 문장으로 기업 한 줄 요약을 쓴다(점수·순위는 results.json 과 스크립트로 대조)",
           "previous": "Alphabet 은 검색과 YouTube 광고, 구독과 기기 판매로 매출의 79.9% 를 벌고, 기업에 연산과 AI 를 빌려주는 Google Cloud 로 19.8% 를 번다. 과점 쪽에서는 AI 와 무관한 매출이 80.2% 이고 그 부문의 영업이익률이 39.7% 라 ④ 호황 이후 비전이 20점이고, 경쟁사인 Anthropic 에 출자해 장기 고객으로 묶어 ⑤ 아군 확보가 13점이며, 2026년 3분기 검색 엔진 점유율이 90.81% 로 1위라 ① 네트워크 효과가 12점이다. 함정 쪽에서는 구매 약정과 아직 시작되지 않은 리스를 더한 금액이 최근 1년 매출의 약 2.24배라 ⑧ 비대칭 의존이 −8점으로 감점이 가장 크다. Anthropic 이 Google 에 최소 약 $121.3B 를 쓰기로 해서 출자한 돈이 대금으로 돌아오므로 ⑦ 순환금융도 −4점이다. 과점 소계 61점과 함정 소계 −15점을 더한 조정 점수는 46점이고 순위는 1위다.",
+          "session": "agent"
+        },
+        {
+          "revised_at": "2026-12-23",
+          "revised_by": "claude 판단 세션(2026년 12월 정기)",
+          "reason": "제안 PRP-344 반영: 이 실행의 점수와 판단 문장으로 기업 한 줄 요약을 쓴다(점수·순위는 results.json 과 스크립트로 대조)",
+          "previous": "Alphabet 은 검색과 YouTube 광고, 구독과 기기 판매로 매출의 79.9% 를 벌고, 기업에 연산과 AI 를 빌려주는 Google Cloud 로 19.8% 를 번다. 과점 쪽에서는 AI 와 무관한 매출이 80.2% 이고 그 부문의 영업이익률이 39.7% 라 ④ 호황 이후 비전이 20점이고, 경쟁사인 Anthropic 에 출자해 장기 고객으로 묶어 ⑤ 아군 확보가 13점이며, 2026년 3분기 검색 엔진 점유율이 90.81% 로 1위라 ① 네트워크 효과가 12점이다. 함정 쪽에서는 구매 약정과 아직 시작되지 않은 리스, 단기 리스를 더한 금액이 최근 1년 매출의 약 2.25배라 ⑧ 비대칭 의존이 −8점으로 감점이 가장 크다. Anthropic 이 Google 에 최소 약 $121.3B 를 쓰기로 해서 출자한 돈이 대금으로 돌아오므로 ⑦ 순환금융도 −4점이다. 과점 소계 61점과 함정 소계 −15점을 더한 조정 점수는 46점이고 순위는 1위다.",
           "session": "agent"
         }
       ]
