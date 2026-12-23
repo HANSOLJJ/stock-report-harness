@@ -482,6 +482,14 @@ def compute_listed(company: dict[str, Any], obs: ObsLookup, judgment: dict[str, 
         if pid == "P4":
             continue
         value, reason, raw = _parameter_value(pid, cid, obs, rules, obs_ids, unverified)
+        if raw.get("growth_adjusted") and reason is None and tid == "listed_newly":
+            # 2026-12-23 규칙 v3.2: 신규 상장 트랙도 P1 을 쓴다. 이 트랙은 매출이 분기값이라 순이익까지 분기값이 섞이면 PER 이 네 배로 부푼다.
+            ni_basis = _period_basis(obs.number(cid, "net_income_ttm")[1])
+            if ni_basis != "ttm":
+                reason = f"net_income_ttm 의 기간 기준이 {ni_basis!r} 다 — 신규 상장 트랙의 P1 은 최근 1년(ttm) 순이익만 받는다"
+                calc["parameters"][pid] = {"inputs": raw, "value": None, "reason": reason}
+                missing.append(reason)
+                continue
         if raw.get("growth_adjusted") and reason is None:
             # 2026-10-12 규칙 v2.1: 성장 조정 PER 은 이익이 0 이하이거나 성장이 문턱 미만이어도 점수(−3)를 낸다.
             entry = _growth_adjusted_p1(cid, raw, rules.f6_parameters()[pid], obs, rules, obs_ids, warnings)

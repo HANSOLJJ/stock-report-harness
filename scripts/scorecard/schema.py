@@ -714,6 +714,14 @@ def _validate_v3_structure(payload: dict[str, Any]) -> None:
     if share is not None:
         # 2026-10-14 사용자 결정: 미확인은 가운데보다 조금 낮게(만점의 40%). 가운데 이상이면 미확인이 확인된 값을 이긴다.
         _require(_is_number(share) and 0 < share < 0.5, f"rules.json.scoring.unknown_share: 0 초과 0.5 미만 숫자 ({share!r})")
+    # 2026-12-23 규칙 v3.2: 묶음 순위의 폭과 미확인 폭. 선언한 규칙에서만 결과에 실린다(aggregate, engine).
+    gap = (payload["scoring"].get("meaningless_gap") or {}).get("points")
+    _require(gap is None or (_is_number(gap) and gap > 0), f"rules.json.scoring.meaningless_gap.points: 양수 ({gap!r})")
+    if "unknown_range" in payload["scoring"]:
+        shares = payload["scoring"]["unknown_range"].get("shares")
+        _require(share is not None and isinstance(shares, list) and len(shares) == 2 and all(_is_number(x) for x in shares)
+                 and 0 <= shares[0] < share < shares[1] <= 1,
+                 f"rules.json.scoring.unknown_range.shares: unknown_share 를 사이에 둔 0~1 숫자 둘 ({shares!r})")
     factors = payload["factors"]
     for fid, spec in factors.items():
         where = f"rules.json.factors.{fid}"
@@ -736,6 +744,25 @@ def _validate_v3_structure(payload: dict[str, Any]) -> None:
                          f"{where}: 층 {sorted(layer_ids - bench - no_bench)} 이 benchmarks 와 no_benchmark_layers 어디에도 없음")
             for lid in ((spec.get("gap_months") or {}).get("by_layer") or {}):
                 _require(lid in layer_ids, f"{where}.gap_months.by_layer: 알 수 없는 층 id {lid!r}")
+        if fid == "F2" and "adoption" in spec:
+            # 2026-12-23 규칙 v3.2: 채택 배수 곡선. 곡선 모양은 위 _part_curves 가 [0, max] 로 본다.
+            _expect_keys(spec["adoption"], ["max", "curve", "applies_to"], f"{where}.adoption", optional=["note"])
+            applies = spec["adoption"]["applies_to"]
+            _require(isinstance(applies, list) and applies and set(applies) <= set(spec["adaptation"]),
+                     f"{where}.adoption.applies_to: adaptation 의 칸 이름 목록 ({applies!r})")
+            _require(spec["adoption"]["max"] == max(spec["adaptation"].values()),
+                     f"{where}.adoption.max: adaptation 의 만점과 같아야 함 — 벤치마크 없는 층의 배수가 20 을 넘긴다")
+        fast = (spec.get("acceleration") or {}).get("fast_growth") if fid == "F3" else None
+        if fast is not None:
+            _expect_keys(fast, ["basis", "min_multiple", "floor"], f"{where}.acceleration.fast_growth", optional=["note"])
+            _require(fast["basis"] in spec["acceleration"]["period_basis"], f"{where}.acceleration.fast_growth.basis: {fast['basis']!r}")
+            _require(_is_number(fast["min_multiple"]) and fast["min_multiple"] > 1,
+                     f"{where}.acceleration.fast_growth.min_multiple: 1 보다 큰 배수 ({fast['min_multiple']!r})")
+            _require(_is_number(fast["floor"]) and 0 < fast["floor"] <= min(spec["acceleration"].get("tier_caps", {}).values(), default=spec["acceleration"]["max"]),
+                     f"{where}.acceleration.fast_growth.floor: 0 초과, 지표 단계 상한 이하 ({fast['floor']!r})")
+        if fid == "F4" and "share_full_at" in (spec.get("field_strength") or {}):
+            full = spec["field_strength"]["share_full_at"]
+            _require(_is_number(full) and 0 < full <= 1, f"{where}.field_strength.share_full_at: 0 초과 1 이하 ({full!r})")
         if fid == "F1" and spec.get("markets") is not None:
             # 2026-10-15: 규칙이 시장 정의표 파일의 sha256 을 품어 점수를 본 뒤 시장을 바꿀 수 없게 한다(rules.md ① 「D·E 의 시장」).
             markets = spec["markets"]
@@ -769,9 +796,13 @@ def _validate_v3_structure(payload: dict[str, Any]) -> None:
             _validate_curve(curve, f"rules.policies.f6.{key}.curve", f6_lo, f6_hi)
     f9 = payload["policies"]["f9"]
     f9_lo, f9_hi = factors["F9"]["range"]
-    for key in ("g1_loss_curve", "g3_runway_curve", "g4_coverage_curve"):
+    for key in ("g1_loss_curve", "g2_fcf_margin_curve", "g3_runway_curve", "g4_coverage_curve"):
         if key in f9:
             _validate_curve(f9[key], f"rules.policies.f9.{key}", f9_lo, f9_hi)
+    # 2026-12-23 규칙 v3.2: 게이트 2 는 곡선이나 세 점수 가운데 하나로만 매긴다. 둘 다 두면 읽지 않는 값이 남는다.
+    g2_scores = [k for k in ("g2_fcf_positive_stable", "g2_fcf_positive_deteriorating", "g2_fcf_negative") if k in f9]
+    _require(("g2_fcf_margin_curve" in f9) != bool(g2_scores) and len(g2_scores) in (0, 3),
+             f"rules.policies.f9: 게이트 2 는 g2_fcf_margin_curve 하나 또는 세 점수 전부로 매긴다 (지금 {g2_scores})")
 
 
 def _validate_source_text_corrections(items: Any) -> None:

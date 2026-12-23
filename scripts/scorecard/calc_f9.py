@@ -96,6 +96,23 @@ def _runway_step(runway: float, rules: RuleSet) -> int | float:
     return -2
 
 
+def _fcf_margin(cid: str, fcf: float, fcf_obs: dict[str, Any], obs: ObsLookup) -> tuple[float | None, dict[str, Any] | None, str | None]:
+    """2026-12-23 규칙 v3.2 게이트 2: 최근 1년 FCF ÷ 최근 1년 매출. (비율, 매출 관측, 만들지 못한 이유)를 돌려준다.
+
+    신규 상장 회사의 `revenue_ttm` 은 분기값이라 12개월 매출 지표(`revenue_ttm_full`)를 먼저 읽는다. 기간 기준이 다르면 비율을 만들지 않는다."""
+    revenue, rev_obs = obs.number(cid, "revenue_ttm_full")
+    if revenue is None:
+        revenue, rev_obs = obs.number(cid, "revenue_ttm")
+    if revenue is None:
+        return None, rev_obs, "최근 1년 매출 관측이 없다"
+    if revenue <= 0:
+        return None, rev_obs, "최근 1년 매출이 0 이하다"
+    fcf_basis, rev_basis = (((o or {}).get("basis") or {}).get("period_basis") for o in (fcf_obs, rev_obs))
+    if fcf_basis != rev_basis:
+        return None, rev_obs, f"FCF 기간 기준 {fcf_basis!r} 과 매출 {rev_basis!r} 이 다르다"
+    return fcf / revenue, rev_obs, None
+
+
 def compute_f9(company: dict[str, Any], obs: ObsLookup, judgments: JudgmentLookup, rules: RuleSet, run: dict[str, Any]) -> dict[str, Any]:
     cid = company["company_id"]
     pol = rules.f9
@@ -325,7 +342,21 @@ def compute_f9(company: dict[str, Any], obs: ObsLookup, judgments: JudgmentLooku
         hint = (f"비상장이면 확인된 비공개는 missing_type={MISSING_TYPE_FOR_DISCLOSURE_POLICY} 로 기록"
                 if not company["listed"] else "상장사 TTM FCF 관측 필요")
         return done(None, "pending_data", pending_info("data", f"TTM FCF 관측 {mtype_text} — 미수집과 확인된 비공개를 구분한다. {hint}"))
-    if fcf > 0:
+    g2_curve = pol.get("g2_fcf_margin_curve")
+    if g2_curve is not None:
+        # 2026-12-23 규칙 v3.2: 흑자·적자의 단절과 사람이 정하던 추세 대신 FCF ÷ 매출을 잇는다. 추세는 경로에 참고로만 남긴다.
+        ratio, rev_obs, why = _fcf_margin(cid, fcf, fcf_obs, obs)
+        use(rev_obs)
+        if ratio is None:
+            path.append({"gate": "G2", "result": "pending", "fcf_ttm": fcf, "reason": why})
+            return done(None, "pending_data", pending_info("data", f"게이트 2 의 FCF ÷ 매출을 만들 수 없다 — {why}"))
+        score = piecewise(g2_curve, ratio)
+        path.append({"gate": "G2", "result": "margin_positive" if fcf >= 0 else "margin_negative", "fcf_ttm": fcf,
+                     "revenue_ttm": rev_obs["value"], "fcf_margin": ratio,
+                     "fcf_trend": gi["fcf_trend"], "score": score})
+        if fcf >= 0:
+            return done(score, "ok")
+    elif fcf > 0:
         trend = gi["fcf_trend"]
         # 2026-10-14 규칙 v3.0: 경로 기록의 점수도 정책 값을 읽는다(전에는 0·−1 이 글자로 박혀 ×4 규칙에서 점수와 어긋났다).
         if trend == "stable":
@@ -336,11 +367,12 @@ def compute_f9(company: dict[str, Any], obs: ObsLookup, judgments: JudgmentLooku
             return done(int(pol["g2_fcf_positive_deteriorating"]), "ok")
         path.append({"gate": "G2", "result": "pending", "fcf_ttm": fcf, "reason": "추세 안정/악화 판정 입력 필요"})
         return done(None, "needs_judgment", pending_info("judgment", "TTM FCF 흑자 — 추세(stable/deteriorating) 검토 입력 필요"))
-    if fcf == 0:
+    elif fcf == 0:
         path.append({"gate": "G2", "result": "zero", "reason": "FCF 0 처리 미결(C-06)"})
         return done(None, "needs_rule_decision", pending_info("rule", "FCF 0 의 처리 규칙 미확정", "C-06"))
-    score = int(pol["g2_fcf_negative"])
-    path.append({"gate": "G2", "result": "negative", "fcf_ttm": fcf, "score": score})
+    else:
+        score = int(pol["g2_fcf_negative"])
+        path.append({"gate": "G2", "result": "negative", "fcf_ttm": fcf, "score": score})
 
     # ------------------------------------------------------------------ G3 얼마나 버티는가
     cash, cash_obs = obs.number(cid, "cash")

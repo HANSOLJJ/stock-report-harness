@@ -46,16 +46,26 @@ def summarize_company(company: dict[str, Any], factors: dict[str, dict[str, Any]
     }
 
 
-def rank_companies(summaries: list[dict[str, Any]]) -> dict[str, Any]:
+def rank_companies(summaries: list[dict[str, Any]], *, meaningless_gap: float | None = None) -> dict[str, Any]:
+    """`meaningless_gap`(2026-12-23 규칙 v3.2): 순위표에서 이웃한 총점 차이가 이 폭보다 작으면 같은 묶음 번호를 준다.
+    순위와 점수는 바꾸지 않는다. 묶음의 경계는 언제나 이 폭 이상 벌어진 자리라, 이어진 묶음의 양 끝은 폭보다 더 벌어질 수 있다.
+    선언하지 않은 규칙은 묶음을 싣지 않는다(확인된 실행의 결과 해시를 지킨다)."""
     scored = [s for s in summaries if s["complete"] and not s["reference"]]
     totals = [s["total"] for s in scored]
     for s in scored:
         s["rank"] = 1 + sum(1 for t in totals if t > s["total"])
     ranking = sorted(scored, key=lambda s: (-s["total"], -(s["moat"] or 0), s["company_id"]))
+    if meaningless_gap is not None:
+        group = 0
+        for prev, s in zip([None, *ranking], ranking):
+            if prev is None or prev["total"] - s["total"] >= meaningless_gap:
+                group += 1
+            s["rank_group"] = group
     incomplete = [s for s in summaries if not s["complete"] and not s["reference"]]
     return {
         "ranking": [
-            {"rank": s["rank"], "company_id": s["company_id"], "display_name": s["display_name"], "moat": s["moat"], "trap": s["trap"], "total": s["total"]}
+            {"rank": s["rank"], "company_id": s["company_id"], "display_name": s["display_name"], "moat": s["moat"], "trap": s["trap"], "total": s["total"],
+             **({"rank_group": s["rank_group"]} if meaningless_gap is not None else {})}
             for s in ranking
         ],
         "population": {

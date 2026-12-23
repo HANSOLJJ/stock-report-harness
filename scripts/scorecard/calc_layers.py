@@ -15,7 +15,7 @@ from .rules import RuleSet, piecewise
 def layer_weights(holdings: dict[str, Any], rules: RuleSet) -> dict[str, Any]:
     """층 매출 몫(rules.md 2.10). 열 층과 층 밖 사업에 붙은 매출 줄 합으로 나눈다. 제외 줄(로켓 발사)은 분모 밖이다.
 
-    판매 칸인데 붙은 줄이 없는 층은 무게 0 으로 싣는다(점수는 매기되 무게가 없다). 금액이 미확인인 줄이 있으면 몫을 내지 않는다
+    판매 칸인데 붙은 줄이 없는 층은 무게 0 으로 싣는다(①②③ 은 그 층을 매기지 않는다). 금액이 미확인인 줄이 있으면 몫을 내지 않는다
     (어림이나 균등 비중으로 채우지 않는다). 돌려주는 값: ok, weights{층: 몫}, zero_weight_sold, unknown_lines, primary_layer."""
     spec = rules.payload["layers"]
     order = list(spec["order"])
@@ -123,6 +123,12 @@ def compute_f4_holdings(company: dict[str, Any], judgments: JudgmentLookup, rule
     else:
         field = piecewise(spec["field_strength"]["curve"], float(margin))
         field_note = None
+        full_at = spec["field_strength"].get("share_full_at")
+        if full_at is not None:
+            # 2026-12-23 규칙 v3.2: 작은 AI 무관 사업의 이익률이나 회사 전체 이익률 대용이 만점을 만들지 않게 매출 몫을 곱한다.
+            factor = min(1.0, share / float(full_at))
+            calc.update(field_strength_margin_score=_tidy(field), field_strength_share_factor=_tidy(factor))
+            field *= factor
         if inputs.get("non_ai_margin_source") == "company":
             warnings.append("AI 무관 부문 이익률을 공시하지 않아 회사 전체 영업이익률로 대신했다")
     excluded = sorted({line["layer"] for line in lines if line["layer"] in (layers.get("excluded_lines") or {})})
@@ -227,7 +233,7 @@ def _layered(fid: str, basis: str, what: str, company: dict[str, Any], judgments
 
 def _f2_layer(j: dict[str, Any], layer: str, rules: RuleSet, as_of: str) -> LayerScore:
     """② 한 층의 세 경로. 벤치마크가 없는 층은 (패러다임 적응 + 표준 선점) × 배수다. 표준은 최근 2년 안에 새로 지원한 주요
-    회사가 있을 때만 센다(rules.md ② 「표준의 시점」). 미확인 경로가 있으면 그 층은 판정 대기다."""
+    회사가 있을 때만 센다(rules.md ② 「표준의 시점」). 미확인 경로는 만점의 40% 로 계산하고, 그 비율을 선언하지 않은 규칙에서만 판정 대기다."""
     spec = rules.factor("F2")
     inputs = j["inputs"]
     no_bench = layer in set(spec.get("no_benchmark_layers") or [])
@@ -249,7 +255,21 @@ def _f2_layer(j: dict[str, Any], layer: str, rules: RuleSet, as_of: str) -> Laye
                           "latest_new_major_adopted_at": std["latest_new_major_adopted_at"], "active": active,
                           "points": float(spec["standard"][std["support"]]) if active else 0.0})
     standard = max((s["points"] for s in standards), default=0.0)
-    adaptation = points("adaptation")
+    adoption = spec.get("adoption")
+    if adoption is not None and inputs["adaptation"] in adoption["applies_to"]:
+        # 2026-12-23 규칙 v3.2: 채택 지표의 1년 배수로 잇는다. 지표는 있으나 배수를 모르면 곡선의 나쁜 끝에서 좋은 끝으로 40% 간 값이다.
+        multiple = inputs.get("adoption_multiple")
+        lo, hi = (float(adoption["curve"]["anchors"][i][1]) for i in (0, -1))
+        if multiple is None:
+            adaptation = lo + float(rules.payload["scoring"]["unknown_share"]) * (hi - lo)
+            detail["unknown_parts"] = [*unknown, "adoption_multiple"]
+            warnings.append(f"채택 지표의 1년 배수 미확인 — {lo:g}~{hi:g} 가운데 {_tidy(adaptation)}")
+        else:
+            # 배수가 0 이면 로그를 취할 수 없다. 1배 이하는 모두 곡선의 나쁜 끝이다.
+            adaptation = piecewise(adoption["curve"], max(float(multiple), float(adoption["curve"]["anchors"][0][0])))
+        detail["adoption_multiple"] = multiple
+    else:
+        adaptation = points("adaptation")
     detail.update(adaptation=_tidy(adaptation), standard=_tidy(standard), standards=standards)
     if no_bench:
         formula = spec["no_benchmark_formula"]
@@ -310,6 +330,13 @@ def _f3_layer(j: dict[str, Any], rules: RuleSet, as_of: str) -> LayerScore:
     else:
         ratio = float(a["current_multiple"]) / float(a["prior_multiple"])
         acceleration = piecewise(acc_spec["curve"], ratio)
+        fast = acc_spec.get("fast_growth")
+        if (fast is not None and a["basis"] == fast["basis"] and float(a["current_multiple"]) >= float(fast["min_multiple"])
+                and acceleration < float(fast["floor"])):
+            # 2026-12-23 규칙 v3.2: 몇 배씩 자라는 회사는 배수가 조금만 줄어도 비가 0.9 아래로 내려간다. 등속보다 낮게 두지 않는다.
+            warnings.append(f"1년 전 대비 {_tidy(a['current_multiple'])}배로 자라 가속도는 최저 {_tidy(fast['floor'])}(비 {ratio:.3f} 의 곡선 값 {_tidy(acceleration)})")
+            acceleration = float(fast["floor"])
+            detail["fast_growth_floor_applied"] = True
         cap = (acc_spec.get("tier_caps") or {}).get(a["tier"])
         if cap is not None and acceleration > float(cap):
             # 단계 이름의 괄호 예시('클라우드 전체 등')는 층마다 맞지 않아 뺀다(반도체 제조 층에도 붙었다).

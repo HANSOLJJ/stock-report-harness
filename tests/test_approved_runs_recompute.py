@@ -21,6 +21,12 @@ APPROVED = (
     "ai-scorecard-2026-10-rescore",
     "ai-scorecard-2026-10-rejudge",
     "ai-scorecard-2026-10-v21",
+    # 2026-12-23 규칙 v3.2: 층·연속값 계산기를 고치므로 그 계산기를 쓰는 v3.0·v3.1 실행도 잠근다.
+    "ai-scorecard-2026-10-v30full",
+    "ai-scorecard-2026-10-q3a",
+    "ai-scorecard-2026-10-q3b",
+    "ai-scorecard-2026-10-q3c",
+    "ai-scorecard-2026-12-q3",
 )
 
 

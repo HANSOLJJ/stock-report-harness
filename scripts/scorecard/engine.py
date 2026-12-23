@@ -1,6 +1,7 @@
 # 실행 입력을 읽어 9개 factor 를 계산하고 결정론적 results.json(해시 포함)을 만드는 엔진
 from __future__ import annotations
 
+import copy
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
@@ -172,6 +173,22 @@ def compute_company(company: dict[str, Any], obs: ObsLookup, judgments: Judgment
     }
 
 
+def _unknown_ranges(ctx: RunContext, obs: ObsLookup, judgments: JudgmentLookup) -> dict[str, dict[str, Any]]:
+    """2026-12-23 규칙 v3.2: 미확인 부분(scoring.unknown_share)을 모두 0점, 모두 만점으로 두었을 때의 회사별 총점.
+
+    같은 계산기를 비율만 바꿔 두 번 더 돌린다. 점수와 순위에는 쓰지 않는다. 선언하지 않은 규칙은 빈 dict 다."""
+    spec = ctx.rules.payload["scoring"].get("unknown_range")
+    if spec is None:
+        return {}
+    totals: list[dict[str, Any]] = []
+    for share in spec["shares"]:
+        rules = copy.copy(ctx.rules)   # 검증을 거친 규칙에서 비율 하나만 바꾼 사본. 원본 payload 는 건드리지 않는다.
+        rules.payload = {**ctx.rules.payload, "scoring": {**ctx.rules.payload["scoring"], "unknown_share": share}}
+        totals.append({cid: summarize_company(ctx.companies[cid], compute_company(ctx.companies[cid], obs, judgments, rules, ctx.run))["total"]
+                       for cid in ctx.run["companies"]})
+    return {cid: {"low": totals[0][cid], "high": totals[1][cid]} for cid in ctx.run["companies"]}
+
+
 def compute(ctx: RunContext) -> dict[str, Any]:
     obs = ObsLookup(ctx.observations)
     judgments = JudgmentLookup(ctx.judgments)
@@ -180,7 +197,9 @@ def compute(ctx: RunContext) -> dict[str, Any]:
         company = ctx.companies[cid]
         factors = compute_company(company, obs, judgments, ctx.rules, ctx.run)
         summaries.append(summarize_company(company, factors))
-    ranked = rank_companies(summaries)
+    for cid, bounds in _unknown_ranges(ctx, obs, judgments).items():
+        next(s for s in summaries if s["company_id"] == cid)["unknown_range"] = bounds
+    ranked = rank_companies(summaries, meaningless_gap=(ctx.rules.payload["scoring"].get("meaningless_gap") or {}).get("points"))
     pending_decisions = sorted(
         {
             p["decision_id"]
