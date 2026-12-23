@@ -1,0 +1,42 @@
+{
+  "company": "microsoft",
+  "factor": "F1",
+  "business": "search_advertising",
+  "changes": {
+    "substitutes": "ships_unmeasured"
+  },
+  "judgment": {
+    "replace": [
+      [
+        "Search and advertising ① 은",
+        "이 사업은 Search and advertising 이다. Bing·Edge·Copilot·Microsoft News 의 검색 광고와 제3자 제휴 광고, LinkedIn 의 광고 상품(Marketing Solutions)과 유료 구독(Premium Subscriptions)이 든다. 회사가 2026년 9월 보고 부문을 Agents and Infra 와 Devices and Consumer 둘로 바꾸고 제품 묶음을 다시 짠 일(아래에서 '재편') 뒤 기준의 매출 줄이다. ① 은 A 4 + B 3 + C 0.4 + D 1.72 + E 1.94 = 11.06 이다. AI 수익화가 '예'가 아니라 사업 최고 16 이지만 상한에 닿지 않는다. 고객은 사용자에게 닿으려 돈을 내는 광고주가 대부분이라 거래 유형이다. 시장은 StatCounter 전 세계·전 플랫폼 검색 엔진 점유율(분기)이다. 기존 검색 광고 몫 61.1%(회계연도 2026, 계산)에 그 안의 Bing 웹 검색 몫이 공시되지 않아 고정 비율 50% 를 곱한 30.6% 만 시장이 잰다. Bing 은 2026년 3분기 4.73% 로 Google 다음 2위라 D 2 이고, 2025년 3분기 4.01% 에서 0.72%p 올라(반올림 폭의 낮은 끝 0.71%p) E 2.71 이다. 반영하면 D 0.306 × 2 + 0.694 × 1.6 = 1.72, E 0.306 × 2.71 + 0.694 × 1.6 = 1.94 다."
+      ],
+      [
+        "대체 공급은 미확인",
+        "대체 공급은 '출하되지만 격차 미측정'이라 0.4 다. 광고주에게 대체재는 Google 검색 광고와 ChatGPT 광고이고 둘 다 팔리고 있으며, 광고 효과의 차이를 잰 독립 측정은 확정 근거에 없다. 점유율 크기는 D 가 센 속성이라 격차의 근거로 쓰지 않는다."
+      ]
+    ]
+  },
+  "up": null,
+  "down": {
+    "add": [
+      "Google 의 Search & other 매출은 2026년 3분기에 12% 늘었다. [EV-alphabet-131]"
+    ]
+  },
+  "cite": [
+    "EV-alphabet-131"
+  ],
+  "reconfirm": [
+    "EV-microsoft-065",
+    "EV-microsoft-079",
+    "EV-microsoft-081",
+    "EV-microsoft-084",
+    "EV-microsoft-090",
+    "EV-microsoft-094",
+    "EV-alphabet-064",
+    "EV-alphabet-131",
+    "EV-openai-105",
+    "EV-openai-151"
+  ],
+  "reason": "Google 검색 광고와 ChatGPT 광고의 판매를 확인해 대체 공급을 출하되지만 격차 미측정으로 옮긴다"
+}

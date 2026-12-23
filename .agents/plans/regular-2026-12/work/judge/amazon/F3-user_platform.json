@@ -1,0 +1,71 @@
+{
+  "company": "amazon",
+  "factor": "F3",
+  "layer": "user_platform",
+  "changes": {
+    "imitators": 6,
+    "acceleration": {
+      "metric": null,
+      "tier": "e",
+      "basis": "none",
+      "prior_multiple": null,
+      "current_multiple": null,
+      "delayed": "no",
+      "evidence_ids": [
+        "EV-amazon-088",
+        "EV-amazon-082",
+        "EV-amazon-139"
+      ],
+      "note": "Alexa for Shopping 활성 사용자의 1년 배수는 2026년 2분기 하나뿐이다(두 배 가까이). 3분기 발표는 최근 12개월 이용 고객 4억 명과 상호작용 배수만 적었고 Rufus 단독 지표는 정의가 달라, 같은 정의의 두 배수가 서지 않는다"
+    }
+  },
+  "judgment": {
+    "replace": [
+      [
+        "모방 불가능성은 0(이미 따라 했음)이다. 나 말고 무료 AI 비서를 주고 다른 곳에서 거두는 방식을 이미 쓰는 회사는 Alphabet(검색의 AI 답변과 Gemini 앱, 검색 광고)·OpenAI(ChatGPT 무료·Go 요금제 광고)·Meta(Meta AI, 광고)·SpaceX(X 의 Grok 무료 등급, X 광고·구독) 네 곳이라 같은 방식을 쓰는 회사가 두 곳 이상이다. Anthropic 은 광고 없이 구독·기업 계약으로 번다고 밝혀 따라 하지 않는다.",
+        "모방 불가능성은 0(이미 따라 했음)이다. 나 말고 무료 AI 비서를 주고 다른 곳에서 거두는 방식을 이미 쓰는 회사는 Alphabet(검색의 AI 답변과 Gemini 앱, 검색 광고)·OpenAI(ChatGPT 무료·Go 요금제 광고)·Meta(Meta AI, 광고)·SpaceX(X 의 Grok 무료 등급, X 광고·구독)·Microsoft(소비자용 Copilot 앱, 검색·광고)·Alibaba(Qwen 앱과 쇼핑 비서, 장터 매출) 여섯 곳이라 두 곳 이상이다. Anthropic 은 광고 없이 구독·기업 계약으로 번다고 밝혀 따라 하지 않는다."
+      ],
+      [
+        "가속도는 자료 없음이다. Alexa for Shopping 활성 사용자의 1년 배수는 확정 근거에 2026년 2분기 '두 배 가까이' 하나뿐이고 그 앞이나 뒤 분기의 같은 정의 배수가 없다. 2025년 Rufus 단독 지표(연간 이용 고객 3억 명 초과)는 Rufus·Alexa+ 를 합친 지표와 정의가 달라 잇지 않는다.",
+        "가속도는 자료 없음이다. Alexa for Shopping 활성 사용자의 1년 배수는 2026년 2분기 '두 배 가까이' 하나뿐이다. 3분기 발표는 최근 12개월 이용 고객 4억 명 넘게와 상호작용 570% 증가만 적어 같은 정의의 배수가 이어지지 않는다. 2025년 Rufus 단독 지표(연간 이용 고객 3억 명 넘게)는 Rufus·Alexa+ 를 합친 지표와 정의가 달라 잇지 않는다."
+      ]
+    ]
+  },
+  "up": null,
+  "down": {
+    "add": [
+      "Microsoft 는 소비자용 Copilot 앱의 일간 사용자를 1년 사이 세 배 가까이 늘렸고, 검색·광고를 한 매출 줄로 판다. [EV-microsoft-097, EV-microsoft-084]",
+      "Alibaba 는 Taobao 앱에 AI 쇼핑 비서를 냈고, Qwen 앱의 에이전트 기능으로 첫 AI 쇼핑을 한 사용자가 출시 뒤 2.5억 명이다. [EV-alibaba-100, EV-alibaba-099]"
+    ]
+  },
+  "cite": [
+    "EV-amazon-139",
+    "EV-microsoft-097",
+    "EV-microsoft-084",
+    "EV-alibaba-100",
+    "EV-alibaba-099"
+  ],
+  "reconfirm": [
+    "EV-amazon-026",
+    "EV-amazon-030",
+    "EV-amazon-082",
+    "EV-amazon-088",
+    "EV-amazon-089",
+    "EV-amazon-127",
+    "EV-amazon-139",
+    "EV-openai-011",
+    "EV-openai-105",
+    "EV-openai-151",
+    "EV-anthropic-136",
+    "EV-alphabet-037",
+    "EV-meta-049",
+    "EV-meta-031",
+    "EV-spacex-xai-086",
+    "EV-spacex-xai-069",
+    "EV-microsoft-097",
+    "EV-microsoft-084",
+    "EV-alibaba-100",
+    "EV-alibaba-099"
+  ],
+  "reason": "무료 AI 비서를 주고 다른 곳에서 거두는 회사에 Microsoft 와 Alibaba 를 더해 모방자 수를 여섯으로 맞춘다. 칸은 그대로다"
+}

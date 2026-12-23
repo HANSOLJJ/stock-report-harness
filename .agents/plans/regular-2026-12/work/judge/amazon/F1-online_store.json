@@ -1,0 +1,44 @@
+{
+  "company": "amazon",
+  "factor": "F1",
+  "business": "online_store",
+  "changes": {
+    "substitutes": "ships_unmeasured"
+  },
+  "judgment": {
+    "replace": [
+      [
+        "온라인 스토어 ① 은",
+        "온라인 스토어 ① 은 A 4 + B 미확인 1.6 + C 0.4 + D·E 미확인 3.2 = 9.2 이다. 고객은 상품을 사는 소비자다. D 시장 순위·E 점유율 방향은 전자상거래 시장 정의표가 없어 각 1.6(미확인)이다."
+      ],
+      [
+        "대체 공급은 미확인",
+        "대체 공급은 '출하되지만 격차 미측정'이다. 월마트의 전자상거래처럼 같은 상품을 파는 다른 상점이 영업하고 있는 것은 확인되지만, 가격·배송·구색의 격차를 잰 독립 측정은 확정 근거에 없다. UBS 의 챗봇 추천 비중 분석은 추천 경로의 몫이지 상점 사이 격차의 측정이 아니다."
+      ]
+    ]
+  },
+  "up": {
+    "add": [
+      "AI 개인 비서 Instinct 는 Alexa for Shopping 으로 Amazon 상품을 추천하고, 결제는 Amazon 앱·웹에서 받는다(회사 발표). [EV-amazon-140]"
+    ]
+  },
+  "down": {
+    "add": [
+      "월마트의 미국 사업은 2026-10 로 끝난 분기에 전자상거래 매출이 23% 늘었고 점유율을 얻었다고 밝혔다. [EV-amazon-136]"
+    ]
+  },
+  "cite": [
+    "EV-amazon-136",
+    "EV-amazon-140"
+  ],
+  "reconfirm": [
+    "EV-amazon-095",
+    "EV-amazon-079",
+    "EV-amazon-127",
+    "EV-amazon-009",
+    "EV-amazon-048",
+    "EV-amazon-136",
+    "EV-amazon-140"
+  ],
+  "reason": "같은 상품을 파는 다른 상점의 영업을 확인해 대체 공급을 출하되지만 격차 미측정으로 옮긴다"
+}

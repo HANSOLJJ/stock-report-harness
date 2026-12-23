@@ -1,0 +1,42 @@
+{
+  "company": "alphabet",
+  "factor": "F1",
+  "business": "other_bets",
+  "changes": {
+    "substitutes": "ships_unmeasured"
+  },
+  "judgment": {
+    "replace": [
+      [
+        "Other Bets ① 은",
+        "Other Bets ① 은 A 미확인 2.4 + B 미확인 1.6 + C 0.4 + D·E 미확인 3.2 = 7.6 이다. 고객은 승차를 사는 소비자와 인터넷 서비스 가입자다. D 시장 순위·E 점유율 방향은 각 1.6(미확인)이다. 조사기관의 무료 정기 시장 자료가 없고, 회사가 공시에서 꼽은 경쟁자 가운데 같은 단위의 숫자를 공시한 회사로 시장을 짤 수 없어 시장을 정하지 않았다."
+      ],
+      [
+        "가격 실측과 대체 공급은 미확인",
+        "가격 실측은 미확인이다. 승차 요금 변화와 그 뒤 매출을 이은 근거가 확정 근거에 없다."
+      ]
+    ],
+    "add": [
+      "대체 공급은 '출하되지만 격차 미측정'이다. Amazon 의 Zoox 가 라스베이거스에서 유료 자율주행 승차를 팔고 있다. 이 근거는 자율 운송만 덮고 인터넷 서비스의 대체재는 확인하지 않았다. 운행 품질이나 요금의 격차를 잰 독립 측정은 확정 근거에 없다."
+    ]
+  },
+  "up": null,
+  "down": {
+    "add": [
+      "Amazon 의 Zoox 는 미국 도로교통안전국의 승인을 받아 2026-08-10 부터 라스베이거스에서 유료 로보택시를 운행한다. [EV-alphabet-119, EV-amazon-084]"
+    ]
+  },
+  "cite": [
+    "EV-alphabet-119",
+    "EV-amazon-084"
+  ],
+  "reconfirm": [
+    "EV-alphabet-022",
+    "EV-alphabet-089",
+    "EV-alphabet-154",
+    "EV-alphabet-092",
+    "EV-alphabet-119",
+    "EV-amazon-084"
+  ],
+  "reason": "Zoox 의 유료 운행을 확인해 대체 공급을 출하되지만 격차 미측정으로 옮긴다"
+}

@@ -1,0 +1,20 @@
+{
+  "company": "microsoft",
+  "factor": "F3",
+  "layer": "outside",
+  "changes": {},
+  "judgment": null,
+  "up": null,
+  "down": null,
+  "cite": [
+    "EV-microsoft-065",
+    "EV-microsoft-112"
+  ],
+  "reconfirm": [
+    "EV-microsoft-065",
+    "EV-microsoft-083",
+    "EV-microsoft-092",
+    "EV-microsoft-112"
+  ],
+  "reason": "상대가 없고 AI 귀속 시계열이 공시되지 않는다는 판단이 그대로라 근거를 다시 읽고 재확인한다"
+}

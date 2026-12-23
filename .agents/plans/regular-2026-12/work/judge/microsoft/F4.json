@@ -1,0 +1,68 @@
+{
+  "company": "microsoft",
+  "factor": "F4",
+  "changes": {},
+  "judgment": {
+    "replace": [
+      [
+        "Microsoft ④ 는",
+        "Microsoft ④ 는 수직계열화 8, 다각화 6.75, 그 분야의 힘 3.37 을 더한 18.12 를 정수로 반올림해 18 이다. AI 사슬 조건을 채운 칸은 AI 칩 설계(자체 사용 0.5)·시스템(자체 사용 0.5)·클라우드·개발 플랫폼·데이터 플랫폼·모델·응용·사용자 플랫폼·기기로 칸 값 합 8 이 문턱 8 에 닿아 수직계열화는 최고 8 이다. AI 무관 매출 몫 67.46% 는 67.46 ÷ 80 × 8 = 6.75 다. 그 분야의 힘은 회사 전체 영업이익률 47.1% 가 만점 문턱 40% 를 넘어 이익률 점수가 4 이고, 여기에 몫 배수 67.46 ÷ 80 = 0.843 을 곱해 3.37 이다. 주 층은 층 매출 몫 36.1% 의 응용이다."
+      ],
+      [
+        "매출 줄은 회계연도 2027",
+        "매출 줄은 회계연도 2027 부터 쓰는 제품·서비스군 여덟 줄의 최근 4개 분기(2025-10-01~2026-09-30) 합이다. 2025년 10~12월·2026년 1~3월·4~6월은 8-K(2026-09-02)의 재편 기준 분기 값이고, 2026년 7~9월은 10-Q(2026-10-28) Note 16 제품·서비스군별 매출 표 값이다. Azure $112,719M, Microsoft 365 cloud $104,383M, Productivity and server licensing $37,014M, Search and advertising $25,447M, XBOX $21,661M, Industry solutions $20,788M, Windows OEM and devices $16,087M, Frontier and support services $8,346M 이고 합 $346,445M 은 같은 기간 매출과 같다. 7~9월 줄 값은 10-Q 원문 표에서 확인했고, 이 표를 발췌한 확정 근거는 없다."
+      ],
+      [
+        "그 분야의 힘은 회사 전체",
+        "그 분야의 힘에 쓴 이익률은 회사 전체 영업이익률로 대신했다. AI 무관 매출 줄이 대부분 든 Agents and Infra 부문은 Azure 를 함께 담아 AI 무관 부문이 아니고, 전부 AI 무관인 Devices and Consumer 부문(이익률 30.0%)은 AI 무관 매출의 27% 만 담는다."
+      ]
+    ]
+  },
+  "up": {
+    "replace": [
+      [
+        "Foundry 고객은 12만",
+        "AI 앱과 에이전트를 만드는 개발 플랫폼 Foundry 의 고객은 12만 곳을 넘고 Foundry 매출은 1년 새 3배 넘게 늘었다. [EV-microsoft-121]"
+      ],
+      [
+        "Fabric 유료 고객은 4만",
+        "데이터 분석 플랫폼 Fabric 의 유료 고객은 4만 곳을 넘고, 1만 7천 곳 넘는 고객이 Foundry 와 Fabric 으로 에이전트에 Fabric 의 데이터를 댄다. [EV-microsoft-086]"
+      ]
+    ]
+  },
+  "down": null,
+  "cite": [
+    "EV-microsoft-019",
+    "EV-microsoft-111",
+    "EV-microsoft-112",
+    "EV-microsoft-119",
+    "EV-microsoft-121",
+    "EV-microsoft-123"
+  ],
+  "reconfirm": [
+    "EV-microsoft-012",
+    "EV-microsoft-019",
+    "EV-microsoft-049",
+    "EV-microsoft-050",
+    "EV-microsoft-055",
+    "EV-microsoft-060",
+    "EV-microsoft-065",
+    "EV-microsoft-069",
+    "EV-microsoft-071",
+    "EV-microsoft-072",
+    "EV-microsoft-082",
+    "EV-microsoft-084",
+    "EV-microsoft-086",
+    "EV-microsoft-094",
+    "EV-microsoft-099",
+    "EV-microsoft-105",
+    "EV-microsoft-107",
+    "EV-microsoft-111",
+    "EV-microsoft-112",
+    "EV-microsoft-119",
+    "EV-microsoft-121",
+    "EV-microsoft-123",
+    "EV-tsmc-034"
+  ],
+  "reason": "보유표와 매출 줄은 그대로다. 그 분야의 힘에 몫 배수를 곱한 값과 합계를 지금 산식에 맞춰 고쳐 쓴다"
+}

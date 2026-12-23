@@ -1,0 +1,51 @@
+{
+ "company": "apple",
+ "factor": "F3",
+ "layer": "device",
+ "changes": {},
+ "judgment": {
+  "replace": [
+   [
+    "가속도는 자료 없음",
+    "가속도는 자료 없음이다. AI 기능의 사용자 수나 AI 에 귀속되는 매출은 공시되지 않는다. 2026년 9월 분기 iPhone 매출이 1년 전보다 17% 늘었지만 기기 전체의 성장이라 AI 귀속 지표로 쓰지 않는다. Siri 개편은 2024년 예고 뒤 미뤄졌지만, Apple Intelligence 첫 기능은 2024-10 무료 소프트웨어 업데이트로 나오기로 했고(2024-09-09 회사 발표), 새 Siri AI 는 2026-09-14 iOS 27 과 함께 베타로 출시됐으며(CNBC 보도), 2026-12 중국 본토에서도 Apple Intelligence 가 출시됐다는 보도가 있다. 출시로 지연이 끝나 움직이지 않은 상태가 아니므로 지연 조항을 쓰지 않는다. Apple Watch 일부 AI 기능의 무기한 연기는 개별 기능의 일이고 기기 층 AI 가 멈춘 것이 아니다."
+   ]
+  ]
+ },
+ "up": {
+  "drop": [
+   "2026년 9월 분기 iPhone 매출은"
+  ]
+ },
+ "down": {
+  "replace": [
+   [
+    "회사는 서버 모델 기능에",
+    "서버 모델 기능에는 하루 사용 한도가 있고, iOS 27.3 부터 한도를 늘리려면 조건에 맞는 유료 iCloud+ 요금제가 필요하다. [EV-apple-132, EV-apple-131]"
+   ],
+   [
+    "2024년에 발표한 AI Siri",
+    "2024년에 발표한 AI Siri 는 미뤄졌고 새 Siri AI 도 2026-09-14 출시 때 대기 명단에 올라야 쓰는 베타였다. [EV-apple-011]"
+   ]
+  ]
+ },
+ "cite": [
+  "EV-apple-131",
+  "EV-apple-132"
+ ],
+ "reconfirm": [
+  "EV-apple-011",
+  "EV-apple-037",
+  "EV-apple-066",
+  "EV-apple-081",
+  "EV-apple-083",
+  "EV-apple-085",
+  "EV-apple-104",
+  "EV-apple-120",
+  "EV-apple-126",
+  "EV-apple-128",
+  "EV-apple-131",
+  "EV-apple-132",
+  "EV-alphabet-099"
+ ],
+ "reason": "같은 방식·이미 따라 함·자료 없음을 유지하고, 기기 매출을 AI 근거에서 빼며 유료 한도 확장의 현재 상태를 적는다"
+}

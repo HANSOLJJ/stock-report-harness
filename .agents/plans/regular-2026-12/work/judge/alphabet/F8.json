@@ -1,0 +1,71 @@
+{
+  "company": "alphabet",
+  "factor": "F8",
+  "changes": {
+    "supply": {
+      "status": "confirmed",
+      "rung": -1,
+      "supplier_is_competitor": "yes",
+      "note": "TPU 를 TSMC 에서 만들고(2차) AI 칩용 장비 공급이 소수 자격 공급자에 한정된다(10-K). 끊기면 AI 증설이 막히고 기존 운영은 이어진다. Gemini agent 와 Antigravity 유료 요금제는 경쟁사 Anthropic 의 Claude 를 같은 선택 목록의 Gemini 모델과 함께 싣고, 기본 모델이 무엇인지는 두 문서가 적지 않는다(미확인). Google 은 경쟁 모델 사업자 SpaceX 에서 AI 컴퓨트 용량을 월 $920M 에 사며(2차) 연 약 $110억은 최근 1년 설비투자의 약 7% 다. Google 은 Oracle 과 신규 OCI 계약을 맺었고(Oracle 2026-12-14 발표, Google·Meta 등 합계 $42B), Oracle 은 Google Cloud 와 겨루는 클라우드 사업자다. Google 은 OCI 에 TPU 클러스터를 두고 Gemini 수요에 쓸 GPU 클러스터를 빌린다(Oracle 통화). Google 몫·기간은 미공시."
+    }
+  },
+  "judgment": {
+    "replace": [
+      [
+        "고객 축은 비공개로 적는다",
+        "고객 축은 비공개로 적는다. 10-K 는 2023~2025년 매출 10% 이상 고객이나 관계 고객 묶음이 없다고 밝혀 인식 매출 기준으로는 부재가 확인된다. 그러나 2026-09-30 수주잔고 $5,677억(Google Cloud $5,608억)의 고객별 몫은 공시되지 않았고, 관계사 합작법인 Crux AI 와의 다년 계약 $16.8B 만 따로 적혀 있다. Anthropic 424B4 는 Anthropic 이 2026-04~2033-07 Google 에 최소 약 $121.3B 를 실제 사용량과 무관하게 쓰기로 약정했다고 적고, 이를 88개월로 펴면 연 약 $165억으로 최근 1년 매출의 약 3.5% 다(계산). 2028~2031 에 사기로 한 추가 TPU 컴퓨트는 정해진 금액이 없고 Google 호스팅·Google 직접 구매·제3자 TPU 공급자 가운데 어느 방식일지 정해지지 않았으며, 424B4 추산 $125.0B~$150.0B 를 모두 Google 몫으로 놓으면 겹치는 해에 매출의 약 10.1~11.5% 다(계산). TPU 를 쓰는 고객은 100곳에 가깝다고 회사가 밝혔지만 고객별 몫은 없다. TPU 시스템 공급 계약은 소수 고객과 맺었고 매출 대부분이 2027년에 인식되지만 고객 이름과 몫은 공시되지 않는다(미확인). 이 고객들의 몫은 공개 제출본으로 하한만 확인되고 최대 고객이 누구인지는 Alphabet 도 Anthropic 도 밝히지 않아, 최대 고객의 몫은 발행사가 공개하지 않은 항목으로 남는다. 계산에서는 정책 기본값 −1 로 들어가고, 이 값은 실제 위험을 확인한 값이 아니다. Google Cloud 설비는 자체 TPU·GPU 라 Anthropic 이 떠나면 자체 서비스와 다른 고객에 돌릴 수 있어(추론) Anthropic 몫이 10% 를 넘더라도 고객 전용 자산으로 보지 않는다. 5년 $200B 라는 익명 소식통 보도 값은 공개 제출본의 최소 약정과 달라 쓰지 않는다. 계약 기준 고객별 몫을 공시하지 않는 Amazon·Oracle·Anthropic·Palantir 의 고객 축과 같은 잣대이고, 이 축은 약정 축(−2)보다 높아 점수를 정하지 않는다."
+      ],
+      [
+        "공급 축은 −1 이다",
+        "공급 축은 −1 이다. 8세대 TPU 를 TSMC N3 계열 공정에서 만들고(2차 보도), 서버·네트워크 장비는 계약 제조사가 조립하며 AI 칩용 장비 공급이 소수 자격 공급자에 한정된다고 10-K 가 적는다. 끊기면 AI 용량 증설이 막히지만 기존 서비스는 깔린 설비로 이어지고 인프라·모델·유통 계층을 모두 자체 보유한다. 모델 쪽에서 Gemini agent 는 작업마다 Gemini 모델과 경쟁사 Anthropic 의 Claude 모델 가운데 맞는 것을 골라 돌리고(Google 1차 발표), Google 은 2026-10-02 02:21 UTC 와 2026-10-03 07:01 UTC 사이에 Antigravity 모델 문서 표에 Claude Opus 5.5·Sonnet 5.5 를 유료 요금제의 추론 모델로 올렸다(웹 아카이브 사본 비교). 공급자가 곧 경쟁자인 관계이나, 두 제품 모두 같은 선택 목록에 Gemini 모델을 함께 싣고 있어 Claude 공급이 끊겨도 제품은 Gemini 모델로 이어진다. 두 문서 모두 기본 모델이 무엇인지는 적지 않는다(미확인). Apple 의 Siri 처럼 모델 기반 자체를 경쟁사와 함께 만든 의존과 달리 같은 제품 안에 자기 모델이 있어 이 경로로 칸을 내리지 않는다. 컴퓨트 쪽에서 Google 은 SpaceX 의 AI 데이터센터 용량을 월 $920M 에 사는 계약을 2026-06 맺었다(2차 보도, 2029-06 까지 32개월로 보도). 로이터도 Google 을 SpaceX 의 데이터센터 용량을 빌려 쓰는 개발자로 든다. SpaceX 는 Grok 을 파는 모델 경쟁사라 공급자가 곧 경쟁자인 관계가 하나 더 있지만, 연 약 $110억(월 $920M × 12)은 최근 1년(2025-10-01~2026-09-30) 설비투자 $159,804M 의 약 7% 이고(계산) 자체 TPU·GPU 설비가 기존 서비스를 받치므로 끊겨도 증설분이 줄어드는 −1 칸이다. Google 은 Oracle 과 신규 클라우드 인프라(OCI) 계약도 맺었다(Oracle 2026-12-14 발표, Google·Meta 와 여러 고객의 합계 $42B). Google 은 OCI 에 대규모 TPU 클러스터를 두고 Gemini 수요에 쓸 GPU 클러스터를 OCI 에서 빌린다(Oracle 실적 통화). Oracle 은 Google Cloud 와 겨루는 클라우드 사업자라 공급자가 곧 경쟁자인 관계가 하나 더 있다. Google 몫과 기간은 공시되지 않았고(미확인), 자체 TPU·GPU 설비가 기존 서비스를 받쳐 끊겨도 증설분이 줄어드는 같은 경로라 칸은 −1 그대로다. 같은 계약을 Meta ⑧ 에서는 Oracle 이 Meta 와 광고·AI 에서 겨루지 않아 공급자가 곧 경쟁자인 관계로 읽지 않고, 읽기가 갈리는 이유는 관계의 종류(사는 쪽이 공급자와 같은 시장에서 겨루는가)다."
+      ]
+    ]
+  },
+  "up": {
+    "add": [
+      "TPU 를 쓰는 고객은 100곳에 가깝다(2026년 3분기 실적 통화의 CEO 발언). [EV-alphabet-171]"
+    ]
+  },
+  "down": {
+    "add": [
+      "Google 은 Gemini 수요를 채우려 경쟁 클라우드인 Oracle 의 OCI 에서 GPU 클러스터를 빌린다(Oracle 실적 통화). [EV-oracle-105]"
+    ]
+  },
+  "cite": [
+    "EV-alphabet-171",
+    "EV-oracle-105",
+    "EV-alphabet-128",
+    "EV-anthropic-252"
+  ],
+  "reconfirm": [
+    "EV-alphabet-026",
+    "EV-alphabet-157",
+    "EV-alphabet-023",
+    "EV-alphabet-024",
+    "EV-alphabet-025",
+    "EV-alphabet-121",
+    "EV-alphabet-133",
+    "EV-alphabet-134",
+    "EV-alphabet-154",
+    "EV-alphabet-027",
+    "EV-alphabet-132",
+    "EV-alphabet-146",
+    "EV-alphabet-090",
+    "EV-anthropic-253",
+    "EV-alphabet-079",
+    "EV-alphabet-043",
+    "EV-tsmc-047",
+    "EV-alphabet-070",
+    "EV-alphabet-120",
+    "EV-alphabet-116",
+    "EV-spacex-xai-001",
+    "EV-spacex-xai-009",
+    "EV-alphabet-124",
+    "EV-alphabet-158",
+    "EV-alphabet-171",
+    "EV-oracle-105",
+    "EV-alphabet-128",
+    "EV-anthropic-252"
+  ],
+  "reason": "네 칸은 그대로 두고 SpaceX 컴퓨트의 설비투자 대비 몫을 최근 1년 값으로, Oracle 계약의 내용을 새 근거로 고친다"
+}

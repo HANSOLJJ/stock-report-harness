@@ -1,0 +1,68 @@
+{
+ "company": "nvidia",
+ "factor": "F8",
+ "changes": {},
+ "judgment": {
+  "add": [
+   "중국 쪽 규제가 더 조여지는 근거는 지정학 칸을 바꾸지 않는다. 미국 수출 규정을 충족하는 네 제품의 중국 출하 중단 보도(2차)는 이미 매출의 10% 아래인 중국 매출이 더 주는 일이고, 대만 생산 집중으로 정한 −4 칸보다 작다. 네오클라우드(AI 전용 클라우드 회사)에 하위 이용자 확인을 요구해 일부 출하가 늦어질 것이라는 보도와 싱가포르 당국의 고객 Megaspeed 조치도 같은 이유로 칸에 닿지 않는다. 수출통제현대화법(S.6088)은 클라우드를 통한 원격 접속에도 허가를 요구하는 내용이나 대통령이 서명하지 않아 점수에 넣지 않는다."
+  ]
+ },
+ "up": null,
+ "down": {
+  "replace": [
+   [
+    "1년 넘는 계약의",
+    "1년 넘는 계약의 잔여 이행의무는 2026-07-26 현재 $3.2B 에 그쳐 매출 대부분이 1년 이하 주문이고, 큰 고객이 주문을 빨리 줄일 수 있다(추론). [EV-nvidia-071]"
+   ]
+  ],
+  "add": [
+   "NVIDIA 가 미국 수출 규정을 충족하는 L20·RTX Pro 5000·RTX Pro 6000D 등 네 제품의 중국 출하를 멈췄다는 보도가 있다(2차 보도). [EV-nvidia-161]",
+   "NVIDIA 가 네오클라우드에 수출 통제 위반 신고와 하위 이용자 확인을 요구하기 시작했고 일부 출하가 늦어질 것으로 예상된다는 보도가 있다(2차 보도). [EV-nvidia-170]"
+  ]
+ },
+ "cite": [
+  "EV-nvidia-137",
+  "EV-nvidia-132",
+  "EV-nvidia-150",
+  "EV-nvidia-147",
+  "EV-tsmc-148",
+  "EV-nvidia-133",
+  "EV-nvidia-143",
+  "EV-nvidia-144",
+  "EV-nvidia-161",
+  "EV-nvidia-170",
+  "EV-nvidia-157",
+  "EV-nvidia-158",
+  "EV-nvidia-159",
+  "EV-nvidia-163"
+ ],
+ "reconfirm": [
+  "EV-nvidia-137",
+  "EV-nvidia-019",
+  "EV-nvidia-023",
+  "EV-nvidia-101",
+  "EV-nvidia-105",
+  "EV-nvidia-132",
+  "EV-nvidia-150",
+  "EV-nvidia-069",
+  "EV-nvidia-071",
+  "EV-nvidia-147",
+  "EV-nvidia-102",
+  "EV-nvidia-061",
+  "EV-tsmc-148",
+  "EV-nvidia-133",
+  "EV-tsmc-047",
+  "EV-tsmc-032",
+  "EV-tsmc-072",
+  "EV-nvidia-103",
+  "EV-nvidia-143",
+  "EV-nvidia-144",
+  "EV-nvidia-161",
+  "EV-nvidia-170",
+  "EV-nvidia-157",
+  "EV-nvidia-158",
+  "EV-nvidia-159",
+  "EV-nvidia-163"
+ ],
+ "reason": "네 축의 칸은 그대로이고 중국 출하 중단·법안·준법 요구를 지정학 서술에 더한다"
+}

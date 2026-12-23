@@ -1,0 +1,31 @@
+{
+  "company": "microsoft",
+  "factor": "F2",
+  "layer": "cloud",
+  "changes": {},
+  "judgment": [
+    "클라우드 ② 는 성능 도약을 잴 독립 측정이 확정되지 않은 층이라 (패러다임 적응 4.58 + 표준 선점 0) × 2 = 9.17 이다.",
+    "패러다임 적응은 '새 판용 제품을 냈고 채택 지표가 1년 사이 두 배 이상'이다. 에이전트를 만들고 돌리는 플랫폼 Foundry 의 매출이 2026년 7~9월 분기에 1년 전보다 3배 넘게 늘었고 고객은 12만 곳을 넘었다(회사 발표). '3배 넘게'의 하한인 배수 3.0 으로 4.58 을 준다. Foundry 매출은 소비 기반 플랫폼·인프라 사업인 Azure 줄에 들어 있어, 매출 줄이 없는 개발 플랫폼의 채택을 돈을 버는 클라우드 층에서 센다.",
+    "같은 층의 모든 회사에 새 판용 제품의 매출 배수가 있으면 그 값을, 없으면 그 제품이 든 매출 줄의 배수를 댄다. Microsoft 는 Foundry 만의 매출 배수가 공시돼 그 값을 쓴다.",
+    "표준 선점은 0 이다. 클라우드 층에서 최근 2년 안에 새로 퍼진 Microsoft 규격은 확정 근거에 없다. Microsoft Execution Containers(에이전트를 격리해 돌리는 실행 도구)는 에이전트를 돌리는 도구라 개발 플랫폼 층의 일이고, 그 층은 매출 줄이 없어 무게가 0 이다. OpenAI Codex·Anthropic Claude Code·Meta Muse 가 이 도구를 채택하고 있다는 사실은 Microsoft 발표로만 확인되고, 세 회사 제품에 지원이 출시됐는지는 미확인이다."
+  ],
+  "up": {
+    "drop": [
+      "OpenAI Codex·Anthropic"
+    ]
+  },
+  "down": null,
+  "cite": [
+    "EV-microsoft-084",
+    "EV-microsoft-111",
+    "EV-microsoft-121",
+    "EV-microsoft-122"
+  ],
+  "reconfirm": [
+    "EV-microsoft-084",
+    "EV-microsoft-111",
+    "EV-microsoft-121",
+    "EV-microsoft-122"
+  ],
+  "reason": "채택 배수 3.0 은 그대로다. 문장의 점수를 지금 값에 맞추고, 다른 층의 일인 실행 도구 채택을 올릴 근거에서 뺀다"
+}

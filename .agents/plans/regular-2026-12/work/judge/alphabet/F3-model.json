@@ -1,0 +1,26 @@
+{
+  "company": "alphabet",
+  "factor": "F3",
+  "layer": "model",
+  "changes": {},
+  "judgment": null,
+  "up": null,
+  "down": {
+    "add": [
+      "Google 은 Gemini Helium 을 100만 토큰당 입력 $1.50·출력 $7.50 에 팔아 상대와 같은 토큰 과금으로 번다. [EV-alphabet-163]"
+    ]
+  },
+  "cite": [
+    "EV-alphabet-163"
+  ],
+  "reconfirm": [
+    "EV-alphabet-012",
+    "EV-alphabet-082",
+    "EV-alphabet-103",
+    "EV-alphabet-130",
+    "EV-alphabet-163",
+    "EV-anthropic-136",
+    "EV-openai-011"
+  ],
+  "reason": "근거를 다시 읽어 값을 유지하고, Gemini 를 토큰당 요금으로 파는 가격 근거를 더한다"
+}

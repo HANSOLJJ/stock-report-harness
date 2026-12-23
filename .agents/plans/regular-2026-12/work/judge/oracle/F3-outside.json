@@ -1,0 +1,17 @@
+{
+ "company": "oracle",
+ "factor": "F3",
+ "layer": "outside",
+ "changes": {},
+ "judgment": null,
+ "up": null,
+ "down": null,
+ "cite": [],
+ "reconfirm": [
+  "EV-oracle-024",
+  "EV-oracle-067",
+  "EV-oracle-073",
+  "EV-oracle-081"
+ ],
+ "reason": "경쟁자 이름과 하드웨어·서비스 매출 증감을 원문에서 다시 확인한다"
+}

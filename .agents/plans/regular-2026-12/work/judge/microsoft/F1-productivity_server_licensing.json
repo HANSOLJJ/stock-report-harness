@@ -1,0 +1,53 @@
+{
+  "company": "microsoft",
+  "factor": "F1",
+  "business": "productivity_server_licensing",
+  "changes": {
+    "substitutes": "ships_unmeasured",
+    "switching": "stay_unmeasured"
+  },
+  "judgment": {
+    "replace": [
+      [
+        "Productivity and server licensing ① 은",
+        "이 사업은 Productivity and server licensing 이다. 데이터베이스 SQL Server, 서버 운영체제 Windows Server, 개발 도구 Visual Studio 와 고객 서버에 설치하는 Office·Windows 라이선스가 든다. 회사가 2026년 9월 보고 부문을 Agents and Infra 와 Devices and Consumer 둘로 바꾸고 제품 묶음을 다시 짠 일(아래에서 '재편') 뒤 기준의 매출 줄이다. ① 은 A 4 + B 미확인 1.6 + C 0.4 + D·E 미확인 3.2 = 9.2 다. 고객은 조직이 대부분이라 업무 유형이다. 서버·생산성 라이선스 시장을 정기·무료로 재는 조사기관 자료가 없어 D·E 는 각 1.6(미확인)이다."
+      ],
+      [
+        "전환비용은 2",
+        "전환비용은 4 다. 영국 CMA 는 서버 운영체제·관계형 데이터베이스·생산성 소프트웨어를 조사 영역에 넣고, 고객이 옮길 때 만나는 장벽을 Microsoft 힘의 근거로 잠정 판단했다. PostgreSQL 같은 대체재가 있는데도 남는다는 근거이나, 다년 볼륨 라이선스 계약이 끝난 뒤의 갱신률은 공시되지 않아 6 이 아니다. A 는 높은 쪽인 4 다."
+      ],
+      [
+        "대체 공급은 미확인",
+        "대체 공급은 '출하되지만 격차 미측정'이라 0.4 다. 무료 오픈소스 데이터베이스 PostgreSQL 과 Oracle·IBM·Amazon 의 데이터베이스·서버 소프트웨어가 나와 있고, 성능 차이를 잰 독립 측정은 확정 근거에 없다."
+      ]
+    ]
+  },
+  "up": {
+    "add": [
+      "영국 CMA 는 서버 운영체제·관계형 데이터베이스를 포함한 업무 소프트웨어에서 고객이 옮길 때 만나는 장벽이 Microsoft 힘의 근거라고 잠정 판단했다. [EV-microsoft-141]"
+    ]
+  },
+  "down": {
+    "drop": [
+      "재편 기준 Productivity and server licensing 매출은"
+    ],
+    "add": [
+      "오픈소스 데이터베이스 PostgreSQL 19 가 2026-11-19 나왔고, 상용 제품에 섞어 쓰는 것을 막지 않는 라이선스로 배포된다. [EV-microsoft-138]"
+    ]
+  },
+  "cite": [
+    "EV-microsoft-138",
+    "EV-microsoft-134",
+    "EV-microsoft-141"
+  ],
+  "reconfirm": [
+    "EV-microsoft-065",
+    "EV-microsoft-085",
+    "EV-oracle-024",
+    "EV-microsoft-134",
+    "EV-microsoft-138",
+    "EV-microsoft-140",
+    "EV-microsoft-141"
+  ],
+  "reason": "PostgreSQL 등의 출하를 확인해 대체 공급을 옮기고, CMA 의 전환 장벽 잠정 판단으로 전환비용을 수치 없는 유지로 옮긴다"
+}

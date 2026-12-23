@@ -1,0 +1,92 @@
+{
+  "company": "microsoft",
+  "factor": "F3",
+  "layer": "cloud",
+  "changes": {
+    "imitators": 4
+  },
+  "judgment": {
+    "replace": [
+      [
+        "모방 불가능성은 0(이미 따라 했음)",
+        "모방 불가능성은 0(이미 따라 했음)이다. 나 말고 모델 가중치를 공짜로 공개하고 자기 클라우드·칩으로 거두는 방식을 이미 쓰는 회사는 Alphabet(Gemma 4)·Amazon(Ergo)·Alibaba(Qwen)·NVIDIA(Nemotron) 네 곳이다."
+      ],
+      [
+        "모델 업체를 작업마다",
+        "여러 모델 업체를 작업마다 경쟁시키는 중립 라우터(작업마다 모델을 골라 보내는 기능) 전략으로 읽어도 이 층의 값은 바뀌지 않는다. CEO 는 2026-10-29 실적 통화에서 이 라우터의 가치를 강조했지만, 여러 회사 모델을 한곳에서 사용량으로 과금하는 것은 상대인 OpenAI·Anthropic 과 같은 곳에서 같은 방식으로 버는 것이라 별도 수익모델이 0 이다. Alphabet·Amazon·Oracle 도 자기 클라우드에서 여러 회사 모델을 함께 팔아 모방 불가능성도 0 이다. 라우터만의 매출은 공시되지 않았다."
+      ],
+      [
+        "Microsoft 도 순수한 중립",
+        "Microsoft 는 자체 MAI 모델을 Foundry 에 함께 올리고 OpenAI·Anthropic 에 출자해 순수한 중립 계층도 아니다. 출자 관계는 ⑤ 에서, 라우터 위에 쌓이는 운영 의존은 고객 락인이라 ① 에서 센다."
+      ],
+      [
+        "문 닫힘 증거는 없다",
+        "문 닫힘 증거는 없다. 여러 회사 모델을 중개하는 OpenRouter 에서 Anthropic 모델은 토큰의 12% 로 플랫폼 매출의 46% 를 가져가(2026년 6월 보도) 모델 업체의 가격 결정력이 남아 있다."
+      ]
+    ],
+    "drop": [
+      "핵심 질문인"
+    ]
+  },
+  "up": {
+    "drop": [
+      "CEO 는 실적 통화에서"
+    ]
+  },
+  "down": {
+    "replace": [
+      [
+        "Google 은 Gemma 4",
+        "Google 은 Gemma 4 를 Apache 2.0 라이선스로 공개하고, Google Cloud 에서 Gemma 4 26B 를 토큰당 요금을 받고 판다. [EV-alibaba-022, EV-alphabet-169]"
+      ],
+      [
+        "2026-10 OpenRouter",
+        "OpenRouter 에서 Anthropic 모델은 토큰의 12% 로 플랫폼 매출의 46% 를 가져갔다(2026년 6월 보도). [EV-alibaba-025]"
+      ]
+    ],
+    "add": [
+      "Amazon 은 자체 모델 Ergo 의 가중치를 무료 라이선스로 공개하고 Bedrock 에서 100만 토큰당 입력 $1·출력 $3 에 판다. [EV-amazon-141]"
+    ]
+  },
+  "cite": [
+    "EV-microsoft-055",
+    "EV-microsoft-111",
+    "EV-microsoft-116",
+    "EV-microsoft-118",
+    "EV-microsoft-121",
+    "EV-microsoft-126",
+    "EV-alibaba-025",
+    "EV-alphabet-070",
+    "EV-alphabet-081",
+    "EV-alphabet-169",
+    "EV-amazon-061",
+    "EV-amazon-141",
+    "EV-openai-185",
+    "EV-oracle-052"
+  ],
+  "reconfirm": [
+    "EV-microsoft-012",
+    "EV-microsoft-018",
+    "EV-microsoft-055",
+    "EV-microsoft-102",
+    "EV-microsoft-106",
+    "EV-microsoft-111",
+    "EV-microsoft-116",
+    "EV-microsoft-118",
+    "EV-microsoft-121",
+    "EV-microsoft-126",
+    "EV-alibaba-022",
+    "EV-alibaba-023",
+    "EV-alibaba-025",
+    "EV-alphabet-070",
+    "EV-alphabet-081",
+    "EV-alphabet-169",
+    "EV-amazon-038",
+    "EV-amazon-061",
+    "EV-amazon-141",
+    "EV-nvidia-032",
+    "EV-openai-185",
+    "EV-oracle-052"
+  ],
+  "reason": "같은 방식을 쓰는 회사에 Amazon(Ergo)을 더해 네 곳으로 고친다. 라우터 문장을 줄이고 OpenRouter 집계의 시점을 원문 날짜로 바로잡는다"
+}

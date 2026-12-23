@@ -1,0 +1,14 @@
+{
+  "company": "amazon",
+  "factor": "F3",
+  "layer": "outside",
+  "changes": {},
+  "judgment": null,
+  "up": null,
+  "down": null,
+  "reconfirm": [
+    "EV-amazon-103",
+    "EV-amazon-127"
+  ],
+  "reason": "실물 매장과 기타 줄의 경쟁 방식과 매출 줄을 다시 읽어 같은 값을 확인한다"
+}

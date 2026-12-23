@@ -1,0 +1,53 @@
+{
+ "company": "tsmc",
+ "factor": "F1",
+ "business": "smartphone",
+ "changes": {},
+ "judgment": {
+  "replace": [
+   [
+    "D 시장 순위는",
+    "D 시장 순위는 파운드리 매출(TrendForce 분기 상위 10곳 순위)에서 2026년 3분기 TSMC 가 74.0% 로 1위이고 점유율 50% 이상이라 4, E 점유율 방향은 1년 전 같은 분기 71.0% 에서 74.0% 로 3.0%p 올라 4 다. 2위 Samsung 은 같은 기간 6.8% 에서 5.4% 로 내려왔다. 시장은 파운드리 전체 하나로 재므로 여섯 플랫폼 사업이 같은 D·E 를 받는다."
+   ],
+   [
+    "대체 공급은",
+    "대체 공급은 '대체재가 출하되나 격차가 남음'이다. 출하 중인 Intel 18A 칩의 독립 분해 분석에서 18A 의 최대 밀도는 TSMC N3P·N2 를 앞서지 못했다. N2 는 Qualcomm 의 새 주력 스마트폰 칩 둘을 만드는 2나노 공정이라 이 분석이 스마트폰 칩의 공정에도 닿는다. 다만 분해한 칩은 PC 용이고, 스마트폰 칩의 다른 공급처인 Samsung 2나노(SF2)와 TSMC 의 격차를 직접 잰 값은 확정 근거에 없다(미확인). Samsung 2나노는 고객 물량이 붙기 전 증산 단계다."
+   ]
+  ]
+ },
+ "up": {
+  "replace": [
+   [
+    "TrendForce 집계로",
+    "TrendForce 집계로 TSMC 의 2026년 3분기 파운드리 점유율은 74% 이고 2위 Samsung 은 5.4% 다. [EV-tsmc-163]"
+   ]
+  ],
+  "add": [
+   "출하 중인 Intel 18A 칩의 독립 분해 분석에서 18A 의 최대 밀도는 TSMC N3P(3나노 개량)·N2(2나노)를 앞서지 못했다(2차 보도). [EV-tsmc-091]"
+  ]
+ },
+ "down": null,
+ "cite": [
+  "EV-tsmc-134",
+  "EV-tsmc-163",
+  "EV-tsmc-091"
+ ],
+ "reconfirm": [
+  "EV-tsmc-008",
+  "EV-tsmc-061",
+  "EV-tsmc-095",
+  "EV-tsmc-096",
+  "EV-tsmc-097",
+  "EV-tsmc-093",
+  "EV-tsmc-075",
+  "EV-tsmc-077",
+  "EV-tsmc-134",
+  "EV-tsmc-067",
+  "EV-tsmc-092",
+  "EV-tsmc-163",
+  "EV-tsmc-091",
+  "EV-tsmc-065",
+  "EV-tsmc-032"
+ ],
+ "reason": "첨단 공정의 분해 분석을 근거로 달아 남은 격차 칸을 유지하고 점유율을 3분기 값으로 고친다"
+}

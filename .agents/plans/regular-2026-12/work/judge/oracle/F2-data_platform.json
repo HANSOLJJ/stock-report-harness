@@ -1,0 +1,17 @@
+{
+ "company": "oracle",
+ "factor": "F2",
+ "layer": "data_platform",
+ "changes": {},
+ "judgment": null,
+ "up": null,
+ "down": null,
+ "cite": [],
+ "reconfirm": [
+  "EV-oracle-053",
+  "EV-oracle-064",
+  "EV-oracle-081",
+  "EV-oracle-093"
+ ],
+ "reason": "AI 기능의 채택 지표가 실적 통화와 10-Q 에 없음을 다시 확인한다"
+}

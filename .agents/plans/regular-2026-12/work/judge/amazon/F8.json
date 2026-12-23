@@ -1,0 +1,35 @@
+{
+  "company": "amazon",
+  "factor": "F8",
+  "changes": {},
+  "judgment": {
+    "add": [
+      "Amazon·Vistra·X-energy 가 펜실베이니아에 최대 960MW 소형모듈원자로를 짓는 공동 개발은 최종 투자 결정 전이고 전력 구매 계약도 타당성 확인 뒤에 맺을 예정이라 약정 축에 넣지 않는다. NVIDIA 가 Amazon 에 GPU 대금을 364일 안에 내게 했다는 보도는 지급 시기의 조건이라 약정 금액을 바꾸지 않는다."
+    ]
+  },
+  "up": null,
+  "down": null,
+  "cite": [
+    "EV-amazon-144",
+    "EV-amazon-142"
+  ],
+  "reconfirm": [
+    "EV-amazon-016",
+    "EV-amazon-061",
+    "EV-amazon-066",
+    "EV-amazon-076",
+    "EV-amazon-077",
+    "EV-amazon-092",
+    "EV-amazon-110",
+    "EV-amazon-111",
+    "EV-amazon-118",
+    "EV-amazon-122",
+    "EV-amazon-127",
+    "EV-amazon-142",
+    "EV-amazon-144",
+    "EV-anthropic-254",
+    "EV-tsmc-035",
+    "EV-tsmc-047"
+  ],
+  "reason": "네 축의 칸은 그대로이고, 투자 결정 전인 원자로 개발과 지급 유예를 약정에 넣지 않는 이유를 적는다"
+}

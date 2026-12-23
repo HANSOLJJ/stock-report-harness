@@ -1,0 +1,315 @@
+{
+ "company": "nvidia",
+ "factor": "F5",
+ "changes": {
+  "relations": [
+   {
+    "counterparty": "CoreWeave",
+    "qualifies": [
+     "equity"
+    ],
+    "evidence_ids": [
+     "EV-nvidia-045",
+     "EV-nvidia-049",
+     "EV-nvidia-050",
+     "EV-nvidia-008"
+    ],
+    "note": "NVIDIA 기술로 데이터센터를 짓는 거래와 함께 $2B 지분 투자, 미판매 용량 매입 주문. 자체 칩이 없다"
+   },
+   {
+    "counterparty": "Nebius",
+    "qualifies": [
+     "equity"
+    ],
+    "evidence_ids": [
+     "EV-nvidia-045"
+    ],
+    "note": "AI 인프라 배치·추론·AI 공장 설계 계약과 함께 $2B 지분 투자. 자체 칩이 없다"
+   },
+   {
+    "counterparty": "Anthropic",
+    "qualifies": [
+     "equity"
+    ],
+    "evidence_ids": [
+     "EV-nvidia-155",
+     "EV-tsmc-160"
+    ],
+    "note": "Anthropic 상장과 함께 종결된 사모에서 Class N 120,481,927주를 약 $10.0B 에 샀다. NVIDIA 가 맺은 출자"
+   },
+   {
+    "counterparty": "Mistral AI",
+    "qualifies": [
+     "commercial"
+    ],
+    "evidence_ids": [
+     "EV-nvidia-035",
+     "EV-nvidia-033"
+    ],
+    "note": "Nemotron 연합의 첫 과제인 기반 모델을 NVIDIA 와 공동 개발"
+   },
+   {
+    "counterparty": "NAVER Cloud",
+    "qualifies": [
+     "commercial"
+    ],
+    "evidence_ids": [
+     "EV-nvidia-034"
+    ],
+    "note": "Nemotron 연합 합류, 데이터·평가를 기여하는 공동 개발"
+   }
+  ],
+  "fronts": [
+   {
+    "name": "Alphabet 의 TPU(자체 사용과 외부 판매)",
+    "nature": "structural_unknown",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "evidence_ids": [
+     "EV-alphabet-076",
+     "EV-anthropic-070",
+     "EV-nvidia-102",
+     "EV-nvidia-121",
+     "EV-nvidia-137"
+    ]
+   },
+   {
+    "name": "Amazon 의 Trainium",
+    "nature": "structural_unknown",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "evidence_ids": [
+     "EV-amazon-066",
+     "EV-amazon-064",
+     "EV-nvidia-102",
+     "EV-nvidia-121",
+     "EV-nvidia-137"
+    ]
+   },
+   {
+    "name": "Microsoft 의 Maia",
+    "nature": "structural_unknown",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "evidence_ids": [
+     "EV-microsoft-071",
+     "EV-nvidia-102",
+     "EV-nvidia-121",
+     "EV-nvidia-137"
+    ]
+   },
+   {
+    "name": "Meta 의 MTIA",
+    "nature": "structural_unknown",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "evidence_ids": [
+     "EV-meta-062",
+     "EV-nvidia-028",
+     "EV-nvidia-121",
+     "EV-nvidia-137"
+    ]
+   },
+   {
+    "name": "OpenAI 의 자체 가속기 Jalapeño",
+    "nature": "structural_unknown",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "evidence_ids": [
+     "EV-openai-025",
+     "EV-openai-074",
+     "EV-nvidia-138",
+     "EV-nvidia-137"
+    ]
+   },
+   {
+    "name": "미국의 중국 대상 데이터센터 칩 수출 통제와 원격 접속 규칙",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "yes",
+    "evidence_ids": [
+     "EV-nvidia-123",
+     "EV-alibaba-036",
+     "EV-nvidia-143",
+     "EV-nvidia-156",
+     "EV-nvidia-153",
+     "EV-nvidia-161"
+    ]
+   },
+   {
+    "name": "중국 정부의 NVIDIA 데이터센터 제품 구매 억제와 Mellanox 인수 조건 위반 예비 판단",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "CN",
+    "remedy_in_progress": "unknown",
+    "evidence_ids": [
+     "EV-nvidia-124",
+     "EV-nvidia-125"
+    ]
+   },
+   {
+    "name": "프랑스 경쟁당국의 그래픽카드·클라우드 시장 조사",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "FR",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-nvidia-126",
+     "EV-nvidia-127"
+    ]
+   },
+   {
+    "name": "미국 법무부의 Groq 거래 반독점 조사(보도)",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-nvidia-014",
+     "EV-nvidia-079"
+    ]
+   },
+   {
+    "name": "미국 SEC·법무부·상무부·뉴욕주 등 주 당국의 Megaspeed·수출 통제 준수·내부 통제·공시 조사와 증권 집단소송",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-nvidia-144",
+     "EV-nvidia-164",
+     "EV-nvidia-152",
+     "EV-alibaba-148"
+    ]
+   }
+  ]
+ },
+ "judgment": {
+  "replace": [
+   [
+    "NVIDIA ⑤ 는",
+    "NVIDIA ⑤ 는 중립점 12 + 동맹 4 + 적대 −9.12 = 6.88 을 정수로 반올림해 7 이다. 동맹은 지분 동맹 3(CoreWeave·Nebius·Anthropic 세 곳)과 상업 동맹 폭 1(Mistral AI·NAVER Cloud 두 상대)이고 경쟁사 편입은 0 이다. 적대는 구조형인지 미확인인 전선 다섯을 구조형으로 센 값(구조형 전선 둘 이상, 최대 파트너와의 긴장 미확인이라 −12 와 −10 사이 40% 지점의 −11.2)과 그 전선을 빼고 센 비용형 값(−6)의 사이에서 나쁜 쪽부터 40% 간 −9.12 다."
+   ],
+   [
+    "지분 동맹은",
+    "지분 동맹은 CoreWeave·Nebius·Anthropic 세 곳이고 모두 NVIDIA 가 맺은 출자라 그 자체로 센다. NVIDIA 는 2026-01 NVIDIA 기술로 데이터센터를 짓는 거래와 함께 CoreWeave 에, AI 인프라 배치·AI 공장 설계 계약과 함께 Nebius 에 각각 $2B 를 넣었고, CoreWeave 의 미판매 용량을 2032-04-13 까지 사들일 주문도 맺었다. Anthropic 에는 상장과 함께 종결된 사모에서 Class N 120,481,927주를 약 $10.0B 에 샀다. 같은 사모에 참여한 Alphabet·Microsoft·TSMC 에도 맺은 출자로 읽는 같은 잣대를 댄다."
+   ],
+   [
+    "NVIDIA 가 지분을 넣은",
+    "NVIDIA 가 지분을 넣은 OpenAI·SpaceX(xAI)·Intel·Perplexity 도 맺은 출자라 셀 수 있으나, 두 곳 이상 칸(3)이 이미 차 점수가 같아 목록에 더하지 않았다. OpenAI 가 Broadcom 과 만든 자체 가속기를 출하하고 AMD GPU 최대 6GW 배치 계약과 AWS Trainium 약 2GW 사용 약정을 맺은 것, Anthropic 이 Trainium·TPU 로 학습·서빙을 나눠 쓰는 것, Intel 이 자체 GPU·가속기를 파는 것은 고객이 대체품을 쓰거나 만드는 일이라 적대 전선과 ⑧ 에서 본다. Anthropic·SpaceX 쪽에서는 NVIDIA 의 출자가 받은 투자라 묶임 증거가 있을 때만 센다. 읽기가 갈리는 이유는 돈을 넣은 쪽인가 받은 쪽인가다."
+   ],
+   [
+    "구조형 여부가 미확인인",
+    "구조형 여부가 미확인인 전선은 다섯이다. 구조형은 고객이 NVIDIA 칩의 대체품을 스스로 내고 그 고객이 회사 전체 매출의 10% 이상을 차지할 때다. 첫 조건은 다섯 모두 확인된다. Alphabet 의 TPU, Amazon 의 Trainium, Microsoft 의 Maia, Meta 의 MTIA 가 자사 작업에 쓰이고, Broadcom 은 OpenAI 의 자체 가속기를 출하했다."
+   ],
+   [
+    "원격 접속 규칙과 H200",
+    "원격 접속 규칙과 H200 중국 출하 중단은 Alibaba 쪽에서도 같은 미국 정부 수출 통제로 읽는다. Alibaba 임원과 연결된 회사가 Megaspeed 와 연결된 데이터센터에서 제한된 NVIDIA 서버를 빌렸다는 보도(2차 보도, Alibaba 법인은 혐의를 받지 않음)는 수출 통제 우회 의혹이라 미국 당국 조사 전선의 배경으로만 적고, Alibaba 와 NVIDIA 사이의 적대로 세지 않는다. 싱가포르 당국의 조치는 NVIDIA 가 아니라 고객 Megaspeed 가 대상이라 NVIDIA 의 전선으로 세지 않는다."
+   ],
+   [
+    "비용형 전선은",
+    "비용형 전선은 다섯이고 관할은 미국·중국·프랑스 세 곳이다. 값은 기본 −2, 판매 금지가 진행 중이라 −2, 관할 셋 이상이라 −2 로 −6 이다."
+   ]
+  ],
+  "add": [
+   "다섯 회사가 주요 고객인지는 어느 곳도 가르지 못했다(미확인). 2027 회계연도 3분기 직접 고객 세 곳이 14%·11%·11%, 9개월 네 곳이 13%·12%·12%·11% 이고 10-Q 는 간접 고객 가운데도 10% 이상인 곳이 있다고 적지만 이름을 밝히지 않는다. 최근 1년 매출의 10% 는 $36.2B 인데 최근 1년 설비투자는 Amazon $215.2B, Alphabet $159.8B, Microsoft $135.9B, Meta $104.4B 로 그보다 훨씬 커서, 구매 여력으로 10% 미만이라고 좁힐 수도 없다. OpenAI 는 NVIDIA 고객의 클라우드를 거쳐 연산을 사고, 10-Q 가 의미 있는 매출에 기여했다고 추정한 'AI 연구·배치 회사 한 곳'의 이름과 비중은 공시되지 않았다. 2차 보도의 고객별 비중은 쓰지 않았다.",
+   "미국 수출 통제 전선은 판매 금지가 진행 중이다. NVIDIA 는 중국 데이터센터 시장에서 사실상 차단됐고, 2026-11 H200 의 중국 출하를 멈추고 후속 제품의 중국 면허도 추진하지 않는다. 2026-11-19 효력의 첨단 칩 원격 접속 수출 통제가 새로 나왔고 중국 고객인 Alibaba 는 이 규칙이 중국 밖 일부 공급자의 연산 접근에 영향을 준다고 공시했다. 미국 수출 규정을 충족하는 L20·RTX Pro 등 네 제품의 중국 출하도 멈췄다는 보도가 있다(2차 보도). 수출통제현대화법(S.6088)은 상원과 하원을 통과했으나 대통령이 서명하지 않아 점수에 넣지 않는다.",
+   "중국 전선은 정부의 NVIDIA 데이터센터 제품 구매 억제와 반독점 당국의 2025-09-15 Mellanox 인수 조건 위반 예비 판단이다. 최종 처분은 공시되지 않아 구제 조치 진행 여부는 미확인이다. 프랑스 경쟁당국은 그래픽카드·클라우드 시장 조사를 진행 중이고, 미국 법무부의 Groq 거래 반독점 조사는 2차 보도다.",
+   "미국 당국 조사 전선에는 SEC·법무부·상무부·여러 주 당국의 조사와 증권 집단소송·주주 대표소송이 함께 든다. 뉴욕주 법무장관실의 소환장도 같은 사안을 묻는 초기 민사 조사라 새 전선으로 나누지 않고 여기에 합친다. 처분은 아직 없다.",
+   "EU 집행위원회가 Hugging Face 인수를 기업결합 심사하겠다고 한 것과 미국 상원의원들이 법무부에 심사를 요청한 것은 거부나 조건이 나오지 않은 단계라 전선으로 세지 않는다."
+  ]
+ },
+ "up": {
+  "replace": [
+   [
+    "NVIDIA 는 Anthropic 동시 사모에서",
+    "NVIDIA 는 Anthropic 의 사모에서 Class N 120,481,927주를 약 $10.0B 에 샀고, Anthropic 은 이 사모가 종결됐다고 발표했다. [EV-nvidia-155, EV-tsmc-160]"
+   ]
+  ]
+ },
+ "down": {
+  "replace": [
+   [
+    "NVIDIA 가 미국 수출 규정을",
+    "NVIDIA 가 미국 수출 규정을 충족하는 L20·RTX Pro 5000·RTX Pro 6000D 등 네 제품의 중국 출하를 멈췄다는 보도가 있다(2차 보도). [EV-nvidia-153, EV-nvidia-161]"
+   ],
+   [
+    "이사회는 2026-11-11",
+    "이사회는 2026-11-11 젠슨 황의 사임을 받아들였고 2026-11-22 그를 최고경영자로 복직시켰다. [EV-nvidia-152, EV-nvidia-144]"
+   ]
+  ],
+  "add": [
+   "뉴욕주 법무장관실이 2026년 11월 중순 NVIDIA 에 소환장을 보내 민사 조사를 하고 있다는 보도가 있다(2차 보도). [EV-nvidia-164]",
+   "미국 하원은 2026-12-21 첨단 AI 칩의 중국 수출을 막는 수출통제현대화법(S.6088)을 331-0 으로 통과시켰다. 대통령이 서명하지 않아 점수에 넣지 않는다. [EV-nvidia-157, EV-nvidia-159]"
+  ]
+ },
+ "cite": [
+  "EV-nvidia-155",
+  "EV-tsmc-160",
+  "EV-nvidia-138",
+  "EV-nvidia-137",
+  "EV-nvidia-134",
+  "EV-nvidia-143",
+  "EV-nvidia-156",
+  "EV-nvidia-153",
+  "EV-nvidia-161",
+  "EV-nvidia-144",
+  "EV-nvidia-152",
+  "EV-alibaba-148",
+  "EV-nvidia-164",
+  "EV-nvidia-157",
+  "EV-nvidia-159",
+  "EV-nvidia-163",
+  "EV-nvidia-165",
+  "EV-nvidia-166"
+ ],
+ "reconfirm": [
+  "EV-nvidia-045",
+  "EV-nvidia-049",
+  "EV-nvidia-050",
+  "EV-nvidia-155",
+  "EV-tsmc-160",
+  "EV-nvidia-008",
+  "EV-nvidia-035",
+  "EV-nvidia-033",
+  "EV-nvidia-034",
+  "EV-nvidia-073",
+  "EV-nvidia-014",
+  "EV-nvidia-102",
+  "EV-nvidia-121",
+  "EV-nvidia-024",
+  "EV-alphabet-076",
+  "EV-anthropic-070",
+  "EV-amazon-066",
+  "EV-amazon-064",
+  "EV-microsoft-071",
+  "EV-meta-062",
+  "EV-nvidia-028",
+  "EV-openai-025",
+  "EV-nvidia-138",
+  "EV-nvidia-137",
+  "EV-nvidia-134",
+  "EV-nvidia-123",
+  "EV-alibaba-036",
+  "EV-nvidia-143",
+  "EV-nvidia-156",
+  "EV-nvidia-153",
+  "EV-nvidia-161",
+  "EV-nvidia-124",
+  "EV-nvidia-125",
+  "EV-nvidia-126",
+  "EV-nvidia-127",
+  "EV-nvidia-079",
+  "EV-nvidia-144",
+  "EV-nvidia-152",
+  "EV-alibaba-148",
+  "EV-nvidia-164",
+  "EV-nvidia-157",
+  "EV-nvidia-159",
+  "EV-nvidia-163",
+  "EV-nvidia-165",
+  "EV-nvidia-166"
+ ],
+ "reason": "종결된 Anthropic 출자를 지분 동맹에 더하고 뉴욕주 소환장을 기존 미국 당국 조사 전선에 합친다"
+}

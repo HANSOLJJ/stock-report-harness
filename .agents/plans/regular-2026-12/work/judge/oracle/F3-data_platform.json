@@ -1,0 +1,19 @@
+{
+ "company": "oracle",
+ "factor": "F3",
+ "layer": "data_platform",
+ "changes": {},
+ "judgment": null,
+ "up": null,
+ "down": null,
+ "cite": [],
+ "reconfirm": [
+  "EV-oracle-024",
+  "EV-oracle-040",
+  "EV-oracle-053",
+  "EV-oracle-064",
+  "EV-oracle-081",
+  "EV-oracle-093"
+ ],
+ "reason": "경쟁자 이름과 AI 귀속 지표가 없음을 원문에서 다시 확인한다"
+}

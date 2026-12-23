@@ -1,0 +1,15 @@
+{
+  "company": "alphabet",
+  "factor": "F3",
+  "layer": "device",
+  "changes": {},
+  "judgment": null,
+  "up": null,
+  "down": null,
+  "cite": [],
+  "reconfirm": [
+    "EV-alphabet-099",
+    "EV-alphabet-122"
+  ],
+  "reason": "근거를 다시 읽어 같은 방식·이미 따라 함·자료 없음을 유지한다"
+}

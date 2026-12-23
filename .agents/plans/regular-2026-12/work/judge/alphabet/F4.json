@@ -1,0 +1,60 @@
+{
+  "company": "alphabet",
+  "factor": "F4",
+  "changes": {},
+  "judgment": {
+    "replace": [
+      [
+        "Alphabet ④ 는",
+        "Alphabet ④ 는 수직계열화 8, 다각화 8, 그 분야의 힘 3.97 을 더한 19.97 을 정수로 반올림해 20 이다. AI 사슬 조건을 채운 칸은 AI 칩 설계·시스템·클라우드·개발 플랫폼·데이터 플랫폼·모델·응용·사용자 플랫폼·기기 아홉이고 칸 값 합 9 가 문턱 8 을 넘어 수직계열화는 최고 8 이다. AI 무관 매출 몫 80.2% 는 만점 문턱 80% 를 넘어 다각화가 8 이다. 그 분야의 힘은 AI 무관 부문 영업이익률 39.7% 의 이익률 점수 3.97(39.7 ÷ 40 × 4)에 몫 배수 1(AI 무관 몫이 80% 이상)을 곱한 3.97 이다. 주 층은 층 매출 몫 79.9% 의 사용자 플랫폼이다."
+      ],
+      [
+        "AI 칩 설계와 시스템은 판매다.",
+        "AI 칩 설계와 시스템은 판매다. TPU 를 Google Cloud 로만 빌려주는 몫은 자체 사용에 해당하지만, TPU 칩·서버·네트워크를 묶은 TPU 시스템을 온프레미스 고객에게 공급하는 계약의 매출을 2026년 2분기부터 인식하고 2026년 3분기 Google Cloud 성장에 TPU 시스템 판매가 의미 있게 기여했다고 회사가 밝혀 외부 판매가 공시로 확인된다. 계약은 소수이고 매출 대부분은 2027년에 인식되며, TPU 시스템 매출 금액은 공시되지 않는다(미확인). 회사가 밝힌 TPU 사용 고객 100곳 가까이에는 클라우드로 빌려 쓰는 고객과 하드웨어를 산 고객이 나뉘어 있지 않아 판매 칸의 근거로 쓰지 않는다."
+      ]
+    ]
+  },
+  "up": null,
+  "down": null,
+  "cite": [
+    "EV-alphabet-171"
+  ],
+  "reconfirm": [
+    "EV-alphabet-021",
+    "EV-alphabet-022",
+    "EV-alphabet-037",
+    "EV-alphabet-039",
+    "EV-alphabet-043",
+    "EV-alphabet-076",
+    "EV-alphabet-077",
+    "EV-alphabet-078",
+    "EV-alphabet-079",
+    "EV-alphabet-080",
+    "EV-alphabet-081",
+    "EV-alphabet-082",
+    "EV-alphabet-083",
+    "EV-alphabet-089",
+    "EV-alphabet-091",
+    "EV-alphabet-092",
+    "EV-alphabet-093",
+    "EV-alphabet-094",
+    "EV-alphabet-095",
+    "EV-alphabet-097",
+    "EV-alphabet-098",
+    "EV-alphabet-099",
+    "EV-alphabet-101",
+    "EV-alphabet-104",
+    "EV-alphabet-107",
+    "EV-alphabet-122",
+    "EV-alphabet-129",
+    "EV-alphabet-130",
+    "EV-alphabet-146",
+    "EV-alphabet-147",
+    "EV-alphabet-148",
+    "EV-alphabet-150",
+    "EV-alphabet-154",
+    "EV-alphabet-155",
+    "EV-alphabet-171"
+  ],
+  "reason": "보유표 11칸과 매출 줄을 다시 대조했다. 칸은 그대로이고, 그 분야의 힘에 몫 배수를 적고 TPU 고객 수의 뜻을 밝힌다"
+}

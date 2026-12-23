@@ -1,0 +1,47 @@
+{
+  "company": "alphabet",
+  "factor": "F1",
+  "business": "consumer_subscriptions",
+  "changes": {
+    "substitutes": "ships_unmeasured"
+  },
+  "judgment": {
+    "replace": [
+      [
+        "소비자 구독·플랫폼·기기 ① 은",
+        "소비자 구독·플랫폼·기기 ① 은 A 4 + B 미확인 1.6 + C 0.4 + D·E 미확인 3.2 = 9.2 이다. 고객은 구독·앱·기기를 사는 소비자다. 이 매출 줄 하나가 YouTube 구독·Google One·Google Play·Pixel 을 함께 담아 한 사업으로 매긴다. D 시장 순위·E 점유율 방향은 각 1.6(미확인)이다. 조사기관의 무료 정기 시장 자료가 없고, 회사가 공시에서 꼽은 경쟁자 가운데 같은 단위의 숫자를 공시한 회사로 시장을 짤 수 없어 시장을 정하지 않았다."
+      ],
+      [
+        "대체 공급은 미확인",
+        "대체 공급은 '출하되지만 격차 미측정'이다. 영상 구독은 Netflix, AI 구독은 ChatGPT 의 유료 요금제, 저장 공간과 앱 장터는 Apple 의 iCloud 와 App Store 가 팔리고 있다. Pixel 기기의 대체재는 이 근거가 덮지 않는다. 품질이나 성능의 격차를 잰 독립 측정은 확정 근거에 없다."
+      ]
+    ]
+  },
+  "up": null,
+  "down": {
+    "add": [
+      "Netflix 는 영상 구독과 광고 요금제를 판다. [EV-alphabet-161]",
+      "OpenAI 는 ChatGPT 구독 Go 를 월 $8 에 팔고 그 위에 Plus·Pro 요금제를 둔다. [EV-openai-150]",
+      "Apple 은 iCloud 저장 공간과 App Store 를 팔고 두 매출이 2025 회계연도 서비스 매출 증가를 이끈 요인에 든다. [EV-apple-049]",
+      "Google 은 2026-12-14 소비자용 Gemini 에이전트를 미국·캐나다·호주·한국에 사용 한도가 있는 무료로 냈다. [EV-alphabet-164]"
+    ]
+  },
+  "cite": [
+    "EV-alphabet-161",
+    "EV-openai-150",
+    "EV-apple-049",
+    "EV-alphabet-164"
+  ],
+  "reconfirm": [
+    "EV-alphabet-089",
+    "EV-alphabet-082",
+    "EV-alphabet-092",
+    "EV-alphabet-099",
+    "EV-alphabet-154",
+    "EV-alphabet-161",
+    "EV-openai-150",
+    "EV-apple-049",
+    "EV-alphabet-164"
+  ],
+  "reason": "Netflix·ChatGPT·Apple 의 구독과 앱 장터 판매를 확인해 대체 공급 칸을 옮긴다"
+}

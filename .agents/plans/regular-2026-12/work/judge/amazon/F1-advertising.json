@@ -1,0 +1,36 @@
+{
+  "company": "amazon",
+  "factor": "F1",
+  "business": "advertising",
+  "changes": {
+    "substitutes": "ships_unmeasured"
+  },
+  "judgment": {
+    "replace": [
+      [
+        "광고 서비스 ① 은",
+        "광고 서비스 ① 은 A 4 + B 미확인 1.6 + C 0.4 + D·E 미확인 3.2 = 9.2 이다. 고객은 상점 방문자에게 닿으려 돈을 내는 판매자·브랜드·게시자라 거래 유형이다. D·E 는 이 광고를 재는 시장 정의표가 없어 각 1.6(미확인)이다."
+      ],
+      [
+        "대체 공급은 미확인",
+        "대체 공급은 '출하되지만 격차 미측정'이다. 월마트가 자기 상점의 쇼핑객에게 닿는 같은 종류의 광고(Walmart Connect)를 팔고 있지만, 광고 효율의 격차를 잰 독립 측정은 확정 근거에 없다."
+      ]
+    ]
+  },
+  "up": null,
+  "down": {
+    "add": [
+      "월마트의 상점 광고 사업 Walmart Connect 는 2026-10 로 끝난 분기에 36% 늘었다(인수한 VIZIO·Vibe 제외, 회사 발표). [EV-amazon-136]"
+    ]
+  },
+  "cite": [
+    "EV-amazon-136"
+  ],
+  "reconfirm": [
+    "EV-amazon-026",
+    "EV-amazon-127",
+    "EV-amazon-083",
+    "EV-amazon-136"
+  ],
+  "reason": "월마트의 상점 광고 판매를 확인해 대체 공급을 출하되지만 격차 미측정으로 옮긴다"
+}

@@ -1,0 +1,40 @@
+{
+  "company": "oracle",
+  "factor": "F1",
+  "business": "services",
+  "changes": {
+    "substitutes": "ships_unmeasured"
+  },
+  "judgment": {
+    "replace": [
+      [
+        "서비스 ① 은",
+        "서비스(Oracle 제품의 컨설팅과 고객 성공 서비스) ① 은 A 2 + B 미확인 1.6 + C 0.4 + D·E 미확인 3.2 = 7.2 다. 고객이 조직이라 업무 유형이다. 이 사업을 재는 시장 정의표가 없어 D·E 는 각 1.6(미확인)이다."
+      ],
+      [
+        "가격 실측과 대체 공급은 미확인",
+        "가격 실측은 미확인이다. 서비스 가격 변화와 그 뒤 매출을 이은 근거가 확정 근거에 없다."
+      ]
+    ],
+    "add": [
+      "대체 공급은 '출하되지만 격차 미측정'이라 0.4 다. Cognizant 가 Oracle 기반 재무 업무를 바꿔 주는 서비스를 팔고 있어 같은 일을 하는 다른 회사의 출하가 확인되고, 품질 차이를 잰 독립 측정은 확정 근거에 없다. 고객 성공 서비스의 대체재는 따로 확인하지 않았다."
+    ]
+  },
+  "up": null,
+  "down": {
+    "add": [
+      "Cognizant 는 Oracle 기반 재무 업무를 에이전트 AI 로 개선하는 서비스를 내놓았다. [EV-oracle-112]"
+    ]
+  },
+  "cite": [
+    "EV-oracle-112"
+  ],
+  "reconfirm": [
+    "EV-oracle-073",
+    "EV-oracle-081",
+    "EV-oracle-067",
+    "EV-oracle-112",
+    "EV-oracle-114"
+  ],
+  "reason": "Cognizant 의 Oracle 서비스 출시로 대체재 출하를 확인해 대체 공급 칸을 옮긴다"
+}

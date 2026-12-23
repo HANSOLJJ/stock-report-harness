@@ -1,0 +1,15 @@
+{
+ "company": "oracle",
+ "factor": "F2",
+ "layer": "outside",
+ "changes": {},
+ "judgment": null,
+ "up": null,
+ "down": null,
+ "cite": [],
+ "reconfirm": [
+  "EV-oracle-067",
+  "EV-oracle-076"
+ ],
+ "reason": "Exadata AI 기능의 채택 지표가 없음을 다시 확인한다"
+}

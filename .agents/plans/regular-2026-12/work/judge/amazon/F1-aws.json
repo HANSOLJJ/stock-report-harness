@@ -1,0 +1,38 @@
+{
+  "company": "amazon",
+  "factor": "F1",
+  "business": "aws",
+  "changes": {},
+  "judgment": {
+    "replace": [
+      [
+        "AWS ① 은",
+        "AWS ① 은 A 2 + B 미확인 1.6 + C 0 + D 2.3 + E 0.8 = 6.7 이다. 고객이 조직이라 업무 유형이다. 시장은 클라우드 인프라 서비스 매출(Synergy Research 분기 보도자료, 2026년 3분기)이고 기준일 앞의 가장 최근 관측이다. AWS 줄은 이 시장에 들지 않는 응용 서비스(Amazon Connect 등)를 함께 담고 그 몫의 금액이 공시되지 않아, 잰 점수를 50% 만 반영하고 나머지 50% 는 미확인 1.6 으로 채운다. 잰 값은 Amazon 이 26% 로 1위이나 2위 Microsoft 19% 의 2배에 못 미치고 50% 아래라 D 3, 2025년 3분기 29% 에서 2026년 3분기 26%(−3%p, 반올림 폭 낮은 끝 −4%p)로 내려 E 0 이고, 반영하면 D 0.5 × 3 + 0.5 × 1.6 = 2.3, E 0.5 × 0 + 0.5 × 1.6 = 0.8 이다."
+      ]
+    ]
+  },
+  "up": null,
+  "down": {
+    "replace": [
+      [
+        "2026년 2분기 세계 클라우드 점유율은",
+        "2026년 3분기 세계 클라우드 점유율은 Amazon 26%·Microsoft 19%·Google 16% 이고 두 경쟁사의 성장률이 더 높다(Synergy). [EV-amazon-148]"
+      ]
+    ]
+  },
+  "cite": [
+    "EV-amazon-148"
+  ],
+  "reconfirm": [
+    "EV-amazon-110",
+    "EV-amazon-101",
+    "EV-amazon-049",
+    "EV-amazon-075",
+    "EV-amazon-120",
+    "EV-amazon-038",
+    "EV-nvidia-038",
+    "EV-amazon-128",
+    "EV-amazon-148"
+  ],
+  "reason": "클라우드 점유율을 2026년 3분기 값으로 다시 쓴다. 입력은 그대로다"
+}

@@ -1,0 +1,65 @@
+{
+ "company": "nvidia",
+ "factor": "F2",
+ "layer": "chip_design",
+ "judgment": {
+  "replace": [
+   [
+    "AI 칩 설계 ② 는",
+    "AI 칩 설계 ② 는 성능 도약 6 + 패러다임 적응 4.07 + 표준 선점 0 = 10.07 이고 정수로 10 이다. 이 층은 NVIDIA 매출 전부(Data Center·Edge Computing)가 붙어 무게 1 이다."
+   ],
+   [
+    "성능 도약은 '독립 측정 1위",
+    "성능 도약은 '독립 측정 1위이나 3개월 넘게 유지했다고 확정할 수 없음' 칸이다. 이 층의 독립 측정은 MLPerf(여러 회사가 같은 과제로 AI 칩 성능을 재어 내는 공개 시험)다. 2026-09-16 공개된 Inference v6.1 에서 8-GPU GB300 이 같은 크기의 AMD MI355X 를 Llama 2 70B·Llama 3.1 8B 에서 앞섰지만, AMD 가 낸 비교에서는 8-GPU MI355X 가 GPT-OSS-120B 에서 NVIDIA B200·B300 제출 결과를 앞섰고 Llama 3.1 8B 격차도 최대 17% 다. Vera Rubin NVL72 의 Inference 선두 성능은 판매 전인 미리보기 등급 결과라 1위 판정에 넣지 않았다."
+   ],
+   [
+    "MLPerf Training·Endpoints 결과표 원본에서",
+    "MLPerf Training·Endpoints 결과표 원본에서 벤치마크마다 경쟁 제출과 가속기당 1위를 직접 대조하지 못했다(미확인). 벤치마크별 GB300 과 MI355X 의 비교 수치는 2차 보도가 옮긴 값이고 격차 비율은 NVIDIA 발표다. Google 은 Inference v6.1 에 DeepSeek R1 결과를 냈으나 어떤 칩으로 냈는지와 NVIDIA 와의 순위는 확인하지 못했고, Amazon Trainium 의 제출도 확인되지 않아 견주지 못했다."
+   ],
+   [
+    "패러다임 적응은 '새 판용",
+    "패러다임 적응은 '새 판용 제품을 냈고 채택 지표가 1년 사이 두 배 이상'이고, 1년 배수 2.1011 로 4.07 이다. 추론용 Vera Rubin 은 2027 회계연도 3분기에 양산 출하를 시작했고, 회사는 이를 회사 역사상 가장 빠른 제품 증산이라 부르며 CoreWeave·Google Cloud·Microsoft Azure·Oracle Cloud Infrastructure·Nebius 에서 랙이 돌고 있다고 밝혔다. 회사가 Grace Blackwell Ultra 보다 메가와트당 처리량이 30배·토큰 비용이 35분의 1 이라고 밝힌 비교는 회사 발표다. 저지연 추론용 Groq LPU 를 플랫폼에 더했다. 채택 지표로 쓴 데이터센터 매출은 2027 회계연도 3분기 $107,610M 으로 전년 같은 분기 $51,215M 의 2.1011배다."
+   ]
+  ],
+  "add": [
+   "1위 유지 기간은 독립 측정에서 1위가 확인된 날부터 기준일 2026-12-23 까지 세고, 그 사이 다른 회사가 같은 측정에서 따라잡으면 되찾은 날부터 다시 센다. Inference v6.1 공개일 2026-09-16 부터는 3개월 7일이지만 같은 판에 AMD 가 앞섰다고 밝힌 과제가 있어 이날을 1위가 시작된 날로 쓸 수 없다. NVIDIA 가 MLPerf Training·Endpoints 의 모든 벤치마크에서 1위라고 밝힌 2026-11-17 부터 세면 1개월 6일이고, 이 발표도 결과표로 대조하지 못했다. 그래서 3개월 이상 유지한 칸으로 올리지 않는다.",
+   "SemiAnalysis 가 AMD 칩과 Blackwell 의 토큰당 비용을 견준 시험은 이 층에 등록된 독립 측정이 아니고 칩 성능 순위가 아니라 소프트웨어를 바꿨을 때의 비용을 재므로 성능 도약 칸을 바꾸지 않는다. 두 칩이 모두 OpenAI 모델이 짠 코드를 쓰면 Blackwell 이 앞선다는 추정도 함께 실렸다."
+  ]
+ },
+ "up": {
+  "replace": [
+   [
+    "2027 회계연도 3분기 데이터센터 매출",
+    "2027 회계연도 3분기 데이터센터 매출 $107,610M 은 전년 같은 분기 $51,215M 의 2.1011배다. [EV-nvidia-134, EV-nvidia-118]"
+   ]
+  ],
+  "add": [
+   "SemiAnalysis 시험에서 AMD 칩과 Blackwell 이 모두 OpenAI 모델이 짠 코드를 쓰면 Blackwell 의 토큰당 비용이 더 낮다는 추정이 나왔다(2차 보도, MLPerf 결과가 아님). [EV-nvidia-168]"
+  ]
+ },
+ "down": {
+  "add": [
+   "SemiAnalysis 시험에서 OpenAI 모델이 짠 코드를 쓴 AMD 칩은 공개 소프트웨어를 쓴 Blackwell 보다 토큰당 비용이 최대 절반까지 낮았다(2차 보도, MLPerf 결과가 아님). [EV-nvidia-168]"
+  ]
+ },
+ "cite": [
+  "EV-nvidia-168"
+ ],
+ "reconfirm": [
+  "EV-nvidia-036",
+  "EV-nvidia-037",
+  "EV-nvidia-052",
+  "EV-nvidia-074",
+  "EV-nvidia-075",
+  "EV-nvidia-094",
+  "EV-nvidia-118",
+  "EV-nvidia-128",
+  "EV-nvidia-129",
+  "EV-nvidia-130",
+  "EV-nvidia-134",
+  "EV-nvidia-135",
+  "EV-nvidia-136",
+  "EV-nvidia-168"
+ ],
+ "reason": "칸과 배수는 그대로이고, 채택 점수를 1년 배수로 매긴 값과 1위 유지 기간을 세는 방법, 토큰당 비용 시험을 지금 상태로 적는다"
+}

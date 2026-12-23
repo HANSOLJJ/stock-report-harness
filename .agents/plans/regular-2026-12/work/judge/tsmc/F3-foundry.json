@@ -1,0 +1,22 @@
+{
+ "company": "tsmc",
+ "factor": "F3",
+ "layer": "foundry",
+ "judgment": null,
+ "up": null,
+ "down": null,
+ "cite": [],
+ "reconfirm": [
+  "EV-tsmc-072",
+  "EV-tsmc-074",
+  "EV-tsmc-077",
+  "EV-tsmc-078",
+  "EV-tsmc-092",
+  "EV-tsmc-116",
+  "EV-tsmc-133",
+  "EV-tsmc-134",
+  "EV-tsmc-144",
+  "EV-tsmc-145"
+ ],
+ "reason": "고성능 컴퓨팅 매출의 두 배수와 지표 단계, 상대가 없다는 판정을 원문 발췌로 다시 확인했고 바뀐 것이 없다"
+}

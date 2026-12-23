@@ -1,0 +1,163 @@
+{
+  "company": "amazon",
+  "factor": "F5",
+  "changes": {
+    "fronts": [
+      {
+        "name": "미국 FTC·18개 주 온라인 쇼핑 독점 소송",
+        "nature": "cost",
+        "status": "ongoing",
+        "jurisdiction": "US",
+        "remedy_in_progress": "no",
+        "evidence_ids": [
+          "EV-amazon-047",
+          "EV-amazon-046"
+        ]
+      },
+      {
+        "name": "미국 FTC·22개 주와 텍사스의 광고 경매 소송",
+        "nature": "cost",
+        "status": "ongoing",
+        "jurisdiction": "US",
+        "remedy_in_progress": "no",
+        "evidence_ids": [
+          "EV-amazon-126"
+        ]
+      },
+      {
+        "name": "미국 FTC Prime 가입·해지 합의 명령 이행",
+        "nature": "cost",
+        "status": "ongoing",
+        "jurisdiction": "US",
+        "remedy_in_progress": "yes",
+        "evidence_ids": [
+          "EV-amazon-055",
+          "EV-amazon-093",
+          "EV-amazon-094"
+        ]
+      },
+      {
+        "name": "EU 디지털시장법 AWS 게이트키퍼 지정과 의무 이행",
+        "nature": "cost",
+        "status": "ongoing",
+        "jurisdiction": "EU",
+        "remedy_in_progress": "no",
+        "evidence_ids": [
+          "EV-amazon-128",
+          "EV-amazon-134",
+          "EV-microsoft-127",
+          "EV-amazon-062"
+        ]
+      },
+      {
+        "name": "영국 Amazon 장터 판매자 제한 소비자 집단소송",
+        "nature": "cost",
+        "status": "ongoing",
+        "jurisdiction": "UK",
+        "remedy_in_progress": "no",
+        "evidence_ids": [
+          "EV-apple-084"
+        ]
+      },
+      {
+        "name": "미국 FDA 미승인 헤르페스 치료 제품 판매 경고 서한",
+        "nature": "cost",
+        "status": "ongoing",
+        "jurisdiction": "US",
+        "remedy_in_progress": "no",
+        "evidence_ids": [
+          "EV-amazon-107"
+        ]
+      },
+      {
+        "name": "미국 NLRB 배송 기사 공동 사용자 고발",
+        "nature": "cost",
+        "status": "ongoing",
+        "jurisdiction": "US",
+        "remedy_in_progress": "no",
+        "evidence_ids": [
+          "EV-amazon-145"
+        ]
+      }
+    ]
+  },
+  "judgment": {
+    "replace": [
+      [
+        "Amazon ⑤ 는 중립점",
+        "Amazon ⑤ 는 중립점 12 + 동맹 5 + 적대 −6 = 11 이다. 동맹은 경쟁사 편입 3 과 지분 동맹 2(한 곳)다. Anthropic·OpenAI 두 관계가 모두 지분 동맹과 경쟁사 편입을 채우고 한 관계는 한 부분에서만 세므로, 점수가 가장 높아지게 한 곳을 경쟁사 편입에, 다른 한 곳을 지분 동맹에 넣는다. 적대는 비용형 전선에 기본 −2, 구제 조치 진행 −2, 관할 셋(미국·EU·영국) −2 를 더한 −6 이고 구조형 전선은 없다."
+      ],
+      [
+        "확정된 적대 전선은 모두 비용형",
+        "적대 전선은 모두 비용형이다. FTC·18개 주의 온라인 쇼핑 독점 소송(재판 2027-03-29), FTC·22개 주가 2026-08 서부 워싱턴 연방지법에, 텍사스주가 같은 때 주 법원에 낸 광고 관련 소송, FTC Prime 합의 명령(가입·해지 흐름 시정과 배상 집행 감독, 2027-04 까지 지급), EU 의 AWS 디지털시장법 게이트키퍼 지정, 영국 경쟁항소법원의 장터 판매자 제한 소비자 집단소송, FDA 가 미승인 헤르페스 치료 제품을 문제 삼아 2026-10-01 보낸 경고 서한, 미국 노동관계위원회(NLRB)의 배송 기사 고발은 져도 리테일·AWS 수요가 남는다. FTC Prime 명령은 가입·해지 흐름을 바꾸게 하고 독립 감독인이 이행을 살펴 구제 조치가 진행 중이다. FDA 경고 서한은 법적 구속력 있는 명령이 아니라 시정 요구라 구제 조치로 세지 않는다."
+      ],
+      [
+        "구조형인지 미확인인 전선이 하나",
+        "Oracle 은 3분기에 새로 AWS 계약을 맺었고 OCI 로 같은 클라우드 연산을 팔지만, Amazon 의 '주요 고객'이 될 수 없어 전선으로 세지 않는다. 주요 고객은 회사 전체 인식 매출의 10% 이상을 내는 고객으로 읽는다. Amazon 의 최근 1년(2025-10~2026-09) 매출 $797.5B 의 10% 는 $79.7B 이고, Oracle 의 최근 1년(2025-12~2026-11) 매출은 $77.8B, 영업비용은 $52.1B 다. Oracle 의 매출이나 영업비용 전부가 AWS 로 간다고 놓아도 10% 에 닿지 않는다(두 회사 공시로 계산). AWS 매출만 분모로 잡으면 Oracle 의 몫을 공시로 좁힐 수 없지만, 10% 고객 공시의 기준이 회사 전체 매출이라 그 기준을 쓴다. SpaceX ⑤ 가 Google 을, Oracle ⑤ 가 Google 을 구조형 미확인으로 두는 것은 그 고객의 몫을 10% 아래로 좁힐 공시가 없기 때문이다. AWS 의 큰 고객으로 확인된 Anthropic·OpenAI 는 모델 경쟁사이지만 AWS 에서 사는 연산을 다른 고객에게 파는 대체품으로 내놓지 않아(OpenAI 는 Jalapeño 를 자기 용도로 쓰고 외부 판매를 부인했다) 구조형으로 세지 않는다."
+      ],
+      [
+        "적대에 넣지 않은 것: ",
+        "적대에 넣지 않은 것은 다음과 같다. Amazon 이 Meta 의 쇼핑 에이전트 Muse 를 상점에서 막은 것은 Amazon 이 한 조치라 Amazon 의 적대가 아니다. 쇼핑 추천을 연동한 AI 비서 Instinct 는 떠날 수 있는 상대라 상업 동맹으로도 세지 않는다. 영국 경쟁시장청(CMA)이 AWS·Azure 와 하는 클라우드 전환 협의는 정식 지정 절차 밖의 자율 이행이라 두 회사 모두 전선이 아니다. 2026-11 시행된 미국의 첨단 연산 서비스 제한 규칙이 AWS 계약에 닿았다는 공시는 확정 근거에 없어(미확인) 넣지 않는다. NVIDIA 는 출하 중단을, Oracle 은 계약 취소를 공시해 두 회사에서는 전선이다. 하원 법사위 민주당 간사의 데이터센터 비밀유지 협약 자료 요청은 규제 조사나 소송이 아니다. TSMC 대만 생산 의존과 중동 데이터센터 피해는 ⑧ 에서 센다."
+      ]
+    ],
+    "add": [
+      "NLRB 13지역은 2026-12 Amazon 을 일리노이주 스코키 배송 거점(DIL7) 기사들의 공동 사용자로 보고 Teamsters 노조와 교섭할 의무가 있다는 고발장을 냈다. 근거는 분쟁 당사자인 Teamsters 의 발표이고 NLRB 원문은 확정 근거에 없다. 고발 단계라 교섭 명령이 나오지 않았으므로 구제 조치 진행으로 세지 않는다. 미국은 이미 센 관할이라 이 전선은 점수를 바꾸지 않는다."
+    ]
+  },
+  "up": null,
+  "down": {
+    "drop": [
+      "Amazon 은 2026년 3분기 Meta·NVIDIA",
+      "Oracle 은 클라우드 인프라 서비스를 파는"
+    ],
+    "add": [
+      "NLRB 13지역이 Amazon 을 일리노이주 스코키 배송 거점 기사들의 공동 사용자로 보고 노조와 교섭할 의무가 있다는 고발장을 냈다(Teamsters 발표). [EV-amazon-145]"
+    ]
+  },
+  "cite": [
+    "EV-amazon-145"
+  ],
+  "reconfirm": [
+    "EV-amazon-018",
+    "EV-amazon-035",
+    "EV-amazon-036",
+    "EV-amazon-040",
+    "EV-amazon-046",
+    "EV-amazon-047",
+    "EV-amazon-055",
+    "EV-amazon-091",
+    "EV-amazon-093",
+    "EV-amazon-094",
+    "EV-amazon-102",
+    "EV-amazon-107",
+    "EV-amazon-111",
+    "EV-amazon-112",
+    "EV-amazon-113",
+    "EV-amazon-114",
+    "EV-amazon-122",
+    "EV-amazon-126",
+    "EV-amazon-128",
+    "EV-amazon-129",
+    "EV-amazon-130",
+    "EV-amazon-134",
+    "EV-amazon-135",
+    "EV-amazon-145",
+    "EV-anthropic-077",
+    "EV-anthropic-084",
+    "EV-anthropic-185",
+    "EV-anthropic-187",
+    "EV-anthropic-208",
+    "EV-anthropic-211",
+    "EV-anthropic-213",
+    "EV-anthropic-214",
+    "EV-anthropic-254",
+    "EV-anthropic-268",
+    "EV-apple-084",
+    "EV-meta-147",
+    "EV-microsoft-127",
+    "EV-microsoft-141",
+    "EV-openai-025",
+    "EV-openai-074"
+  ],
+  "reason": "Oracle 의 매출 전부가 Amazon 매출의 10% 에 못 미쳐 주요 고객이 될 수 없으므로 전선에서 빼고, NLRB 고발을 비용형 전선으로 더한다"
+}

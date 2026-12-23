@@ -1,0 +1,80 @@
+{
+ "company": "nvidia",
+ "factor": "F1",
+ "business": "data_center",
+ "changes": {},
+ "judgment": {
+  "replace": [
+   [
+    "참여자 효과는",
+    "참여자 효과는 '편익 구조와 실제 이용이 확인되나 일부 고객·기능에 한정'이다. 개발자가 CUDA(NVIDIA 칩용 개발 도구) 위에 라이브러리와 코드를 쌓으면 다른 고객이 NVIDIA 칩에서 더 많은 소프트웨어를 바로 돌리는 구조이고, CUDA 와 NVIDIA 소프트웨어 도구를 쓰는 개발자가 2025 회계연도 590만 명에서 2026 회계연도 750만 명으로 늘었다. 그러나 매출의 절반 남짓을 내는 하이퍼스케일 고객은 자체 칩과 자체 소프트웨어를 함께 운용하고(Amazon 은 2026년 4월까지 12개월 동안 들인 AI 칩 210만 개의 절반 넘게가 Trainium), Anthropic 은 Trainium·TPU·NVIDIA GPU 로, Meta 는 광고 검색 엔진을 NVIDIA·AMD·MTIA 에서 함께 돌려, 같은 고객이 경쟁 칩을 병행해 쓴다. 그래서 핵심 고객 전체의 가치를 이 편익이 정한다고 보지 않았다."
+   ],
+   [
+    "전환비용은",
+    "전환비용은 '대체재가 있는데도 남는다는 근거가 있으나 수치 없음'이다. 자체 칩을 출하하는 하이퍼스케일 고객의 NVIDIA 매출이 2027 회계연도 3분기 $60,136M 으로 2분기 $48,710M 보다 늘었고, 자체 칩을 가진 Google Cloud·Microsoft Azure 에서도 Vera Rubin NVL72 랙이 돌고 있으며, Amazon 은 Trainium 을 늘리면서도 NVIDIA GPU 100만 개 넘게를 2026년부터 배치한다고 밝혔고, OpenAI 는 자체 가속기를 내면서 NVIDIA 가속기를 계속 널리 쓴다고 밝혔다. 그러나 순매출 유지율·이탈률은 공시되지 않고, 1년 넘는 계약의 잔여 이행의무가 2026-10-25 $3.9B 뿐이라 매출 대부분이 1년 이하 주문이며, 회사가 공급 제약을 겪는 중이라 남는 이유가 공급 부족일 수 있다(미확인). AI 모델이 경쟁 칩용 코드를 대신 짜면 코드를 옮기는 비용이 줄 수 있으나, 확인된 것은 시험이고 고객이 옮겨 간 실적이 아니라 칸을 바꾸지 않는다. Microsoft 가 2027년부터 Maia 를 주력 추론 시스템으로 삼겠다고 한 것은 계획이라 점수에 넣지 않는다. A 는 두 효과가 같아 4 다."
+   ],
+   [
+    "대체 공급은",
+    "대체 공급은 '대체재가 출하되나 격차가 남음'이다. 독립 측정 MLPerf Inference v6.1 에서 8-GPU GB300 이 같은 크기의 AMD MI355X 를 Llama 2 70B·Llama 3.1 8B 에서 앞섰지만(2차 보도), AMD 가 낸 비교에서는 MI355X 가 GPT-OSS-120B 에서 NVIDIA B200·B300 제출 결과를 앞서 격차가 벤치마크마다 다르다. SemiAnalysis 시험에서는 OpenAI 모델이 짠 코드를 쓴 AMD 칩이 공개 소프트웨어를 쓴 Blackwell 보다 최대 절반 비용으로 AI 모델을 돌렸으나, 두 칩에 모두 OpenAI 코드를 쓰면 Blackwell 이 앞선다는 추정이 함께 보도됐다(2차 보도). 같은 조건에서는 차이가 남아 있어 '격차 좁음'으로 내리지 않는다. AMD 는 랙 단위 제품 Helios 에서 다섯 고객이 작업을 돌리고 있다고 발표해 대체재가 출하되는 것은 분명하다. CUDA 로 쓴 코드는 경쟁 칩에서 그대로 돌지 않는다. 회사가 MLPerf Training·Endpoints 를 모두 휩쓸었다고 한 것은 회사 발표다. 매출 10% 이상 직접 고객이 자체 대체품을 출하하는지는 고객 이름이 공시되지 않아 확인하지 못했다(미확인). Google TPU·Amazon Trainium·Microsoft Maia 는 출하 중이지만 MLPerf 로 NVIDIA 와 견준 결과는 확정 근거에 없다."
+   ],
+   [
+    "D 시장 순위는",
+    "D 시장 순위는 반도체 매출(Gartner 연간 상위 10, 2025 잠정치)에서 NVIDIA 가 15.84% 로 1위이고 2위 Samsung 9.14% 의 1.73배라 3, E 점유율 방향은 2024년 11.69% 에서 2025년 15.84% 로 4.15%p 올라 4 다. Gartner 의 NVIDIA 값이 공시 매출의 약 58% 만 세므로 잰 점수를 58% 반영하고 나머지 42% 는 미확인 1.6 으로 채워 D 0.58 × 3 + 0.42 × 1.6 = 2.41, E 0.58 × 4 + 0.42 × 1.6 = 2.99 다. 연간 자료라 1년 늦다."
+   ]
+  ]
+ },
+ "up": {
+  "replace": [
+   [
+    "2027 회계연도 3분기 하이퍼스케일 매출은",
+    "2027 회계연도 3분기 하이퍼스케일(대형 클라우드와 소비자 인터넷 회사) 매출은 $60,136M 으로 2분기 $48,710M 보다 많다. [EV-nvidia-134, EV-nvidia-024]"
+   ]
+  ],
+  "add": [
+   "두 회사 칩에 모두 OpenAI 모델이 짠 코드를 쓰면 Blackwell 이 AMD 칩보다 비용에서 앞선다는 추정이 보도됐다(2차 보도). [EV-nvidia-168]"
+  ]
+ },
+ "down": {
+  "replace": [
+   [
+    "1년 넘는 계약의",
+    "1년 넘는 계약의 잔여 이행의무는 2026-07-26 현재 $3.2B 에 그친다. [EV-nvidia-071]"
+   ]
+  ],
+  "add": [
+   "SemiAnalysis 시험에서 OpenAI 모델이 짠 코드를 쓴 AMD 칩은 공개 소프트웨어를 쓴 Blackwell 보다 최대 절반 비용으로 AI 모델을 돌렸다(2차 보도). [EV-nvidia-168]",
+   "AMD 는 랙 단위 제품 Helios(MI450)에서 Anthropic·Meta·Microsoft·OpenAI·Oracle 이 모델과 작업을 돌리고 있다고 밝혔다(AMD 발표). [EV-nvidia-167]"
+  ]
+ },
+ "cite": [
+  "EV-nvidia-134",
+  "EV-nvidia-136",
+  "EV-nvidia-151",
+  "EV-nvidia-168",
+  "EV-nvidia-150",
+  "EV-nvidia-167"
+ ],
+ "reconfirm": [
+  "EV-nvidia-016",
+  "EV-nvidia-067",
+  "EV-nvidia-068",
+  "EV-nvidia-134",
+  "EV-nvidia-024",
+  "EV-nvidia-136",
+  "EV-nvidia-151",
+  "EV-amazon-066",
+  "EV-openai-074",
+  "EV-nvidia-129",
+  "EV-nvidia-168",
+  "EV-anthropic-038",
+  "EV-meta-062",
+  "EV-nvidia-071",
+  "EV-nvidia-023",
+  "EV-nvidia-150",
+  "EV-nvidia-093",
+  "EV-nvidia-130",
+  "EV-microsoft-070",
+  "EV-nvidia-167"
+ ],
+ "reason": "AMD 칩의 비용을 낮춘 시험과 Helios 가동을 내릴 근거로 더하고 두 칸은 유지한다"
+}

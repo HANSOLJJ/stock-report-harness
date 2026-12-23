@@ -1,0 +1,50 @@
+{
+  "company": "microsoft",
+  "factor": "F7",
+  "changes": {},
+  "judgment": {
+    "replace": [
+      [
+        "조달 의존 고객은 OpenAI",
+        "조달 의존 고객은 OpenAI 와 Anthropic 이다. OpenAI 는 2026-03-31 약정 자본 $122B 를 조달했고(회사 1차), 2026년 3분기 매출 약 $10.0B 에 영업손실 $10.9B 를 냈다는 투자자 자료 보도와 11월 초 $11B 를 추가로 닫고 나머지 자금을 모으고 있다는 보도가 있다(2차). 클라우드·컴퓨트 대금의 원천은 투자 유치와 차입이다. Anthropic 은 상장 제출본 손익계산서에서 2026년 4~6월 분기에 영업흑자를 냈지만 최근 1년(2025-10-01~2026-09-30) 전체로는 매출 $35,282M 에 영업손실 $4,096M 을 냈고, 2026-11-20 상장과 동시 사모로 순수입 약 $104.8B 를 조달했다. 2026년 1~9월 영업현금흐름은 +$6,569M 이지만 Azure 최소 약정 $47.2B 와 다른 컴퓨트 약정의 규모가 이를 크게 넘어 대금의 원천은 투자 유치와 차입이다."
+      ]
+    ]
+  },
+  "up": null,
+  "down": {
+    "replace": [
+      [
+        "OpenAI 의 2026년 2분기",
+        "OpenAI 의 2026년 3분기 매출은 약 $10.0B, 영업손실은 $10.9B 라는 투자자 자료 보도가 있다(2차). [EV-openai-191]"
+      ]
+    ],
+    "add": [
+      "OpenAI 는 올해 $45B 손실을 내는 속도이고 2026년 11월 초 $11B 를 닫은 자금 조달의 나머지를 모으는 데 어려움을 겪는다는 보도가 있다(2차). [EV-openai-192]"
+    ]
+  },
+  "cite": [
+    "EV-openai-191",
+    "EV-openai-192",
+    "EV-anthropic-232",
+    "EV-anthropic-233"
+  ],
+  "reconfirm": [
+    "EV-microsoft-014",
+    "EV-microsoft-033",
+    "EV-microsoft-045",
+    "EV-microsoft-046",
+    "EV-microsoft-048",
+    "EV-microsoft-075",
+    "EV-microsoft-109",
+    "EV-microsoft-110",
+    "EV-microsoft-125",
+    "EV-microsoft-126",
+    "EV-openai-034",
+    "EV-openai-191",
+    "EV-openai-192",
+    "EV-anthropic-232",
+    "EV-anthropic-235",
+    "EV-anthropic-242"
+  ],
+  "reason": "칸은 그대로다. OpenAI 의 손실과 자금 조달을 2026년 3분기 이후 값으로, Anthropic 의 영업손익을 최근 1년 값으로 맞춘다"
+}

@@ -1,0 +1,200 @@
+{
+  "company": "amazon",
+  "factor": "F4",
+  "changes": {
+    "cells": {
+      "power": {
+        "cell": "none",
+        "evidence_ids": [
+          "EV-amazon-097",
+          "EV-amazon-144"
+        ],
+        "note": "전력은 사 온다(Constellation 원전 20년 690MW 구매 계약). 소형 원자로 공동 개발은 최종 투자 결정 전이고, 전력을 만들어 파는 매출 줄이 없다"
+      },
+      "foundry": {
+        "cell": "none",
+        "evidence_ids": [
+          "EV-tsmc-035"
+        ],
+        "note": "Trainium3 는 TSMC N3 공정에서 만든다(2차 보도)"
+      },
+      "chip_design": {
+        "cell": "self",
+        "evidence_ids": [
+          "EV-amazon-063",
+          "EV-amazon-065",
+          "EV-amazon-064",
+          "EV-amazon-143"
+        ],
+        "note": "Trainium·Graviton·Nitro 를 설계해 EC2 로만 수익화한다. 고객 데이터센터 공급은 시험 단계이고 목표가 2027년 말이라 외부 판매 매출이 없다"
+      },
+      "systems": {
+        "cell": "self",
+        "evidence_ids": [
+          "EV-amazon-034",
+          "EV-amazon-033",
+          "EV-amazon-143"
+        ],
+        "note": "Trn3 UltraServer 를 설계해 자기 클라우드에서만 쓴다. Trainium 시스템의 고객 데이터센터 공급은 시험 단계다"
+      },
+      "cloud": {
+        "cell": "sold",
+        "evidence_ids": [
+          "EV-amazon-027",
+          "EV-amazon-074",
+          "EV-amazon-079"
+        ]
+      },
+      "dev_platform": {
+        "cell": "sold",
+        "evidence_ids": [
+          "EV-amazon-072",
+          "EV-amazon-025",
+          "EV-amazon-068"
+        ],
+        "note": "SageMaker·Bedrock·AgentCore 를 서비스로 판다. 매출은 AWS 줄 안에 있다"
+      },
+      "data_platform": {
+        "cell": "sold",
+        "ai_chain": "yes",
+        "evidence_ids": [
+          "EV-amazon-100",
+          "EV-amazon-074"
+        ],
+        "note": "S3 Vectors 같은 저장·데이터 서비스를 RAG·에이전트 앱에 데이터를 대는 기능으로 판다. 매출은 AWS 줄 안에 있다"
+      },
+      "model": {
+        "cell": "sold",
+        "evidence_ids": [
+          "EV-amazon-061",
+          "EV-amazon-141",
+          "EV-amazon-030"
+        ],
+        "note": "자체 모델 Nova 와 Ergo 를 Bedrock 에서 팔고 범용 비서 Alexa+ 를 월 $19.99 에 판다. 남의 모델 재판매는 세지 않는다"
+      },
+      "application": {
+        "cell": "sold",
+        "evidence_ids": [
+          "EV-amazon-070",
+          "EV-amazon-069"
+        ],
+        "note": "AI 상담 도구 Amazon Connect(연 환산 $10억)와 코딩 에이전트 Kiro 를 판다. 매출은 AWS 줄 안에 있다"
+      },
+      "user_platform": {
+        "cell": "sold",
+        "ai_chain": "yes",
+        "evidence_ids": [
+          "EV-amazon-082",
+          "EV-amazon-088",
+          "EV-amazon-089"
+        ],
+        "note": "상점·판매자 장터·광고·Prime 에 AI 쇼핑 비서를 대규모로 출시했고 사용자 지표가 있다"
+      },
+      "device": {
+        "cell": "sold",
+        "ai_chain": "yes",
+        "evidence_ids": [
+          "EV-amazon-106",
+          "EV-amazon-098",
+          "EV-amazon-099"
+        ],
+        "note": "자체 설계 칩 AZ3(AI 가속기 포함)를 담은 Echo Dot Max 가 기기 안에서 대화 감지를 하고, Alexa+ 를 담은 Fire TV·Alexa Tablet 도 판다. 기기 매출은 온라인 스토어 줄 안에 있다. Alexa+ 의 대화 생성이 기기 안에서 도는지는 미확인"
+      }
+    },
+    "non_ai_margin": 0.0681,
+    "non_ai_margin_basis": "AI 무관 매출 줄이 속한 North America·International 두 세그먼트의 최근 1년(2025-10-01~2026-09-30) 영업이익 합 ÷ 매출 합 = (37,585 + 5,761) ÷ (460,255 + 175,818) = 43,346 ÷ 636,073 = 6.81%. 원문은 2026-10-29 8-K Ex.99.1 의 Segments 보충표 TTM 줄 Q3 2026 열이다. 영업이익 합은 회사 전체 104,366 에서 AWS 네 분기 합 61,020(12,465 + 14,161 + 16,621 + 17,773)을 뺀 값과 같고, 매출 합은 AWS 를 뺀 매출 줄 합과 같다",
+    "non_ai_margin_evidence": [
+      "EV-amazon-081",
+      "EV-amazon-120"
+    ]
+  },
+  "judgment": {
+    "replace": [
+      [
+        "Amazon ④ 는 수직계열화 8, 다각화 7.98, 그 분야의 힘 0.62 를 더한 16.60 을 정수로 반올림해 17 이다. AI 사슬 조건을 채운 칸은 AI 칩 설계·시스템(자체 사용 각 0.5)과 클라우드·개발 플랫폼·데이터 플랫폼·모델·응용·사용자 플랫폼·기기(판매 각 1)로 칸 값 합 8 이 문턱 8 에 닿아 수직계열화는 최고 8 이다. AI 무관 매출 몫 79.76% 는 79.76 ÷ 80 × 8 = 7.98 이고, AI 무관 부문 영업이익률 6.22% 는 6.22 ÷ 40 × 4 = 0.62 다. 주 층은 층 매출 몫 76.0% 의 사용자 플랫폼이다.",
+        "Amazon ④ 는 수직계열화 8, 다각화 7.98, 그 분야의 힘 0.68 을 더한 16.66 을 정수로 반올림해 17 이다. AI 사슬 조건을 채운 칸은 AI 칩 설계·시스템(자체 사용 각 0.5)과 클라우드·개발 플랫폼·데이터 플랫폼·모델·응용·사용자 플랫폼·기기(판매 각 1)로 칸 값 합 8 이 문턱 8 에 닿아 수직계열화는 최고 8 이다. AI 무관 매출 몫 79.76% 는 79.76 ÷ 80 × 8 = 7.98 이고, 그 분야의 힘은 AI 무관 부문 영업이익률 6.81% 의 이익률 점수 0.68(6.81 ÷ 40 × 4)에 몫 배수 0.997(79.76 ÷ 80)을 곱한 0.68 이다. 주 층은 층 매출 몫 76.0% 의 사용자 플랫폼이다."
+      ],
+      [
+        "AI 무관 여부는 누가 왜 돈을 내는지로 갈랐다. 상품 구매·판매자 수수료·광고 구매·소비자 구독·매장 구매는 AI 호황과 상관없는 수요라 AI 무관이다. 기타 줄에 적힌 배송·의료·영상 라이선스·제휴 카드도 AI 무관이다. AWS 는 범용 연산과 AI 연산이 섞여 있고 그 비율이 공시되지 않아 줄 전체를 AI 수요로 센다. AWS 매출이 1년 사이 다른 줄보다 빨리 늘어 AI 무관 몫이 80% 아래로 내려왔다.",
+        "AI 무관 여부는 누가 왜 돈을 내는지로 갈랐다. 상품 구매·판매자 수수료·광고 구매·소비자 구독·매장 구매는 AI 호황과 상관없는 수요라 AI 무관이다. 기타 줄에 적힌 배송·의료·영상 라이선스·제휴 카드도 AI 무관이다. AWS 는 범용 연산과 AI 연산이 섞여 있고 그 비율이 공시되지 않아 줄 전체를 AI 수요로 센다. 그래서 AI 무관 몫은 79.76% 로 만점 기준인 80% 에 조금 못 미친다."
+      ],
+      [
+        "AI 칩 설계와 시스템은 자체 사용이다. Trainium·Graviton·Nitro 와 Trn3 UltraServer 를 설계해 EC2 로만 수익화하고, 칩·랙의 제3자 판매는 앞으로의 가능성으로만 언급했다. AWS AI Factories 가 Trainium·NVIDIA GPU 를 고객 구내에 두고 Bedrock 으로 Claude 를 내는 것은 서비스 수준 계약을 건 AWS 서비스라 칩 판매가 아니고 클라우드 칸이 센다. 반도체 제조는 없음이다(Trainium3 는 TSMC 공정, 2차 보도).",
+        "AI 칩 설계와 시스템은 자체 사용이다. Trainium·Graviton·Nitro 와 Trn3 UltraServer 를 설계해 EC2 로만 수익화한다. Trainium 시스템을 고객 데이터센터에 넣는 일은 외부 환경에서 시험하는 단계이고 회사의 공급 목표가 2027년 말이라, 하드웨어를 남에게 넘기고 인식한 매출이 없다. AWS AI Factories 가 Trainium·NVIDIA GPU 를 고객 구내에 두고 Bedrock 으로 Claude 를 내는 것은 서비스 수준 계약을 건 AWS 서비스라 칩 판매가 아니고 클라우드 칸이 센다. 반도체 제조는 없음이다(Trainium3 는 TSMC 공정, 2차 보도)."
+      ],
+      [
+        "전력은 없음이다. Constellation 원전에서 20년 동안 690MW 를 사는 계약처럼 Amazon 은 전력을 사는 쪽이고 전력을 만들어 파는 매출 줄이 없다.",
+        "전력은 없음이다. Constellation 원전에서 20년 동안 690MW 를 사는 계약처럼 Amazon 은 전력을 사는 쪽이고 전력을 만들어 파는 매출 줄이 없다. Vistra·X-energy 와 함께 펜실베이니아에 최대 960MW 소형 원자로를 짓는 공동 개발은 최종 투자 결정 전의 계획이라 세지 않는다."
+      ],
+      [
+        "AI 무관 부문 영업이익률은 AI 무관 매출 줄이 속한 North America·International 두 세그먼트의 최근 1년 영업이익을 매출로 나눈 값이다. 확정 근거에 있는 세그먼트 최근 1년 값은 2026-06-30 기준(영업이익 $39,031M ÷ 매출 $627,276M = 6.22%)이라 그 값을 쓴다. 2026-09-30 기준 세그먼트 최근 1년 값은 확정 근거로 올라 있지 않아 쓰지 않았고(미확인), 매출 줄 기간과 이익률 기간이 한 분기 어긋난다. 이익률이 몇 %p 달라져도 그 분야의 힘은 0.1 안쪽으로 움직여 정수 점수는 같다(계산).",
+        "AI 무관 부문 영업이익률은 AI 무관 매출 줄이 속한 North America·International 두 세그먼트의 최근 1년(2025-10-01~2026-09-30) 영업이익을 매출로 나눈 값이다. 2026년 3분기 실적 발표(8-K Ex.99.1)의 세그먼트 보충표에서 최근 1년 영업이익은 North America $37,585M·International $5,761M, 매출은 $460,255M·$175,818M 이라 $43,346M ÷ $636,073M = 6.81% 다(계산). 두 세그먼트 매출 합은 AWS 를 뺀 매출 줄 합과 같고, 영업이익 합은 회사 전체 최근 1년 영업이익 $104,366M 에서 AWS $61,020M 을 뺀 값과 같다. 매출 줄과 이익률의 기간이 같다. AWS 를 뺀 두 세그먼트에는 광고처럼 이익률이 높은 사업과 배송 비용이 큰 상점이 섞여 있고 줄별 이익은 공시되지 않는다."
+      ]
+    ]
+  },
+  "up": {
+    "replace": [
+      [
+        "Alexa+ 를 넣은 Alexa Tablet 세 기종을 2026-10-14 미국에서 출하한다. [EV-amazon-098]",
+        "Amazon 은 Alexa+ 를 넣은 Alexa Tablet 세 기종을 2026-10-08 판매하기 시작했고 미국 출하일을 2026-10-14 로 밝혔다. [EV-amazon-098]"
+      ],
+      [
+        "Bedrock 에 자체 Nova 모델을 포함한 20개 넘는 관리형 모델을 더했다. [EV-amazon-061]",
+        "Bedrock 은 자체 Nova 모델을 포함한 20개 넘는 관리형 모델을 더했고, 자체 모델 Ergo 를 입력 100만 토큰당 $1·출력 $3 에 판다. [EV-amazon-061, EV-amazon-141]"
+      ]
+    ]
+  },
+  "down": {
+    "replace": [
+      [
+        "Amazon 은 칩을 EC2 로만 수익화하고 칩·랙의 제3자 판매는 앞으로의 가능성으로만 언급했다. [EV-amazon-063, EV-amazon-065]",
+        "Amazon 은 2026년 4월 주주서한에서 칩을 EC2 로만 수익화한다고 밝혔고, 고객 데이터센터에 넣을 Trainium 시스템은 외부 환경에서 시험 중이며 공급 목표는 2027년 말이다. [EV-amazon-063, EV-amazon-143]"
+      ],
+      [
+        "Amazon 은 Constellation 원전에서 20년 동안 690MW 를 사는 계약을 맺어 전력을 사는 쪽이다. [EV-amazon-097]",
+        "Amazon 은 Constellation 원전에서 20년 동안 690MW 를 사는 계약을 맺어 전력을 사는 쪽이고, 소형 원자로 공동 개발은 최종 투자 결정 전이다. [EV-amazon-097, EV-amazon-144]"
+      ],
+      [
+        "North America·International 두 세그먼트의 2026-06-30 기준 최근 1년 영업이익은 $33,651M·$5,380M 으로 매출 $453,670M·$173,606M 에 견줘 얇다. [EV-amazon-090]",
+        "North America·International 두 세그먼트의 2026-06-30 까지 1년 영업이익은 $33,651M·$5,380M 으로, 매출 $453,670M·$173,606M 의 6.2% 에 그친다(계산). [EV-amazon-090]"
+      ]
+    ]
+  },
+  "cite": [
+    "EV-amazon-141",
+    "EV-amazon-143",
+    "EV-amazon-144",
+    "EV-amazon-081"
+  ],
+  "reconfirm": [
+    "EV-amazon-030",
+    "EV-amazon-034",
+    "EV-amazon-061",
+    "EV-amazon-063",
+    "EV-amazon-064",
+    "EV-amazon-065",
+    "EV-amazon-070",
+    "EV-amazon-072",
+    "EV-amazon-074",
+    "EV-amazon-080",
+    "EV-amazon-081",
+    "EV-amazon-082",
+    "EV-amazon-088",
+    "EV-amazon-089",
+    "EV-amazon-090",
+    "EV-amazon-097",
+    "EV-amazon-098",
+    "EV-amazon-099",
+    "EV-amazon-100",
+    "EV-amazon-106",
+    "EV-amazon-120",
+    "EV-amazon-123",
+    "EV-amazon-127",
+    "EV-amazon-129",
+    "EV-amazon-141",
+    "EV-amazon-143",
+    "EV-amazon-144",
+    "EV-tsmc-035"
+  ],
+  "reason": "AI 무관 부문 이익률을 매출 줄과 같은 2026-09-30 까지의 최근 1년 값으로 맞추고, 칩·시스템·전력·모델 칸의 근거를 새로 확인한 사실로 고친다. 보유표 칸 값은 그대로다"
+}

@@ -1,0 +1,44 @@
+{
+ "company": "apple",
+ "factor": "F2",
+ "layer": "user_platform",
+ "changes": {},
+ "judgment": {
+  "replace": [
+   [
+    "패러다임 적응은 미확인",
+    "패러다임 적응은 미확인이다. iOS 로 Apple Intelligence 를 내놓고 개발자가 Foundation Models 프레임워크(Apple 의 AI 모델을 앱에 넣는 개발 도구)로 기기 안 모델과 Private Cloud Compute 서버 모델을 쓰게 했으며, 중국 본토에서는 Alibaba 의 모델 Qwen 을 Siri·글쓰기 도구·비주얼 인텔리전스에 넣어 출시했다는 보도가 있다. 제품은 냈지만 그 기능을 쓰는 사용자 수나 앱 수 같은 채택 지표는 확정 근거에 하나도 없다. iOS 27.3 부터 유료 iCloud+ 요금제가 사용 한도를 늘려 주지만 그 가입자 수도 공시되지 않았다. 활성 기기 수나 기기 판매량은 AI 기능의 이용자 수가 아니라 쓰지 않는다."
+   ]
+  ]
+ },
+ "up": null,
+ "down": {
+  "replace": [
+   [
+    "서버 모델 기능에는",
+    "서버 모델 기능에는 하루 사용 한도가 있고, iOS 27.3 부터 한도를 늘리려면 조건에 맞는 유료 iCloud+ 요금제가 필요하다. [EV-apple-132, EV-apple-131]"
+   ]
+  ],
+  "drop": [
+   "10-K 는 클라우드 서비스가",
+   "회사는 서버 모델 기능에"
+  ]
+ },
+ "cite": [
+  "EV-apple-131",
+  "EV-apple-132"
+ ],
+ "reconfirm": [
+  "EV-apple-011",
+  "EV-apple-037",
+  "EV-apple-050",
+  "EV-apple-051",
+  "EV-apple-105",
+  "EV-apple-120",
+  "EV-apple-128",
+  "EV-apple-129",
+  "EV-apple-131",
+  "EV-apple-132"
+ ],
+ "reason": "이용자 지표가 여전히 없어 미확인을 유지하고, 유료 한도 확장이 시행된 현재 상태로 문장을 고친다"
+}

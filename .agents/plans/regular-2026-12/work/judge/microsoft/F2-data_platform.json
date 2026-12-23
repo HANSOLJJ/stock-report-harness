@@ -1,0 +1,30 @@
+{
+  "company": "microsoft",
+  "factor": "F2",
+  "layer": "data_platform",
+  "changes": {},
+  "judgment": [
+    "데이터 플랫폼 ② 는 성능 도약을 잴 독립 측정이 없는 층이라 (패러다임 적응 미확인 2 + 표준 선점 0) × 2 = 4 다. 이 층의 매출 줄은 SQL Server·Windows Server 등 서버 제품과 온프레미스 Office·Windows 라이선스를 파는 Productivity and server licensing 으로 매출의 10.7% 다.",
+    "패러다임 적응은 미확인이다. AI 기능을 담은 데이터베이스 SQL Server 2025 를 냈지만 그 AI 기능을 쓰는 고객 수나 사용량은 확정 근거에 없다. 회사가 밝힌 활성 데이터베이스 10만 개(2025-11)와 클라우드 가상 서버에서의 도입이 이전 버전의 2배를 넘는다는 값(2026-01)은 새 버전 전체의 도입 수이고 1년 전 같은 정의의 값과 견준 배수도 아니라 AI 채택 지표로 쓰지 않는다.",
+    "데이터 분석 플랫폼 Fabric 의 매출은 Azure 줄에 들어 있어 Fabric 의 고객 증가는 클라우드 층의 사실이고 이 층의 근거로 쓰지 않는다.",
+    "같은 층의 Oracle·Palantir·Alphabet 도 AI 기능만의 채택 지표가 없어 미확인으로 매긴다.",
+    "표준 선점은 0 이다. 이 층에서 최근 2년 안에 새로 퍼진 Microsoft 규격은 확정 근거에 없다."
+  ],
+  "up": [
+    "SQL Server 2025 는 벡터 임베딩·텍스트 분할·벡터 색인 같은 AI 기능을 데이터베이스 엔진에 넣어 2025-11-18 일반 공개됐다. [EV-microsoft-139]"
+  ],
+  "down": null,
+  "cite": [
+    "EV-microsoft-084",
+    "EV-microsoft-086",
+    "EV-microsoft-139",
+    "EV-microsoft-140"
+  ],
+  "reconfirm": [
+    "EV-microsoft-084",
+    "EV-microsoft-086",
+    "EV-microsoft-139",
+    "EV-microsoft-140"
+  ],
+  "reason": "Fabric 매출은 클라우드 층의 줄에 있어 이 층의 근거에서 뺀다. SQL Server 2025 의 AI 기능 출시를 올릴 근거로 넣고 채택은 미확인으로 둔다"
+}

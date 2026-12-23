@@ -1,0 +1,20 @@
+{
+  "company": "oracle",
+  "factor": "F1",
+  "business": "software",
+  "changes": {},
+  "judgment": null,
+  "up": null,
+  "down": null,
+  "reconfirm": [
+    "EV-oracle-026",
+    "EV-oracle-040",
+    "EV-oracle-041",
+    "EV-oracle-053",
+    "EV-oracle-080",
+    "EV-oracle-081",
+    "EV-oracle-093",
+    "EV-oracle-114"
+  ],
+  "reason": "2분기 10-Q 의 소프트웨어 매출($5,637M, 1년 전 $5,877M)이 문장의 값과 같아 입력과 문장을 그대로 둔다"
+}

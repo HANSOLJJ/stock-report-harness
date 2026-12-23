@@ -1,0 +1,36 @@
+{
+  "company": "microsoft",
+  "factor": "F2",
+  "layer": "application",
+  "changes": {},
+  "judgment": {
+    "replace": [
+      [
+        "패러다임 적응은 '새 판용",
+        "패러다임 적응은 '새 판용 제품을 냈고 채택 지표가 1년 사이 두 배 이상'이다. 회사가 '업무의 새 운영체제'로 내세운 AI 비서 Copilot 의 일간 사용자가 2026년 7~9월 분기에 1년 전보다 5배 넘게 늘었다(회사 발표). '5배 넘게'의 하한인 배수 5.0 은 만점 문턱 4배를 넘어 5 다. 이 Copilot 은 상업용과 소비자용을 하나로 합친 제품이라 이 수치에는 소비자 사용자도 들어 있다. 5만 좌석 넘게 쓰는 고객 수도 1년 사이 8배 넘게 늘었다고 회사가 밝혔다. 유료 Microsoft 365 Copilot 좌석 수는 이 분기에 새로 공시되지 않았다."
+      ],
+      [
+        "표준 선점은 0 이다.",
+        "표준 선점은 0 이다. 응용 층에서 최근 2년 안에 새로 퍼진 Microsoft 규격은 확정 근거에 없다. OpenAI Codex·Anthropic Claude Code·Meta Muse 가 채택하고 있다고 Microsoft 가 발표한 Microsoft Execution Containers(에이전트를 격리해 돌리는 실행 도구)는 에이전트를 돌리는 도구라 개발 플랫폼 층의 일로 읽는다. 세 회사 제품에 지원이 출시됐는지는 미확인이다."
+      ]
+    ]
+  },
+  "up": null,
+  "down": null,
+  "cite": [
+    "EV-microsoft-119",
+    "EV-microsoft-120",
+    "EV-microsoft-122"
+  ],
+  "reconfirm": [
+    "EV-microsoft-005",
+    "EV-microsoft-006",
+    "EV-microsoft-031",
+    "EV-microsoft-087",
+    "EV-microsoft-093",
+    "EV-microsoft-119",
+    "EV-microsoft-120",
+    "EV-microsoft-122"
+  ],
+  "reason": "채택 배수 5.0 과 점수는 그대로다. 배수가 만점 문턱을 넘는다는 계산을 문장에 밝힌다"
+}

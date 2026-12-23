@@ -1,0 +1,26 @@
+{
+  "company": "alphabet",
+  "factor": "F3",
+  "layer": "chip_design",
+  "changes": {},
+  "judgment": {
+    "replace": [
+      [
+        "가속도는 자료 없음",
+        "가속도는 자료 없음이다. TPU 판매 매출은 따로 공시되지 않고, TPU 를 쓰는 고객 수(100곳 가까이)는 한 시점의 값뿐이라 성장 배수를 만들 수 없다."
+      ]
+    ]
+  },
+  "up": null,
+  "down": null,
+  "cite": [
+    "EV-alphabet-171"
+  ],
+  "reconfirm": [
+    "EV-alphabet-076",
+    "EV-alphabet-146",
+    "EV-alphabet-171",
+    "EV-nvidia-038"
+  ],
+  "reason": "근거를 다시 읽어 같은 방식·이미 따라 함·자료 없음을 유지한다"
+}

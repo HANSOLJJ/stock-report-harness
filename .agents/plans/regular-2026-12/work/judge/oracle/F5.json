@@ -1,0 +1,139 @@
+{
+  "company": "oracle",
+  "factor": "F5",
+  "changes": {
+    "fronts": [
+      {
+        "name": "미국 OCI 관련 증권 집단소송",
+        "nature": "cost",
+        "status": "ongoing",
+        "jurisdiction": "US",
+        "remedy_in_progress": "no",
+        "evidence_ids": [
+          "EV-oracle-065"
+        ]
+      },
+      {
+        "name": "네덜란드 데이터 관리 플랫폼 개인정보 집단소송",
+        "nature": "cost",
+        "status": "ongoing",
+        "jurisdiction": "Netherlands",
+        "remedy_in_progress": "no",
+        "evidence_ids": [
+          "EV-oracle-066"
+        ]
+      },
+      {
+        "name": "미국의 첨단 연산 서비스 제한 규칙",
+        "nature": "cost",
+        "status": "ongoing",
+        "jurisdiction": "US",
+        "remedy_in_progress": "yes",
+        "evidence_ids": [
+          "EV-oracle-098",
+          "EV-oracle-099",
+          "EV-nvidia-143"
+        ]
+      },
+      {
+        "name": "OCI 신규 고객 Google 의 Google Cloud 연산 판매",
+        "nature": "structural_unknown",
+        "status": "ongoing",
+        "evidence_ids": [
+          "EV-oracle-077",
+          "EV-alphabet-158",
+          "EV-oracle-096",
+          "EV-oracle-105",
+          "EV-amazon-148"
+        ]
+      }
+    ]
+  },
+  "judgment": {
+    "replace": [
+      [
+        "Oracle ⑤ 는 중립점",
+        "Oracle ⑤ 는 중립점 12 + 동맹 3 + 적대 −6.4 = 8.6 을 정수로 반올림해 9 다. 동맹은 지분 동맹 2(TikTok 미국 합작법인 한 곳)와 상업 동맹 폭 1(OpenAI·미국 정부 두 상대)이다. 적대는 비용형 전선 셋에 기본 −2, 사업 방식을 바꾸게 하는 조치 진행 −2 를 더한 −4 이고(관할은 미국·네덜란드 둘이라 관할 감점은 없다), 구조형인지 미확인인 전선이 하나(Google) 있다. 그 전선을 구조형으로 세면 −8, 빼고 세면 −4 라 나쁜 쪽부터 40% 간 −6.4 다."
+      ],
+      [
+        "TikTok USDS Joint Venture 는",
+        "TikTok USDS Joint Venture 는 지분 동맹이다. Oracle 은 이 합작법인 지분 15% 를 지분법으로 갖고, 2026-11-30 비시장성 투자 $2.5B 의 대부분이 이 합작법인 몫이다(2분기 10-Q 주석 1). 합작법인은 미국 사용자 데이터와 추천 알고리즘을 Oracle 의 미국 클라우드 환경에서 운영하고(합작법인 설립 발표), Oracle 은 TikTok 을 용량을 늘려 맞출 OCI 최대 계약 고객으로 들었다. 이 지분 관계는 ⑦ 세로축의 근거이기도 하다."
+      ],
+      [
+        "세지 않은 관계:",
+        "세지 않은 관계는 다음과 같다. Google·Meta 의 신규 OCI 계약과 NVIDIA·AMD 의 OCI 용량 계약은 지분·공동개발·재판매·수수료 분배가 걸리지 않은 판매다. Oracle 이 Gemini 를 OCI 에서 되팔고 Google 이 Oracle 데이터베이스를 Google Cloud 에서 되파는 상호 재판매와 Meta 모델의 공급은, 상대가 자기 클라우드나 데이터베이스를 출하하거나 다른 곳에도 모델을 내어 떠날 수 있어 동맹이나 경쟁사 편입으로 세지 않는다. Google 의 TPU 클러스터를 OCI 에 두는 일은 계획이다. xAI Grok·OpenAI·Cohere 모델을 OCI 와 Fusion 에 싣는 것은 Oracle 이 사 오는 조달이다. AWS·Azure·Google Cloud 안에서 Oracle 데이터베이스를 파는 멀티클라우드는 세 회사가 자체 데이터베이스를 출하해 떠날 수 있어 동맹이 아니고, Oracle 이 경쟁사 클라우드에 들어간 방향이라 경쟁사 편입도 아니다. 받은 투자와 금액은 세지 않는다."
+      ],
+      [
+        "비용형 전선은 둘",
+        "비용형 전선은 셋이다. 첫째, 미국 정부가 2026-11 지정 지역에 본사를 둔 고객에게 첨단 연산 서비스를 제공하는 것을 제한하는 규칙을 냈고, Oracle 은 이 규칙 때문에 일부 계약을 취소하거나 서비스 중단을 예상해 RPO(계약했지만 아직 인식하지 않은 매출)에서 뺐으며 고객 선수금 $13.3B 를 돌려줘야 한다. 90일 유예 동안 남은 계약의 검토와 승인 신청이 이어진다(2분기 10-Q). 파는 길을 막는 판매 제한이 효력을 가져 사업 방식을 바꾸게 하는 조치가 진행 중인 것으로 읽는다. NVIDIA ⑤ 도 같은 수출 통제를 파는 쪽의 비용형·조치 진행으로 세고, Alibaba 는 사는 쪽이라 ⑧ 에서 읽는다. 둘째, 클라우드 인프라 사업에 관한 허위·오도 진술을 주장하는 주주 집단소송이 델라웨어 연방지법에 걸려 있다(2026-07-14 수정 소장). 셋째, Oracle 의 데이터 관리 플랫폼이 GDPR 을 어겼다는 네덜란드 집단소송이 2026-07-17 대법원 파기환송으로 항소법원에서 다시 진행되고 2026-12-08 원고 답변서가 제출됐다. 두 소송은 손해배상 청구라 그 자체로는 구제 조치가 없다."
+      ],
+      [
+        "구조형인지 미확인인 전선은 둘",
+        "구조형인지 미확인인 전선은 Google 하나다. Oracle 은 2027 회계연도 2분기에 Google·Meta 등과 신규 클라우드 인프라 계약 $42B 를 맺었고 Google 이 OCI 에서 GPU 클러스터를 빌린다고 밝혔다. Google 은 Google Cloud 로 같은 GPU·TPU 연산을 파는 세계 3위 클라우드 회사라 Oracle 에게서 사는 연산의 대체품을 스스로 낸다. 이 계약은 10% 이상 고객이 없다는 공시의 기간(2026-05-31 에 끝남) 뒤에 맺어졌고 Google 몫이 공시되지 않아, Google 이 주요 고객인지 확정하지 못했다(미확인). SpaceX ⑤ 가 컴퓨트 고객이면서 클라우드를 파는 Google 을 같은 성격의 전선으로 세는 것과 같은 잣대다. Google 쪽에서 Oracle 은 연산을 사 오는 상대이므로 Alphabet 은 ⑧ 약정 축에서 읽는다. 읽는 칸이 다른 이유는 관계의 종류(고객인가 공급자인가)다."
+      ],
+      [
+        "넣지 않은 고객:",
+        "그 밖에 넣지 않은 고객은 다음과 같다. Meta 의 자체 데이터센터는 클라우드로 팔지 않는 자기 용도이고, Alphabet ⑤ 도 Meta 의 Google Cloud 칩 임차를 단순 매매로 읽는다. Tencent 와의 약 $70억 연산 임대 계약은 Oracle 이 취소했다는 보도가 있어 진행 중인 고객 관계로 세지 않는다. OpenAI·NVIDIA·AMD 는 자체 클라우드를 팔지 않는다. Microsoft 는 Azure 로 연산을 팔지만, 확정 근거에 있는 Microsoft 의 OCI 연산 계약은 대형 GPU 클러스터 하나이고 Microsoft 가 이를 갱신하지 않아 끝났다. 이어지는 Microsoft 의 OCI 연산 구매가 확정 근거에 없어 진행 중인 전선으로 세지 않는다. Microsoft 쪽에서 이 사건은 외부 용량 약정 하나가 끝난 일이라 Microsoft ⑧ 약정 축에서 읽는다."
+      ],
+      [
+        "최대 파트너 OpenAI 와의 긴장",
+        "최대 파트너 OpenAI 와의 긴장은 확정 근거로 가르지 못했다(미확인). 경영진은 OpenAI 에 연산을 공급하고 RPO 에 반영하는 데 자신이 있다고 말했지만 Oracle 쪽의 말이다. 긴장은 구조형 전선이 둘 이상일 때만 점수를 가르므로 지금 점수에는 닿지 않는다."
+      ]
+    ],
+    "add": [
+      "xAI(SpaceX)는 전선으로 세지 않는다. SpaceX 는 2026년 2분기부터 클라우드 서비스를 팔아 Oracle 에게서 사는 GPU 연산의 대체품을 스스로 내지만, 구조형은 그 고객이 주요 고객일 때만 선다. 주요 고객은 공시된 가장 최근 기간에 회사 전체 인식 매출의 10% 이상을 낸 고객으로 읽는다. 10-K 는 2024~2026 회계연도에 그런 고객이 없다고 밝혔고, Oracle 은 2026-02 에 이미 xAI 를 OCI 최대 고객 가운데 하나로 들어 xAI 는 그 기간 안의 고객이다. Anthropic ⑤ 가 10% 초과 고객이 없다는 공시로 Cursor 를 뺀 것과 같은 잣대다. 이 공시의 기간은 2026-05-31 에 끝나고 2분기 10-Q 에는 10% 고객 문장이 없어, 그 뒤 xAI 의 몫은 미확인이다. 다음 제출본이 xAI 를 10% 이상 고객으로 적으면 구조형 전선으로 센다."
+    ]
+  },
+  "up": null,
+  "down": {
+    "replace": [
+      [
+        "Oracle 은 2027 회계연도 2분기에",
+        "Oracle 은 2027 회계연도 2분기에 Google·Meta 등과 신규 클라우드 인프라 계약 $42B 를 맺었고, Google 은 OCI 에서 GPU 클러스터를 빌린다. [EV-oracle-077, EV-oracle-096, EV-oracle-105]"
+      ],
+      [
+        "Google 은 2026년 2분기",
+        "Google 은 2026년 3분기 세계 클라우드 인프라 점유율 16% 로 3위다. [EV-amazon-148]"
+      ]
+    ],
+    "drop": [
+      "SpaceX 는 2026년 2분기 고객에게"
+    ],
+    "first": [
+      "미국 정부는 2026-11 지정 지역에 본사를 둔 고객에게 첨단 연산 서비스를 제공하는 것을 제한하는 규칙을 냈고, Oracle 은 취소했거나 서비스 중단을 예상하는 계약을 RPO 에서 뺐다. [EV-oracle-098]",
+      "이 규칙에 따른 조치로 Oracle 이 돌려줘야 하는 고객 선수금은 유동 $6.5B 와 비유동 $6.8B 다. [EV-oracle-099]"
+    ]
+  },
+  "cite": [
+    "EV-oracle-098",
+    "EV-oracle-099",
+    "EV-nvidia-143",
+    "EV-oracle-105",
+    "EV-amazon-148",
+    "EV-oracle-043",
+    "EV-oracle-107",
+    "EV-oracle-108"
+  ],
+  "reconfirm": [
+    "EV-oracle-009",
+    "EV-oracle-030",
+    "EV-oracle-043",
+    "EV-oracle-065",
+    "EV-oracle-066",
+    "EV-oracle-075",
+    "EV-oracle-077",
+    "EV-oracle-096",
+    "EV-oracle-098",
+    "EV-oracle-099",
+    "EV-oracle-105",
+    "EV-oracle-106",
+    "EV-oracle-107",
+    "EV-oracle-108",
+    "EV-spacex-xai-068",
+    "EV-nvidia-143",
+    "EV-openai-082",
+    "EV-amazon-148",
+    "EV-oracle-042"
+  ],
+  "reason": "첨단 연산 서비스 제한 규칙을 비용형·조치 진행 전선으로 더하고, 10% 이상 고객이 없다는 공시로 xAI 를 구조형 미확인 전선에서 뺀다"
+}

@@ -1,0 +1,168 @@
+{
+  "company": "microsoft",
+  "factor": "F5",
+  "changes": {
+    "fronts": [
+      {
+        "name": "NYT 저작권 소송(Microsoft·OpenAI 공동 피고, MDL No. 3143)",
+        "nature": "cost",
+        "status": "ongoing",
+        "jurisdiction": "US",
+        "remedy_in_progress": "no",
+        "evidence_ids": [
+          "EV-openai-162",
+          "EV-openai-044",
+          "EV-openai-198"
+        ]
+      },
+      {
+        "name": "지역신문 약 400곳의 저작권 소송(MDL No. 3143 병합)",
+        "nature": "cost",
+        "status": "ongoing",
+        "jurisdiction": "US",
+        "remedy_in_progress": "no",
+        "evidence_ids": [
+          "EV-openai-045",
+          "EV-openai-046"
+        ]
+      },
+      {
+        "name": "AI·Copilot 진술 관련 증권 집단소송",
+        "nature": "cost",
+        "status": "ongoing",
+        "jurisdiction": "US",
+        "remedy_in_progress": "no",
+        "evidence_ids": [
+          "EV-microsoft-104"
+        ]
+      },
+      {
+        "name": "미 노동부 영주권 노동 인증 프로그램 참여 정지",
+        "nature": "cost",
+        "status": "ongoing",
+        "jurisdiction": "US",
+        "remedy_in_progress": "yes",
+        "evidence_ids": [
+          "EV-microsoft-041"
+        ]
+      },
+      {
+        "name": "EU 디지털시장법 Azure 게이트키퍼 지정(2026-12-08, 6개월 이행 기한)",
+        "nature": "cost",
+        "status": "ongoing",
+        "jurisdiction": "EU",
+        "remedy_in_progress": "no",
+        "evidence_ids": [
+          "EV-microsoft-127",
+          "EV-amazon-128",
+          "EV-amazon-134",
+          "EV-microsoft-039"
+        ]
+      },
+      {
+        "name": "이탈리아 경쟁당국의 게임 소비자 보호 조사(EU 소비자보호협력망의 게임 내 가상화폐 조사, Xbox Game Pass 클라우드 게임 시간 제한 조사)",
+        "nature": "cost",
+        "status": "ongoing",
+        "jurisdiction": "Italy",
+        "remedy_in_progress": "no",
+        "evidence_ids": [
+          "EV-microsoft-042",
+          "EV-microsoft-142"
+        ]
+      },
+      {
+        "name": "영국 CMA 의 업무 소프트웨어 전략적 시장 지위 지정안(최종 기한 2027년 2월)",
+        "nature": "cost",
+        "status": "ongoing",
+        "jurisdiction": "UK",
+        "remedy_in_progress": "no",
+        "evidence_ids": [
+          "EV-microsoft-141"
+        ]
+      }
+    ]
+  },
+  "judgment": {
+    "replace": [
+      [
+        "Microsoft ⑤ 는",
+        "Microsoft ⑤ 는 중립점 12 + 동맹 5 + 적대 −6 = 11 이다. 동맹은 경쟁사 편입 3(OpenAI 또는 Anthropic 가운데 하나), 지분 동맹 2(나머지 한 곳)로 프로그램이 배정한다. 적대는 비용형 전선뿐이라 기본 −2, 구제 조치 진행 −2(노동 인증 정지), 관할 세 곳 이상(미국·EU·이탈리아·영국 네 곳) −2 로 −6 이다."
+      ],
+      [
+        "적대는 모두 비용형",
+        "적대는 모두 비용형이다. NYT 와 지역신문 약 400곳의 저작권 소송, Copilot 진술을 문제 삼은 증권 집단소송, 미 노동부의 영주권 노동 인증 정지, EU 의 Azure 게이트키퍼 지정, 영국 CMA 의 업무 소프트웨어 지정안, 이탈리아 경쟁당국의 게임 조사 두 건은 규제기관·권리자·주주가 낸 것으로 져도 본업 수요가 남는다. NYT 소송은 약식판결 서면 제출이 2026-11-20 끝났고 판결은 없다. 소장이 GPT 모델과 학습 데이터셋 폐기를 청구한 것은 판결 전 청구라 사업 구조를 바꾼 사실이 아니다."
+      ],
+      [
+        "EU 게이트키퍼 지정은",
+        "EU 게이트키퍼 지정은 진행 중인 비용형 전선이고 구제 조치는 아직 진행 중이 아니다. EU 집행위원회가 2026-12-08 Azure 를 AWS 와 함께 디지털시장법 게이트키퍼(다른 회사가 고객에게 닿는 길목이라 추가 의무를 지는 사업자)로 지정하고 6개월 안에 의무를 이행하지 않으면 벌금을 물린다고 밝혔다는 보도가 있다(CNBC·TradingNEWS 보도). 지정은 최종 결정이지만 상호운용·데이터 이동 같은 의무는 6개월 뒤에야 적용되므로, 의무가 시작되면 구제 조치 진행 여부를 다시 본다. 집행위원회 결정문과 의무 목록은 확정 근거에 없다. 같은 결정이 걸린 Amazon ⑤ 의 AWS 와 같은 성격으로 읽었다. 구제 조치 진행 감점은 노동 인증 정지가 지금 효력을 갖고 있어 받는다."
+      ],
+      [
+        "최대 파트너 OpenAI 와의",
+        "최대 파트너 OpenAI 와의 긴장은 있다. OpenAI 의 Amazon 계약에 Microsoft 가 법적 대응을 경고했다는 FT 보도가 있었고, OpenAI 는 Microsoft 365 와 겹치는 문서 도구를 냈다. CEO 는 실적 통화에서 코딩 에이전트 고객은 Anthropic 과 OpenAI 가 작업마다 경쟁하기를 바라며, 작업마다 모델을 골라 보내는 라우터가 그 가치를 준다고 말했다. 구조형 전선이 없어 긴장은 점수에 닿지 않는다."
+      ]
+    ],
+    "add": [
+      "영국 CMA 는 2026-10-16 Microsoft 업무 소프트웨어 생태계를 전략적 시장 지위(정부가 맞춤 행위 의무를 지울 수 있는 지위)로 지정하는 안을 내고 의견을 받고 있다. 잠정 결정이고 최종 결정 기한은 2027년 2월이라 구제 조치는 진행 중이 아니다. 같은 발표에 나온 AWS·Azure 의 클라우드 선택권 협의는 정식 지정 절차 밖의 자율 이행이라 Amazon 과 Microsoft 모두 전선으로 세지 않는다.",
+      "이탈리아 경쟁당국은 게임 자회사의 게임 내 가상화폐에 이어 2026년 12월 Xbox Game Pass 의 클라우드 게임 시간 제한이 소비자 보호 위반인지 조사하기 시작했다. 같은 기관의 소비자 보호 조사라 한 전선으로 세고, 조사 단계라 구제 조치는 없다. 같은 때 열린 Google Gemini 구독 조사와 같은 성격으로 읽는다.",
+      "2026-11-19 시행된 미국의 첨단 연산 원격 접속 수출 통제가 Azure 계약에 닿았는지는 미확인이다. 시행 뒤에 나온 Microsoft 분기 보고서가 아직 없다. 통제로 판매나 계약이 멈췄다고 공시한 NVIDIA·Oracle 과 자료의 상태가 달라 전선으로 세지 않고, 다음 보고서에서 다시 본다."
+    ]
+  },
+  "up": null,
+  "down": {
+    "replace": [
+      [
+        "이탈리아 경쟁당국은",
+        "이탈리아 경쟁당국은 노르웨이·덴마크 소비자 당국과 함께 EU 소비자보호협력망을 통해 Activision Blizzard 등 게임 자회사의 게임 내 가상화폐 사용을 조사하기 시작했고, 2026년 12월에는 Xbox 클라우드 게임의 월 이용 시간 제한이 소비자 보호법 위반인지 조사를 열었다. [EV-microsoft-042, EV-microsoft-142]"
+      ],
+      [
+        "CEO 는 Anthropic 과",
+        "CEO 는 작업마다 모델을 골라 보내는 라우터가 고객에게 주는 가치를 강조했다. [EV-microsoft-118]"
+      ]
+    ],
+    "add": [
+      "영국 CMA 는 Microsoft 업무 소프트웨어 생태계를 전략적 시장 지위로 지정하는 안을 내고 최종 결정 전 의견을 받고 있다. [EV-microsoft-141]"
+    ]
+  },
+  "cite": [
+    "EV-microsoft-141",
+    "EV-microsoft-142",
+    "EV-openai-198",
+    "EV-nvidia-143"
+  ],
+  "reconfirm": [
+    "EV-microsoft-003",
+    "EV-microsoft-010",
+    "EV-microsoft-014",
+    "EV-microsoft-015",
+    "EV-microsoft-018",
+    "EV-microsoft-039",
+    "EV-microsoft-041",
+    "EV-microsoft-042",
+    "EV-microsoft-045",
+    "EV-microsoft-074",
+    "EV-microsoft-075",
+    "EV-microsoft-104",
+    "EV-microsoft-109",
+    "EV-microsoft-116",
+    "EV-microsoft-118",
+    "EV-microsoft-125",
+    "EV-microsoft-126",
+    "EV-microsoft-127",
+    "EV-microsoft-141",
+    "EV-microsoft-142",
+    "EV-amazon-128",
+    "EV-amazon-134",
+    "EV-anthropic-213",
+    "EV-openai-025",
+    "EV-openai-041",
+    "EV-openai-044",
+    "EV-openai-045",
+    "EV-openai-046",
+    "EV-openai-074",
+    "EV-openai-120",
+    "EV-openai-121",
+    "EV-openai-162",
+    "EV-openai-198"
+  ],
+  "reason": "영국 CMA 의 지정안을 비용형 전선으로 더하고 이탈리아 전선에 Game Pass 조사를 합친다"
+}

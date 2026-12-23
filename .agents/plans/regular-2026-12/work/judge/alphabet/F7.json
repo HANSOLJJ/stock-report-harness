@@ -1,0 +1,76 @@
+{
+  "company": "alphabet",
+  "factor": "F7",
+  "changes": {},
+  "judgment": {
+    "replace": [
+      [
+        "조달 의존 고객은 Anthropic",
+        "조달 의존 고객은 Anthropic 이다. Anthropic 은 최근 1년(2025-10-01~2026-09-30) 매출 $35,282M 에 영업손실 $4,096M 을 냈다(계산). 같은 기간 잉여현금흐름은 +$5,011M(영업현금흐름 $5,956M − 설비투자 $945M)로 플러스지만, 2026-09-30 구매 약정 $313.8B 와 미개시 리스 $451.2B 를 더한 약 $765.0B 의 약정은 자기 영업이익이 아니라 조달로 감당한다. 2026년 상반기 재무활동 현금흐름 $110.8B 는 거의 전부 우선주 발행에서 왔고, 2026-11-20 상장과 동시 사모로 총 약 $119.5B(매출 주주 몫 포함)를 모았다. 같은 잣대를 Amazon·Microsoft·SpaceX 의 ⑦ 에도 댄다."
+      ],
+      [
+        "Anthropic 424B4 는",
+        "Anthropic 424B4 는 Anthropic 이 2026-04~2033-07 Google 에 최소 약 $121.3B 를 실제 사용량과 무관하게, Google 의 미시정 중대 위반 말고는 해지할 수 없게 쓰기로 약정했다고 적는다. 이 약정을 88개월로 편 연 약 $165억은 최근 1년 매출의 약 3.5% 다(계산). 2028~2031 에 Google 호스팅·Google 직접 구매·제3자 TPU 공급자 가운데 한 방식으로 사기로 한 추가 TPU 컴퓨트는 정해진 금액이 없고, 424B4 는 그 지급액을 약 $125.0B~$150.0B 로 추산한다. 공급자별 몫은 적혀 있지 않아(미확인) 모두 Google 몫으로 놓으면 겹치는 해에 연 약 $478억~$540억, 매출의 약 10.1~11.5% 다(계산). 어느 쪽이든 Google Cloud 전체 매출 19.8% 안이라 가로축은 작음이다. 5년 $200B 라는 익명 소식통 보도 값은 공개 제출본의 최소 약정과 달라 쓰지 않는다."
+      ]
+    ]
+  },
+  "up": {
+    "replace": [
+      [
+        "Anthropic 의 2026년 상반기 영업현금흐름은",
+        "Anthropic 의 최근 1년(2025-10-01~2026-09-30) 잉여현금흐름은 영업현금흐름 $5,956M 에서 설비투자 $945M 을 뺀 +$5,011M 이다(계산, 424B4 현금흐름표의 2025년 연간 + 2026년 9개월 − 2025년 9개월). [EV-anthropic-235]"
+      ]
+    ]
+  },
+  "down": {
+    "drop": [
+      "Anthropic 의 2025-07-01~2026-06-30 영업손익은"
+    ],
+    "replace": [
+      [
+        "Anthropic 의 최근 1년(2025-10-01~2026-09-30) 영업손익은",
+        "Anthropic 의 최근 1년(2025-10-01~2026-09-30) 영업손익은 분기 값 −$2,836M·−$1,667M·+$974M·−$567M 을 더한 −$4,096M 이다(계산, Anthropic 424B4 분기 손익표). [EV-anthropic-232]"
+      ],
+      [
+        "Anthropic 은 2028~2031 에",
+        "Anthropic 은 2028~2031 에 Google 을 포함한 TPU 공급자에게서 추산 $125.0B~$150.0B 의 추가 TPU 컴퓨트를 사기로 약정했다(Anthropic 424B4). [EV-anthropic-253]"
+      ]
+    ],
+    "add": [
+      "Anthropic 의 2026-09-30 구매 약정은 $313.8B, 아직 개시되지 않은 리스는 약 $451.2B 로 합계 약 $765.0B 다(계산, Anthropic 424B4). [EV-anthropic-249, EV-anthropic-250]"
+    ]
+  },
+  "cite": [
+    "EV-anthropic-235",
+    "EV-anthropic-249",
+    "EV-anthropic-250",
+    "EV-anthropic-253"
+  ],
+  "reconfirm": [
+    "EV-alphabet-026",
+    "EV-alphabet-091",
+    "EV-alphabet-093",
+    "EV-alphabet-094",
+    "EV-alphabet-092",
+    "EV-alphabet-154",
+    "EV-anthropic-174",
+    "EV-alphabet-157",
+    "EV-alphabet-132",
+    "EV-alphabet-127",
+    "EV-alphabet-156",
+    "EV-anthropic-246",
+    "EV-alphabet-018",
+    "EV-anthropic-191",
+    "EV-anthropic-240",
+    "EV-alphabet-145",
+    "EV-alphabet-135",
+    "EV-alphabet-134",
+    "EV-alphabet-147",
+    "EV-anthropic-232",
+    "EV-anthropic-235",
+    "EV-anthropic-249",
+    "EV-anthropic-250",
+    "EV-anthropic-253"
+  ],
+  "reason": "두 칸은 그대로 두고 Anthropic 을 조달 의존 고객으로 읽는 이유를 최근 1년 값으로 쓰고 옛 기간의 줄을 지운다"
+}

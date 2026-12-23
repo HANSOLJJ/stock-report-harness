@@ -1,0 +1,73 @@
+{
+  "company": "microsoft",
+  "factor": "F1",
+  "business": "m365_commercial",
+  "changes": {
+    "substitutes": "ships_unmeasured"
+  },
+  "judgment": {
+    "replace": [
+      [
+        "Microsoft 365 cloud ① 은",
+        "이 사업은 Microsoft 365 cloud 다. 상업용 Office 365 구독과 기업 보안·관리 묶음, Microsoft 365 Copilot, GitHub 클라우드, 소비자용 Personal·Family 구독이 든다. 회사가 2026년 9월 보고 부문을 Agents and Infra 와 Devices and Consumer 둘로 바꾸고 제품 묶음을 다시 짠 일(아래에서 '재편') 뒤 기준의 매출 줄이다. ① 은 A 4 + B 3 + C 0.4 + D·E 미확인 3.2 = 10.6 이다. AI 수익화가 '예'가 아니라 사업 최고 16 이지만 상한에 닿지 않는다. 고객은 조직이 대부분이라 업무 유형이다(소비자 구독 몫은 공시되지 않으며 회계연도 2026 Microsoft 365 Consumer 줄 $9,175M 이 상한이라 줄의 약 9% 아래다). D·E 는 각 1.6(미확인)이다. 업무용 소프트웨어 시장을 정기·무료로 재는 조사기관 자료가 없어 시장을 정하지 않았다."
+      ],
+      [
+        "전환비용은 4",
+        "전환비용은 4 다. 2022-03-01 상업용 정가를 올린 뒤에도, Gemini 를 얹은 Google Workspace 가 팔리는 동안 상업용 좌석이 FY2023 11%, FY2024 7%, FY2025 6%, FY2026 6% 늘어 4억 5천만 개를 넘었다. 2026-07-01 정가를 다시 올린 뒤 첫 분기인 2026년 7~9월에도 상업용 좌석은 5% 늘었다(GitHub 유료 좌석을 넣은 새 정의라 앞 해 값과 바로 견주지 않는다). 영국 경쟁 당국 CMA 도 생산성 소프트웨어를 조사 영역에 넣고 고객이 옮길 때 만나는 장벽을 Microsoft 힘의 근거로 잠정 판단했다. 대체재가 있는데도 남는다는 근거이나 좌석 이탈률·갱신률은 공시되지 않아 6 이 아니다. 네덜란드 국세청의 자체 인프라·오픈소스 전환은 2027년부터 옮기는 계획이라 이탈 관측으로 세지 않는다. A 는 아는 쪽인 4 다."
+      ],
+      [
+        "가격 실측은 3",
+        "가격 실측은 3 이다. 2026-07-01 올린 정가가 적용된 뒤 첫 분기인 7~9월 Microsoft 365 cloud 매출은 $27,778M 으로 1년 전 $23,694M 보다 17% 많고(10-Q 값), 그 직전 4~6월 상업용 클라우드 매출도 14% 늘어 최근 2개 분기가 모두 1년 전보다 늘었다. 회사는 사용자당 매출 증가를 Microsoft 365 Copilot·E5·E7 같은 상위 좌석 판매와 GitHub Copilot 사용량으로 설명해 가격 효과를 구성 요인과 가르지 않으므로 4 가 아니다. 선불 Copilot Credits 팩 정가를 $200 에서 $250 로 올리는 일은 2027-01-01 시행이라 이 칸에 넣지 않는다."
+      ],
+      [
+        "대체 공급은 미확인",
+        "대체 공급은 '출하되지만 격차 미측정'이라 0.4 다. Google Workspace 와 OpenAI 의 문서 도구가 팔리고 있고, 성능·품질 차이를 잰 독립 측정은 확정 근거에 없다. 좌석 수의 크기는 격차의 근거로 쓰지 않는다."
+      ]
+    ]
+  },
+  "up": {
+    "add": [
+      "영국 CMA 는 Microsoft 업무 소프트웨어의 힘이 고객이 옮길 때 만나는 장벽에서 나온다고 잠정 판단했다. [EV-microsoft-141]"
+    ]
+  },
+  "down": {
+    "replace": [
+      [
+        "Google Workspace 는",
+        "Google Workspace 는 Gmail·Docs·Drive·Meet 에 Gemini 를 얹은 기업용 구독으로 팔리고, Google 은 Gemini 를 넣은 Business Standard 요금제를 사용자당 월 $14 에 판다고 밝혔다. [EV-microsoft-032, EV-alphabet-086]"
+      ]
+    ],
+    "add": [
+      "Microsoft 는 10-K 에서 Office 의 경쟁자로 소프트웨어 공급사, 웹·모바일 앱 회사, AI 를 앞세운 앱 회사를 든다. [EV-microsoft-134]"
+    ]
+  },
+  "cite": [
+    "EV-alphabet-086",
+    "EV-alphabet-087",
+    "EV-microsoft-134",
+    "EV-microsoft-141",
+    "EV-microsoft-143"
+  ],
+  "reconfirm": [
+    "EV-microsoft-003",
+    "EV-microsoft-005",
+    "EV-microsoft-024",
+    "EV-microsoft-025",
+    "EV-microsoft-026",
+    "EV-microsoft-027",
+    "EV-microsoft-028",
+    "EV-microsoft-029",
+    "EV-microsoft-030",
+    "EV-microsoft-031",
+    "EV-microsoft-032",
+    "EV-microsoft-035",
+    "EV-microsoft-065",
+    "EV-microsoft-113",
+    "EV-alphabet-086",
+    "EV-alphabet-087",
+    "EV-microsoft-134",
+    "EV-microsoft-141",
+    "EV-microsoft-143"
+  ],
+  "reason": "Google Workspace 와 OpenAI 문서 도구의 판매를 확인해 대체 공급을 출하되지만 격차 미측정으로 옮긴다"
+}

@@ -1,0 +1,65 @@
+{
+  "company": "amazon",
+  "factor": "F3",
+  "layer": "cloud",
+  "changes": {
+    "revenue_model": "mechanism"
+  },
+  "judgment": {
+    "replace": [
+      [
+        "클라우드 ③ 은 별도 수익모델 미확인 2.4 + 모방 불가능성 0 + 가속도 3(단계 c 최고) = 5.4 다. 가속도가 3 이상이라 작동 증거 관문은 걸리지 않고, 모방 불가능성 관문(층 최고 15)과 문 닫힘 관문(층 최고 18)은 점수보다 높아 닿지 않는다.",
+        "클라우드 ③ 은 별도 수익모델 4 + 모방 불가능성 0 + 가속도 3(단계 c 최고) = 7 이다. 가속도가 3 이상이라 작동 증거 관문은 걸리지 않고, 모방 불가능성 관문(층 최고 15)과 문 닫힘 관문(층 최고 18)은 점수보다 높아 닿지 않는다."
+      ],
+      [
+        "별도 수익모델은 미확인이다. Bedrock 은 개방 가중치 모델을 함께 파는 추론 서비스이고 AWS 는 연산을 빌려주지만, Ergo 가 Bedrock 에 들어 거둘 장치가 생겼는지는 확정 근거에 없다. 개방 가중치라 다른 클라우드에서도 돌 수 있고, Ergo 때문에 늘어난 AWS 매출도 공시되지 않았다. 미확인을 가점 쪽으로 풀지 않아 만점의 40% 를 받는다. Alphabet 의 Gemma 4 도 같은 잣대로 미확인이다. Ergo 성능은 회사 자체 벤치마크뿐이다.",
+        "별도 수익모델은 '다른 수익 구조와 회수 장치는 있으나 회수 매출이 확인되지 않음'(4)이다. Ergo 의 가중치는 무료 라이선스로 풀려 누구나 내려받아 쓰고, 같은 모델을 AWS 가 Bedrock 에서 입력 100만 토큰당 $1·출력 $3 에 팔아 거둘 장치가 있다. Ergo 에서 나온 AWS 매출은 공시되지 않았다. 가중치를 공개한 자체 모델을 자기 클라우드에서 요금을 받고 돌리는 Alphabet(Gemma 4)·Microsoft(Phi)·Alibaba(Qwen)도 같은 칸으로 읽는다. Ergo 성능은 회사 자체 벤치마크뿐이다."
+      ],
+      [
+        "모방 불가능성은 0(이미 따라 했음)이다. 나 말고 개방형 모델을 무료로 내놓고 자기 클라우드·칩으로 거두는 같은 방식을 이미 쓰는 회사는 Gemma 4 를 공개하고 Google Cloud 로 거두는 Alphabet, Qwen 가중치를 공개하고 Model Studio 로 거두는 Alibaba, Nemotron 을 공개하고 GPU 로 거두는 NVIDIA, Phi-4 를 공개하고 Azure AI Foundry 로 거두는 Microsoft 네 곳이다. Amazon 은 이 방식에 가장 늦게 들어왔다.",
+        "모방 불가능성은 0(이미 따라 했음)이다. 나 말고 개방형 모델을 무료로 내놓고 자기 클라우드·칩으로 거두는 같은 방식을 이미 쓰는 회사는 Gemma 4 를 공개하고 Google Cloud 로 거두는 Alphabet, Qwen 가중치를 공개하고 Model Studio 로 거두는 Alibaba, Nemotron 을 공개하고 GPU 로 거두는 NVIDIA, Phi-4 를 공개하고 Azure AI Foundry 로 거두는 Microsoft 네 곳이다. 거둘 장치가 확인되지 않은 Meta 의 공개 모델은 세지 않는다."
+      ]
+    ]
+  },
+  "up": {
+    "replace": [
+      [
+        "Amazon 은 2026-12-01 Ergo 를 완전한 개방 가중치 모델로 공개했다(성능은 회사 자체 벤치마크). [EV-amazon-133]",
+        "Amazon 은 2026-12-01 자체 모델 Ergo 의 가중치를 무료 라이선스로 공개하고, 같은 모델을 Bedrock 에서 입력 100만 토큰당 $1·출력 $3 에 판다. [EV-amazon-133, EV-amazon-141]"
+      ]
+    ]
+  },
+  "down": {
+    "replace": [
+      [
+        "Google 은 자사 개방형 모델 가운데 가장 성능이 좋은 Gemma 4 를 Apache 2.0 라이선스로 냈다. [EV-alibaba-022]",
+        "Google 은 자사 개방형 모델 가운데 가장 성능이 좋은 Gemma 4 를 Apache 2.0 라이선스로 냈고, Google Cloud 에서 토큰당 요금을 받고 판다. [EV-alibaba-022, EV-alphabet-169]"
+      ]
+    ]
+  },
+  "cite": [
+    "EV-amazon-141",
+    "EV-alphabet-169"
+  ],
+  "reconfirm": [
+    "EV-amazon-038",
+    "EV-amazon-061",
+    "EV-amazon-081",
+    "EV-amazon-122",
+    "EV-amazon-123",
+    "EV-amazon-127",
+    "EV-amazon-133",
+    "EV-amazon-141",
+    "EV-alphabet-169",
+    "EV-alphabet-081",
+    "EV-alibaba-022",
+    "EV-alibaba-023",
+    "EV-nvidia-089",
+    "EV-microsoft-102",
+    "EV-microsoft-106",
+    "EV-microsoft-055",
+    "EV-oracle-032",
+    "EV-oracle-052"
+  ],
+  "reason": "Ergo 가 Bedrock 에서 토큰당 요금을 받고 팔리는 것을 원문에서 확인해 별도 수익모델을 미확인에서 회수 장치 있음으로 옮긴다"
+}

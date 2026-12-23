@@ -1,0 +1,52 @@
+{
+  "company": "microsoft",
+  "factor": "F1",
+  "business": "windows_devices",
+  "changes": {
+    "substitutes": "ships_unmeasured",
+    "switching": "stay_unmeasured"
+  },
+  "judgment": {
+    "replace": [
+      [
+        "Windows OEM and devices ① 은",
+        "이 사업은 Windows OEM and devices 다. PC 제조사에 파는 Windows 라이선스와 Surface, PC 액세서리가 든다. 회사가 2026년 9월 보고 부문을 Agents and Infra 와 Devices and Consumer 둘로 바꾸고 제품 묶음을 다시 짠 일(아래에서 '재편') 뒤 기준의 매출 줄이다. ① 은 A 6 + B 미확인 1.6 + C 0.4 + D 2.8 + E 0.8 = 11.6 이다. AI 수익화가 '예'가 아니라 사업 최고 16 이지만 상한에 닿지 않는다. 고객은 Windows 를 사서 기기에 싣는 PC 제조사(조직)라 업무 유형으로 적었다. 시장은 StatCounter 전 세계 데스크톱 운영체제 사용 점유율(분기)이다. 매출 줄은 시장에 들지 않는 Surface·PC 액세서리를 함께 담고 그 몫이 공시되지 않아 잰 점수를 50% 만 반영한다. Windows 는 2026년 3분기 69.81% 로 1위이고 점유율 50% 이상이라 D 4 이며, 2025년 3분기 79.35% 에서 9.54%p 내려가 E 0 이다. 반영하면 D 0.5 × 4 + 0.5 × 1.6 = 2.8, E 0.5 × 0 + 0.5 × 1.6 = 0.8 이다."
+      ],
+      [
+        "전환비용·가격 실측·대체 공급은 미확인",
+        "전환비용은 4 다. 영국 CMA 는 PC 운영체제를 조사 영역에 넣고, 고객이 옮길 때 만나는 장벽을 Microsoft 힘의 근거로 잠정 판단했다. PC 사용자 이탈률·유지율은 공시되지 않아 6 이 아니다. 데스크톱 사용 점유율이 1년 새 9.54%p 내려간 사실은 E 에서 세며, 같은 기기의 사용자가 옮긴 것인지 새 기기 구성이 바뀐 것인지 가르지 못해 이탈 관측으로 적지 않는다. A 는 높은 쪽인 참여자 효과의 6 이다."
+      ]
+    ],
+    "add": [
+      "대체 공급은 '출하되지만 격차 미측정'이라 0.4 다. Apple 의 Mac 이 팔리고 있고, macOS·ChromeOS·Linux 와의 차이를 잰 독립 측정은 확정 근거에 없다.",
+      "가격 실측은 미확인이다. Windows OEM 단가 변화와 그 뒤 매출을 이은 근거가 확정 근거에 없다. 매출은 2026년 7~9월 $3,551M 으로 1년 전 $4,551M 보다 22% 줄었다(10-Q 값). 회사는 감소를 지난해 Windows 10 지원 종료 수요의 기저, OEM·유통 재고 감소, PC 시장 수요 약화로 설명한다."
+    ]
+  },
+  "up": {
+    "add": [
+      "영국 CMA 는 PC 운영체제를 포함한 업무 소프트웨어에서 고객이 옮길 때 만나는 장벽이 Microsoft 힘의 근거라고 잠정 판단했다. [EV-microsoft-141]"
+    ]
+  },
+  "down": {
+    "add": [
+      "Apple 의 2026년 7~9월 Mac 매출은 $10,792M 으로 1년 전 $8,726M 보다 많다. [EV-apple-104]",
+      "Microsoft 는 10-K 에서 Windows 가 다른 소프트웨어 제품과 대체 플랫폼·기기와 경쟁한다고 적는다. [EV-microsoft-134]"
+    ]
+  },
+  "cite": [
+    "EV-microsoft-134",
+    "EV-microsoft-141",
+    "EV-apple-104"
+  ],
+  "reconfirm": [
+    "EV-microsoft-065",
+    "EV-microsoft-081",
+    "EV-microsoft-094",
+    "EV-microsoft-098",
+    "EV-microsoft-112",
+    "EV-microsoft-134",
+    "EV-microsoft-141",
+    "EV-apple-104"
+  ],
+  "reason": "Mac 판매를 확인해 대체 공급을 옮기고, CMA 의 전환 장벽 잠정 판단으로 전환비용을 수치 없는 유지로 옮긴다"
+}

@@ -1,0 +1,62 @@
+{
+  "company": "microsoft",
+  "factor": "F1",
+  "business": "dynamics",
+  "changes": {
+    "substitutes": "ships_unmeasured"
+  },
+  "judgment": {
+    "replace": [
+      [
+        "Industry solutions ① 은",
+        "이 사업의 매출 줄 이름은 Industry solutions 다. 기업용 ERP·CRM 인 Dynamics 365 와 앱 제작 도구 Power Platform, 채용·영업용 LinkedIn Talent·Sales Solutions, 의료용 Healthcare and Life Sciences cloud 가 든다. 회사가 2026년 9월 보고 부문을 Agents and Infra 와 Devices and Consumer 둘로 바꾸고 제품 묶음을 다시 짠 일(아래에서 '재편') 뒤 기준의 묶음이다. ① 은 A 4 + B 미확인 1.6 + C 0.4 + D·E 미확인 3.2 = 9.2 다. 고객은 조직이라 업무 유형이다. 기업용 업무 소프트웨어·채용 솔루션을 함께 재는 시장 자료가 없어 D·E 는 각 1.6(미확인)이다."
+      ],
+      [
+        "참여자 효과는 4",
+        "참여자 효과는 4(일부에 한정)다. 이 줄의 절반 가까이(회계연도 2026 재편 기준 약 49.9%, 계산)인 LinkedIn Talent·Sales Solutions 는 회원이 많을수록 채용·영업 담당자가 닿을 사람이 늘고 그들이 많을수록 회원이 일자리와 거래를 얻는 구조이고, 2026년 4월 발표 기준 회원 13억 명과 5년 연속 두 자릿수 회원 증가로 이용이 수치로 확인된다. 나머지 Dynamics 365·Power Platform 은 한 고객의 ERP·CRM 사용이 다른 고객에게 편익을 주는 구조가 확인되지 않는다. 편익이 사업의 일부에만 있어 6 이 아니다."
+      ],
+      [
+        "전환비용은 2",
+        "전환비용은 2 다. 상업 고객은 다년 볼륨 라이선스 계약으로 묶이지만 계약이 끝난 뒤의 갱신률은 공시되지 않는다(미확인). 전환 장벽을 잠정 확인한 영국 CMA 의 조사는 PC 운영체제·생산성·보안·서버 운영체제·관계형 데이터베이스를 다뤄 ERP·CRM 과 채용 도구에는 닿지 않는다. A 는 높은 쪽인 4 다."
+      ],
+      [
+        "가격 실측과 대체 공급은 미확인",
+        "가격 실측은 미확인이다. Dynamics·LinkedIn 채용 도구의 가격 변화와 그 뒤 매출을 이은 근거가 확정 근거에 없다. 일부 Dynamics 365 에이전트의 크레딧 차감을 작업 복잡도 기준으로 바꾸는 일은 2027년 1월 시행이라 넣지 않는다. 2026년 7~9월 Industry solutions 매출은 9%, 그 클라우드 매출은 Dynamics 365 와 LinkedIn Talent Solutions 증가로 10% 늘었다(10-Q)."
+      ]
+    ],
+    "add": [
+      "대체 공급은 '출하되지만 격차 미측정'이라 0.4 다. Salesforce 의 Sales Cloud·Service Cloud 가 팔리고 있어 CRM 의 대체재 출하가 확인되고, 차이를 잰 독립 측정은 확정 근거에 없다. LinkedIn 채용 도구와 의료용 클라우드의 대체재는 따로 확인하지 않았다."
+    ]
+  },
+  "up": {
+    "replace": [
+      [
+        "LinkedIn 회원은",
+        "LinkedIn 회원은 2026년 4월 발표 기준 13억 명이다. [EV-microsoft-094]"
+      ]
+    ]
+  },
+  "down": [
+    "Salesforce 의 2026년 8~10월 매출은 1년 전보다 13% 늘어 $11.6B 이고, Sales Cloud·Service Cloud 라이선스를 팔고 있다. [EV-microsoft-135]",
+    "Microsoft 는 10-K 에서 Dynamics 가 클라우드·온프레미스 업무 솔루션 공급사와 경쟁한다고 적는다. [EV-microsoft-134]"
+  ],
+  "cite": [
+    "EV-microsoft-134",
+    "EV-microsoft-135",
+    "EV-microsoft-141",
+    "EV-microsoft-143"
+  ],
+  "reconfirm": [
+    "EV-microsoft-085",
+    "EV-microsoft-088",
+    "EV-microsoft-091",
+    "EV-microsoft-094",
+    "EV-microsoft-095",
+    "EV-microsoft-107",
+    "EV-microsoft-065",
+    "EV-microsoft-134",
+    "EV-microsoft-135",
+    "EV-microsoft-143"
+  ],
+  "reason": "Salesforce 의 판매를 확인해 대체 공급을 출하되지만 격차 미측정으로 옮기고, 사업 이름과 매출 줄 이름을 맞춘다"
+}

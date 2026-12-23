@@ -1,0 +1,32 @@
+{
+ "company": "oracle",
+ "factor": "F3",
+ "layer": "application",
+ "changes": {},
+ "judgment": {
+  "replace": [
+   [
+    "전략은 Fusion",
+    "전략은 Fusion 애플리케이션 고객에게 AI 에이전트를 추가 비용 없이 넣고 Fusion·NetSuite 구독으로 거두는 것이다. 회사는 2027 회계연도 2분기 실적 통화에서 구독에 기본 AI 가 들어 있고, 그 이상 쓰는 고객은 토큰 묶음과 에이전트 응용 같은 고급 AI 기능을 따로 살 수 있다고 밝혔다. 미국 초기 기술 스타트업에는 AI 재무 플랫폼 NetSuite QuickStart 를 무료로 주고 회사가 커지면 유료 NetSuite 로 옮기는 경로를 열었다. 상대는 업무용 AI 비서·에이전트를 파는 OpenAI(ChatGPT 업무 요금)·Anthropic(Claude 유료 요금제)이고 둘 다 지금 그 시장에서 돈을 번다. Microsoft 응용 층과 같은 상대다."
+   ],
+   [
+    "별도 수익모델은 '회수 구조와",
+    "별도 수익모델은 '회수 구조와 장치는 있으나 회수 매출이 확인되지 않음'(4)이다. 클라우드 애플리케이션 매출은 2027 회계연도 2분기에 1년 전보다 10% 늘었지만 회사는 그 가운데 AI 가 늘린 몫을 밝히지 않았고, 추가 토큰과 고급 AI 기능의 매출도 공시되지 않는다(미확인). NetSuite 에서 AI 를 쓰는 고객 3만 1천 곳과 Fusion 토큰 소비 증가는 쓰임새의 지표이지 공짜로 준 에이전트가 거둬들인 매출을 가르지 않는다. QuickStart 에서 유료 NetSuite 로 옮긴 고객 수나 매출은 공시되지 않았다(미확인)."
+   ]
+  ]
+ },
+ "up": null,
+ "down": null,
+ "cite": [],
+ "reconfirm": [
+  "EV-oracle-054",
+  "EV-oracle-071",
+  "EV-oracle-080",
+  "EV-oracle-092",
+  "EV-microsoft-100",
+  "EV-alphabet-086",
+  "EV-openai-099",
+  "EV-anthropic-104"
+ ],
+ "reason": "실적 통화가 밝힌 기본 AI 포함과 추가 토큰·고급 기능 유료 판매를 회수 장치 설명에 넣는다"
+}

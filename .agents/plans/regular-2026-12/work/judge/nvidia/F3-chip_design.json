@@ -1,0 +1,59 @@
+{
+ "company": "nvidia",
+ "factor": "F3",
+ "layer": "chip_design",
+ "changes": {
+  "imitators": 4
+ },
+ "judgment": {
+  "replace": [
+   [
+    "AI 칩 설계 ③ 은",
+    "AI 칩 설계 ③ 은 별도 수익모델 4 + 모방 불가능성 0 + 가속도 3 = 7 이다. 가속도가 3 이라 작동 증거 관문은 걸리지 않는다. 모방 불가능성 관문(층 최고 15)과 문 닫힘 관문(층 최고 18)은 점수가 그보다 낮아 닿지 않는다."
+   ],
+   [
+    "모방 불가능성은 0 이다",
+    "모방 불가능성은 0 이다. 나 말고 같은 방식(모델을 공짜로 내놓고 자기 클라우드·칩으로 거둠)을 이미 쓰는 회사는 네 곳이다. Alphabet 은 Gemma 4 를 Apache 2.0 으로 내고 Google Cloud 에서 토큰당 요금을 받으며, Amazon 은 Ergo 의 가중치를 무료 라이선스로 공개하고 Bedrock 에서 토큰당 요금을 받는다. Alibaba 는 Qwen 최대 모델의 가중치를 내려받게 하고 Alibaba Cloud 로 거두며, Microsoft 는 Phi-4 를 MIT 라이선스로 공개하고 Azure AI Foundry 로 제공한다. 거둘 장치가 확인되지 않은 오픈웨이트 공개(Meta 의 Muse Glimmer 등)는 같은 방식으로 세지 않는다."
+   ],
+   [
+    "가속도는 Data Center 매출을",
+    "가속도는 Data Center 매출을 지표 단계 b(AI 가 지배하는 공시 줄)로 쟀고, 기간 기준은 1년 전 같은 분기 대비다. 2027 회계연도 2분기 배수는 2.1662(89,023 ÷ 41,096), 3분기 배수는 2.1011(107,610 ÷ 51,215)이고 두 배수의 비 0.970 만 보면 2.1 이다. 3분기 매출이 1년 전의 두 배를 넘어 1년 사이 두 배 이상 자란 층에 적용하는 최저선 3 을 받는다. 성장은 두 배 넘게 이어지나 배수가 조금 낮아졌다. Data Center 는 최근 4개 분기 매출의 92.4% 이고 그 안의 AI 무관 몫은 공시되지 않는다. 3분기에는 중국 Data Center Hopper 매출 $2.4B 가 있었고 회사는 그 뒤 H200 의 중국 출하를 멈췄으나, 회사가 일회성으로 금액을 밝힌 매출이 아니어서 빼지 않았다."
+   ]
+  ]
+ },
+ "up": null,
+ "down": {
+  "replace": [
+   [
+    "Alphabet 은 Gemma 4 를",
+    "Alphabet 은 Gemma 4 를 Apache 2.0 라이선스로 냈고, Google Cloud 에서 Gemma 4 26B 를 100만 토큰당 입력 $0.15, 출력 $0.60 에 판다. [EV-alibaba-022, EV-alphabet-169]"
+   ]
+  ],
+  "add": [
+   "Amazon 은 자체 모델 Ergo 의 가중치를 무료 라이선스로 공개하고 Bedrock 에서 100만 토큰당 입력 $1, 출력 $3 에 판다. [EV-amazon-141]"
+  ]
+ },
+ "cite": [
+  "EV-amazon-141",
+  "EV-alphabet-169"
+ ],
+ "reconfirm": [
+  "EV-nvidia-032",
+  "EV-nvidia-058",
+  "EV-nvidia-085",
+  "EV-nvidia-086",
+  "EV-nvidia-089",
+  "EV-nvidia-118",
+  "EV-nvidia-120",
+  "EV-nvidia-134",
+  "EV-nvidia-143",
+  "EV-anthropic-129",
+  "EV-alibaba-022",
+  "EV-alibaba-023",
+  "EV-microsoft-102",
+  "EV-microsoft-106",
+  "EV-amazon-141",
+  "EV-alphabet-169"
+ ],
+ "reason": "같은 방식을 쓰는 회사에 Amazon 을 더해 모방자를 4 로 맞추고, 가속도를 최저선 3 으로 고쳐 적는다"
+}

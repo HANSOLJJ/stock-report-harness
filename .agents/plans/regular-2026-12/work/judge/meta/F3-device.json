@@ -1,0 +1,36 @@
+{
+ "company": "meta",
+ "factor": "F3",
+ "layer": "device",
+ "changes": {
+  "imitators": 5
+ },
+ "judgment": {
+  "replace": [
+   [
+    "모방 불가능성은 0",
+    "모방 불가능성은 0 이다. 나 말고 같은 방식(AI 안경·XR 기기 판매)을 이미 쓰는 회사는 2026년 2분기 출하 상위의 RayNeo·Alibaba·XREAL·Xiaomi 와, 2026-12-10 Google 과 함께 만든 AI 안경을 한국에서 팔기 시작한 Samsung 까지 다섯 곳이다."
+   ]
+  ]
+ },
+ "up": null,
+ "down": {
+  "add": [
+   "Samsung 은 Google 과 함께 만든 Android XR AI 안경을 2026-12-10 한국에서 팔기 시작했고, 헤드셋 Galaxy XR 을 미국·한국에서 $1,800 에 판다. [EV-meta-152, EV-meta-153]"
+  ]
+ },
+ "cite": [
+  "EV-meta-152",
+  "EV-meta-153"
+ ],
+ "reconfirm": [
+  "EV-meta-085",
+  "EV-meta-088",
+  "EV-meta-099",
+  "EV-meta-101",
+  "EV-meta-126",
+  "EV-meta-152",
+  "EV-meta-153"
+ ],
+ "reason": "같은 방식·이미 따라 함·자료 없음을 유지하고, AI 안경 판매를 시작한 Samsung 을 모방자에 더한다"
+}

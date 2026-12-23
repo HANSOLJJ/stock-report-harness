@@ -1,0 +1,227 @@
+{
+ "company": "tsmc",
+ "factor": "F5",
+ "changes": {
+  "relations": [
+   {
+    "counterparty": "Synopsys",
+    "qualifies": [
+     "commercial"
+    ],
+    "evidence_ids": [
+     "EV-tsmc-095",
+     "EV-tsmc-061",
+     "EV-tsmc-008"
+    ],
+    "note": "OIP 협력사. TSMC A14 공정 EDA 흐름 인증과 2나노·3나노 IP 공동 작업"
+   },
+   {
+    "counterparty": "Cadence",
+    "qualifies": [
+     "commercial"
+    ],
+    "evidence_ids": [
+     "EV-tsmc-096",
+     "EV-tsmc-061"
+    ],
+    "note": "OIP 협력사. A14 도구 인증과 N3·N2·A16·A14·3DFabric 설계 흐름 공동 개발"
+   },
+   {
+    "counterparty": "Siemens EDA",
+    "qualifies": [
+     "commercial"
+    ],
+    "evidence_ids": [
+     "EV-tsmc-097",
+     "EV-tsmc-061"
+    ],
+    "note": "OIP 협력사. AI 기반 설계 자동화 협력 확대와 Calibre 의 A14 인증"
+   },
+   {
+    "counterparty": "SSMC",
+    "qualifies": [
+     "equity"
+    ],
+    "evidence_ids": [
+     "EV-tsmc-130",
+     "EV-tsmc-131"
+    ],
+    "note": "TSMC 가 Philips·EDB 와 세운 싱가포르 파운드리 합작법인. TSMC 지분 39%(지분법). TSMC 가 지배하지 않는 합작법인이라 맺은 출자 한 곳"
+   },
+   {
+    "counterparty": "GUC",
+    "qualifies": [
+     "equity"
+    ],
+    "evidence_ids": [
+     "EV-tsmc-130",
+     "EV-tsmc-131"
+    ],
+    "note": "SoC 설계 서비스 회사. TSMC 지분 35%(지분법 관계기업)"
+   },
+   {
+    "counterparty": "Xintec",
+    "qualifies": [
+     "equity"
+    ],
+    "evidence_ids": [
+     "EV-tsmc-130",
+     "EV-tsmc-131"
+    ],
+    "note": "웨이퍼 레벨 패키징 회사. TSMC 지분 41%(지분법 관계기업)"
+   },
+   {
+    "counterparty": "VIS",
+    "qualifies": [
+     "equity"
+    ],
+    "evidence_ids": [
+     "EV-tsmc-130",
+     "EV-tsmc-131",
+     "EV-tsmc-115"
+    ],
+    "note": "TSMC 가 대만 경제부 등과 세운 전문 파운드리. 2026-05 일부 처분 뒤 TSMC 지분 19%(기타포괄손익 공정가치 측정 금융자산)"
+   },
+   {
+    "counterparty": "Anthropic",
+    "qualifies": [
+     "equity"
+    ],
+    "evidence_ids": [
+     "EV-tsmc-154",
+     "EV-tsmc-160"
+    ],
+    "note": "Anthropic 상장과 함께 종결된 사모에서 TSMC Partners 가 Class N 6,024,096주를 약 $500M 에 샀다. TSMC 가 맺은 출자"
+   }
+  ],
+  "fronts": [
+   {
+    "name": "미국 첨단 연산 칩 25% 관세(232조)와 대만 대상 301조 조사",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-tsmc-099",
+     "EV-tsmc-045"
+    ]
+   },
+   {
+    "name": "미국 BIS 의 후면 전력 공급(BSPDN) 칩용 EDA 소프트웨어·공정 기술 허가 요건(2026-12-15 시행)",
+    "nature": "cost",
+    "status": "ongoing",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-tsmc-152",
+     "EV-tsmc-162"
+    ]
+   },
+   {
+    "name": "Marlin 의 ITC 특허 침해 조사(2026-08-06 종료)",
+    "nature": "cost",
+    "status": "ended",
+    "jurisdiction": "US",
+    "remedy_in_progress": "no",
+    "evidence_ids": [
+     "EV-tsmc-100",
+     "EV-tsmc-107"
+    ]
+   }
+  ]
+ },
+ "judgment": {
+  "replace": [
+   [
+    "TSMC ⑤ 는",
+    "TSMC ⑤ 는 중립점 12 + 동맹 5 + 적대 −2 = 15 다. 동맹은 지분 동맹 3(SSMC·GUC·Xintec·VIS·Anthropic 다섯 곳)과 상업 동맹 폭 2(Synopsys·Cadence·Siemens EDA 세 상대)이고 경쟁사 편입은 0 이다. 적대는 진행 중인 미국 관할 비용형 전선 둘이라 기본 −2 이고, 구제 조치 진행과 관할 셋 이상 조건은 서지 않는다."
+   ],
+   [
+    "지분 동맹은",
+    "지분 동맹은 TSMC 가 맺은 출자 다섯 곳이다. TSMC 는 2026-06-30 싱가포르 파운드리 합작법인 SSMC 39%, 웨이퍼 레벨 패키징 회사 Xintec 41%, 칩 설계 서비스 회사 GUC 35% 를 지분법 관계기업으로 갖는다. 전문 파운드리 VIS 는 2026-05 일부를 팔아 지분이 19% 로 줄고 유의적 영향력을 잃었지만 지분을 계속 갖는다. Anthropic 에는 자회사 TSMC Partners 가 상장과 함께 종결된 사모에서 Class N 6,024,096주를 약 $500M 에 샀다. 맺은 출자는 그 자체로 세므로 상대가 떠날 수 있는지와 재무 투자에 그치는지는 가르지 않으며, 같은 사모에 참여한 Alphabet·Microsoft·NVIDIA 와 지분법 관계기업 Ant Group 을 가진 Alibaba 에도 같은 잣대를 댄다. 다섯 회사 모두 TSMC 의 연결 자회사가 아니다. VIS 지분을 2026-07 이후 더 팔았는지는 확인하지 못했지만(미확인) VIS 를 빼도 두 곳 이상 칸은 같다. 지분율과 금액은 점수에 쓰지 않는다."
+   ],
+   [
+    "Sony 가 지배할",
+    "Sony 가 지배할 이미지 센서 합작법인에 TSMC 가 약 2,820억 엔을 출자하는 본계약(2026-08-11)은 규제 승인 등 종결 조건이 남아 있어 점수에 넣지 않는다. Terafab(Tesla·SpaceX 가 텍사스에 짓겠다는 칩 공장)에서 TSMC 가 맡을 역할은 협의 중이고 계약이 없다. 이사회가 2026-11-10 승인한 OpenAI 우선주 취득(US$500백만 이하)은 집행이 확인되지 않아 세지 않는다. CEO 는 2026년 2분기 실적 통화에서 고객 금융 약정을 하지 않는다고 답했고, Anthropic 이 TSMC 에 웨이퍼 대금을 직접 내는지는 확정 근거에 없어 Anthropic 출자를 고객 금융으로 읽지 않는다."
+   ],
+   [
+    "경쟁사 편입은",
+    "경쟁사 편입은 0 이다. 경쟁 파운드리 Intel 은 2026년 초 자사 18A 로 자사 제품을 대량 생산했고, 차기 PC 칩 Nova Lake 의 연산 타일을 두고는 대부분을 자체 생산으로 옮긴다는 보도와 TSMC 2나노 위탁을 늘린다는 보도가 엇갈리며 Intel·TSMC 공시는 없다. 어느 쪽이든 웨이퍼 위탁은 단순 매매이고 Intel 은 묶인 것 없이 자기 공정을 출하해 떠날 수 있는 상대다. Intel CEO 가 TSMC 를 파트너라고 한 발언은 물량 공시가 없어 근거로 쓰지 않는다. NVIDIA 가 Samsung·SK hynix·Micron 에 HBM 베이스 다이를 TSMC 3나노로 만들라고 요청했다는 보도도 회사 발표가 없고, Samsung 은 같은 다이를 자사 2나노로 만드는 검증을 병행해 떠날 길을 두고 있어 세지 않는다."
+   ],
+   [
+    "적대는 모두 비용형이다",
+    "적대는 모두 비용형이고 미국 한 관할이다. 미국은 232조 조사 끝에 일정 성능 이상의 첨단 연산 칩 수입에 25% 관세를 매기고 2026-03 대만을 포함한 여러 경제를 겨냥한 301조 조사를 시작했다. 미국·대만 무역 합의는 미국에 캐파를 짓는 대만 기업에 관세 우대를 주지만, TSMC 의 텍사스 공장은 투자 계획을 발표한 단계라 전선의 읽기를 바꾸지 않는다. 미국 산업안보국(BIS)은 2026-12-15 부터 후면 전력 공급(칩 뒷면으로 전력을 넣는 기술) 칩용 설계 소프트웨어와 공정 기술에 동맹국을 포함한 세계 대상 허가 요건을 적용했다. TSMC 는 도구를 사는 쪽이고 허가 거부나 공급 중단이 확인되지 않아 구제 조치는 없음으로 둔다. 같은 미국 수출 통제를 NVIDIA 와 Oracle 에서 구제 조치 진행 중으로 읽는 것은 두 회사가 파는 쪽이고 출하나 계약이 실제로 멈췄기 때문이다. BIS 공고 원문은 대조하지 못했고 법무법인 해설과 보도로 확인했다."
+   ]
+  ]
+ },
+ "up": {
+  "replace": [
+   [
+    "Intel 이 Nova Lake",
+    "Intel 이 Nova Lake 연산 타일의 TSMC 2나노 위탁을 늘릴 계획이라는 보도가 있다. 공시가 없는 보도라 점수에 넣지 않는다. [EV-tsmc-161, EV-tsmc-129]"
+   ],
+   [
+    "TSMC 이사회는 2026-11-10",
+    "TSMC 이사회는 2026-11-10 Anthropic 보통주(US$500백만 이하)와 OpenAI 우선주(US$500백만 이하) 취득 투자를 승인했다. OpenAI 취득은 집행이 확인되지 않아 점수에 넣지 않는다. [EV-tsmc-142]"
+   ],
+   [
+    "Anthropic 증권신고서는",
+    "TSMC Partners 는 Anthropic 의 사모에서 Class N 6,024,096주를 약 $500M 에 샀고, Anthropic 은 이 사모가 종결됐다고 발표했다. [EV-tsmc-154, EV-tsmc-160]"
+   ]
+  ]
+ },
+ "down": {
+  "replace": [
+   [
+    "미국 BIS 가",
+    "미국 산업안보국은 2026-12-15 부터 후면 전력 공급 칩용 설계 소프트웨어·공정 기술에 동맹국을 포함한 세계 대상 허가 요건을 적용했고, 대만 공급에 허가가 필요하다는 보도가 있다(2차 자료). [EV-tsmc-162, EV-tsmc-152]"
+   ]
+  ]
+ },
+ "cite": [
+  "EV-tsmc-130",
+  "EV-tsmc-131",
+  "EV-tsmc-161",
+  "EV-tsmc-129",
+  "EV-tsmc-126",
+  "EV-tsmc-142",
+  "EV-tsmc-154",
+  "EV-tsmc-160",
+  "EV-tsmc-132",
+  "EV-tsmc-118",
+  "EV-tsmc-128",
+  "EV-tsmc-162",
+  "EV-tsmc-152",
+  "EV-tsmc-155"
+ ],
+ "reconfirm": [
+  "EV-tsmc-095",
+  "EV-tsmc-096",
+  "EV-tsmc-097",
+  "EV-tsmc-061",
+  "EV-tsmc-130",
+  "EV-tsmc-131",
+  "EV-tsmc-098",
+  "EV-tsmc-161",
+  "EV-tsmc-129",
+  "EV-tsmc-126",
+  "EV-tsmc-107",
+  "EV-tsmc-142",
+  "EV-tsmc-154",
+  "EV-tsmc-160",
+  "EV-tsmc-022",
+  "EV-tsmc-132",
+  "EV-tsmc-102",
+  "EV-tsmc-072",
+  "EV-tsmc-091",
+  "EV-tsmc-118",
+  "EV-tsmc-128",
+  "EV-tsmc-099",
+  "EV-tsmc-162",
+  "EV-tsmc-152",
+  "EV-tsmc-100",
+  "EV-tsmc-101",
+  "EV-tsmc-155"
+ ],
+ "reason": "종결된 Anthropic 출자를 지분 동맹에 더하고 후면 전력 허가 요건과 Intel 위탁 보도를 새 근거로 고친다"
+}

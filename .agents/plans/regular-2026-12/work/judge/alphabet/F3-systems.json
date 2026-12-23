@@ -1,0 +1,27 @@
+{
+  "company": "alphabet",
+  "factor": "F3",
+  "layer": "systems",
+  "changes": {},
+  "judgment": {
+    "replace": [
+      [
+        "가속도는 자료 없음",
+        "가속도는 자료 없음이다. TPU 시스템 매출은 2026년 2분기부터 인식했고 금액이 따로 공시되지 않는다."
+      ]
+    ]
+  },
+  "up": null,
+  "down": null,
+  "cite": [
+    "EV-alphabet-146"
+  ],
+  "reconfirm": [
+    "EV-alphabet-021",
+    "EV-alphabet-129",
+    "EV-alphabet-146",
+    "EV-alphabet-147",
+    "EV-nvidia-038"
+  ],
+  "reason": "근거를 다시 읽어 같은 방식·이미 따라 함·자료 없음을 유지한다"
+}

@@ -1,0 +1,39 @@
+{
+  "company": "alphabet",
+  "factor": "F1",
+  "business": "youtube_ads",
+  "changes": {
+    "substitutes": "ships_unmeasured"
+  },
+  "judgment": {
+    "replace": [
+      [
+        "YouTube 광고 ① 은",
+        "YouTube 광고 ① 은 A 4 + B 미확인 1.6 + C 0.4 + D 2.3 + E 2.3 = 10.6 이다. 고객은 시청자에게 닿으려 돈을 내는 광고주라 거래 유형이다. 시장은 미국 TV 화면 시청 시간 점유율(Nielsen 월간 Media Distributor Gauge 값의 세 달 산술 평균, 2026년 2분기)이다. 이 시장은 광고 매출이 아니라 시청 시간을 재고 미국의 TV 화면 시청만 담아 휴대폰·PC 시청과 미국 밖 시청이 들지 않는 간접 자료라, 잰 점수를 50% 만 반영하고 나머지 50% 는 미확인 1.6 으로 채운다. 잰 값은 YouTube 가 13.67% 로 1위이나 2위 Disney 9.97% 의 2배에 못 미치고 50% 아래라 D 3, 2025년 2분기 12.57% → 2026년 2분기 13.67%(+1.1%p, 반올림 폭 낮은 끝 +1.0%p)라 E 3 이고, 반영하면 D·E 모두 0.5 × 3 + 0.5 × 1.6 = 2.3 이다. YouTube 값은 YouTube TV 를 뺀 YouTube 본 서비스의 시청이다. Nielsen 이 2026년 9월부터 산정 방법을 바꿔 3분기 세 달에는 두 방법이 섞이므로, 한 방법으로 잰 가장 최근 분기인 2분기로 잰다."
+      ],
+      [
+        "대체 공급은 미확인",
+        "대체 공급은 '출하되지만 격차 미측정'이다. Netflix 가 광고 요금제로, Meta 가 Facebook·Instagram 으로 같은 광고주에게 광고 지면을 팔고 있다. 광고 효과나 품질의 격차를 잰 독립 측정은 확정 근거에 없다."
+      ]
+    ]
+  },
+  "up": null,
+  "down": {
+    "add": [
+      "Netflix 는 구독과 광고로 돈을 벌고 있고 2027년 광고 요금제를 15개국에 더 낸다고 밝혔다(15개국 확대는 계획). [EV-alphabet-161]",
+      "Meta 의 2026년 3분기 광고 노출은 1년 전보다 10%, 광고당 평균 가격은 14% 늘었다. [EV-meta-122]"
+    ]
+  },
+  "cite": [
+    "EV-alphabet-161",
+    "EV-meta-122"
+  ],
+  "reconfirm": [
+    "EV-alphabet-092",
+    "EV-alphabet-101",
+    "EV-alphabet-154",
+    "EV-alphabet-161",
+    "EV-meta-122"
+  ],
+  "reason": "Netflix·Meta 의 영상·소셜 광고 판매를 확인해 대체 공급 칸을 옮기고 시청 시간 분기를 고른 이유를 고친다"
+}

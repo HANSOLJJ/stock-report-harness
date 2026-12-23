@@ -1,0 +1,22 @@
+{
+  "company": "alphabet",
+  "factor": "F2",
+  "layer": "data_platform",
+  "changes": {},
+  "judgment": {
+    "replace": [
+      [
+        "패러다임 적응은 미확인",
+        "패러다임 적응은 미확인이다. 데이터·분석 제품이 고객 모델에 데이터를 대는 기능으로 팔리지만, AI 기능의 사용자나 매출 같은 채택 지표는 확정 근거에 없다. 회사가 2026년 3분기 실적 통화에서 밝힌 데이터 분석 제품 BigQuery 의 쿼리 속도 향상과 비용 절감은 제품 성능이라 채택 지표로 쓰지 않는다."
+      ]
+    ]
+  },
+  "up": null,
+  "down": null,
+  "cite": [],
+  "reconfirm": [
+    "EV-alphabet-080",
+    "EV-alphabet-098"
+  ],
+  "reason": "채택 지표가 없어 미확인을 유지하고, 쿼리 속도 발언이 채택 지표가 아님을 적는다"
+}

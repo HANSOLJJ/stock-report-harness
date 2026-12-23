@@ -1,0 +1,30 @@
+{
+  "company": "alphabet",
+  "factor": "F2",
+  "layer": "device",
+  "changes": {},
+  "judgment": {
+    "replace": [
+      [
+        "패러다임 적응은 미확인",
+        "패러다임 적응은 미확인이다. Pixel 10 시리즈에 AI 를 결합해 출하했다고 공시하지만, 출하 대수나 AI 기능 사용 같은 채택 지표는 확정 근거에 없다. 2026-12-10 판매를 시작한 Android XR(안경·헤드셋용 운영체제) 안경은 Google 이 함께 만든 Samsung 의 기기이고 판매량도 확인되지 않는다."
+      ]
+    ]
+  },
+  "up": {
+    "add": [
+      "Google 은 Pixel 10 의 Tensor G5 칩이 Gemini Nano 를 돌려 기기 안에서 생성형 AI 기능을 낸다고 밝혔다(2025-08-20). [EV-alphabet-122]"
+    ]
+  },
+  "down": null,
+  "cite": [
+    "EV-alphabet-122",
+    "EV-meta-152"
+  ],
+  "reconfirm": [
+    "EV-alphabet-099",
+    "EV-alphabet-122",
+    "EV-meta-152"
+  ],
+  "reason": "채택 지표가 없어 미확인을 유지한다. Android XR 안경은 Samsung 의 기기임을 적는다"
+}

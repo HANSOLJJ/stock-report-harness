@@ -1,0 +1,29 @@
+{
+  "company": "microsoft",
+  "factor": "F3",
+  "layer": "data_platform",
+  "changes": {},
+  "judgment": {
+    "replace": [
+      [
+        "가속도는 자료 없음",
+        "가속도는 자료 없음(2.4)이다. SQL Server 2025 의 활성 데이터베이스 10만 개와 이전 버전의 2배라는 도입 값은 새 버전 전체의 도입 수라, AI 기능에 귀속되는 매출·사용량의 두 기간 값이 없다."
+      ]
+    ]
+  },
+  "up": null,
+  "down": null,
+  "cite": [
+    "EV-microsoft-085",
+    "EV-microsoft-139",
+    "EV-microsoft-140",
+    "EV-oracle-024"
+  ],
+  "reconfirm": [
+    "EV-microsoft-085",
+    "EV-microsoft-139",
+    "EV-microsoft-140",
+    "EV-oracle-024"
+  ],
+  "reason": "칸은 그대로다. 새로 확인한 SQL Server 2025 도입 값이 가속도 지표가 되지 못하는 이유를 적는다"
+}

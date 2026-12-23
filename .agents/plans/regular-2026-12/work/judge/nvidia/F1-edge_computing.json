@@ -1,0 +1,62 @@
+{
+ "company": "nvidia",
+ "factor": "F1",
+ "business": "edge_computing",
+ "changes": {
+  "substitutes": "ships_unmeasured"
+ },
+ "judgment": {
+  "replace": [
+   [
+    "NVIDIA Edge Computing ① 은",
+    "NVIDIA Edge Computing ① 은 A 2 + B 미확인 1.6 + C 0.4 + D·E 미확인 3.2 = 7.2 다. 직접 고객이 보드 제조사·유통사·OEM 같은 조직이라 업무 유형이고, AI 칩 설계 층에 붙은 ④ 매출 줄 'edge_computing' 한 줄이 이 사업이다. 게임 PC·노트북·워크스테이션·로봇·자동차 등 기기 수요의 칩이라 Data Center 와 고객이 달라 따로 매겼다."
+   ],
+   [
+    "대체 공급은",
+    "대체 공급은 '출하되지만 격차 미측정'이다. AMD 가 PC·게임용 칩과 자동차·산업용 임베디드 칩을 팔고 있고 데스크톱 그래픽카드 시장에는 AMD·Intel 제품이 함께 출하된다. NVIDIA 의 그래픽카드 출하 점유율 약 89% 는 시장에서 차지한 자리를 재는 값이라 성능·품질 격차를 잰 자료로 쓰지 않았고, 격차를 잰 독립 측정은 확정 근거에 없다. 로봇과 AI-RAN(이동통신 기지국용 AI 칩)의 대체재는 따로 확인하지 못했다(미확인)."
+   ],
+   [
+    "D 시장 순위·E",
+    "D 시장 순위·E 점유율 방향은 각 1.6(미확인)이다. 이 사업은 맞는 시장 정의표가 없다. Gartner 반도체 순위는 회사 전체를 한 값으로 재 Data Center 줄의 시장으로만 쓰고, Jon Peddie Research 의 데스크톱 그래픽카드 점유율은 이 줄의 일부만 재며 정의표에 없어 참고로만 적는다."
+   ]
+  ]
+ },
+ "up": {
+  "replace": [
+   [
+    "2027 회계연도 3분기 Edge",
+    "2027 회계연도 3분기 Edge Computing 매출 $8.2B 는 1년 전보다 42% 많고, 2분기 $7,198M 도 전년 같은 분기 $5,647M 보다 많다. [EV-nvidia-134, EV-nvidia-120]"
+   ],
+   [
+    "Edge Computing 증가는",
+    "2027 회계연도 1·2분기 Edge Computing 증가는 Blackwell 워크스테이션 판매가 이끌었다. [EV-nvidia-077, EV-nvidia-122]"
+   ]
+  ],
+  "add": [
+   "2026년 3분기 데스크톱 그래픽카드 출하의 약 89% 가 NVIDIA 제품이다(Jon Peddie Research 집계, 2차 보도). [EV-nvidia-173]"
+  ]
+ },
+ "down": {
+  "add": [
+   "AMD 는 2026년 3분기에 PC·게임용 칩 $3.7B, 자동차·산업용을 포함한 임베디드 칩 $1.1B 를 팔았다. [EV-nvidia-172]"
+  ]
+ },
+ "cite": [
+  "EV-nvidia-134",
+  "EV-nvidia-173",
+  "EV-nvidia-172"
+ ],
+ "reconfirm": [
+  "EV-nvidia-083",
+  "EV-nvidia-016",
+  "EV-nvidia-134",
+  "EV-nvidia-120",
+  "EV-nvidia-077",
+  "EV-nvidia-122",
+  "EV-nvidia-173",
+  "EV-nvidia-115",
+  "EV-nvidia-102",
+  "EV-nvidia-172"
+ ],
+ "reason": "AMD 의 PC·게임·임베디드 칩 판매로 대체재 출하를 확인해 대체 공급을 옮긴다"
+}

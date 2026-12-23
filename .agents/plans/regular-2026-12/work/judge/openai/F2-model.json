@@ -1,0 +1,69 @@
+{
+ "company": "openai",
+ "factor": "F2",
+ "layer": "model",
+ "judgment": {
+  "replace": [
+   [
+    "성능 도약은 '2위권'",
+    "성능 도약은 '2위권'(4)이다. 2026-12-23 에 읽은 Artificial Analysis(독립 측정 기관) 세 축에서 회사마다 가장 높은 모델끼리 견줬다. 종합 지능 축(종합 지수 5.1판)은 Anthropic 65, OpenAI 61, Google 59 로 2위다. 에이전트 실무 축(AA-Briefcase 1.1판, 업무를 끝까지 해내는지 재는 측정)은 Anthropic 1804, Google 1751, OpenAI 1748 로 3위다. 코딩 축(Coding Agent Index 2.1판)은 회사 자체 제품끼리 견주면 Anthropic 60, Google 59, OpenAI 55 로 3위다."
+   ],
+   [
+    "두 축 이상 1위가 없어",
+    "1위인 축이 없어 1위 칸(10·8·6)에 들지 않는다. 종합 지능 축 안의 ARC-AGI-2 에서는 GPT-6.3 Astra 95.8% 가 1위이지만 ARC-AGI-3 표준 하네스는 Claude Opus 5.6 86.6% 가 GPT-6.3 Astra 83.0% 보다 높아, 이 측정만으로 종합 지능 축 1위로 보지 않는다."
+   ],
+   [
+    "패러다임 적응은",
+    "패러다임 적응은 '채택 지표가 두 배 이상'이고 배수 6 으로 5 다. 새 판용 제품(코딩·업무 에이전트 Codex)을 냈고 Codex 주간 활성 이용자가 2026-02 데스크톱 앱 출시 뒤 2026-06-02 까지 6배 넘게 늘어 500만 명을 넘었다(회사 1차 발표). 이 배수는 1년 전 대비가 아니라 출시 뒤 약 넉 달 동안의 배수이고, 1년 전 값은 확정 근거에 없다. 유료 구독 1억 건과 주간 이용자 12억 명은 1년 전 같은 정의의 값이 없어 배수로 쓰지 않는다."
+   ]
+  ],
+  "drop": [
+   "OpenAI 는 상위 모델 GPT-6.1"
+  ]
+ },
+ "up": {
+  "replace": [
+   [
+    "2026-10-08 ARC Prize",
+    "2026-12-23 ARC Prize 순위표에서 ARC-AGI-2 는 GPT-6.3 Astra 95.8% 가 Claude Opus 5.6 95.4% 보다 높다. [EV-anthropic-280]"
+   ],
+   [
+    "2026-10-08 종합 지수",
+    "2026-12-23 종합 지수에서 GPT-6.3 Astra(Max) 61 은 Google 최고 59 보다 높아 회사 기준 2위다. [EV-anthropic-277]"
+   ]
+  ],
+  "add": [
+   "OpenAI 의 유료 구독은 1억 건을 넘었고 주간 활성 이용자는 12억 명이다(CFO 발언 보도). [EV-openai-195]"
+  ]
+ },
+ "down": [
+  "2026-12-23 종합 지수 1위는 Claude Opus 5.6(Max) 65 로 GPT-6.3 Astra 61 보다 4점 높다. [EV-anthropic-277]",
+  "2026-12-23 AA-Briefcase 에서 OpenAI 최고는 GPT-6.3 Astra 1748 로 Anthropic 1804, Google 1751 다음이다. [EV-anthropic-279]",
+  "2026-12-23 Coding Agent Index 에서 Codex–GPT-6.3 Astra 55 는 Claude Code–Claude Opus 5.6 60, Antigravity CLI–Gemini 4 Neon 59 보다 낮다. [EV-anthropic-278]",
+  "2026-12-23 ARC-AGI-3 표준 하네스는 Claude Opus 5.6 86.6% 가 GPT-6.3 Astra 83.0% 보다 높다. [EV-anthropic-280]",
+  "Anthropic 은 OpenAI SDK 호환 계층을 시험·비교용이고 장기·운영용 해법이 아니라고 적는다. [EV-openai-063]"
+ ],
+ "cite": [
+  "EV-anthropic-277",
+  "EV-anthropic-278",
+  "EV-anthropic-279",
+  "EV-anthropic-280",
+  "EV-openai-195"
+ ],
+ "reconfirm": [
+  "EV-anthropic-277",
+  "EV-anthropic-278",
+  "EV-anthropic-279",
+  "EV-anthropic-280",
+  "EV-anthropic-291",
+  "EV-openai-039",
+  "EV-openai-062",
+  "EV-openai-063",
+  "EV-openai-101",
+  "EV-openai-172",
+  "EV-openai-173",
+  "EV-openai-174",
+  "EV-openai-195"
+ ],
+ "reason": "성능 도약의 측정값을 Anthropic 과 같은 날짜(2026-12-23)의 같은 세 측정으로 바꾸고, 채택 배수가 출시 뒤 배수임을 적는다. 칸은 그대로다"
+}

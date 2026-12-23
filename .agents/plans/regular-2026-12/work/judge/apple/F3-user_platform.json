@@ -1,0 +1,78 @@
+{
+ "company": "apple",
+ "factor": "F3",
+ "layer": "user_platform",
+ "changes": {
+  "strategy": "Foundation Models 의 기기 안 모델과 Private Cloud Compute 서버 모델을 개발자에게 토큰 비용 없이 주고 App Store 수수료와 사용자의 iCloud+ 요금으로 거둔다",
+  "imitation": "copied",
+  "imitators": 5
+ },
+ "judgment": {
+  "replace": [
+   [
+    "사용자 플랫폼 ③ 은",
+    "사용자 플랫폼 ③ 은 별도 수익모델 4 + 모방 불가능성 0 + 가속도 자료 없음 2.4 = 6.4 다. 가속도가 3 미만이라 작동 증거 관문(층 최고 12)이 걸리지만 점수가 그 아래다."
+   ],
+   [
+    "전략은 Foundation Models",
+    "전략은 Foundation Models 프레임워크(Apple 의 AI 모델을 앱에 넣는 개발 도구)로 기기 안 모델을, 소규모 개발자에게는 Private Cloud Compute 서버 모델도 토큰 비용 없이 주고, 그 모델로 만든 앱이 팔리는 App Store 의 수수료와 서버 모델을 한도 넘게 쓰려는 사용자의 iCloud+ 요금으로 거두는 것이다. 상대는 개발자에게 모델 API 를 토큰 사용량으로 파는 회사들이고 지금 그 시장에서 돈을 번다. 상대가 모델 층에 있어도 같은 것을 내가 공짜로 주므로 상대로 본다."
+   ],
+   [
+    "별도 수익모델은",
+    "별도 수익모델은 '다른 수익 구조와 회수 장치는 있으나 회수 매출이 확인되지 않음'이다. 회수 장치는 둘이다. App Store 수수료는 Services 매출로 인식되고, iOS 27.3 부터는 제3자 앱이 쓰는 서버 모델까지 포함해 하루 한도를 늘리려는 사용자가 iCloud+ 유료 요금제에 돈을 낸다. Services 는 2026년 9월 분기 $31,573M 으로 1년 전보다 10% 늘었지만, 무료 모델을 쓴 앱에서 나온 수수료와 한도를 늘리려고 낸 요금은 공시되지 않는다(미확인). CFO 는 Siri AI 를 더 많은 고객에게 낼수록 그 클라우드 비용이 서비스 매출원가로 인식된다고 말해, 무료로 주는 모델의 비용이 Services 쪽에 쌓인다."
+   ],
+   [
+    "모방 불가능성은 미확인",
+    "모방 불가능성은 0(이미 따라 했음)이다. 나 말고 상대가 돈을 받는 모델을 공짜로 내주고 다른 데서 거두는 방식을 이미 쓰는 회사는 다섯 곳이다. Alphabet 은 Gemma 4 를 무료 라이선스로 공개하고 Android 앱에 기기 안 모델 Gemini Nano 를 호출 비용 없이 주며, Amazon 은 Ergo, Microsoft 는 Phi-4, Alibaba 는 Qwen 의 가중치를 공개하고 각자 자기 클라우드로 거둔다. NVIDIA 는 Nemotron 을 공개하고 그것을 돌리는 GPU 로 거둔다. Apple 은 App Store 수수료와 iCloud+ 요금으로 거두어 거두는 곳이 다르지만, 공짜로 주는 것과 위협받는 상대가 같아 같은 방식으로 센다. 거두는 장치가 확인되지 않은 Meta 의 공개 모델은 세지 않는다."
+   ]
+  ]
+ },
+ "up": {
+  "add": [
+   "제3자 앱이 쓰는 Private Cloud Compute 모델을 포함해 서버 모델의 사용 한도를 늘리려면 iOS 27.3 부터 조건에 맞는 유료 iCloud+ 요금제가 필요하다. [EV-apple-132]"
+  ]
+ },
+ "down": {
+  "add": [
+   "Google 은 개방형 모델 Gemma 4 를 Apache 2.0 라이선스로 공개하고 Google Cloud 에서 Gemma 4 26B 를 100만 토큰당 입력 $0.15·출력 $0.60 에 판다. [EV-alibaba-022, EV-alphabet-169]",
+   "Amazon 은 자체 모델 Ergo 의 가중치를 무료 라이선스로 공개하고 Bedrock 에서 100만 토큰당 입력 $1·출력 $3 에 판다. [EV-amazon-141]",
+   "Microsoft 는 Phi-4 를 MIT 라이선스로 공개하고 Azure AI Foundry 로 제공한다. [EV-microsoft-102, EV-microsoft-106]",
+   "Alibaba 는 Qwen 최대 모델의 가중치를 내려받게 하고, 모델 서비스 Model Studio 를 포함한 공용 클라우드로 매출을 번다. [EV-alibaba-023, EV-alibaba-078]",
+   "NVIDIA 는 기업이 자사 플랫폼에서 쓰도록 Nemotron 같은 개방형 모델의 출시를 앞당겼다. [EV-nvidia-089]"
+  ]
+ },
+ "cite": [
+  "EV-apple-131",
+  "EV-apple-132",
+  "EV-alibaba-022",
+  "EV-alphabet-169",
+  "EV-amazon-141",
+  "EV-microsoft-102",
+  "EV-microsoft-106",
+  "EV-alibaba-023",
+  "EV-alibaba-078",
+  "EV-nvidia-089"
+ ],
+ "reconfirm": [
+  "EV-apple-050",
+  "EV-apple-051",
+  "EV-apple-069",
+  "EV-apple-078",
+  "EV-apple-079",
+  "EV-apple-086",
+  "EV-apple-104",
+  "EV-apple-121",
+  "EV-apple-131",
+  "EV-apple-132",
+  "EV-anthropic-136",
+  "EV-alibaba-022",
+  "EV-alphabet-169",
+  "EV-amazon-141",
+  "EV-microsoft-102",
+  "EV-microsoft-106",
+  "EV-alibaba-023",
+  "EV-alibaba-078",
+  "EV-nvidia-089"
+ ],
+ "reason": "모델을 공짜로 내주고 다른 데서 거두는 회사를 클라우드·칩 설계 층과 같은 목록으로 세어 다섯 곳을 확인했으므로 모방을 미확인에서 이미 따라 했음으로 옮긴다"
+}

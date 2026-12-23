@@ -1,0 +1,56 @@
+{
+  "company": "alphabet",
+  "factor": "F2",
+  "layer": "model",
+  "changes": {},
+  "judgment": {
+    "replace": [
+      [
+        "성능 도약은",
+        "성능 도약은 '2위권'이다. 독립 평가 기관 Artificial Analysis 의 세 축을 2026-12-23 같은 날 읽어 회사마다 가장 높은 모델끼리 견줬다. 종합 지수 v5.1 은 Anthropic 65, OpenAI 61, Google 59 로 3위다. 코딩 축인 Coding Agent Index v2.1 은 Anthropic 60, Google 59, OpenAI 55 로 2위다. 에이전트 실무 축인 AA-Briefcase 는 Anthropic 1804, Google 1751, OpenAI 1748 로 2위다."
+      ],
+      [
+        "1위는 두 축",
+        "1위는 두 축 이상에서 1위여야 하는데 Google 은 지금 1위인 축이 없고 두 축에서 2위다. Google 은 2026-10-28 Gemini 4 Carbon 으로 종합 지수 v5 에서, 2026-11-18 Gemini 4 Neon 으로 코딩 축에서 1위였지만 두 축을 함께 이끈 날은 확인되지 않는다. 회사는 Gemini 4 Argon·Carbon 이 최전선을 이끈다고 밝혔으나 회사 주장이라 독립 측정으로 쓰지 않는다."
+      ],
+      [
+        "패러다임 적응은",
+        "패러다임 적응은 '채택 지표가 1년 사이 두 배 이상'이고, 1년 배수가 4배를 넘어 만점 5 다. 채택 지표는 고객이 1차 모델 API 로 처리한 분당 토큰이다. 2025-10-29 발표 70억 개에서 2026-10-28 발표 약 320억 개로 늘었고, 배수는 회사가 '네 배가 넘는다'고 밝힌 하한 4.0 으로 적었다. Gemini 앱 사용자는 광고로 거두는 사용자 플랫폼 층의 지표라 여기서 쓰지 않는다."
+      ],
+      [
+        "표준 선점은",
+        "표준 선점은 0 이다. 모델 층에서 최근 2년 안에 새로 퍼진 Alphabet 규격은 확정 근거에 없다. 에이전트끼리 통신하는 규격 A2A 는 에이전트 개발 플랫폼이 지원하는 규격이라 모델 층에서 세지 않는다."
+      ]
+    ]
+  },
+  "up": [
+    "2026-12-23 읽은 Coding Agent Index v2.1 에서 Google 은 59 로 1위 Anthropic 60 에 1점 뒤진 2위이고 OpenAI 55 보다 높다. [EV-anthropic-278]",
+    "2026-12-23 읽은 AA-Briefcase 에서 Google 은 1751 로 Anthropic 1804 다음이고 OpenAI 1748 보다 높다. [EV-anthropic-279]",
+    "Gemini 4 Carbon 은 2026-10-28 종합 지수 v5 에서 59 로 1위였다. [EV-alphabet-172]",
+    "Gemini 4 Neon 은 2026-11-18 Coding Agent Index 에서 59 로 Anthropic 최고치 58 보다 높았다. [EV-anthropic-290]",
+    "1차 모델 API 는 2026년 3분기에 분당 토큰 약 320억 개를 처리하고 이는 1년 전의 네 배가 넘는다(회사 발표). [EV-alphabet-130]",
+    "1차 모델은 2025년 3분기에 고객 직접 API 사용으로 분당 토큰 70억 개를 처리했다. [EV-alphabet-104]"
+  ],
+  "down": [
+    "2026-12-23 읽은 종합 지수 v5.1 에서 Google 은 59 로 Anthropic 65, OpenAI 61 에 이은 3위다. [EV-anthropic-277]",
+    "2026-12-23 세 축 모두 1위는 Anthropic 이다(종합 65, 코딩 60, 에이전트 실무 1804). [EV-anthropic-277, EV-anthropic-278, EV-anthropic-279]"
+  ],
+  "cite": [
+    "EV-alphabet-172",
+    "EV-anthropic-277",
+    "EV-anthropic-278",
+    "EV-anthropic-279",
+    "EV-anthropic-290"
+  ],
+  "reconfirm": [
+    "EV-alphabet-104",
+    "EV-alphabet-130",
+    "EV-alphabet-163",
+    "EV-alphabet-172",
+    "EV-anthropic-277",
+    "EV-anthropic-278",
+    "EV-anthropic-279",
+    "EV-anthropic-290"
+  ],
+  "reason": "성능 문장을 2026-12-23 같은 날 읽은 세 측정으로 다시 쓴다. 두 축 2위·한 축 3위라 2위권이 유지된다"
+}

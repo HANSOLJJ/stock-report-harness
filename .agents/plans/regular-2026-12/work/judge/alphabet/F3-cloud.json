@@ -1,0 +1,82 @@
+{
+  "company": "alphabet",
+  "factor": "F3",
+  "layer": "cloud",
+  "changes": {
+    "revenue_model": "mechanism",
+    "imitators": 4
+  },
+  "judgment": {
+    "replace": [
+      [
+        "클라우드 ③ 은",
+        "클라우드 ③ 은 별도 수익모델 4 + 모방 불가능성 0 + 가속도 3(단계 c 최고) = 7 이다. 가속도가 3 이상이라 작동 증거 관문은 걸리지 않고, 모방 불가능성 관문(층 최고 15)과 문 닫힘 관문(층 최고 18)은 점수보다 높아 닿지 않는다."
+      ],
+      [
+        "전략은",
+        "전략은 Gemma 4 같은 개방형 모델을 Apache 2.0 라이선스로 무료 공개하고, 그 모델을 돌리는 Google Cloud 의 Vertex AI·연산 사용으로 거두는 것이다. 상대는 모델 사용을 토큰 사용량으로 파는 OpenAI·Anthropic 이고 지금 그 시장에서 돈을 번다. 공짜로 주는 것은 모델이지만 점수는 돈을 거두는 클라우드 층에서 센다. 연산을 사용량 과금으로 빌려주는 본업은 AWS·Azure 와 같은 방식이라 별도 수익모델이 되지 않고, 거둘 장치가 있는 이 공짜 전략으로 매긴다."
+      ],
+      [
+        "별도 수익모델은 미확인",
+        "별도 수익모델은 '다른 수익 구조와 회수 장치는 있으나 회수 매출이 확인되지 않음'(4)이다. Gemma 4 의 가중치는 누구나 무료로 내려받고, 같은 모델을 Google Cloud 가 관리형 서비스로 100만 토큰당 입력 $0.15·출력 $0.60 에 팔아 거둘 장치가 있다. Gemma 에서 나온 Google Cloud 매출은 공시되지 않았다. 가중치를 공개한 자체 모델을 자기 클라우드에서 요금을 받고 돌리는 Amazon(Ergo)·Microsoft(Phi)·Alibaba(Qwen)도 같은 칸으로 읽는다."
+      ],
+      [
+        "모방 불가능성은 0",
+        "모방 불가능성은 0(이미 따라 했음)이다. 나 말고 개방형 모델을 무료로 내놓고 자기 클라우드·칩으로 거두는 같은 방식을 이미 쓰는 회사는 Ergo 를 공개하고 Bedrock 으로 거두는 Amazon, Qwen 가중치를 공개하고 Model Studio 로 거두는 Alibaba, Phi-4 를 공개하고 Azure AI Foundry 로 거두는 Microsoft, Nemotron 을 공개하고 GPU 로 거두는 NVIDIA 네 곳이다. 거둘 장치가 확인되지 않은 Meta 의 공개 모델은 세지 않는다."
+      ],
+      [
+        "Google Cloud 를 모델 업체를",
+        "여러 회사 모델을 작업마다 골라 쓰게 하는 중립 라우터(작업마다 모델을 골라 보내는 기능) 전략으로 읽어도 이 층의 값은 오르지 않는다. Vertex AI 는 Gemini 와 제3자·오픈 모델 200개 넘게를 함께 팔고 Gemini agent 는 Gemini 와 Claude 가운데 맞는 모델을 고르지만, 여러 회사 모델을 사용량으로 과금하는 것은 상대인 OpenAI·Anthropic 과 같은 곳에서 같은 방식으로 버는 것이라 별도 수익모델이 0 이다. Microsoft·Amazon·Oracle 도 자기 클라우드에서 여러 회사 모델을 함께 팔아 모방 불가능성도 0 이다."
+      ]
+    ]
+  },
+  "up": {
+    "replace": [
+      [
+        "Google 은 자사 개방형",
+        "Google 은 자사 개방형 모델 가운데 가장 성능이 좋은 Gemma 4 를 2026-04-02 Apache 2.0 라이선스로 냈다. [EV-alibaba-022]"
+      ]
+    ],
+    "add": [
+      "Google Cloud 는 Gemma 4 26B 를 관리형 서비스로 100만 토큰당 입력 $0.15·출력 $0.60 에 팔고, 고객이 Vertex AI 에서 연산 자원을 사서 직접 배포하게도 한다. [EV-alphabet-169, EV-alphabet-170]"
+    ]
+  },
+  "down": {
+    "replace": [
+      [
+        "Amazon 은 2026년 2분기",
+        "Amazon 은 2026년 2분기 Bedrock 에 Gemma 4 를 들여, Gemma 를 쓰는 고객이 Google Cloud 로만 오지 않는다. [EV-amazon-024]"
+      ]
+    ],
+    "add": [
+      "Amazon 은 자체 모델 Ergo 의 가중치를 무료 라이선스로 공개하고 Bedrock 에서 100만 토큰당 입력 $1·출력 $3 에 판다. [EV-amazon-141]"
+    ]
+  },
+  "cite": [
+    "EV-alphabet-169",
+    "EV-alphabet-170",
+    "EV-amazon-141"
+  ],
+  "reconfirm": [
+    "EV-alphabet-011",
+    "EV-alphabet-070",
+    "EV-alphabet-081",
+    "EV-alphabet-092",
+    "EV-alphabet-129",
+    "EV-alphabet-154",
+    "EV-alphabet-169",
+    "EV-alphabet-170",
+    "EV-alibaba-022",
+    "EV-alibaba-023",
+    "EV-nvidia-089",
+    "EV-microsoft-055",
+    "EV-microsoft-102",
+    "EV-microsoft-106",
+    "EV-amazon-024",
+    "EV-amazon-061",
+    "EV-amazon-141",
+    "EV-oracle-052",
+    "EV-openai-185"
+  ],
+  "reason": "Google Cloud 가 Gemma 4 를 토큰당 요금을 받고 파는 것을 원문에서 확인해 별도 수익모델을 회수 장치 있음으로 옮기고, 모방자에 Amazon(Ergo)을 더한다"
+}

@@ -1,0 +1,46 @@
+{
+  "company": "microsoft",
+  "factor": "F1",
+  "business": "xbox",
+  "changes": {
+    "substitutes": "ships_unmeasured"
+  },
+  "judgment": {
+    "replace": [
+      [
+        "XBOX ① 은",
+        "이 사업은 XBOX 다. 게임 콘텐츠와 구독 서비스 Game Pass, 클라우드 게임, 콘솔이 든다. 회사가 2026년 9월 보고 부문을 Agents and Infra 와 Devices and Consumer 둘로 바꾸고 제품 묶음을 다시 짠 일(아래에서 '재편') 뒤에도 같은 매출 줄이다. ① 은 A 2 + B 0 + C 0.4 + D·E 미확인 3.2 = 5.6 이다. 고객은 게임을 하는 소비자다. 회사별 게임 매출을 같은 정의로 정기·무료로 내는 조사기관 자료가 없어 맞는 시장 정의표가 없고, D·E 는 각 1.6(미확인)이다."
+      ],
+      [
+        "대체 공급은 미확인",
+        "대체 공급은 '출하되지만 격차 미측정'이라 0.4 다. PlayStation 이 팔리고 쓰이고 있으며, 콘솔·PC 게임 플랫폼 사이의 차이를 잰 독립 측정은 확정 근거에 없다. 월간 사용자 수의 크기는 격차의 근거로 쓰지 않는다."
+      ]
+    ],
+    "add": [
+      "2026년 11월부터 Game Pass 의 클라우드 게임에 월 이용 시간 한도(Ultimate 15시간)를 둔 것은 많이 쓰는 이용자에게 실질 인상이지만, 시행 뒤 두 분기 매출이 아직 없어 가격 칸을 바꾸지 않는다. 이탈리아 경쟁 당국의 조사는 ⑤ 에서 센다."
+    ]
+  },
+  "up": null,
+  "down": {
+    "add": [
+      "PlayStation 월간 활성 사용자는 2026년 9월 1억 2,700만 계정으로 1년 전보다 7% 늘었다. [EV-microsoft-137]"
+    ]
+  },
+  "cite": [
+    "EV-microsoft-134",
+    "EV-microsoft-137",
+    "EV-microsoft-142"
+  ],
+  "reconfirm": [
+    "EV-microsoft-065",
+    "EV-microsoft-082",
+    "EV-microsoft-090",
+    "EV-microsoft-096",
+    "EV-microsoft-103",
+    "EV-microsoft-112",
+    "EV-microsoft-134",
+    "EV-microsoft-137",
+    "EV-microsoft-142"
+  ],
+  "reason": "PlayStation 의 출하와 이용을 확인해 대체 공급을 출하되지만 격차 미측정으로 옮긴다"
+}

@@ -1,0 +1,83 @@
+{
+  "company": "alphabet",
+  "factor": "F3",
+  "layer": "user_platform",
+  "changes": {
+    "imitators": 6
+  },
+  "judgment": {
+    "replace": [
+      [
+        "모방 불가능성은 0",
+        "모방 불가능성은 0(이미 따라 했음)이다. 나 말고 무료 AI 답변·비서를 주고 광고·쇼핑·구독으로 거두는 방식을 이미 쓰는 회사는 OpenAI(ChatGPT 무료·Go 요금제 광고)·Meta(Meta AI, 광고)·SpaceX(Grok 무료 등급, X 광고·구독)·Amazon(AI 쇼핑 비서, 상점 매출)·Microsoft(소비자용 Copilot 앱, 검색 광고)·Alibaba(Qwen 앱, 장터 매출) 여섯 곳이라 두 곳 이상이다. Anthropic 은 광고 없이 기업 계약과 유료 구독으로 번다고 밝혀 따라 하지 않는다. ChatGPT 광고의 연환산 약 $30억은 특정 할인 행사일의 지출로 낸 값이라 이어질지는 미확인이고, 광고를 붙인 뒤 OpenAI 의 구독 매출이 줄었는지도 미확인이다."
+      ],
+      [
+        "가속도는 기본 기간",
+        "가속도는 기본 기간인 1년 전 같은 분기 대비로 잰다. Gemini 앱 사용자는 2026-10-28 10억 명으로 2025-10-29 월간 사용자 6.5억 명 초과의 1.538배이고, 바로 앞 분기인 2026-07-22 월간 사용자 9.5억 명은 2025-07-23 4.5억 명 초과의 2.111배다. 1.538 ÷ 2.111 = 0.729 로 10% 넘게 느려졌고, 이번 배수가 2 에 못 미쳐 최저 3 도 적용되지 않아 가속도는 0 이다. 2025년 값은 회사가 '넘었다'로 밝힌 하한이라 두 배수 모두 실제보다 클 수 있다. ② 가 쓰는 AI Mode 사용자는 1년 배수가 한 번만 서서 두 기간을 견줄 수 없다."
+      ]
+    ]
+  },
+  "up": {
+    "add": [
+      "Google 은 2026년 12월 Gmail·캘린더·사진과 묶인 소비자용 Gemini 에이전트를 미국·캐나다·호주·한국에 사용 한도 안에서 무료로 냈다. [EV-alphabet-164]"
+    ]
+  },
+  "down": {
+    "replace": [
+      [
+        "ChatGPT 광고는",
+        "ChatGPT 광고의 연환산 매출은 2026-08-31 발표 $10억에서 2026-12-07 보도 약 $30억으로 늘었고 광고주는 10만 곳을 넘었다. [EV-openai-151, EV-meta-150]"
+      ],
+      [
+        "Gemini 앱 사용자의",
+        "Gemini 앱 사용자의 1년 전 대비 배수는 2026-07-22 발표 2.111배(4.5억 명 초과에서 9.5억 명으로)에서 2026-10-28 발표 1.538배(6.5억 명 초과에서 10억 명으로)로 줄었다. [EV-alphabet-105, EV-alphabet-107, EV-alphabet-062, EV-alphabet-130]"
+      ]
+    ],
+    "add": [
+      "Amazon 의 AI 쇼핑 비서 Rufus 는 고객 3억 명 넘게 썼고 2025년 연환산 추가 매출 약 $120억에 기여했다. [EV-amazon-082]",
+      "Microsoft 는 소비자용 Copilot 앱의 일간 사용자를 1년 사이 세 배 가까이 늘렸고 검색 광고를 판다. [EV-microsoft-097, EV-microsoft-084]",
+      "Alibaba 의 소비자용 Qwen 앱은 2026년 3월 월간 사용자 2.95억 명을 넘었고, 앱의 에이전트 기능으로 첫 AI 쇼핑을 한 사용자가 2.5억 명이다. [EV-alibaba-083, EV-alibaba-099]"
+    ]
+  },
+  "cite": [
+    "EV-alphabet-164",
+    "EV-meta-150",
+    "EV-amazon-082",
+    "EV-microsoft-084",
+    "EV-microsoft-097",
+    "EV-alibaba-083",
+    "EV-alibaba-099"
+  ],
+  "reconfirm": [
+    "EV-alphabet-051",
+    "EV-alphabet-062",
+    "EV-alphabet-085",
+    "EV-alphabet-101",
+    "EV-alphabet-105",
+    "EV-alphabet-107",
+    "EV-alphabet-114",
+    "EV-alphabet-130",
+    "EV-alphabet-131",
+    "EV-alphabet-154",
+    "EV-alphabet-164",
+    "EV-anthropic-136",
+    "EV-openai-011",
+    "EV-openai-105",
+    "EV-openai-150",
+    "EV-openai-151",
+    "EV-meta-031",
+    "EV-meta-049",
+    "EV-meta-051",
+    "EV-meta-150",
+    "EV-spacex-xai-069",
+    "EV-spacex-xai-086",
+    "EV-amazon-082",
+    "EV-amazon-088",
+    "EV-microsoft-084",
+    "EV-microsoft-097",
+    "EV-alibaba-083",
+    "EV-alibaba-099",
+    "EV-alibaba-100"
+  ],
+  "reason": "무료 AI 비서를 주고 다른 곳에서 거두는 회사에 Amazon·Microsoft·Alibaba 를 더해 모방자를 여섯으로 맞추고 ChatGPT 광고 규모를 새 보도로 고친다"
+}

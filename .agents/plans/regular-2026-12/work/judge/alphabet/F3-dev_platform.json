@@ -1,0 +1,18 @@
+{
+  "company": "alphabet",
+  "factor": "F3",
+  "layer": "dev_platform",
+  "changes": {},
+  "judgment": null,
+  "up": null,
+  "down": null,
+  "cite": [],
+  "reconfirm": [
+    "EV-alphabet-080",
+    "EV-alphabet-081",
+    "EV-amazon-038",
+    "EV-amazon-061",
+    "EV-microsoft-055"
+  ],
+  "reason": "근거를 다시 읽어 같은 방식·이미 따라 함·자료 없음을 유지한다"
+}

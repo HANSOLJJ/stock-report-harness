@@ -1,0 +1,86 @@
+{
+ "company": "tsmc",
+ "factor": "F1",
+ "business": "hpc",
+ "changes": {},
+ "judgment": {
+  "replace": [
+   [
+    "D 시장 순위는",
+    "D 시장 순위는 파운드리 매출(TrendForce 분기 상위 10곳 순위)에서 2026년 3분기 TSMC 가 74.0% 로 1위이고 점유율 50% 이상이라 4, E 점유율 방향은 1년 전 같은 분기 71.0% 에서 74.0% 로 3.0%p 올라 4 다. 2위 Samsung 은 같은 기간 6.8% 에서 5.4% 로 내려왔다. 시장은 파운드리 전체 하나로 재므로 여섯 플랫폼 사업이 같은 D·E 를 받는다."
+   ],
+   [
+    "대체 공급은",
+    "대체 공급은 '대체재가 출하되나 격차가 남음'이다. 출하 중인 Intel 18A 칩의 독립 분해 분석에서 18A 의 연산 로직 밀도는 TSMC N3E 와 비슷하고 최대 밀도는 N3P·N2 를 앞서지 못했다. Intel 은 18A 로 자사 제품만 대량 생산하고 외부 고객용 18A-P 는 위험 생산 단계다. Samsung 2나노는 고객 물량이 붙기 전 증산 단계이고 수율이 60% 안팎으로 보도되며, TSMC 와 견준 수율 수치는 확정 근거에 없다. 첨단 공정 용량은 수요에 못 미쳐, Apple 은 2026년 9월 분기 공급 제약의 주된 원인으로 첨단 공정의 가용성을 꼽았고(실적 통화 전사, 2차), AMD·Broadcom CEO 는 웨이퍼를 더 달라고 요청했다(보도). 이 사업 매출의 10% 이상을 차지하는 고객이 자체 파운드리 대체품을 출하한다는 근거는 없다. Tesla·SpaceX 가 짓겠다는 Terafab 은 TSMC 와 역할을 협의 중인 계획이고 칩을 출하하지 않았다."
+   ]
+  ]
+ },
+ "up": {
+  "replace": [
+   [
+    "TrendForce 집계로",
+    "TrendForce 집계로 TSMC 의 2026년 3분기 파운드리 점유율은 74% 이고 2위 Samsung 은 5.4% 다. [EV-tsmc-163]"
+   ],
+   [
+    "Intel 18A 는",
+    "출하 중인 Intel 18A 칩의 독립 분해 분석에서 18A 의 최대 밀도는 TSMC N3P(3나노 개량)·N2(2나노)를 앞서지 못했다(2차 보도). [EV-tsmc-091]"
+   ],
+   [
+    "Intel 이 Nova Lake",
+    "Intel 이 차기 PC 칩 Nova Lake 연산 타일의 TSMC 2나노 위탁을 늘릴 계획이라는 보도가 있다(회사 공시 아님). [EV-tsmc-161, EV-tsmc-129]"
+   ]
+  ],
+  "drop": [
+   "2026년 2분기 파운드리 매출 점유율은"
+  ]
+ },
+ "down": null,
+ "cite": [
+  "EV-tsmc-134",
+  "EV-tsmc-163",
+  "EV-tsmc-153",
+  "EV-tsmc-147",
+  "EV-tsmc-149",
+  "EV-tsmc-143",
+  "EV-tsmc-126",
+  "EV-tsmc-161",
+  "EV-tsmc-129",
+  "EV-tsmc-133",
+  "EV-tsmc-114",
+  "EV-tsmc-118",
+  "EV-tsmc-128"
+ ],
+ "reconfirm": [
+  "EV-tsmc-008",
+  "EV-tsmc-061",
+  "EV-tsmc-095",
+  "EV-tsmc-096",
+  "EV-tsmc-097",
+  "EV-tsmc-093",
+  "EV-tsmc-075",
+  "EV-tsmc-077",
+  "EV-tsmc-134",
+  "EV-tsmc-067",
+  "EV-tsmc-163",
+  "EV-tsmc-153",
+  "EV-tsmc-147",
+  "EV-tsmc-149",
+  "EV-tsmc-143",
+  "EV-tsmc-091",
+  "EV-tsmc-092",
+  "EV-tsmc-126",
+  "EV-tsmc-161",
+  "EV-tsmc-129",
+  "EV-tsmc-078",
+  "EV-tsmc-065",
+  "EV-tsmc-088",
+  "EV-tsmc-103",
+  "EV-tsmc-133",
+  "EV-tsmc-114",
+  "EV-tsmc-032",
+  "EV-tsmc-072",
+  "EV-tsmc-118",
+  "EV-tsmc-128"
+ ],
+ "reason": "점유율을 2026년 3분기 값으로 고치고 분해 분석이 남은 격차를 받치는지 다시 확인한다"
+}

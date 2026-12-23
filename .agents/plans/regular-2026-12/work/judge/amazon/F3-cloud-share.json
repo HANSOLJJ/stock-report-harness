@@ -1,0 +1,30 @@
+{
+  "company": "amazon",
+  "factor": "F3",
+  "layer": "cloud",
+  "changes": {},
+  "judgment": {
+    "replace": [
+      [
+        "문 닫힘 증거는 없다. 2026년 2분기",
+        "문 닫힘 증거는 없다. 2026년 3분기 Synergy 점유율은 Amazon 26%·Microsoft 19%·Google 16% 로, 1년 전 29%·20%·13% 와 견주면 Amazon 의 몫이 가장 많이 줄었다."
+      ]
+    ]
+  },
+  "up": null,
+  "down": {
+    "replace": [
+      [
+        "2026년 2분기 세계 클라우드 점유율은",
+        "2026년 3분기 세계 클라우드 점유율은 Amazon 26%·Microsoft 19%·Google 16% 이고 두 경쟁사의 성장률이 더 높다(Synergy). [EV-amazon-148]"
+      ]
+    ]
+  },
+  "cite": [
+    "EV-amazon-148"
+  ],
+  "reconfirm": [
+    "EV-amazon-148"
+  ],
+  "reason": "클라우드 점유율 문장을 2026년 3분기 값으로 고친다. 입력은 그대로다"
+}

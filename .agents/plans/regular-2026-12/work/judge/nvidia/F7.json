@@ -1,0 +1,69 @@
+{
+ "company": "nvidia",
+ "factor": "F7",
+ "changes": {},
+ "judgment": {
+  "replace": [
+   [
+    "NVIDIA 는 고객과 다년",
+    "NVIDIA 는 고객과 다년 약정을 거의 맺지 않아 원계약 1년 초과 계약의 잔여 수행의무가 2026-10-25 $3.9B 이고, 이를 한 해에 다 넣어도 최근 1년(2025-10-27~2026-10-25) 매출 $361.8B 의 약 1.1% 다. 그래서 공시된 실제 매출 몫으로 잰다."
+   ],
+   [
+    "Reflection 과 Anthropic 은",
+    "Reflection 과 Anthropic 은 NVIDIA 의 직접 고객이 아니라 NVIDIA 고객(클라우드)의 고객이라 세로축 근거로 세지 않는다. NVIDIA 는 Anthropic 상장과 함께 종결된 사모에서 Class N 을 약 $10.0B 에 샀고 Anthropic 은 NVIDIA 용량을 클라우드 공급자를 거쳐 쓴다. Perplexity 라운드 참여는 금액이 공개되지 않았고 Perplexity 가 NVIDIA 에 직접 대금을 내는지 확인되지 않는다. Corning·Marvell·Lumentum·Coherent 같은 공급사 투자와 종결 전인 Hugging Face 인수 계약은 고객에 넣은 돈이 아니고, 대형 자본 제공자들과 맺은 $500B 규모 금융 플랫폼은 양해각서라 구속력 있는 약정으로 세지 않는다."
+   ]
+  ],
+  "add": [
+   "NVIDIA 가 Amazon 에 364일, Meta 에 90일의 GPU 대금 지급 유예를 주었다는 보도가 있다(2차 보도). 10-Q 도 투자등급 고객에게 90일에서 최대 1년까지 늘린 지급 조건을 준 사례를 적는다. 두 회사는 자기 영업이익으로 대금을 내는 고객이라 가로축의 조달 의존 고객으로 세지 않고, 공급자가 고객의 구매 대금을 한동안 대신 떠안는 구조라 세로축의 방증으로만 적는다.",
+   "NVIDIA 는 해외 지역 클라우드에 공급하는 시스템을 팔지 않고 소유권을 가진 채 빌려주겠다고 밝혔다. 이 방식의 매출과 고객 몫이 아직 공시되지 않아 두 축에 넣지 않는다."
+  ]
+ },
+ "up": null,
+ "down": {
+  "add": [
+   "NVIDIA 가 Amazon 에 364일, Meta 에 90일의 GPU 대금 지급 유예를 주었다는 보도가 있다(2차 보도). [EV-nvidia-162]"
+  ]
+ },
+ "cite": [
+  "EV-nvidia-134",
+  "EV-nvidia-141",
+  "EV-nvidia-139",
+  "EV-nvidia-138",
+  "EV-nvidia-142",
+  "EV-nvidia-140",
+  "EV-nvidia-148",
+  "EV-nvidia-162",
+  "EV-nvidia-137",
+  "EV-nvidia-155",
+  "EV-nvidia-171"
+ ],
+ "reconfirm": [
+  "EV-nvidia-134",
+  "EV-nvidia-071",
+  "EV-nvidia-141",
+  "EV-nvidia-139",
+  "EV-nvidia-040",
+  "EV-nvidia-041",
+  "EV-nvidia-138",
+  "EV-nvidia-081",
+  "EV-nvidia-082",
+  "EV-nvidia-011",
+  "EV-nvidia-043",
+  "EV-nvidia-045",
+  "EV-nvidia-142",
+  "EV-nvidia-140",
+  "EV-nvidia-046",
+  "EV-nvidia-047",
+  "EV-nvidia-048",
+  "EV-nvidia-049",
+  "EV-nvidia-050",
+  "EV-nvidia-148",
+  "EV-nvidia-010",
+  "EV-nvidia-066",
+  "EV-nvidia-162",
+  "EV-nvidia-137",
+  "EV-nvidia-155",
+  "EV-nvidia-171"
+ ],
+ "reason": "지급 유예 보도를 세로축 방증으로 더하고 잔여 수행의무를 2026-10-25 값으로 고친다"
+}

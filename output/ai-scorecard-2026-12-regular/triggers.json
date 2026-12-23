@@ -482,9 +482,9 @@
       "factors": [
         "F2"
       ],
-      "observation": "2026-12-23 Artificial Analysis 에서 Anthropic 은 종합 지수·코딩 지수·에이전트 지식 업무 세 축 모두 1위다. 2026-12-15 화면에서는 종합 지수 1위(65 대 64)였고 코딩 지수는 Google 59 대 Anthropic 58 로 2위였다. 지수는 2026-12-18 v5.1 로 바뀌어 절대값을 잇지 않는다.",
-      "condition": "Anthropic 이 세 축 가운데 두 축 이상에서 독립 측정 1위를 유지한 채 2027-03-22(1위 성립 뒤 6개월)에 이르면 ② 세대 격차 개월 수를 다시 센다. 그 전에 2위가 같은 수준에 도달하면 도달일까지의 개월 수로 세대 격차를 판정하고 관찰을 끝낸다. 지수 판이 바뀌면 절대값을 잇지 않고 순위만 잇는다.",
-      "deadline": "2027-03-31",
+      "observation": "Anthropic 은 2026-11-09 부터 2026-12-23 까지 Artificial Analysis 종합 지수와 AA-Briefcase 두 축에서 1위다. 종합 지수 1위는 2026-10-28 부터 2026-11-08 까지 Google Gemini 4 Carbon 에 있었고, 코딩 에이전트 지수는 2026-11-18 Gemini 4 Neon 이 1점 앞선 때가 있다. 2026-12-23 화면에서는 종합 지수·코딩 지수·AA-Briefcase 모두 Anthropic 이 1위다.",
+      "condition": "Anthropic 이 종합 지수와 AA-Briefcase 두 축의 독립 측정 1위를 2027-05-09(2026-11-09 두 축 1위 시작 뒤 6개월)까지 유지하면 ② 세대 격차 개월 수를 다시 센다. 그 전에 다른 회사 모델이 두 축 가운데 하나에서 같은 수준에 도달하면 2026-11-09 부터 도달일까지의 개월 수로 세대 격차를 판정하고 관찰을 끝낸다. 지수 판이 바뀌면 절대값을 잇지 않고 순위만 잇는다.",
+      "deadline": "2027-05-31",
       "source_ids": [
         "SRC-WEB-anthropic-017",
         "SRC-WEB-anthropic-018",
@@ -498,7 +498,7 @@
         "factors": [
           "F2"
         ],
-        "what": "두 축 이상 1위 유지 기간과 2위의 같은 수준 도달일"
+        "what": "종합 지수와 AA-Briefcase 두 축 1위의 유지 기간과 2위의 같은 수준 도달일"
       },
       "evidence_ids": [
         "EV-anthropic-049",
@@ -513,13 +513,20 @@
         "EV-anthropic-277",
         "EV-anthropic-278",
         "EV-anthropic-279",
-        "EV-anthropic-280"
+        "EV-anthropic-280",
+        "EV-anthropic-287",
+        "EV-anthropic-288",
+        "EV-anthropic-289",
+        "EV-anthropic-290",
+        "EV-anthropic-291",
+        "EV-anthropic-292",
+        "EV-alphabet-172"
       ],
       "trigger_id": "TRG-097",
       "carry": {
         "ref": "ai-scorecard-2026-12-q3:TRG-097",
         "checked_at": "2026-12-23",
-        "finding": "2026-12-23 화면에서 Anthropic 은 종합 지수 v5.1(65 대 OpenAI 61), 코딩 지수(60 대 Google 59), AA-Briefcase(1804 대 Google 1751)에서 1위다. ARC-AGI-2 는 GPT-6.3 Astra 가 0.4%p 앞선다. (근거 EV-anthropic-277, EV-anthropic-278, EV-anthropic-279, EV-anthropic-280)"
+        "finding": "Artificial Analysis 종합 지수 1위는 2026-10-27 Claude Opus 5.5(58), 2026-10-28 Gemini 4 Carbon(59), 2026-11-09 Claude Fable 5.2(65, Carbon 60), 2026-12-21 Claude Opus 5.6(65, v5.1)로 이어진다. AA-Briefcase 는 확인한 출시 글과 화면에서 Anthropic 최고치를 넘은 다른 회사 모델이 없다(근거 EV-anthropic-287, EV-alphabet-172, EV-anthropic-289, EV-anthropic-290, EV-anthropic-291, EV-anthropic-292, EV-anthropic-277, EV-anthropic-279)."
       }
     },
     {

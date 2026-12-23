@@ -1,0 +1,43 @@
+{
+  "company": "alphabet",
+  "factor": "F2",
+  "layer": "chip_design",
+  "changes": {},
+  "judgment": {
+    "replace": [
+      [
+        "AI 칩 설계 ② 는",
+        "AI 칩 설계 ② 는 성능 도약 미확인 4(만점 10 의 40%) + 패러다임 적응 3.8 + 표준 선점 0 = 7.8 이다. 이 층은 매출 줄이 없어 무게 0 이다."
+      ],
+      [
+        "성능 도약은 미확인",
+        "성능 도약은 미확인이다. 이 층의 독립 측정은 AI 칩 공인 성능 시험인 MLPerf 이고, TPU 의 순위는 확정 근거에 없다. NVIDIA 는 MLPerf Training·Endpoints 의 모든 항목을 휩쓸었다고 밝혔다. Google 은 2026년 9월 공개된 MLPerf Inference v6.1 에 DeepSeek-R1 항목을 제출했지만, 제출한 장비가 TPU 인지와 다른 회사 제출과 견준 순위는 확인하지 못했다(미확인)."
+      ],
+      [
+        "패러다임 적응은",
+        "패러다임 적응은 '새 판용 제품을 냈고 채택 지표가 있음'이고, 1년 배수가 미확인이라 3.8 이다. 학습용·추론용으로 나눈 8세대 TPU 를 에이전트 작업용으로 내놓았고, TPU 를 쓰는 고객은 100곳에 가깝다. 1년 전 같은 정의의 고객 수가 없어 배수를 비워 둔다. Broadcom 은 Ironwood TPU 를 Anthropic 과 Google 에 대량 출하했고, Anthropic 은 TPU 최대 100만 개 사용 확대를 발표했다."
+      ]
+    ]
+  },
+  "up": {
+    "add": [
+      "TPU 를 쓰는 고객은 100곳에 가깝다(2026년 3분기 실적 통화의 회사 발언). [EV-alphabet-171]"
+    ]
+  },
+  "down": null,
+  "cite": [
+    "EV-alphabet-171"
+  ],
+  "reconfirm": [
+    "EV-alphabet-036",
+    "EV-alphabet-150",
+    "EV-alphabet-171",
+    "EV-anthropic-070",
+    "EV-anthropic-072",
+    "EV-anthropic-074",
+    "EV-nvidia-075",
+    "EV-nvidia-130",
+    "EV-nvidia-136"
+  ],
+  "reason": "TPU 고객 수를 채택 지표로 더하고, 1년 배수 미확인 3.8 로 점수 문장을 맞춘다. MLPerf 제출 사실을 바로잡는다"
+}

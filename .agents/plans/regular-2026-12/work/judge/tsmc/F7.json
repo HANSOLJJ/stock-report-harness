@@ -1,0 +1,41 @@
+{
+ "company": "tsmc",
+ "factor": "F7",
+ "changes": {},
+ "judgment": {
+  "replace": [
+   [
+    "세로축은 돌아오지",
+    "세로축은 돌아오지 않음이다. 고객이 캐파를 잡으려고 TSMC 에 임시 수취금(선수금)을 내며, 그 잔액은 2025-12-31 NT$189,858,211천에서 2026-09-30 NT$359,480,679천으로 늘었고 비유동분이 NT$127,534,664천이다. 자회사 TSMC Partners 가 Anthropic 상장과 함께 종결된 사모에서 약 $500M 어치를 샀지만, Anthropic 이 TSMC 에 웨이퍼 대금을 직접 내는 구조는 확정 근거에 없다(Anthropic 은 클라우드·칩 회사를 거쳐 연산을 산다). 이사회가 승인한 OpenAI 우선주 취득(US$500백만 이하)은 집행이 확인되지 않았다. NVIDIA 의 Anthropic 출자를 간접 고객이라 세로축에 넣지 않은 것과 같은 읽기다."
+   ]
+  ]
+ },
+ "up": null,
+ "down": {
+  "replace": [
+   [
+    "TSMC Partners, Ltd.",
+    "TSMC Partners 는 Anthropic 의 사모에서 Class N 을 약 $500M 에 샀고 이 사모는 종결됐다. [EV-tsmc-154, EV-tsmc-160]"
+   ]
+  ]
+ },
+ "cite": [
+  "EV-tsmc-136",
+  "EV-tsmc-142",
+  "EV-tsmc-154",
+  "EV-tsmc-160"
+ ],
+ "reconfirm": [
+  "EV-tsmc-079",
+  "EV-tsmc-039",
+  "EV-tsmc-022",
+  "EV-tsmc-042",
+  "EV-tsmc-136",
+  "EV-tsmc-102",
+  "EV-tsmc-098",
+  "EV-tsmc-142",
+  "EV-tsmc-154",
+  "EV-tsmc-160"
+ ],
+ "reason": "Anthropic 사모가 종결된 사실로 문장을 고치고 두 칸을 다시 확인한다"
+}

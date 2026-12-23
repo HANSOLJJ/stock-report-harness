@@ -1,0 +1,46 @@
+{
+  "company": "microsoft",
+  "factor": "F1",
+  "business": "server_cloud",
+  "changes": {},
+  "judgment": {
+    "replace": [
+      [
+        "Azure ① 은",
+        "이 사업은 Azure 다. 쓴 만큼 돈을 받는 클라우드 플랫폼·인프라이고 AI 모델·에이전트 플랫폼 Foundry 와 데이터 분석 플랫폼 Fabric 이 여기에 든다. 회사가 2026년 9월 보고 부문을 Agents and Infra 와 Devices and Consumer 둘로 바꾸고 제품 묶음을 다시 짠 일(아래에서 '재편') 뒤 Azure 줄은 서버 제품 라이선스와 GitHub 클라우드를 떼어 이 사업만 담는다."
+      ],
+      [
+        "전환비용은 2",
+        "전환비용은 2 다. 2026-09-30 상업 RPO(계약했지만 아직 인식하지 않은 상업 매출)가 $677B(가중평균 기간 약 2.3년)로 다년 계약에 묶인 수요가 크지만, 계약이 끝난 뒤에도 남는다는 유지율·갱신률은 공시되지 않는다(미확인). 2026-12-13~14 Azure 가 11시간 넘게 멈춘 장애는 이탈 관측이 아니다. A 는 높은 쪽인 2 다."
+      ],
+      [
+        "대체 공급은 0",
+        "대체 공급은 '격차 좁음'이라 0 이다. AWS·Google Cloud 가 같은 연산과 같은 모델(Claude, 그리고 Azure 독점이 끝난 뒤의 OpenAI 모델)을 팔고 자체 AI 칩도 운용한다."
+      ]
+    ],
+    "add": [
+      "Azure ① 은 A 2 + B 미확인 1.6 + C 0 + D 2 + E 0 = 5.6 이고, AI 수익화가 '예'가 아니라 사업 최고 16 이지만 상한에 닿지 않는다. 고객이 조직이라 업무 유형이다. 시장은 클라우드 인프라 서비스 매출(Synergy Research 분기 보도자료, 2026년 3분기)이고 이 사업 전체를 잰다. Microsoft 는 19% 로 Amazon 26% 다음, Google 16% 앞의 2위라 D 2 다. 점유율은 2025년 3분기 20% 에서 19% 로 1%p 내려갔고, 정수로만 발표되는 값의 반올림 폭에서 낮은 끝은 −2%p 라 E 0 이다."
+    ]
+  },
+  "up": null,
+  "down": {
+    "add": [
+      "2026년 3분기 클라우드 인프라 시장 점유율은 Microsoft 19% 로 1위 Amazon 26% 보다 낮고 3위 Google 은 16% 다. [EV-amazon-148]"
+    ]
+  },
+  "cite": [
+    "EV-amazon-148"
+  ],
+  "reconfirm": [
+    "EV-microsoft-110",
+    "EV-microsoft-111",
+    "EV-microsoft-121",
+    "EV-microsoft-130",
+    "EV-microsoft-084",
+    "EV-amazon-038",
+    "EV-microsoft-018",
+    "EV-nvidia-038",
+    "EV-amazon-148"
+  ],
+  "reason": "클라우드 점유율을 2026년 3분기 값으로 바꿔 방향이 하락임을 적고, 사업에 드는 제품과 재편의 뜻을 밝힌다"
+}

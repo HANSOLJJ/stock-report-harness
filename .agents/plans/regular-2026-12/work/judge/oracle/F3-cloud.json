@@ -1,0 +1,39 @@
+{
+ "company": "oracle",
+ "factor": "F3",
+ "layer": "cloud",
+ "changes": {},
+ "judgment": {
+  "replace": [
+   [
+    "모방 불가능성은 0(이미 따라 했음)",
+    "모방 불가능성은 0(이미 따라 했음)이다. 나 말고 연산을 기간 계약·사용량 과금으로 빌려주는 같은 방식을 이미 쓰는 회사는 채점 대상 가운데 Amazon(AWS)·Microsoft(Azure)·Alphabet(Google Cloud)·SpaceX 네 곳이다. Amazon·Google·Microsoft 는 자체 AI 칩도 운용하고, SpaceX 는 2026년 2분기부터 GPU 컴퓨트를 클라우드 서비스로 판다."
+   ],
+   [
+    "가속도는 지표 단계 c",
+    "가속도는 지표 단계 c(클라우드 인프라 전체 매출 대리 지표)로 쟀다. 1년 전 같은 분기 대비 배수가 2027 회계연도 1분기(2026-06~08) 2.207, 2분기(2026-09~11) 2.461 로 비가 1.115 라 곡선 값은 6 이지만 단계 c 라 3 이다. 2분기 금액은 2026-11-30 분기 10-Q 와 같다. AI 연산만의 매출(단계 b)은 공시되지 않는다(미확인). 회사는 Abilene 을 포함한 이른 용량 인도가 분기 성장에 보탬이 됐다고 밝혔지만 일회성 매출의 금액은 밝히지 않아 빼지 않았다. 문 닫힘 증거는 없다."
+   ]
+  ],
+  "add": [
+   "Synergy 는 클라우드 인프라 서비스 시장을 IaaS(연산·저장 임대)·PaaS(개발 플랫폼)·호스티드 프라이빗 클라우드 매출로 잰다. 2분기 보도자료(2026-07-30)는 성장률이 높은 2차 사업자로 Oracle 과 함께 CoreWeave·OpenAI·Crusoe·Nebius·Anthropic·Nscale 을 들지만 OpenAI·Anthropic 을 넣은 이유는 적지 않는다. 3분기 보도자료(2026-10-29)는 두 회사가 사업 가운데 플랫폼 부분으로 순위에 든다고 적고, 그 부분에 어떤 매출이 들어가는지는 밝히지 않는다(미확인). 두 회사가 연산을 빌려준다는 서술이 아니므로 연산을 빌려주는 같은 방식의 회사로 세지 않는다. 3분기 점유율은 Amazon 26%·Microsoft 19%·Google 16% 다."
+  ]
+ },
+ "up": null,
+ "down": null,
+ "cite": [],
+ "reconfirm": [
+  "EV-oracle-032",
+  "EV-oracle-037",
+  "EV-oracle-052",
+  "EV-oracle-069",
+  "EV-oracle-080",
+  "EV-oracle-088",
+  "EV-nvidia-038",
+  "EV-amazon-038",
+  "EV-amazon-061",
+  "EV-microsoft-055",
+  "EV-alphabet-081",
+  "EV-spacex-xai-068"
+ ],
+ "reason": "Synergy 가 OpenAI·Anthropic 을 넣은 이유를 원문 두 호에서 확인해 자료의 범위를 적고 2분기 매출을 10-Q 와 대조한다"
+}

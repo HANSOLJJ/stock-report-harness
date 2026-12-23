@@ -1,0 +1,42 @@
+{
+  "company": "amazon",
+  "factor": "F1",
+  "business": "third_party_seller",
+  "changes": {
+    "substitutes": "ships_unmeasured"
+  },
+  "judgment": {
+    "replace": [
+      [
+        "제3자 판매자 서비스 ① 은",
+        "제3자 판매자 서비스 ① 은 A 6 + B 3 + C 0.4 + D·E 미확인 3.2 = 12.6 이다. 고객은 상점의 소비자에게 닿으려 수수료를 내는 판매자라 거래 유형이다. D·E 는 전자상거래 시장 정의표가 없어 각 1.6(미확인)이다."
+      ],
+      [
+        "대체 공급은 미확인",
+        "대체 공급은 '출하되지만 격차 미측정'이다. 판매자는 월마트 장터에서 팔거나 Shopify 로 자기 상점을 열 수 있고 두 서비스 모두 거래가 늘고 있지만, 판매자가 얻는 매출·비용의 격차를 잰 독립 측정은 확정 근거에 없다."
+      ]
+    ]
+  },
+  "up": null,
+  "down": {
+    "add": [
+      "월마트의 미국 장터 매출은 2026-10 로 끝난 분기에 50% 가까이 늘었다(회사 발표). [EV-amazon-136]",
+      "Shopify 의 2026년 3분기 거래액은 $119.1B 로 1년 전 $92.0B 보다 많다. [EV-amazon-137]"
+    ]
+  },
+  "cite": [
+    "EV-amazon-136",
+    "EV-amazon-137"
+  ],
+  "reconfirm": [
+    "EV-amazon-095",
+    "EV-amazon-096",
+    "EV-amazon-026",
+    "EV-amazon-127",
+    "EV-amazon-104",
+    "EV-amazon-103",
+    "EV-amazon-136",
+    "EV-amazon-137"
+  ],
+  "reason": "월마트 장터와 Shopify 의 거래를 확인해 대체 공급을 출하되지만 격차 미측정으로 옮긴다"
+}
