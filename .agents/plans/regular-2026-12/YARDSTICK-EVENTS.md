@@ -266,7 +266,7 @@ oracle 에 규칙 전선만 더하고 xAI 를 두면 적대는 −8.32, 점수�
 | 클라우드 인프라 | Amazon 26%(29%), Microsoft 19%(20%), Google 16%(13%) | aws, server_cloud, google_cloud, 상위 3곳 밖인 oci·alibaba cloud·ai_solutions_infrastructure | amazon-148 |
 | 파운드리 | TSMC 74.0%(71.0%), 삼성 5.4%(6.8%) | tsmc 의 여섯 사업 | tsmc-163 |
 | 순수 전기차 | BYD 17%(16%), Tesla 11%(13%) | tesla vehicles | tesla-153 |
-| 태블릿 | Apple 36.0%(38.2%) | apple iphone_services 의 iPad 부분 | apple-138 |
+| 태블릿 | Apple 36%(38.2%) | apple iphone_services 의 iPad 부분 | apple-138 |
 | 웨어러블 | Apple 16.9%(18.9%) | apple wearables_home_accessories | apple-139 |
 
 TV 시청 시간은 측정 방법이 2026년 9월에 바뀌어 2분기 값을 그대로 쓴다.

@@ -1,0 +1,211 @@
+{
+ "sources": [],
+ "evidence": [
+  {
+   "evidence_id": "EV-amazon-148",
+   "company_id": "amazon",
+   "factors": [
+    "F1",
+    "F3"
+   ],
+   "kind": "news",
+   "source_id": "SRC-MKT-cloud_infra-003",
+   "published_at_utc": "2026-10-29T00:00:00Z",
+   "title": "2026년 3분기 클라우드 인프라 점유율은 Amazon 26%, Microsoft 19%, Google 16%이고 분기 시장 규모는 1,677억 달러다",
+   "excerpt": "Q3 spending on cloud services jumping by an unprecedented 55% year over year to reach $168 billion. … Among the major cloud providers, Amazon maintains a strong lead in the market, while Microsoft and Google continue to achieve substantially higher growth rates. Q3’s worldwide market share for these companies was 26%, 19%, and 16%, respectively. … quarterly cloud infrastructure service revenues (including IaaS, PaaS and hosted private cloud services) were $167.7 billion, with trailing 12-month revenues reaching $558 billion.",
+   "locator": "Synergy 발표문 1·3·5번째 문단",
+   "relevance": "사실: Synergy 의 2026년 3분기 점유율은 Amazon 26%, Microsoft 19%, Google 16%다. Synergy 의 2025년 3분기 발표(출처 SRC-MKT-cloud_infra-004)가 적은 값은 29%, 20%, 13%다. 추론: Amazon 과 Microsoft 의 몫은 줄고 Google 의 몫은 늘었다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: amazon·microsoft·alphabet 의 클라우드 경쟁 위치 판단에서 점유율 방향을 다시 본다.",
+   "horizon": "medium — 분기마다 갱신되는 지표",
+   "counter_evidence": [],
+   "unverified": [
+    "1년 전 값은 별도 발표문의 값이며 이 발췌에는 없다"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-amazon-149",
+   "company_id": "amazon",
+   "factors": [
+    "F4"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-000101872426000038",
+   "published_at_utc": "2026-10-29T00:00:00Z",
+   "title": "Amazon 의 2026-09-30 까지 최근 1년 매출과 영업이익은 North America 4,602.55억·375.85억 달러, International 1,758.18억·57.61억 달러, AWS 1,613.82억·610.20억 달러다",
+   "excerpt": "Net sales -- TTM $ 404,078 $ 414,808 $ 426,305 $ 437,561 $ 453,670 $ 460,255 … Operating income -- TTM $ 28,277 $ 27,403 $ 29,619 $ 32,045 $ 33,651 $ 37,585 … Net sales -- TTM $ 149,582 $ 154,590 $ 161,894 $ 168,170 $ 173,606 $ 175,818 … Operating income -- TTM $ 5,127 $ 5,025 $ 4,750 $ 5,157 $ 5,380 $ 5,761 … Net sales -- TTM $ 116,378 $ 121,932 $ 128,725 $ 137,045 $ 148,404 $ 161,382 … Operating income -- TTM $ 42,786 $ 43,773 $ 45,606 $ 48,220 $ 54,681 $ 61,020",
+   "locator": "Exhibit 99.1 Supplemental Financial Information and Business Metrics, Segments 표(열 Q2 2025~Q3 2026, 단위 백만 달러, 마지막 값이 Q3 2026 까지 최근 1년)",
+   "relevance": "사실: North America 와 International 을 더한 최근 1년 매출은 6,360.73억 달러, 영업이익은 433.46억 달러다. 추론: AWS 를 뺀 두 부문의 영업이익률은 약 6.8%다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: amazon F4 의 AI 무관 부문 이익률 계산 입력을 대조한다.",
+   "horizon": "medium — 다음 분기 실적까지 유효",
+   "counter_evidence": [],
+   "unverified": [],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-tsmc-163",
+   "company_id": "tsmc",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-MKT-foundry-003",
+   "published_at_utc": "2026-12-10T00:00:00Z",
+   "title": "TrendForce 는 2026년 3분기 파운드리 점유율을 TSMC 74%, Samsung 5.4%로 집계했다",
+   "excerpt": "TSMC’s market share climbs to 74% as HBM4 base dies contribute more to Samsung’s foundry revenue … driving revenue up 16.2% to over $46.7 billion. Its market share expanded to 74%, further consolidating its leadership position. … Quarterly revenue increased by 5.2% QoQ to $3.43 billion, securing second place with a market share of 5.4%.",
+   "locator": "TrendForce 2026-12-10 발표문 TSMC·Samsung 문단",
+   "relevance": "사실: 3분기 TSMC 매출은 467억 달러 이상으로 전분기보다 16.2% 늘었고 점유율이 74%로 커졌다. Samsung 은 매출 34.3억 달러, 점유율 5.4%다. 추론: 선두와 2위의 격차가 크다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: tsmc F1 의 경쟁 대체 판단에서 점유율 근거를 다시 본다.",
+   "horizon": "medium — 분기마다 갱신되는 지표",
+   "counter_evidence": [],
+   "unverified": [
+    "2분기 점유율 수치는 이 발표문 본문 글에 없다"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-tesla-153",
+   "company_id": "tesla",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-MKT-ev_bev-005",
+   "published_at_utc": "2026-11-30T00:00:00Z",
+   "title": "Counterpoint 의 2026년 3분기 순수 전기차 판매 점유율은 BYD 17%, Tesla 11%다",
+   "excerpt": "Q4 2024 Q1 2025 Q2 2025 Q3 2025 Q4 2025 Q1 2026 Q2 2026 Q3 2026 BYD Auto 16% 15% 18% 16% 15% 11% 13% 17% Tesla 14% 12% 12% 13% 10% 13% 12% 11% Geely Holding Group 9% 11% 11% 10% 9% 10% 9% 10% Others 61% 61% 60% 61% 66% 66% 66% 62% … Tesla maintained its position as the second-largest BEV brand globally, with nearly 11% market share, despite a 2% YoY decline in sales during Q3 2026.",
+   "locator": "Global Passenger BEV Market Share 표(Auto OEMs, Q4 2024~Q3 2026)와 Top OEM Analysis 의 Tesla 문단",
+   "relevance": "사실: 2026년 3분기 점유율은 BYD 17%, Tesla 11%이고 1년 전인 2025년 3분기는 BYD 16%, Tesla 13%다. Tesla 판매는 전년 대비 2% 줄었고 BEV 시장은 24% 늘었다. 추론: Tesla 의 몫이 줄었다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: tesla F1 의 경쟁 대체 판단에서 점유율 방향을 다시 본다.",
+   "horizon": "medium — 분기마다 갱신되는 지표",
+   "counter_evidence": [],
+   "unverified": [
+    "판매는 출고(도매) 기준이다"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-apple-138",
+   "company_id": "apple",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-MKT-tablets-002",
+   "published_at_utc": "2026-11-05T00:00:00Z",
+   "title": "Omdia 의 2026년 3분기 태블릿 출하 점유율에서 Apple 은 36%로 1년 전 38.2%보다 낮다",
+   "excerpt": "In 3Q26, Apple maintained its lead despite a 28% YoY decline in shipments. Its market share fell to 36% from 38.2% a year earlier, as its shipments declined more sharply than the overall market.",
+   "locator": "Omdia 2026-11-05 보도자료 4번째 문단(앱 안 브라우저로 읽음)",
+   "relevance": "사실: Apple 태블릿 출하는 전년 대비 28% 줄고 시장 전체는 23% 줄었다. 점유율은 38.2%에서 36%가 됐고 1위는 유지했다. 추론: 감소분에는 공급 제약이 섞여 있을 수 있다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: apple F1 의 태블릿 경쟁 판단에서 점유율 방향을 다시 본다.",
+   "horizon": "medium — 분기마다 갱신되는 지표",
+   "counter_evidence": [],
+   "unverified": [],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-apple-139",
+   "company_id": "apple",
+   "factors": [
+    "F1"
+   ],
+   "kind": "news",
+   "source_id": "SRC-MKT-wearables-002",
+   "published_at_utc": "2026-12-17T00:00:00Z",
+   "title": "IDC 의 2026년 3분기 웨어러블 출하 점유율에서 Apple 은 16.9%로 1년 전 18.9%보다 낮다",
+   "excerpt": "Apple led the market with 16.9% share, although its shipments declined 14.1% year over year. … Company 2025Q3 2025Q4 2026Q1 2026Q2 2026Q3 Apple 18.9% 20.9% 18.0% 15.4% 16.9%",
+   "locator": "IDC Wearable Devices 페이지의 Top 5 문단과 Five Period Market Share 표",
+   "relevance": "사실: Apple 의 3분기 출하 점유율은 16.9%, 2025년 3분기는 18.9%다. 출하량은 전년 대비 14.1% 줄고 시장은 3.6% 줄었다. 2위 Xiaomi 는 11.1%다. 추론: Apple 은 1위지만 몫이 줄었다.",
+   "channel": "secondary",
+   "conditional_impact": "재검토: apple F1 의 웨어러블 경쟁 판단에서 점유율 방향을 다시 본다.",
+   "horizon": "medium — 분기마다 갱신되는 지표",
+   "counter_evidence": [],
+   "unverified": [],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-microsoft-144",
+   "company_id": "microsoft",
+   "factors": [
+    "F4",
+    "F1"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-000119312526436133",
+   "published_at_utc": "2026-10-28T00:00:00Z",
+   "title": "Microsoft 의 2026년 7~9월 분기 제품·서비스별 매출은 Azure 331.65억 달러, Microsoft 365 cloud 277.78억 달러, 합계 922.79억 달러다",
+   "excerpt": "Revenue, classified by significant product and service offerings, was as follows: (In millions) Three Months Ended September 30, 2026 2025 Azure $ 33,165 $ 22,384 Microsoft 365 cloud 27,778 23,694 Productivity and server licensing 8,407 8,678 Search and advertising 6,554 5,942 XBOX 5,379 5,508 Industry solutions 5,337 4,894 Windows OEM and devices 3,551 4,551 Frontier and support services 2,108 2,022 Total $ 92,279 $ 77,673",
+   "locator": "10-Q Note 16, 제품·서비스별 매출 표(열 2026, 2025, 단위 백만 달러)",
+   "relevance": "사실: Azure 는 223.84억 달러에서 331.65억 달러로, Windows OEM and devices 는 45.51억 달러에서 35.51억 달러로 바뀌었다. 추론: 성장은 Azure 와 Microsoft 365 cloud 에 몰려 있다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: microsoft F4·F1 의 사업별 매출 비중을 다시 본다.",
+   "horizon": "medium — 다음 분기 실적까지 유효",
+   "counter_evidence": [],
+   "unverified": [],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-oracle-113",
+   "company_id": "oracle",
+   "factors": [
+    "F3",
+    "F4"
+   ],
+   "kind": "news",
+   "source_id": "SRC-NEWS-oracle-20261215-de813c63",
+   "published_at_utc": "2026-12-15T00:00:00Z",
+   "title": "Oracle 은 구독에 든 기본 AI 외에 추가 토큰 묶음과 에이전트 앱 같은 고급 AI 기능을 유료로 판다고 밝혔다",
+   "excerpt": "Growing demand for AI also gives us additional monetization opportunities. Beyond the base AI included in our application subscriptions, customers can purchase additional token bundles to meet expanding needs as well as add-on advanced AI capabilities such as agentic applications. As an example, Texas Health Resources, a health care system with over 420 locations, chose to add Fusion agentic applications in Q2.",
+   "locator": "2026-12-14 실적 통화 녹취록, Mike Sicilia 발언",
+   "relevance": "사실: 경영진은 추가 토큰 묶음과 고급 AI 기능을 따로 판다고 말했고 도입 고객 사례를 들었다. 추론: AI 사용량이 구독료 밖의 매출로 이어질 통로가 있다.",
+   "channel": "company_statement",
+   "conditional_impact": "재검토: oracle F3·F4 의 AI 과금 판단을 다시 본다.",
+   "horizon": "medium — 다음 분기 통화에서 확인",
+   "counter_evidence": [],
+   "unverified": [
+    "추가 토큰 묶음과 고급 AI 기능의 매출액"
+   ],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  },
+  {
+   "evidence_id": "EV-oracle-114",
+   "company_id": "oracle",
+   "factors": [
+    "F4"
+   ],
+   "kind": "filing",
+   "source_id": "SRC-EDGAR-0001193125-26-497485",
+   "published_at_utc": "2026-12-15T00:00:00Z",
+   "title": "Oracle 의 2026-11-30 분기 매출은 220.89억 달러, 영업이익은 74.30억 달러이고 상반기는 414.34억 달러와 141.58억 달러다",
+   "excerpt": "Revenues: Cloud $ 14,328 $ 7,977 $ 25,936 $ 15,162 Software 5,637 5,877 11,187 11,598 Hardware 723 776 1,496 1,446 Services 1,401 1,428 2,815 2,777 Total revenues 22,089 16,058 41,434 30,983 … Total operating expenses 14,659 11,327 27,276 21,975 Operating income 7,430 4,731 14,158 9,008",
+   "locator": "10-Q 요약 연결손익계산서(열: 3개월 2026·2025, 6개월 2026·2025, 단위 백만 달러)",
+   "relevance": "사실: 분기 Cloud 매출은 79.77억 달러에서 143.28억 달러로 늘고 Software 는 58.77억 달러에서 56.37억 달러로 줄었다. 상반기 Cloud 매출은 259.36억 달러, Software 111.87억 달러, Hardware 14.96억 달러, Services 28.15억 달러다. 추론: 성장은 Cloud 에서 나온다.",
+   "channel": "disclosure",
+   "conditional_impact": "재검토: oracle F4 의 사업별 매출·이익 입력을 대조한다.",
+   "horizon": "medium — 다음 분기 실적까지 유효",
+   "counter_evidence": [],
+   "unverified": [],
+   "change_vs_previous": "new",
+   "status": "candidate"
+  }
+ ],
+ "triggers": [],
+ "new_triggers": [],
+ "notes": [
+  "tsmc.F1: 2분기 점유율 72.5%(Samsung 5.9%)는 TrendForce 발표문 본문에 없고, 실행의 기존 tsmc 근거 가운데 Taipei Times 보도에 근거한 것이 적고 있다.",
+  "apple.F1: Omdia 보도자료 본문은 Apple 점유율을 36%로 적는다(36.0% 표기는 본문 글에 없다)."
+ ]
+}
