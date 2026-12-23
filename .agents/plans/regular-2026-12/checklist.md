@@ -11,7 +11,9 @@
 - [x] 판단 ①⑤⑦⑧⑨ 14개사
 - [x] `research` → `calculate`
 - [x] 회사 요약 14건 → `draft` → `check`
-- [ ] 리뷰 4영역 → 수정 한 묶음 → 확인 리뷰
+- [x] 리뷰 4영역 → 수정 한 묶음 → 확인 리뷰(`blocked`, C-1 이 남음)
+- [ ] C-1 의 읽기를 사람이 정한다(`review.md` 「발견 사항」의 가·나)
+- [ ] C-1~C-3 을 한 번에 고치고 `research → calculate → 회사 요약 → draft → check → review-template --force`, 바뀐 곳만 확인
 - [ ] 계약 검증, 커밋, 원본 폴더에 합치기, 확인 대기 보고
 
 ## 판단이 끝난 뒤 한 번에 고칠 것
